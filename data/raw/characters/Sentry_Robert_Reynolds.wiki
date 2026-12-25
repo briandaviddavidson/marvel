@@ -1,0 +1,262 @@
+{{Short description|Marvel Comics fictional character}}
+{{redirect-distinguish|Void (Marvel Comics)|Wildcats (comics)#Void{{!}}Void (DC Comics)}}
+{{Infobox comics character <!--Wikipedia:WikiProject Comics-->
+| character_name = Sentry
+| image          = Sentry (Robert Reynolds).png
+| converted      = y
+| caption        = Sentry as depicted in ''The Sentry'' vol. 3 #1<br>(June 2018). Art by [[Bryan Hitch]].
+| real_name      = Robert "Bob" Reynolds
+| species        = Human mutate
+| publisher      = [[Marvel Comics]]
+| debut          = ''The Sentry'' #1 (2000<!--use cover date rather than on sale date-->)
+| creators       = [[Paul Jenkins (writer)|Paul Jenkins]] (writer)<br>[[Jae Lee]] (artist)<br>[[Rick Veitch]]
+| alliances      = [[Avengers (comics)|Avengers]]<br>[[New Avengers]]<br>[[The Mighty Avengers|Mighty Avengers]]<br>[[Dark Avengers]]<br>[[Horsemen of Apocalypse|Horsemen of Death]]
+| aliases        = The Golden Guardian of Good<br>Fabio-Man<br>The Void
+| powers         = '''As Sentry/The Void/Merged Sentry'''
+*Enhanced strength, intelligence, senses
+*Flight
+*Solar energy manipulation
+*Energy blasts & waves 
+*Force fields
+*Invisibility
+*Psionic powers
+**Telepathy
+**Mind manipulation
+**Memory erasure
+*Teleportation 
+*Regeneration 
+*Molecularkinesis 
+*Reality warping 
+*Infini-tendrils 
+*Darkness manipulation 
+*Weather manipulation 
+*Soul manipulation 
+*Pyrokinesis 
+*Shapeshifting 
+*Dimensional travel 
+*Possession
+| cat            = super
+| subcat         = Marvel Comics
+| hero           = y
+| villain        = y
+| sortkey        = Sentry (Marvel Comics)
+}}
+'''The Sentry''' ('''Robert''' "'''Bob'''" '''Reynolds''') and '''The Void''' are, respectively, a <!--Do not add "fictional" as it is tautological; superheroes and supervillains (as well as characters in general) are, by definition, implied to be fictionalized to some extent.-->[[superhero]] and [[supervillain]] appearing in [[American comic book]]s published by [[Marvel Comics]]. Created by [[Paul Jenkins (writer)|Paul Jenkins]] and [[Jae Lee]], with uncredited conceptual contributions by [[Rick Veitch]], the characters first appeared in ''The Sentry'' #1 (2000).<ref>{{cite book|last1=DeFalco|first1=Tom|last2=Sanderson|first2=Peter|last3=Brevoort|first3=Tom|last4=Teitelbaum|first4=Michael|last5=Wallace|first5=Daniel|last6=Darling|first6=Andrew|last7=Forbeck|first7=Matt|last8=Cowsill|first8=Alan|last9=Bray|first9=Adam|title=The Marvel Encyclopedia|date=2019|publisher=DK Publishing|isbn=978-1-4654-7890-0|page=311}}</ref>
+
+Sentry is a [[metafiction]]al character who had existed since the 1950s in-universe, but had all memories of his existence erased. He gained his powers from a version of the super-soldier serum that created [[Captain America]], giving him immense power coupled with a destructive alternate personality called the Void. In his self-titled debut series, Robert Reynolds returns to the public after realizing that nobody remembers the Sentry's existence, which also affected him. During the 2020 storyline ''[[King in Black]]'', Sentry is killed by [[Knull]], who absorbs the Void into himself. Sentry's powers are taken by civilian Mallory Gibbs, who becomes known as Solarus. Sentry returned in a self-titled series, published in 2026.
+
+Robert "Bob" Reynolds / Sentry and the Void appears in the [[Marvel Cinematic Universe]] (MCU) film ''[[Thunderbolts*]]'' (2025), portrayed by [[Lewis Pullman]]. He reprised the role in ''[[Avengers: Doomsday]]'' (2026).
+
+==Publication history==
+===Creation===
+In the late 1990s, Paul Jenkins and Rick Veitch developed an idea by Jenkins about "an over-the-hill guy, struggling with an addiction, who had a tight relationship with his dog" into a proposal for Marvel Comics' [[Marvel Knights]] line. Jenkins conceived of the character as "a guardian type, with a watchtower", and came up with the name "Sentry" (after previously considering "Centurion"). Veitch suggested that the character could be woven into the history of the [[Marvel Universe]], with versions of the character from the 1940s onwards depicted in artistic styles matching the comics of each period.
+
+In the comics, Project: Sentry was launched in 1947, but soon disintegrated into multiple sub-projects with almost zero government control. Professor Cornelius Worth, a project-in-charge, completed the formula 10 years later in New York.<ref>{{Cite web |last=Shivangi |date=July 17, 2023 |title=Unveiling the Mysterious Identity of the Sentry in Marvel Comics |url=https://nandakini.com/comic/who-is-the-sentry-in-marvel/ |access-date=June 3, 2025 |language=en-US}}</ref><ref>{{Cite web |title=Sentry (Robert Reynolds) Powers, Enemies, History {{!}} Marvel |url=https://www.marvel.com/characters/sentry-robert-reynolds |access-date=June 3, 2025 |website=www.marvel.com}}</ref> Veitch also suggested that due to some cataclysmic event, all recollection of the Sentry would have been removed from everyone's memory (including his own). Jenkins and Veitch decided that they would create not only a fictional history for the Sentry within the Marvel Universe, but also a fictional publication history in the real world, complete with imaginary creators (Juan Pinkles and Chick Rivet, anagrams of Jenkins and Veitch's names). Jenkins pitched the concept to Marvel Knights editor [[Joe Quesada]]. Quesada decided to commission a miniseries written by Jenkins with art by Jae Lee, with whom Jenkins had previously worked on an ''[[Inhumans]]'' miniseries.<ref name="veitch">{{cite web|title=The Sentry|url=http://www.rickveitch.com/tag/the-sentry/|url-status=dead|archive-url=https://web.archive.org/web/20120218223523/http://www.rickveitch.com/tag/the-sentry/|archive-date=February 18, 2012|access-date=October 2, 2013|publisher=Rick Veitch}}</ref>
+
+===Publication===
+The Sentry was first introduced in his 2000 eponymous Marvel Knights miniseries written by Paul Jenkins with art by [[Jae Lee]].<ref>{{cite book|last1=Brevoort|first1=Tom|last2=DeFalco|first2=Tom|last3=Manning|first3=Matthew K.|last4=Sanderson|first4=Peter|last5=Wiacek|first5=Win|title=Marvel Year By Year: A Visual History|date=2017|publisher=DK Publishing|isbn=978-1465455505|page=302}}</ref> The miniseries ran for five issues and then segued directly into a series of flashback [[One-shot (comics)|one-shot]]s in which the Sentry teamed up with the [[Fantastic Four]], [[Spider-Man]], [[Warren Worthington III|Angel]], and the [[Hulk]]. These one-shots led to ''The Sentry vs. the Void'', an additional one-shot that wrapped up the story of the miniseries and one-shots. In 2005, writer [[Brian Michael Bendis]] reused the Sentry by making him a member of the [[New Avengers]]. The Sentry played a minor role in the first arc, ''[[List of New Avengers story arcs#Breakout (Issues#1-6)|Breakout]]'' (issues #1–6), and was the focus of the second arc, ''[[List of New Avengers story arcs#The Sentry (Issues#7-10)|The Sentry]]'' (issues #7–10); Jenkins himself was featured as a character in the second one. Also in 2005, the Sentry received another miniseries, written by Jenkins and drawn by [[John Romita Jr.]], which ran for eight issues. The Sentry appeared in ''[[The Mighty Avengers]]'' as a member of that team, and later in ''[[Dark Avengers]]'' in a similar capacity, and as protagonist in ''The Age of the Sentry'' miniseries. He appeared as a regular character in the ''Dark Avengers'' series from issue #1 (March 2009) until the time of his death in the ''Siege'' limited series.
+
+On March 6, 2018, it was announced that the character would be given an ongoing series written by [[Jeff Lemire]] and with art by [[Joshua Cassara]] and Kim Jacinto.<ref>{{Cite web |last=Nolan |first=Liam |date=March 6, 2018 |title=Marvel Adds the Sentry to Its 'Fresh Start' Lineup |url=https://www.cbr.com/sentry-marvel-comics-fresh-start/ |access-date=September 18, 2019 |website=[[Comic Book Resources|CBR]] |language=en}}</ref> The series ended after five issues.
+
+In 2024, a new Sentry miniseries was published. It introduced a new version of Sentry, '''Mallory Gibbs / Solarus''', who gained Robert Reynolds' powers after his death during the "[[King in Black]]" event (2020).<ref>{{cite web |last=Composto |first=Anthony |date=January 4, 2024 |title=Marvel Comics Exclusive Preview: THE SENTRY #2 |url=https://monkeysfightingrobots.co/marvel-comics-exclusive-preview-sentry-2/ |website=Monkeys Fighting Robots}}</ref>
+
+Another Sentry series was published in 2026, written by Paul Jenkins. It sees the return of Sentry following his death in "King in Black".<ref>{{Cite web |last=Brooke |first=David |date=March 18, 2026 |title='The Sentry' #1 explores the terrifying weight of power |url=https://aiptcomics.com/2026/03/18/the-sentry-1-review-2/ |access-date=May 6, 2026 |website=AIPT |language=en-US}}</ref>
+
+==Fictional character biography==
+===Sentry and the Marvel Universe===
+[[File:Sentry 2.PNG|thumb|Cover art to ''The Sentry'' #2 by [[Jae Lee]] (line art) and [[Jose Villarrubia]] (painted colors).|left]]
+Civilian Bob Reynolds remembers that he is Sentry, a superhero whose "power of one million exploding suns" is derived from a special serum.<ref>{{Cite web |last=Ulatowski |first=Rachel |date=May 10, 2022 |title=Who Is Sentry in Marvel Comics? Will He Appear in the MCU? |url=https://www.themarysue.com/who-is-sentry-marvel-comics-mcu/ |access-date=January 7, 2023 |website=[[The Mary Sue]] |language=en}}</ref><ref>{{Cite web |last=Rajput |first=Rohit |date=November 30, 2022 |title=Who is Sentry? Exploring Marvel's Superman and the rumored villain of the 'Thunderbolts' film |url=https://www.sportskeeda.com/comics/who-sentry-exploring-marvel-s-superman-rumored-villain-thunderbolts-film |access-date=January 7, 2023 |website=[[Sportskeeda]] |language=en-us}}</ref> Realizing that his [[archenemy]] the Void is returning, Reynolds seeks out several prominent Marvel characters to warn them and to discover why no one remembers the Sentry.
+
+The characters' memories of the Sentry and the Void resurface when Reynolds talks with them. The Sentry had taught [[Warren Worthington III|Angel]] how to conquer his fear of falling. [[Spider-Man|Peter Parker]]'s photograph of the Sentry earned him a [[Pulitzer Prize]] and fame. [[Hulk]] had never forgotten the Sentry, whom he called "Golden Man". Under the Sentry's influence, Hulk had been a force for good and won the adoration of the public. [[Mister Fantastic]] remembered the Sentry was his best friend and that the [[Fantastic Four]] had teamed up with him on many adventures. Meanwhile, the general public gradually came to remember the Sentry, as did Reynolds' old sidekick, Billy Turner, who was formerly known as the Scout (now scarred and missing a forearm, due to an attack from the Void).
+
+During the course of his investigation, Reynolds and Mister Fantastic discover that the Sentry and the Void are two halves of the same person. To save the world, Reynolds erased all memory of the Sentry from the mind of nearly every person on Earth, including himself. When the Void returns and threatens to attack the East Coast of the United States, Reynolds works with Mister Fantastic and [[Doctor Strange]] to erase the public's memory of Sentry once more.<ref>''Sentry'' #1–5 (September 2000 - January 2001)</ref>
+
+In the 2026 series ''Sentry'', it is revealed that Reynolds learned of the story of [[Laika]] at the age of 7 and mourned her death for the next year. It is alleged that this event led to the manifestation of the Void within him.<ref>''Sentry'' (vol. 5) #1 (May 2026)</ref>
+
+===Avengers===
+[[File:SENTRY001 cov.jpg|thumb|200px|Cover art to ''The Sentry'' (vol. 2) #1. Art by [[John Romita Jr.]]|left]]
+Reynolds reappears inside the supervillain prison the [[Raft (comics)|Raft]], having been voluntarily imprisoned for murdering his wife Lindy Lee. When [[Electro (Marvel Comics)|Electro]] causes a massive jail break at the Raft, Reynolds defends several other characters from [[Carnage (character)|Carnage]], whom he flies to space and rips in half.<ref>''[[New Avengers]]'' #1–6 (January - June 2005)</ref>
+
+Eventually, the [[Avengers (comics)|Avengers]] learn that [[Mastermind (Jason Wyngarde)|Mastermind]], under the direction of an enemy of the Sentry known only as the General, implanted a psychic "virus" in Reynolds' mind that impaired his memory. As a cry for help, he subconsciously implanted his memories into the mind of comic book writer [[Paul Jenkins (writer)|Paul Jenkins]], who then transferred those memories to comic books. The Avengers track Reynolds down and show him that his wife, whom he confessed to murdering, is alive. The Sentry flees, and he finds himself waking up in the small suburban house he shares with Lindy. His appearance has changed in an instant, and he appears to be living the life of an ordinary man.
+
+When the Avengers confront him, Reynolds insists that the Void is coming, who will destroy them all, and that he cannot stop it. The Void arrives, now a separate entity from Reynolds, and attacks the Avengers. [[Emma Frost]] frees Reynolds from the virus and restore his memories, and the Sentry joins the Avengers. Sentry's Watchtower appears atop [[Stark Tower]], where it had previous been hidden from view.<ref>''New Avengers'' #7–10 (July - October 2005)</ref>
+
+Unable to reconcile that he, Robert Reynolds, and the Void are the same being, the Sentry confronts his psychiatrist, Cornelius Worth, and begins switching rapidly between his personalities. The Sentry explains that neither he, nor the Void, represent the entirety of Robert Reynolds, as the two do not share memories. Sentry reveals that Reynolds gained his powers as a teenager after stealing a serum that was developed in a failed attempt to recreate the super-soldier serum that created [[Captain America]], intending to use it as a drug. The Sentry then bids Worth farewell, telling him that he will seek out help to answer his existential questions.<ref>''Sentry'' (vol. 2) #4–8 (February - June 2006)</ref>
+
+The Void claims that the serum Reynolds ingested was several times more powerful than the super-soldier serum. He was considered dangerous by the government because his blood could be used to create more of the serum, enough for the entire world. Several failed attempts were made to kill him. Enraged by this revelation, the Sentry throws the Void into the Sun, telling his enemy that he no longer needs him to balance his own actions of good. The Void promises to return.<ref>''The Sentry'' (vol. 2) #7–8</ref>
+
+===Mighty Avengers===
+The Sentry is recruited by [[Iron Man]] to join the [[The Mighty Avengers|Mighty Avengers]], the newest incarnation of the Avengers. While at first there is some dispute between the Sentry and Lindy, Robert joins the team while Iron Man and [[Carol Danvers|Ms. Marvel]] offer him assistance to treat his mental illness.<ref>''[[The Mighty Avengers]]'' #1 (May 2007)</ref> After [[Ultron]] kills his wife Lindy, Sentry flies into a rage and attacks him. He returns to his Watchtower to find Lindy alive, having apparently resurrected her himself.<ref>''The Mighty Avengers'' #4–7 (August 2007 - March 2008)</ref>
+
+===Dark Avengers===
+{{Main|Dark Reign (comics)}}
+
+Sentry joins the [[Dark Avengers]], [[Norman Osborn]]'s team of Avengers, stating that Osborn is helping him in return after Osborn confides his own mental deficiency in him.<ref>''[[Dark Avengers]]'' #1 - 3 (March - May 2009)</ref> However, the Void resurfaces and takes control of Robert Reynolds' body. Osborn flies to the Void, claiming that he was breaking their "deal", and has [[Bullseye (Marvel Comics)|Bullseye]] murder Lindy Lee.<ref name="da14">''Dark Avengers'' #14 (April 2010)</ref>
+
+During the 2010 storyline "[[Siege (comics)|Siege]]", Sentry is pitted against the Avengers and others who rebel against Osborn. At Osborn's request, the Sentry destroys [[Asgard (comics)|Asgard]]. The Void then takes complete control of Sentry and kills [[Ares (Marvel Comics)|Ares]].<ref>''[[Siege (comics)|Siege]]'' #2 (April 2010)</ref><ref>{{cite web |last=Richards |first=Dave |date=February 17, 2010 |title=STORMING HEAVEN: "Siege" #2 |url=http://www.comicbookresources.com/?page=article&id=24874 |url-status=dead |archive-url=https://web.archive.org/web/20100220171451/http://www.comicbookresources.com/?page=article&id=24874 |archive-date=February 20, 2010 |access-date=September 20, 2013 |work=[[Comic Book Resources]]}}</ref> After defeating the entire Avengers contingent, Sentry is eventually reverted to human form. He asks to be killed; following a brief outburst from the Void, his wish is granted by [[Thor (Marvel Comics)|Thor]].<ref name="Siege#4">{{cite web |date=18 May 2010 |title=STORMING HEAVEN: "Siege" #4 |url=http://www.comicbookresources.com/?page=article&id=26287 |url-status=dead |archive-url=https://web.archive.org/web/20100520163237/http://www.comicbookresources.com/?page=article&id=26287 |archive-date=May 20, 2010 |access-date=September 20, 2013 |work=[[Comic Book Resources]]}}</ref> Thor carries Reynolds' body to the sun and cremates him there.
+
+===Resurrection===
+The Sentry is later resurrected by the [[Apocalypse Twins]], who use a [[Celestial (comics)|Celestial]] Death Seed to transform him into a member of their new [[Horsemen of Apocalypse|Horsemen of Death]].<ref>''Uncanny Avengers'' #9 (June 2013)</ref> The Sentry claims he became trapped in the sun after his death, dying and regenerating repeatedly, and that the Void became bored and left him.
+
+It is later revealed that Doctor Strange created a pocket dimension where Robert Reynolds can fight the Void with Scout and his [[Corgi]] Watchdog, preventing the Void from controlling him in the real world. Unbeknownst to him, Billy has allied with Cranio, one of Sentry's oldest enemies, to duplicate the Sentry formula and trap Robert Reynolds in the pocket dimension, allowing Billy to become the new Sentry. Scout battles Reynolds, but is defeated and killed when Reynolds decides to stop fighting the Void and merge with him. The merged Sentry easily kills Scout, then removes Cranio from the pocket dimension. When the Avengers confront him, Sentry leaves for space.<ref>''Sentry'' (vol. 3) #1 - 5 (August - December 2018)</ref>
+
+=== Death and legacy ===
+During the "[[King in Black]]" storyline, Sentry is summoned by the Avengers to fight [[Knull]]. He attempts to fly Knull into space, as he had done to [[Carnage (character)|Carnage]], only for Knull to break free, kill Sentry by tearing him in half, and absorb the Void.<ref>''[[King in Black]]'' (February 2021)</ref>
+
+Sentry's corpse is reassembled and used by Director None and the Blasphemy Cartel to house 100 million ghosts intent on destroying Stephen and [[Clea Strange]]. The pair break the spell keeping the ghosts contained. Sentry's corpse explodes from the force of the ghosts' release.<ref>''Strange'' (vol. 3) #9-10 (February - March 2023)</ref>
+
+Mallory Gibbs and five other civilians acquire Sentry's powers, with Mallory later absorbing the powers into herself. She agrees to be arrested by [[Misty Knight]] until she can control her powers. Once she controls her powers, she decides to go by the new moniker '''Solarus'''.<ref>''Sentry'' (vol. 4) #1 - 4 (February - May 2024)</ref>
+
+=== Return ===
+
+The Sentry is revealed to have once again returned to life in a self-titled miniseries written by co-creator Paul Jenkins, published in March 2026. Sentry is reintroduced via a press conference alongside members of the Fantastic Four, Spider-Man, Iron Man and [[Carol Danvers|Captain Marvel]] having spent the previously years exploring the cosmos. The Sentry has returned to life but so has the Void. Robert Reynolds must now learn to balance the true source of his power the Void.
+
+==Powers and abilities==
+===Sentry===
+The Sentry's powers derive from a variant of the Super-Soldier Serum that "moves his [[molecule]]s an instant ahead of the current timeline."<ref>{{Cite web|last=Mirjalili|first=Fatemeh|date=February 9, 2022|title=5 Marvel Characters We'd Love To See Henry Cavill Play ⏯️|url=https://www.slashfilm.com/761774/5-marvel-characters-wed-love-to-see-henry-cavill-play/|access-date=January 7, 2023|website=[[Slashfilm|/Film]]|language=en-US}}</ref><ref>{{Cite web|last=Crohn|first=Adam|date=November 12, 2022|title=Could Marvel's Sentry Cause the Death of Superman?|url=https://www.cbr.com/sentry-death-of-superman-marvel-dc|access-date=January 7, 2023|website=[[Comic Book Resources]]|language=en}}</ref>
+
+Sentry's exact abilities and their limits are unknown. He is shown to possess immense strength,<ref>''The Mighty Avengers'' #3 (July 2007)</ref><ref>''[[Annihilation (comics)|Annihilation]]: Heralds of Galactus'' #1 (April 2007)</ref><ref name="MA11">''The Mighty Avengers'' #11 (May 2008)</ref> durability,<ref>''New Avengers'' #50 (April 2009)</ref><ref name="World War Hulk #5">''[[World War Hulk]]'' #5 (January 2008)</ref><ref name="Dark Avengers #11">''Dark Avengers'' #11 (January 2010)</ref> speed,<ref>''Dark Avengers'' #13 (March 2010)</ref> and senses. He can absorb and project vast amounts of energy,<ref>''Dark Reign: Young Avengers'' #5 (December 2009)</ref> capable of harming even the Hulk. The Sentry has also demonstrated the ability to teleport himself in a blinding flash of light, and fly at vast supersonic speeds.<ref>''[[Dark X-Men]]'' #3 (March 2010)</ref>
+
+===Void===
+Robert Reynolds projects an entity as a dark side effect of his powers.<ref name="New Avengers #9">''New Avengers'' #9 (September 2005)</ref> It has been claimed that for every benevolent act the Sentry performs, the Void corresponds with attempting an act of malevolence. The Void possesses several abilities that the Sentry does not, including the ability to create destructive storms and tendrils that attack the mind.<ref>''Siege'' #4 (June 2010)</ref>
+
+==Accolades==
+* In 2015, ''[[Entertainment Weekly]]'' ranked Sentry 44th in their "Let's rank every Avenger ever" list.<ref>{{Cite magazine|last=Franich|first=Darren|date=April 29, 2015|title=Let's rank every Avenger ever|url=https://ew.com/article/2015/04/29/lets-rank-every-avenger-ever|access-date=January 7, 2023|magazine=[[Entertainment Weekly]]|language=en}}</ref>
+* In 2017, [[Comic Book Resources]] (CBR) ranked Sentry 2nd in their "15 Most Overpowered Avengers" list.<ref>{{Cite web|last=Lune|first=Matt|date=October 13, 2017|title=The 15 Most Overpowered Avengers, RANKED|url=https://www.cbr.com/overpowered-avengers-ranked|access-date=January 7, 2023|website=[[Comic Book Resources]]|language=en}}</ref>
+* In 2017, ''[[Den of Geek]]'' ranked Sentry 10th in their "Guardians of the Galaxy 3: 50 Marvel Characters We Want to See" list.<ref>{{Cite web|last=Buxton|first=Marc|date=May 19, 2017|title=Guardians of the Galaxy 3: 50 Marvel Characters We Want to See|url=https://www.denofgeek.com/movies/guardians-of-the-galaxy-3-50-marvel-characters-we-want-to-see/|access-date=January 7, 2023|website=[[Den of Geek]]|language=en-US}}</ref>
+* In 2018, CBR ranked Sentry 4th in their "25 Fastest Characters In The Marvel Universe" list.<ref>{{Cite web|date=May 27, 2018|title=The 25 Fastest Characters In The Marvel Universe, Officially Ranked|url=https://www.cbr.com/fastest-marvel-characters-ranked|access-date=August 30, 2022|website=[[Comic Book Resources]]|language=en-US}}</ref>
+* In 2021, ''[[Collider (website)|Collider]]'' ranked Sentry 7th in their "20 Most Powerful Marvel Characters" list.<ref>{{Cite web|last1=Oddo|first1=Marco Vito|last2=Robbins|first2=Jason|date=September 28, 2021|title=20 Most Powerful Marvel Characters, Ranked|url=https://collider.com/most-powerful-marvel-characters-ranked/|access-date=January 7, 2023|website=[[Collider (website)|Collider]]|language=en}}</ref>
+* In 2021, CBR ranked Sentry 1st in their "Marvel: The 10 Strongest Male Avengers" list.<ref>{{Cite web|last=Ashford|first=Sage|date=November 22, 2021|title=Marvel: The 10 Strongest Male Avengers|url=https://www.cbr.com/marvel-strongest-male-avengers|access-date=January 7, 2023|website=[[Comic Book Resources]]|language=en}}</ref>
+* In 2022, ''[[Screen Rant]]'' included Sentry in their "10 Most Powerful Avengers In Marvel Comics" list<ref>{{Cite web|last=Harn|first=Darby|date=June 25, 2022|title=10 Most Powerful Avengers In Marvel Comics|url=https://screenrant.com/avengers-most-powerful-marvel-comics-scarlet-witch/|access-date=January 7, 2023|website=[[Screen Rant]]|language=en}}</ref> and in their "X-Men: 10 Most Powerful Horsemen Of Apocalypse" list.<ref>{{Cite web|last=Lealos|first=Shawn S.|date=September 19, 2022|title=X-Men: 10 Most Powerful Horsemen Of Apocalypse, Ranked|url=https://screenrant.com/x-men-most-powerful-apocalypse-horsemen|access-date=January 7, 2023|website=[[Screen Rant]]|language=en}}</ref>
+* In 2022, ''Sportskeeda'' ranked Sentry 5th in their "10 most overpowered superheroes in the Marvel Universe" list.<ref>{{Cite web|last=Corvington|first=Joshua|date=May 20, 2022|title=10 most overpowered superheroes in the Marvel Universe, ranked|url=https://www.sportskeeda.com/comics/10-overpowered-superheroes-marvel-universe-ranked|access-date=January 7, 2023|website=[[Sportskeeda]]|language=en-us}}</ref>
+* In 2022, CBR ranked Sentry 1st in their "8 Fastest Avengers" list<ref>{{Cite web|last=Ashford|first=Sage|date=April 29, 2022|title=The 8 Fastest Avengers, Ranked|url=https://www.cbr.com/fast-fastest-avengers|access-date=January 7, 2023|website=[[Comic Book Resources]]|language=en}}</ref> and 2nd in their "10 Scariest Avengers" list.<ref>{{Cite web|last=Harth|first=David|date=June 19, 2022|title=10 Scariest Avengers|url=https://www.cbr.com/scariest-avengers-marvel-comics|access-date=October 24, 2022|website=[[Comic Book Resources]]|language=en-US}}</ref>
+
+==Literary reception==
+===Volumes===
+====''Sentry'' - 2000====
+According to [[Diamond Comic Distributors]], ''Sentry'' #1 was the 31st best selling comic book in July 2000.<ref>{{Cite web|title=Comichron: July 2000 Comic Book Sales to Comics Shops|url=https://www.comichron.com/monthlycomicssales/2000/2000-07.html|access-date=January 7, 2023|website=www.comichron.com}}</ref>
+
+David Harth of ''[[CBR.com]]'' ranked the ''Sentry'' comic book series 10th in their "10 Best Things About Marvel Comics From The 2000s," writing, "''The Sentry'' told the story of the forgotten hero, a story about a man with too much power wrestling with his own demons and hidden history as one of Marvel's greatest superheroes. It was a great way to kick off the decade for the publisher."<ref>{{Cite web|last=Harth|first=David|date=March 18, 2022|title=The 10 Best Things About Marvel Comics From The 2000s|url=https://www.cbr.com/marvel-2000s-comics-best-things/|access-date=January 9, 2023|website=[[Comic Book Resources]]|language=en}}</ref> Rosie Knight of ''[[Nerdist]]'' included the ''Sentry'' comic book series in their "8 Must-Read Marvel Knights Stories," asserting, "This meta-text on superheroes from ''The Inhumans''‘ Jae Lee and Paul Jenkins is one of the more unique takes that Marvel Knights had to offer, focusing on a middle aged man named Bob Reynolds who one day remembers he is in fact a hero named Sentry. This miniseries follows Bob as he attempts to warn other Marvel characters about the return of his foe, whilst also figuring out why no one can remember his superhero alter-ego. If you're not aware of the Sentry, then the big reveal here will be a real gut punch as Lee and Jenkins create a seminal ''Sentry'' story in just five issues."<ref>{{Cite web|last=Knight|first=Rosie|date=April 9, 2018|title=8 Must-Read ''Marvel Knights'' Stories|url=https://archive.nerdist.com/marvel-knights-8-best-stories/|access-date=January 7, 2023|website=[[Nerdist]]|language=en-US}}</ref>
+
+====''Sentry'' - 2005====
+According to [[Diamond Comic Distributors]], ''Sentry'' #1 was the 17th best selling comic book in September 2005.<ref>{{Cite web|title=Diamond Announces Top 100 Comics Based on Actual Unit Sales for September 2005|url=http://www.diamondcomics.com/Article/22842-Diamond-Announces-Top-100-Comics-Based-on-Actual-Unit-Sales-for-September-2005|access-date=January 7, 2023|website=www.diamondcomics.com|language=en}}</ref><ref>{{Cite web|title=Comichron: September 2005 Comic Book Sales to Comics Shops|url=https://www.comichron.com/monthlycomicssales/2005/2005-09.html|access-date=January 7, 2023|website=www.comichron.com}}</ref><ref>{{Cite web|title=Top 300 Comics Actual--September 2005|url=https://icv2.com/articles/comics/view/7710/top-300-comics-actual-september-2005|access-date=January 7, 2023|website=icv2.com|language=en}}</ref> ''Sentry'' #2 was the 30th best selling comic book in October 2005.<ref>{{Cite web|title=Diamond Announces Top 100 Comics Based on Actual Unit Sales for October 2005|url=http://www.diamondcomics.com/Article/23558-Diamond-Announces-Top-100-Comics-Based-on-Actual-Unit-Sales-for-October-2005|access-date=January 7, 2023|website=www.diamondcomics.com|language=en}}</ref><ref>{{Cite web|title=Comichron: October 2005 Comic Book Sales to Comics Shops|url=https://www.comichron.com/monthlycomicssales/2005/2005-10.html|access-date=January 7, 2023|website=www.comichron.com}}</ref><ref>{{Cite web|title=Top 300 Comics Actual--October 2005|url=https://icv2.com/articles/comics/view/7812/top-300-comics-actual-october-2005|access-date=January 7, 2023|website=icv2.com|language=en}}</ref>
+
+====''Sentry'' - 2018====
+According to [[Diamond Comic Distributors]], ''Sentry'' #1 was the 63rd best selling comic book in June 2018.<ref>{{Cite web|title=Top 100 Comics: June 2018|url=http://www.diamondcomics.com/Article/215731-Top-100-Comics-June-2018|access-date=January 7, 2023|website=www.diamondcomics.com|language=en}}</ref><ref>{{Cite web|title=Comichron: June 2018 Comic Book Sales to Comics Shops|url=https://www.comichron.com/monthlycomicssales/2018/2018-06.html|access-date=January 7, 2023|website=www.comichron.com}}</ref><ref>{{Cite web|title=Top 500 Comics--June 2018|url=https://icv2.com/articles/markets/view/40801/top-500-comics-june-2018|access-date=January 7, 2023|website=icv2.com|language=en}}</ref>
+
+Joshua Davison of ''[[Bleeding Cool]]'' wrote, "''Sentry'' #1 is another excellent self-conscious superhero title from Jeff Lemire, and it does so without going fully meta, which is an overused tactic in modern comics. The story is compelling, and Bob Reynolds is made to be an interesting character to follow. This one gets a recommendation. Give it a read."<ref>{{Cite web |last=Davison |first=Joshua |date=June 28, 2018 |title=Sentry #1 Review: Nostalgia to Save the World |url=https://bleedingcool.com/comics/sentry-1-review-nostalgia-to-save-the-world/ |access-date=January 7, 2023 |website=[[Bleeding Cool]] |language=en}}</ref> Adam Barnhardt of ''[[ComicBook.com]]'' gave ''Sentry'' #1 a grade of 5 out of 5, saying, "Lemire's ability to write the internal conflicts his protagonists face is second to none and after his iconic run on ''Moon Knight'', a comic with Robert Reynolds was a long time coming. He's able to craft tales where the readers struggle to separate fact and fiction, yet everything eventually falls into place, and that's exactly the type of writer a character like Robert Reynolds needs. Lemire and The Sentry are a match made in heaven."<ref>{{Cite web |date=August 2, 2018 |title=Comic Book Reviews for This Week: 6/27/2018 |url=https://comicbook.com/comics/news/dc-marvel-comic-book-reviews-june-27 |access-date=January 7, 2023 |website=[[ComicBook.com]] |language=en}}</ref>
+
+==Other versions==
+Various alternate universe versions of Sentry have appeared throughout the character's publication history. In ''[[Age of Apocalypse#Dark Angel Saga|Age of Apocalypse]]'', Sentry is a member of the Black Legion.<ref>''[[Uncanny X-Force]]'' #12 (September 2011)</ref> In ''[[Marvel Zombies (comic book)|Marvel Zombies]]'', Sentry is [[patient zero]] of the zombie virus, having been infected by his future self via a [[predestination paradox]].<ref>''[[Marvel Zombies Return]]'' #5 (November 2009)</ref>
+
+==In other media==
+===Film===
+[[File:Lewis Pullman at San Diego Comic Con 2026-2.jpg|thumb|upright|[[Lewis Pullman]] portrays Robert "Bob" Reynolds in the [[Marvel Cinematic Universe]].]]
+* [[Robert Reynolds (Marvel Cinematic Universe)|Robert "Bob" Reynolds]] as the Sentry and the Void appears in the [[Marvel Cinematic Universe]] (MCU) film ''[[Thunderbolts*]]'' (2025), portrayed by [[Lewis Pullman]] as an adult and by Clayton Cooper as a child.<ref>{{Cite web |last=Kroll |first=Justin |date=January 29, 2024 |title='Thunderbolts': Geraldine Viswanathan Joins Marvel Studios Pic Stepping In For Ayo Edebiri Who Departs Project Due To Scheduling |url=https://deadline.com/2024/01/thunderbolts-geraldine-viswanathan-marvel-studios-ayo-edebiri-1235807672/ |url-status=live |archive-url=https://web.archive.org/web/20240129201229/https://deadline.com/2024/01/thunderbolts-geraldine-viswanathan-marvel-studios-ayo-edebiri-1235807672/ |archive-date=January 29, 2024 |access-date=January 29, 2024 |website=[[Deadline Hollywood]]}}</ref> This version gained his powers from [[Valentina Allegra de Fontaine (Marvel Cinematic Universe)|Valentina Allegra de Fontaine]] and the O.X.E. Group after volunteering for their experimentation due to having developed a drug addiction. Initially intending for him to replace the [[Avengers (Marvel Cinematic Universe)|Avengers]], Reynolds' poor mental health leads to him becoming the Void and consuming New York in darkness until the [[Thunderbolts (Marvel Cinematic Universe)|Thunderbolts]] talk him down and help him regain control. Reynolds goes on to join the Thunderbolts after De Fontaine rebrands them as the [[New Avengers (Marvel Cinematic Universe)|New Avengers]].
+* Bob Reynolds / Sentry appears in the MCU film ''[[Avengers: Doomsday]]'' (2026), portrayed again by Lewis Pullman.<ref>{{Cite web|last1=Couch|first1=Aaron|last2=Kit|first2=Borys|date=March 26, 2025|title=Marvel Unveils 'Avengers: Doomsday' Cast with MCU Mainstays and 'X-Men', 'Fantastic Four' Stars|url=https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-cast-announced-1236172556/|url-status=live|archive-url=https://web.archive.org/web/20250326205542/https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-cast-announced-1236172556/|archive-date=March 26, 2025|access-date=March 26, 2025|website=[[The Hollywood Reporter]]}}</ref>
+
+===Video games===
+* The Sentry and the Void appear in the Nintendo DS version of ''[[Marvel: Ultimate Alliance 2]]'', voiced by [[Nolan North]].
+* The Sentry and the Void appear as playable characters in ''[[Marvel Super Hero Squad Online]]'', voiced by [[Charlie Adler]].<ref name="btva">{{cite web |title=Sentry Voice - ''Marvel Super Hero Squad Online'' (Video Game) |url=https://www.behindthevoiceactors.com/video-games/Marvel-Super-Hero-Squad-Online/Sentry |website=Behind The Voice Actors}} Check marks indicates role has been confirmed using screenshots of closing credits and other reliable sources.</ref>
+* The Sentry and the Void appear as playable characters in ''[[Marvel Contest of Champions]]''.<ref>{{Cite web|last=Chabala|first=Ben|date=January 18, 2018|title=Entering Marvel Contest of Champions: The Void|url=https://news.marvel.com/comics/83179/entering-marvel-contest-champions-void/|website=[[Marvel.com]]|access-date=August 27, 2024|archive-date=January 19, 2018|archive-url=https://web.archive.org/web/20180119093151/https://news.marvel.com/comics/83179/entering-marvel-contest-champions-void/|url-status=dead}}</ref>
+* The Sentry and the Void appear as playable characters in ''[[Marvel Puzzle Quest]]''.<ref>{{Cite web|last=Lovett|first=Jamie|date=May 19, 2014|title=The Sentry Comes To Marvel Puzzle Quest: Dark Reign Today In Episode 5|url=https://comicbook.com/news/the-sentry-comes-to-marvel-puzzle-quest-dark-reign-today-in-episode-5/|access-date=January 7, 2023|website=[[ComicBook.com]]|language=en}}</ref><ref>{{Cite web|last=Gallaway|first=Brad|date=November 11, 2016|title=The Best Marvel Puzzle Quest Characters|url=https://www.pastemagazine.com/games/marvel-puzzle-quest/ranking-every-marvel-puzzle-quest-character/|archive-url=https://web.archive.org/web/20200322174139/https://www.pastemagazine.com/games/marvel-puzzle-quest/ranking-every-marvel-puzzle-quest-character/|url-status=dead|archive-date=March 22, 2020|access-date=January 7, 2023|website=[[Paste Magazine]]|language=en}}</ref>
+* The Sentry and the Void appear in ''[[Lego Marvel's Avengers]]''.<ref>{{Cite web|last=Mecchi|first=Jason|date=May 5, 2021|title=10 Best Lego Marvel's Avengers Characters|url=https://screenrant.com/best-lego-marvel-avengers-characters/|access-date=January 7, 2023|website=[[Screen Rant]]|language=en}}</ref>
+* The Sentry and the Void appear as playable characters in ''[[Marvel: Future Fight]]''.<ref>{{Cite web|last=Kumanan|first=Hemanth Kumarr|date=July 13, 2022|title=Marvel Future Fight: 10 Best Universal Characters|url=https://gamerant.com/marvel-future-fight-best-universal-characters|access-date=January 7, 2023|website=Game Rant|language=en}}</ref>
+* The Sentry and the Void appear in ''[[Marvel Snap]]''.<ref>{{Cite web|last=Stephenson|first=Cassidy|date=December 20, 2022|title=Marvel Snap Adds Major Game Changers With Sentry and Darkhawk|url=https://www.cbr.com/marvel-snap-sentry-darkhawk-cards-change-game|access-date=January 7, 2023|website=[[Comic Book Resources]]|language=en}}</ref><ref>{{Cite web|last=Kaptan|first=Doruk|date=December 8, 2022|title=Marvel Snap: Every Pool 5 Card, Ranked|url=https://www.thegamer.com/marvel-snap-best-pool-5-cards-ranked|access-date=January 7, 2023|website=TheGamer|language=en}}</ref>
+* The Sentry will appear as a playable character in ''Marvel Mystic Mayhem'', voiced by Dustin Rubin.
+
+===Merchandise===
+* The Sentry and the Void received a figure in the [[Marvel Legends]] toy line via the Wal-Mart exclusive Giant-Man series, with an additional bearded variant also being available.
+* The Sentry and the Void received a figure from [[Hasbro]].
+* The Sentry and the Void received a figure in the Avengers Infinite Series.
+
+===Music===
+* The Sentry and the Void served as inspiration for the song "A Million Exploding Suns" by [[Horse the Band]].{{citation needed|date=May 2025}}
+* The Sentry and the Void served as inspiration for [[Seth Sentry]].{{citation needed|date=May 2025}}
+
+===Web===
+The Sentry appears in the online web series ''[[Death Battle]]'', where he faces [[DC Comics]] character [[Superboy-Prime]].
+
+==Collected editions==
+{| class="wikitable"
+|-
+! Title !! Material collected !! Publication date !! ISBN
+|-
+| ''The Sentry''
+| ''Sentry'' (vol. 1) #1–5, ''Sentry: Fantastic Four''; ''Sentry: Hulk''; ''Sentry: Spider-Man'', ''Sentry: X-Men'' and ''Sentry Vs Void''
+| December 1, 2001
+| {{ISBNT|978-0785107996}}
+|-
+| ''The Sentry: Reborn''
+| ''Sentry'' (vol. 2) #1–8
+| August 23, 2006
+| {{ISBNT|978-0785117070}}
+|-
+| ''Age of Sentry''
+| ''Age of Sentry'' #1–6
+| June 3, 2009
+| {{ISBNT|978-0785135203}} 
+|-
+| ''Sentry: Man of Two Worlds''
+| ''Sentry'' (vol. 3) #1–5
+| December 19, 2018
+| {{ISBNT|978-1302913380}}
+|-
+|Sentry: Legacy
+|Sentry (vol. 4) #1-4
+|August 20,  2024
+|978-1302955700
+|-
+|Sentry
+|Sentry (vol. 5) #1-4
+|December 15, 2026
+|978-1302969165
+|}
+
+==See also==
+{{Portal|Comics}}
+* {{annotated link|Metafiction}}
+
+==References==
+{{reflist|35em}}
+
+==External links==
+* {{Marvelwiki|sentry-robert-reynolds|Sentry (Robert Reynolds)}}
+* {{Marveldatabase|Sentry}}
+* {{comicbookdb|type=character|id=840|title=Sentry (Robert Reynolds)}}
+* {{gcdb series|id=9870|title=''Sentry'' (vol. 1)}}
+* {{gcdb series|id=15644|title=''Sentry'' (vol. 2)}}
+* [https://comicvine.gamespot.com/sentry/4005-1454/ Sentry] at [[Comic Vine]]
+
+{{Dark Avengers}}
+{{Mighty Avengers}}
+{{New Avengers}}
+{{Avengers characters}}
+{{S.H.I.E.L.D.}}
+
+[[Category:2000 comics debuts]]
+[[Category:Avengers (comics) characters]]
+[[Category:Characters created by Paul Jenkins (writer)]]
+[[Category:Comics characters introduced in 2000]]
+[[Category:Fictional Canadian people in comics]]
+[[Category:Fictional characters from New York (state)]]
+[[Category:Fictional characters who can manipulate darkness or shadows]]
+[[Category:Fictional characters who can manipulate light]]
+[[Category:Fictional characters who can manipulate time]]
+[[Category:Fictional characters who can turn intangible]]
+[[Category:Fictional characters who can turn invisible]]
+[[Category:Fictional characters with dissociative identity disorder]]
+[[Category:Fictional characters with schizophrenia]]
+[[Category:Fictional characters with X-ray vision]]
+[[Category:Fictional drug addicts]]
+[[Category:Fictional murderers]]
+[[Category:Marvel Comics characters who can teleport]]
+[[Category:Marvel Comics immortals]]
+[[Category:Marvel Comics male superheroes]]
+[[Category:Marvel Comics mutates]]
+[[Category:Marvel Comics psychics]]
+[[Category:Marvel Comics shapeshifters]]
+[[Category:Marvel Comics telekinetics]]
+[[Category:Marvel Comics telepaths]]
+[[Category:Merged fictional characters]]
+[[Category:S.H.I.E.L.D. agents]]

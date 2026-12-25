@@ -1,0 +1,168 @@
+{{Short description|Marvel Comics fictional character}}
+{{redirect|Scott Lang|the film character|Scott Lang (Marvel Cinematic Universe)}}
+{{use mdy dates|cs1-dates=ly|date=April 2021}}
+{{Infobox comics character<!--Wikipedia:WikiProject Comics-->
+|character_name = Scott Lang<br />{{small|Ant-Man}}
+|image          = Ant-Man (Scott Lang).jpg
+|caption        = Textless cover of ''Ant-Man'' #5 (November 2015).<br>Art by [[Mark Brooks (comics)|Mark Brooks]].
+|real_name      = Scott Edward Harris Lang
+|publisher      = [[Marvel Comics]]
+|debut          = '''As Scott Lang:'''<br>''[[The Avengers (comic book)|The Avengers]]'' #181 (March 1979)<br>'''As Ant-Man:'''<br>''[[Marvel Premiere]]'' #47 (April 1979)
+|creators       = [[David Michelinie]]<br>[[Bob Layton]]<br>[[John Byrne (cartoonist)|John Byrne]]
+|species        = [[Human]]<!--Do NOT remove this. This is used to differentiate this Ant-Man from the hybrid Ant-Man and the Super-Skrull Ant-Man. -->
+|alliances      = [[Avengers (comics)|Avengers]]<br>[[Defenders (comics)|Defenders]]<br>[[Fantastic Four]]<br>[[Future Foundation]]<br>[[Guardians of the Galaxy (2008 team)|Guardians of the Galaxy]]<br>[[Heroes for Hire]]<br>[[Stark Industries]]<br>[[The Mighty Avengers|Mighty Avengers]]<br>[[New Avengers]]
+|aliases        = [[Ant-Man]]
+|partners       = [[Hank Pym]]<br>[[Wasp (character)|Wasp]]<br>[[Cassie Lang|Stinger]]<br>[[Nadia van Dyne]]
+|powers         = 
+* Genius-level intellect
+* [[Ant-Man]] suit granting:
+** Ability to shrink to sub-microscopic size and enter the [[Microverse|subatomic universes]]
+** Size-shifting from nearly microscopic to ~100 feet gigantic (both at extremes)
+** Ability to transfer his size-shifting ability to other beings and objects
+** Uses Pym particle discs that allow Ant-Man to will himself and other objects to reduce in size or enlarge
+** Maintains strength of normal size in shrunken state
+** Helmet with a retractable plexiglass face shield and a limited air supply
+** Telepathic communication with ants using a cybernetic helmet (as Ant-Man)
+** Superhuman strength, stamina, durability and mass at giant or regular form
+}}
+'''Ant-Man''' ('''Scott Edward Harris Lang''') is a  fictional character<!-- Please do not specify what type of character you think. Categories like "superhero" & "supervillian" are subjective. It's better to use a generic term and let the reader decide for themselves.--> appearing in [[American comic book]]s published by [[Marvel Comics]]. Created by [[David Michelinie]], [[Bob Layton]] and [[John Byrne (cartoonist)|John Byrne]], Scott Lang first appeared in ''[[The Avengers (comic book)|The Avengers]]'' #181 (March 1979) and in ''[[Marvel Premiere]]'' #47 (April 1979) as the second superhero character to use the [[Ant-Man]] name in the [[Marvel Universe]]. He is a reformed thief and an electronics expert. He was a member of the [[Avengers (comics)|Avengers]], the [[Fantastic Four]] and the [[Guardians of the Galaxy (2008 team)|Guardians of the Galaxy]], the main character in the comic-book series ''[[Future Foundation|FF]]'' and, in 2015, he became the title character in the series ''Ant-Man''.
+
+Scott Lang is an ex-convict and electronics expert hired by [[Stark International]], which enables him to steal the Ant-Man suit from [[Hank Pym]], who had long since given up the name, to help his sick daughter. When Pym finds out, he gives the suit to Lang, allowing him to become the second Ant-Man. As Ant-Man, he serves as an Avenger for years, until he is killed during the ''[[Avengers Disassembled]]'' storyline. Years later, he is resurrected in the ''[[Avengers: The Children's Crusade]]'' mini-series. Following his resurrection, Lang heads the [[Future Foundation]] and founds his own company, the ''Ant-Man Security Solutions''.
+
+[[Paul Rudd]] plays [[Scott Lang (Marvel Cinematic Universe)|Scott Lang]] in the [[Marvel Cinematic Universe]] films ''[[Ant-Man (film)|Ant-Man]]'' (2015), ''[[Captain America: Civil War]]'' (2016), ''[[Ant-Man and the Wasp]]'' (2018), ''[[Avengers: Endgame]]'' (2019), ''[[Ant-Man and the Wasp: Quantumania]]'' (2023), and ''[[Avengers: Doomsday]]'' (2026), the web series ''[[WHIH Newsfront]]'' (2015), and the animated series ''[[What If...? (TV series)|What If...?]]'' (2021) and ''[[Marvel Zombies (TV series)|Marvel Zombies]]'' (2025). Additionally, [[Crispin Freeman]], [[Josh Keaton]], and [[Grant George]] have voiced Lang in animation.
+
+==Publication history==
+Created by [[David Michelinie]], [[Bob Layton]] and [[John Byrne (cartoonist)|John Byrne]],{{sfn|Rivera|2015}} Scott Lang first appeared in ''[[The Avengers (comic book)|The Avengers]]'' #181 ([[cover-date]]d March 1979) and as the second Ant-Man in ''[[Marvel Premiere]]'' #47 (April 1979).{{sfn|Lovette|2015}}{{sfn|Lovette|2017}} Michelinie had long been an enthusiast of shrinking heroes, and saw Hank Pym's return to the [[Yellowjacket (Marvel Comics)|Yellowjacket]] guise as an opportunity to take over the discarded Ant-Man identity.<ref name="back71">{{cite journal |last=Brennaman|first=Chris |title=Marvel Premiere|journal=[[Back Issue!]]|issue=#71|page=29|publisher=[[TwoMorrows Publishing]] |date=April 2014|location=Raleigh, North Carolina}}</ref> He explained how he came up with the character: {{blockquote|I wanted something completely different, in both origin and motivation, from Pym. So I came up with the idea of a reformed criminal - not an unjustly accused innocent, which would have been the expected angle. And I figured that, as a burglar, he probably enjoyed the adrenaline rush of his previous 'job,' so the excitement of heroic adventure could fill that need in him, but legally.<ref name="back71"/>}}
+
+Though Ant-Man's two-issue tryout in ''Marvel Premiere'' failed to garner the character his own series, the dynamic of a single father and reformed criminal in the superhero role struck a chord with readers and led to Ant-Man enjoying modest popularity and frequent appearances in Marvel Comics thereafter.<ref name="back71"/>
+
+Ant-Man appeared prominently in the ''[[Future Foundation|FF]]'' series (2012) by [[Matt Fraction]] and [[Mike Allred]].{{sfn|Beard|2012}}
+
+An ongoing series focusing on Lang, titled simply ''Ant-Man'' written by [[Nick Spencer]] and drawn by [[:ca:Ramon Rosanas|Ramon Rosanas]], began in January 2015.{{sfn|Beard|2014}} After Marvel's ''[[Secret Wars (2015 comic book)|Secret Wars]]'' event, the series continued with the title ''Astonishing Ant-Man.''
+
+==Fictional character biography==
+===Early life===
+Scott Lang was born in [[Coral Gables, Florida]].{{sfn|Truitt|2015}} A movie fanatic, he turned to burglary to support his family.{{sfn|Rivera|2015}} Apprehended, Lang served his prison sentence and was paroled after four years for good behavior. In prison, he furthered his study of electronics and was soon hired by [[Stark International]] to work in its design department. Under [[Iron Man|Tony Stark]]'s direction, he helped install a new security system in [[Avengers Mansion]].<ref>''[[The Avengers (comic book)|The Avengers]]'' #181 (March 1979)</ref>
+
+===The second Ant-Man===
+When his daughter [[Cassie Lang|Cassie]] becomes seriously ill, Lang seeks out Dr. Erica Sondheim, the only person capable of helping her. However, when he attempts to contact her, Sondheim is kidnapped by [[Cross Technological Enterprises]]. Lang breaks into [[Hank Pym]]'s home and steals his Ant-Man suit and shrinking gas canisters.{{sfn|Enk|2014}} As Ant-Man, Lang breaks into Cross Enterprises and discovers that Sondheim is being held prisoner by [[Darren Cross]]. He rescues Sondheim, who in turn treats Cassie. After being confronted by Pym, Lang intends to return the Ant-Man suit to Pym, but is allowed to keep it as long as he uses it for good.<ref name="MarvelPr47-48">''[[Marvel Premiere]]'' #47-48 (April - June 1979)</ref>
+
+===Hero===
+Ant-Man works in a back-up [[Avengers (comics)|Avengers]] team created when [[Helmut Zemo]]'s [[Masters of Evil]] takes control of the Mansion and captures some of the current team. He helps [[Wasp (character)|Wasp]] defeat [[Absorbing Man]] and [[Titania (Marvel Comics)|Titania]] when they attack a hospital in an attempt to kill a comatose [[Hercules (Marvel Comics)|Hercules]].<ref>''The Avengers'' #275-277 (January - March 1987)</ref>
+
+Lang is briefly hired by the [[Fantastic Four]] to serve as their technical consultant when [[Mister Fantastic|Reed Richards]] is missing and presumed dead.<ref>''[[Fantastic Four (comic book)|Fantastic Four]]'' #384 (January 1994)</ref> During this period, Lang learns that Cassie had long since found out about his double life as a superhero.<ref>''Fantastic Four'' #405 (October 1995)</ref> Lang later returns to form a temporary Fantastic Four with the [[Human Torch]], [[She-Hulk]], and [[Namorita]] when the other three members of the group are trapped in the [[Negative Zone]].<ref>''Fantastic Four'' (vol. 3) #43 (July 2001)</ref>
+
+After his ex-wife [[Peggy Rae]] gains custody of Cassie, Lang accepts an offer to join the Avengers officially.<ref>''The Avengers'' (vol. 3) #62 (February 2003)</ref> His personality immediately clashes with fellow Avenger [[Jack of Hearts (Marvel Comics)|Jack of Hearts]]. Jack helps save Cassie from a child-murderer, shortly before committing suicide by traveling into space with the murderer and exploding rather than be confined to control his powers.<ref>''The Avengers'' (vol. 3) #76 (February 2004)</ref>
+
+===Death and return===
+When Jack of Hearts reappears on the grounds of Avengers Mansion in a zombified state, Scott Lang rushes to Jack, only for Jack to blow himself up, destroying much of the mansion and seemingly killing Lang.<ref>''The Avengers'' #500 (September 2004)</ref>
+
+In the series ''[[Avengers: The Children's Crusade]]'', [[Iron Lad]] takes the [[Young Avengers]] and an amnesiac [[Scarlet Witch|Wanda Maximoff]] into the past. Despite Iron Lad's insistence not to interfere, Lang is rescued from Jack of Hearts. When Jack explodes, Maximoff regains her memories and returns Lang and the Young Avengers to the present.<ref>''[[Avengers: The Children's Crusade]]'' #5 (June 2011)</ref> A subsequent battle ensues regarding what the Avengers should do with Maximoff, during which Cassie Lang is killed by [[Doctor Doom]].<ref>''Avengers: The Children's Crusade'' #8 (January 2012)</ref>
+
+An alternate universe version of Lang joins the new [[Defenders (comics)|Defenders]] team composed of [[Doctor Strange]], [[Silver Surfer]], [[Namor]], [[Betty Ross|Red She-Hulk]], [[Iron Fist (character)|Iron Fist]], and [[Black Cat (Marvel Comics)|Black Cat]].<ref>''[[The Defenders (comic book)|Defenders]]'' (vol. 4) #10 (September 2012)</ref> The main universe Lang becomes the [[Future Foundation]]'s leader, replacing Reed Richards while the Fantastic Four go on a time travel trip.<ref>''FF'' (vol. 2) #1 (January 2013)</ref> Still suffering from Cassie's death, Lang focuses the Foundation's resources on making Doctor Doom pay for his crimes.<ref>''FF'' (vol. 2) #14 (January 2014)</ref><ref name="FF vol. 2 #16. Marvel Comics">''FF'' (vol. 2) #16 (March 2014)</ref>
+
+During the "[[AXIS (comics)|AXIS]]" storyline, a now-heroic and repentant Doctor Doom resurrects Cassie Lang.<ref>''Avengers World'' #16 (February 2015)</ref> Following this, Lang moves to Miami to start a new life as well as to spend more time with his daughter.<ref>''Ant-Man'' #1 (March 2015)</ref> When Cassie is kidnapped by [[Crossfire (comics)|Crossfire]] to revive Darren Cross, Lang is forced to turn to the villains [[Grizzly (comics)|Grizzly]] and [[Machinesmith]] to save Cassie.<ref>''Ant-Man'' #3-4 (May - June 2015)</ref> Cross is successfully revived after Cassie's heart is transplanted into his body. Cassie has a second heart transplanted into her body to allow her to survive. Lang shrinks down to microscopic size to attack Cassie's white cells and allow her body to accept the new heart's tissue. Lang decides to distance himself from Cassie so that she can have a normal life.<ref>''Ant-Man'' #5 (July 2015)</ref>
+
+During the "[[Secret Empire (2017 comic)|Secret Empire]]" storyline, Ant-Man joins the resistance group against [[Hydra (comics)|Hydra]] after they take over the United States After seeing footage from [[Rick Jones (character)|Rick Jones]], explaining Steve Rogers' conversion into Hydra's supreme leader, Ant-Man joins Hawkeye in the search for the [[Cosmic Cube]] fragments to restore Rogers to normal.<ref>''[[Secret Empire (2017 comic)|Secret Empire]]'' #1-2 (June - July 2017)</ref> It is eventually revealed that Hydra found and captured Cassie, forcing Ant-Man to become a double agent to save her life.{{Sfn|Cebulski|2024|p=23}} He confesses his treachery just as Hydra forces arrive and destroy the resistance's hideout.<ref>''Secret Empire'' #6 (September 2017)</ref> During the final battle, Ant-Man shrinks [[Bucky Barnes]] down so that he can enter the Cosmic Cube and reawaken [[Kobik]]. This allows Kobik to bring back the original Steve Rogers, who defeats his Hydra doppelganger.<ref>''Secret Empire'' #10 (October 2017)</ref> With his reputation tarnished due to his betrayal, Ant-Man joins the [[Guardians of the Galaxy (2008 team)|Guardians of the Galaxy]] to get away from Earth for a while.<ref>''Ant-Man and the Wasp'' #1-5 (August - November 2018)</ref>
+
+==Powers and abilities==
+Using a gaseous form of "Pym particles" kept in a compartment in his belt,<ref name="MarvelPr47-48" /> Ant-Man initially had the power to shrink himself (and other people and objects along with himself) to the size of an ant and return to normal. Over time, he has acquired the ability to change size at will. He can also shrink to sub-microscopic size, and thereby enter "[[Microverse|subatomic universes]]".<ref name="MTiO87">''[[Marvel Two-in-One]]'' #87 (May 1982)</ref> He retains his normal strength in ant size.
+
+Lang also discovered the true secret of Pym Particle technology, using it along an axis of three enhancement and reduction vectors. Enabling access of phy. augmentation without growing or shrinking to various sizes.<ref name="FF vol. 2 #16. Marvel Comics"/> The [[cybernetic]] Ant-Man helmet allows rudimentary [[telepathy|telepathic]] communication with insects, and is equipped with sound amplification equipment allowing normal-sized humans to hear its wearer. The helmet also has a retractable [[plexiglass]] face shield and a limited air supply.
+
+Lang has advanced training and expertise in electronics, having earned an electronics technician certificate, plus additional advanced electronics training he received while in prison. At times, Lang even made his own modifications to the Ant-Man equipment, such as installing the Pym gas dispenser in his helmet rather than leaving it on his belt,<ref name="IronMan133">''[[Iron Man (comic book)|Iron Man]]'' #133 (April 1980)</ref> or mounting an electric disruptor into his helmet for offensive purposes.<ref name="IronMan133" />
+
+==In other media==
+===Television===
+* Scott Lang / Ant-Man appears in ''[[The Avengers: Earth's Mightiest Heroes]]'', voiced by [[Crispin Freeman]].<ref name="btva">{{cite web |title=Ant-Man / Scott Lang Voices (Marvel Universe) |url=https://www.behindthevoiceactors.com/characters/Marvel-Universe/Ant-Man-Scott-Lang/ |access-date=February 11, 2024 |publisher=Behind The Voice Actors}} A green check mark indicates that a role has been confirmed using a screenshot (or collage of screenshots) of a title's list of voice actors and their respective characters found in its credits or other reliable sources of information.</ref>
+* Scott Lang / Ant-Man appears in ''[[Avengers Assemble (TV series)|Avengers Assemble]]'', voiced by [[Grant George]] in the first three seasons and by [[Josh Keaton]] in the last two seasons.<ref name="btva" />
+* Scott Lang / Ant-Man appears in ''[[Ultimate Spider-Man (TV series)|Ultimate Spider-Man]]'', voiced again by Grant George.<ref name="btva" />
+* Scott Lang / Ant-Man appears in ''[[Lego Marvel Super Heroes: Avengers Reassembled]]'', voiced again by Grant George.<ref name="btva" />
+* Scott Lang / Ant-Man appears in ''[[Guardians of the Galaxy (TV series)|Guardians of the Galaxy]]'', voiced again by Grant George in the second season and by Josh Keaton in the third season.<ref name="btva" />
+* Scott Lang / Ant-Man appears in a [[Coke Mini]] commercial that premiered during [[Super Bowl 50]], with [[Paul Rudd]] reprising his role from the Marvel Cinematic Universe films.{{sfn|Anderton|2016}}
+* Scott Lang / Ant-Man appears in a series of self-titled [[Ant-Man (TV series)|animated shorts]], voiced again by Josh Keaton.<ref name="btva" />
+* Scott Lang / Ant-Man appears in ''[[Marvel Super Hero Adventures]]'', voiced by [[Adrian Petriw]].<ref name="btva" />
+* Scott Lang / Ant-Man appears in ''[[Spidey and His Amazing Friends]]'', voiced by [[Sean Giambrone]].<ref name="btva" /> This version is credited with creating size-changing particles.
+* Scott Lang / Ant-Man appears in ''Lego Marvel Avengers: Time Twisted'', voiced by [[Ian Hanlin]].<ref name="btva" />
+* Scott Lang appears as [[Giant-Man]] in ''[[Iron Man and His Awesome Friends]]''.<ref>{{Cite web |date=April 14, 2026 |title=Gigantic Giant-Man |url=https://disneynow.com/video/8113fbbd-e61a-4868-a480-adc75afd4e7e/playlist/PL554083840 |url-status=live |archive-url=https://web.archive.org/web/20260415002926/https://disneynow.com/video/8113fbbd-e61a-4868-a480-adc75afd4e7e/playlist/PL554083840 |archive-date=April 15, 2026 |website=[[DisneyNow]]}}</ref>
+
+===Marvel Cinematic Universe===
+{{main|Scott Lang (Marvel Cinematic Universe)}}
+
+[[Paul Rudd]] portrays Scott Lang / Ant-Man in the live-action [[Marvel Cinematic Universe]] films ''[[Ant-Man (film)|Ant-Man]]'', ''[[Captain America: Civil War]]'', ''[[Ant-Man and the Wasp]]'', ''[[Avengers: Endgame]]'', ''[[Ant-Man and the Wasp: Quantumania]]'',<ref>{{cite web|last1=Kit|first1=Borys|title=Peyton Reed to Direct 'Ant-Man 3' (EXCLUSIVE)|url=https://www.hollywoodreporter.com/heat-vision/ant-man-3-peyton-reed-returning-direct-1251732|website=The Hollywood Reporter|access-date=November 3, 2019|language=en|date=November 3, 2019}}</ref> and ''[[Avengers: Doomsday]]'' (2026).<ref>{{Cite web |last1=Couch |first1=Aaron |last2=Kit |first2=Borys |date=March 26, 2025 |title=Marvel Unveils 'Avengers: Doomsday' Cast with MCU Mainstays and 'X-Men', 'Fantastic Four' Stars |url=https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-cast-announced-1236172556/ |url-status=live |archive-url=https://web.archive.org/web/20250326205542/https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-cast-announced-1236172556/ |archive-date=March 26, 2025 |access-date=March 26, 2025 |website=[[The Hollywood Reporter]]}}</ref> Additionally, Rudd voices alternate timeline variants of Lang in the [[Disney+]] animated series ''[[What If...? (TV series)|What If...?]]'' (2021) and [[Marvel Zombies (TV series)|''Marvel Zombies'']] (2025).<ref>{{cite web |last1=Hughes |first1=William |title=Marvel just released an extremely intriguing cast list for Disney+'s animated What If...? |url=https://www.avclub.com/marvel-just-released-an-extremely-intriguing-cast-list-1836569935 |website=A.V. Club |date=July 21, 2019 |access-date=July 21, 2019 |archive-date=September 3, 2019 |archive-url=https://archive.today/20190903021342/https://news.avclub.com/marvel-just-released-an-extremely-intriguing-cast-list-1836569935 |url-status=live }}</ref><ref name="BTVA"/> ″
+
+===Video games===
+* Scott Lang / Ant-Man appears as a playable character in ''[[Marvel Heroes (video game)|Marvel Heroes]]'',<ref>{{cite web|title=Ant-Man Now Playable!|url=https://marvelheroes.com/news/news-articles/ant-man-now-playable|archive-url=https://web.archive.org/web/20160112035754/https://marvelheroes.com/news/news-articles/ant-man-now-playable|url-status=dead|archive-date=January 12, 2016|website=MarvelHeroes.com|publisher=Gazillion Entertainment|access-date=October 30, 2016|date=July 15, 2015}}</ref> voiced again by Grant George.<ref name="btva" />
+* Scott Lang / Ant-Man appears as a playable character in ''[[Marvel: Avengers Alliance]]''.{{sfn|Morse|2015}}
+* Scott Lang / Ant-Man appears in ''[[Marvel Contest of Champions]]''.{{sfn|Chabala|2015a}}
+* Scott Lang / Ant-Man appears in ''[[Marvel: Future Fight]]''.{{sfn|Cavanaugh|2015}}
+* Scott Lang / Ant-Man appears as a playable character in ''[[Disney Infinity 3.0]]''.<ref>{{cite web|url=http://infinityinquirer.com/2015/10/13/ant-man-vision-and-black-panther-leak-for-disney-infinity-3-0/ |title=Infinity Inquirer – Your Source For Disney Infinity News |author=Jason }}{{dead link|date=July 2017 |bot=InternetArchiveBot |fix-attempted=yes }}</ref>
+* Scott Lang / Ant-Man appears as a playable character in ''[[Marvel Puzzle Quest]]''.{{sfn|Chabala|2015b}}
+* Scott Lang / Ant-Man appears in ''[[Marvel Pinball]]''.<ref>{{cite web|url=https://blog.zenstudios.com/?p=5931|title=Zen Studios Sizes up Marvel's Ant-Man Pinball|access-date=January 6, 2018 |archive-date=January 7, 2018 |archive-url=https://web.archive.org/web/20180107061649/https://blog.zenstudios.com/?p=5931|url-status=dead}}</ref>
+* The MCU incarnation of Scott Lang / Ant-Man appears as a [[Downloadable content|DLC]] character in ''[[Lego Marvel's Avengers]]''.<ref>{{cite web |last=Parsons |first=Arthur |date=April 5, 2016 |url=https://blog.us.playstation.com/2016/04/05/lego-marvels-avengers-free-ant-man-dlc-out-today/ |title=LEGO Marvel's Avengers Free Ant-Man DLC Out Today |website=PlayStation.Blog}}</ref>
+* The MCU incarnation of Scott Lang / Ant-Man appears in ''[[Lego Marvel Super Heroes 2]]''.<ref>{{cite web|url=https://www.lego.com/en-us/marvelsuperheroes/marvel-super-heroes-2|title=LEGO Marvel Super Heroes 2 - Marvel Super Heroes LEGO.com|website=www.lego.com|access-date=January 7, 2018|archive-url=https://web.archive.org/web/20180108062832/https://www.lego.com/en-us/marvelsuperheroes/marvel-super-heroes-2|archive-date=January 8, 2018|url-status=dead}}</ref>
+* Scott Lang / Ant-Man appears as a non-playable character (NPC) in ''[[Marvel Ultimate Alliance 3: The Black Order]]'', voiced again by Josh Keaton.<ref name="btva" />
+
+===Miscellaneous===
+The MCU incarnation of Scott Lang / Ant-Man appears in the ''[[Ant-Man and The Wasp: Nano Battle!]]'' attraction, with Paul Rudd reprising his role from the films.<ref>{{cite news|url=http://news-en.hongkongdisneyland.com/PressReleases/PressReleaseDetail.aspx?AssetId=e8f6d4b7-847d-4797-99a7-9f1a970c05a7|title=Ant-Man and The Wasp: Nano Battle! set to open on March 31, 2019|date=8 January 2019|website=[[Hong Kong Disneyland]]}}</ref>
+
+==References==
+{{Reflist|refs=
+<ref name="BTVA">{{cite web |title=ANT-MAN / SCOTT LANG |website=Behind The Voice Actors |url=https://www.behindthevoiceactors.com/characters/Marvel-Universe/Ant-Man-Scott-Lang/}}</ref>
+}}
+
+==Sources==
+{{Refbegin}}
+* {{cite web|last=Anderton|first=Ethan|date=February 7, 2016|title=Marvel & Coca-Cola Super Bowl Commercial: You Wouldn't Like the Hulk When He's Thirsty |website=/Film |url=https://www.slashfilm.com/marvel-coca-cola-super-bowl-commercial-hulk-is-thirsty/|access-date=February 8, 2016}}
+* {{cite web|last=Beard|first=Jim|title=Marvel NOW! Q&A: Fantastic Four|website=Marvel|date=August 9, 2012 |url=http://marvel.com/news/story/19200/marvel_now_qa_fantastic_four|access-date=August 9, 2012 |archive-url=https://web.archive.org/web/20120813024744/http://marvel.com/news/story/19200/marvel_now_qa_fantastic_four |archive-date=August 13, 2012 |url-status=dead}}
+* {{cite web|last=Beard|first=Jim|title=NYCC 2014: ANT-MAN|website=Marvel|date=October 13, 2014 |url=http://marvel.com/news/comics/23452/nycc_2014_ant-man|access-date=January 8, 2015 |archive-url=https://web.archive.org/web/20150626213245/http://marvel.com/news/comics/23452/nycc_2014_ant-man |archive-date=June 26, 2015 |url-status=dead}}
+* {{cite web|last=Cavanaugh|first=Patrick|title=Celebrate the Release of Marvel's 'Ant-Man' with Three New 'Marvel Future Fight' Characters|website=Marvel|date=July 17, 2015 |url=http://marvel.com/news/video_games/24912/celebrate_the_release_of_marvels_ant-man_with_three_new_marvel_future_fight_characters|access-date=July 31, 2015|url-status=dead|archive-url=https://web.archive.org/web/20150730232114/http://marvel.com/news/video_games/24912/celebrate_the_release_of_marvels_ant-man_with_three_new_marvel_future_fight_characters|archive-date=July 30, 2015}}
+* {{Cite book |title=Marvel Encyclopedia: New Edition |publisher=[[DK (publisher)|DK]] |year=2024 |isbn=978-0-593-84611-7 |editor-last=Cebulski |editor-first=C.B. |editor-link=C. B. Cebulski}}
+* {{cite web|last=Chabala|first=Ben|title=Entering Marvel Contest of Champions: Ant-Man Spotlight |date=July 9, 2015a |url=http://marvel.com/news/video_games/24857/entering_marvel_contest_of_champions_ant-man_spotlight |access-date=July 31, 2015|url-status=dead|archive-url=https://web.archive.org/web/20150723045221/http://marvel.com/news/video_games/24857/entering_marvel_contest_of_champions_ant-man_spotlight|archive-date=July 23, 2015 |website=Marvel}}
+* {{Cite web|last=Chabala|first=Ben|title=Piecing Together Marvel Puzzle Quest: Ant-Man |date=July 9, 2015b |url=http://marvel.com/news/video_games/24856/piecing_together_marvel_puzzle_quest_ant-man |archive-url=https://web.archive.org/web/20150711235714/http://marvel.com/news/video_games/24856/piecing_together_marvel_puzzle_quest_ant-man |archive-date=July 11, 2015 |url-status=dead |website=Marvel}}
+* {{cite web|last=Enk|first=Bryan|title=Michael Douglas Shrinks Down to Size for 'Ant-Man'|website=Yahoo! |date=January 13, 2014 |url=https://www.yahoo.com/movies/bp/michael-douglas-shrinks-down-size-ant-man-220726333.html |access-date=July 31, 2015}}
+* {{cite web|last=Lovette|first=Jamie|title=Sizing Up Scott Lang's Five Best Ant-Man Stories|date=June 28, 2015 |url=http://comicbook.com/2015/06/26/sizing-up-scott-langs-five-best-ant-man-stories/ |access-date=July 31, 2015 |archive-url=https://web.archive.org/web/20150630222058/http://comicbook.com/2015/06/26/sizing-up-scott-langs-five-best-ant-man-stories/ |archive-date=June 30, 2015 |url-status=dead |website=Comic Book}}
+* {{cite web|last=Lovette|first=Jamie|title=Sizing Up Scott Lang's Five Best Ant-Man Stories|date=September 6, 2017 |url=https://comicbook.com/news/sizing-up-scott-langs-five-best-ant-man-stories/ |access-date=April 3, 2021 |archive-url=https://web.archive.org/web/20210404084903/https://comicbook.com/news/sizing-up-scott-langs-five-best-ant-man-stories/ |archive-date=April 4, 2021 |url-status=live |website=Comic Book}}
+* {{cite web|last=Morse|first=Ben|title=Go Inside Avengers Alliance: Ant-Man|date=July 7, 2015 |url=http://marvel.com/news/video_games/24837/go_inside_avengers_alliance_ant-man|access-date=July 24, 2015 |archive-url=https://web.archive.org/web/20150724143447/http://marvel.com/news/video_games/24837/go_inside_avengers_alliance_ant-man |archive-date=July 24, 2015 |url-status=dead |website=Marvel}}
+* {{cite web|last=Rivera|first=Joshua|title=Ant-man is such a complicated comic-book character, it's a miracle they made a pretty good movie about him|website=Business Insider |date=July 17, 2015 |url=https://www.businessinsider.com/ant-man-explained-2015-7|access-date=July 31, 2015}}
+* {{cite web|last=Truitt|first=Brian|title='Ant-Man' looms large on Marvel's horizon|work=USA Today |date=January 6, 2015 |url=https://www.usatoday.com/story/life/movies/2015/01/06/ant-man-comic-book-exclusive-preview/21321837/ |access-date=January 2, 2017}}
+{{Refend}}
+
+==Further reading==
+{{Refbegin}}
+* {{cite web |title=Grant George |website=Behind The Voice Actors |url=http://www.behindthevoiceactors.com/Grant-George/ |access-date=July 31, 2015}}
+* {{cite web |last=Jackson |first=David |title=The 6 Unforgettable Voices That Deserve a Second Chance |website=Moviepilot |date=January 17, 2015 |url=http://moviepilot.com/posts/2015/01/17/the-6-unforgettable-voices-that-deserve-a-second-chance-2592513?lt_source=external,manual |access-date=July 31, 2015 |archive-url=https://web.archive.org/web/20150128223946/http://moviepilot.com/posts/2015/01/17/the-6-unforgettable-voices-that-deserve-a-second-chance-2592513?lt_source=external,manual |archive-date=January 28, 2015 |url-status=dead}}
+* {{cite web |last=Lawrence |first=Nathan |title=Edgar Wright and Joe Cornish Receive Ant-Man Writing Credit |website=IGN |date=April 23, 2015 |url=http://www.ign.com/articles/2015/04/23/edgar-wright-and-joe-cornish-receive-ant-man-writing-credit |access-date=April 23, 2015}}
+* {{cite web |title=Marvel Studios Begins Production on Marvel's 'Captain America: Civil War' |website=Marvel |date=May 7, 2015 |url=http://marvel.com/news/movies/24586/marvel_studios_begins_production_on_marvels_captain_america_civil_war |archive-url=https://web.archive.org/web/20150508130749/http://marvel.com/news/movies/24586/marvel_studios_begins_production_on_marvels_captain_america_civil_war |url-status=dead |archive-date=May 8, 2015 |access-date=July 30, 2015}}
+* 
+* {{cite web |title=Ultimate Spider-Man: Web Warriors Season 3 Episode 16 |work=Locate TV |url=http://www.locatetv.com/tv/ultimate-spider-man/season-3/9103833 |access-date=March 24, 2015 |archive-url=https://web.archive.org/web/20150326074126/http://www.locatetv.com/tv/ultimate-spider-man/season-3/9103833 |archive-date=March 26, 2015 |url-status=dead}}
+{{Refend}}
+
+==External links==
+* [https://web.archive.org/web/20060412181514/http://www.marvel.com/universe/Ant-Man_%28Scott_Lang%29 Ant-Man (Scott Lang)] at Marvel.com
+* [https://www.marveldirectory.com/individuals/a/antmanii.htm Marvel Directory: Ant Man II]
+
+{{Ant-Man and Wasp}}
+{{Avengers characters}}
+{{Defenders}}
+{{Fantastic Four}}
+{{Guardians of the Galaxy}}
+{{Heroes for Hire}}
+{{John Byrne}}
+{{Portal bar|Comics|1970s}}
+{{Authority control}}
+[[Category:Ant-Man]]
+[[Category:Avengers (comics) characters]]
+[[Category:Characters created by David Michelinie]]
+[[Category:Characters created by John Byrne (comics)]]
+[[Category:Comics characters introduced in 1979]]
+[[Category:Fantastic Four characters]]
+[[Category:Fictional characters from Florida]]
+[[Category:Fictional characters who can change size]]
+[[Category:Fictional characters who can control animals]]
+[[Category:Fictional characters with electric or magnetic abilities]]
+[[Category:Fictional electrical engineers]]
+[[Category:Fictional thieves]]
+[[Category:Marvel Comics American superheroes]]
+[[Category:Marvel Comics male superheroes]]
+[[Category:Marvel Comics telepaths]]

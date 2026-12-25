@@ -1,0 +1,289 @@
+{
+ "note": "First MCU film in which the character has an on-screen role. TV debuts, unseen teasers and alternate-universe versions are left out, and noted where they matter. 'match' is the exact FiveThirtyEight name prefix. 'year' overrides a wrong or missing dataset year.",
+ "rows": [
+  [
+   "Iron Man",
+   "Iron Man (Anthony",
+   "Iron Man",
+   "Iron_Man"
+  ],
+  [
+   "Nick Fury",
+   "Nicholas Fury",
+   "Iron Man",
+   "Nick_Fury"
+  ],
+  [
+   "Hulk",
+   "Hulk (Robert Bruce",
+   "The Incredible Hulk",
+   "Hulk"
+  ],
+  [
+   "Black Widow",
+   "Natalia Romanova",
+   "Iron Man 2",
+   "Black_Widow_Natasha_Romanova"
+  ],
+  [
+   "Thor",
+   "Thor (Thor Odinson",
+   "Thor",
+   "Thor_Marvel_Comics"
+  ],
+  [
+   "Loki",
+   "Loki Laufeyson",
+   "Thor",
+   "Loki_Marvel_Comics",
+   "A different Loki appeared in a 1949 comic."
+  ],
+  [
+   "Hawkeye",
+   "Clinton Barton",
+   "Thor",
+   "Hawkeye_Clint_Barton"
+  ],
+  [
+   "Captain America",
+   "Captain America (Steven",
+   "Captain America: The First Avenger",
+   "Captain_America"
+  ],
+  [
+   "Bucky Barnes",
+   "James Buchanan Barnes",
+   "Captain America: The First Avenger",
+   "Bucky_Barnes"
+  ],
+  [
+   "Thanos",
+   "Thanos",
+   "The Avengers",
+   "Thanos"
+  ],
+  [
+   "Falcon",
+   "Samuel Wilson",
+   "Captain America: The Winter Soldier",
+   "Falcon_comics"
+  ],
+  [
+   "Scarlet Witch",
+   "Wanda Maximoff",
+   "Captain America: The Winter Soldier",
+   "Scarlet_Witch",
+   "Mid-credits scene."
+  ],
+  [
+   "Star-Lord",
+   "Peter Quill",
+   "Guardians of the Galaxy",
+   "Star-Lord"
+  ],
+  [
+   "Gamora",
+   "Gamora",
+   "Guardians of the Galaxy",
+   "Gamora"
+  ],
+  [
+   "Drax",
+   "Arthur Douglas",
+   "Guardians of the Galaxy",
+   "Drax_the_Destroyer"
+  ],
+  [
+   "Rocket Raccoon",
+   "Rocket Raccoon",
+   "Guardians of the Galaxy",
+   "Rocket_Raccoon"
+  ],
+  [
+   "Groot",
+   "Groot",
+   "Guardians of the Galaxy",
+   "Groot"
+  ],
+  [
+   "Vision",
+   "Vision",
+   "Avengers: Age of Ultron",
+   "Vision_Marvel_Comics"
+  ],
+  [
+   "Ultron",
+   "Ultron",
+   "Avengers: Age of Ultron",
+   "Ultron"
+  ],
+  [
+   "Hank Pym",
+   "Henry Pym",
+   "Ant-Man",
+   "Hank_Pym"
+  ],
+  [
+   "Ant-Man (Scott Lang)",
+   "Scott Lang",
+   "Ant-Man",
+   "Ant-Man_Scott_Lang"
+  ],
+  [
+   "Black Panther",
+   "T'Challa",
+   "Captain America: Civil War",
+   "Black_Panther_character"
+  ],
+  [
+   "Spider-Man",
+   "Spider-Man (Peter Parker",
+   "Captain America: Civil War",
+   "Spider-Man",
+   "First MCU film. Sony had already made five Spider-Man films of its own."
+  ],
+  [
+   "Doctor Strange",
+   "Stephen Strange",
+   "Doctor Strange",
+   "Doctor_Strange"
+  ],
+  [
+   "Mantis",
+   "Mantis",
+   "Guardians of the Galaxy Vol. 2",
+   "Mantis_Marvel_Comics"
+  ],
+  [
+   "Valkyrie",
+   "Brunnhilde",
+   "Thor: Ragnarok",
+   "Valkyrie_Marvel_Comics"
+  ],
+  [
+   "Shuri",
+   "Shuri",
+   "Black Panther",
+   "Shuri_character"
+  ],
+  [
+   "Captain Marvel",
+   "Carol Danvers",
+   "Captain Marvel",
+   "Carol_Danvers"
+  ],
+  [
+   "Yelena Belova",
+   "Yelena Belova",
+   "Black Widow",
+   "Yelena_Belova"
+  ],
+  [
+   "Shang-Chi",
+   "Shang-Chi",
+   "Shang-Chi and the Legend of the Ten Rings",
+   "Shang-Chi"
+  ],
+  [
+   "Daredevil",
+   "Matthew Murdock",
+   "Spider-Man: No Way Home",
+   "Daredevil_Marvel_Comics_character",
+   "His Netflix series came first, in 2015."
+  ],
+  [
+   "America Chavez",
+   "America Chavez",
+   "Doctor Strange in the Multiverse of Madness",
+   "America_Chavez"
+  ],
+  [
+   "Namor",
+   "Namor McKenzie",
+   "Black Panther: Wakanda Forever",
+   "Namor"
+  ],
+  [
+   "Ms. Marvel",
+   "Kamala Khan",
+   "The Marvels",
+   "Kamala_Khan",
+   "Her Disney+ series came first, in 2022."
+  ],
+  [
+   "Deadpool",
+   "Deadpool",
+   "Deadpool & Wolverine",
+   "Deadpool",
+   "Fox had already made two Deadpool films."
+  ],
+  [
+   "Wolverine",
+   "Wolverine (James",
+   "Deadpool & Wolverine",
+   "Wolverine_character",
+   "Fox had already put him on film from 2000."
+  ],
+  [
+   "Sentry",
+   "Robert Reynolds",
+   "Thunderbolts*",
+   "Sentry_Robert_Reynolds"
+  ],
+  [
+   "Mister Fantastic",
+   "Reed Richards",
+   "The Fantastic Four: First Steps",
+   "Mister_Fantastic",
+   "An alternate-universe version appears in a 2022 film."
+  ],
+  [
+   "Invisible Woman",
+   "Susan Storm",
+   "The Fantastic Four: First Steps",
+   "Invisible_Woman"
+  ],
+  [
+   "Human Torch",
+   "Jonathan Storm",
+   "The Fantastic Four: First Steps",
+   "Human_Torch",
+   "Fox's version cameos in a 2024 film."
+  ],
+  [
+   "The Thing",
+   "Benjamin Grimm",
+   "The Fantastic Four: First Steps",
+   "Thing_Marvel_Comics"
+  ],
+  [
+   "Doctor Doom",
+   "Victor von Doom",
+   "Avengers: Doomsday",
+   "Doctor_Doom",
+   "Teased, face unseen, in a 2025 credits scene."
+  ]
+ ],
+ "overrides": {
+  "Thor": {
+   "year": 1962,
+   "why": "FiveThirtyEight lists Nov-50, an earlier unrelated use of the name. The Marvel hero debuts in Journey into Mystery #83, August 1962 (Wikipedia)."
+  },
+  "Namor": {
+   "year": 1939,
+   "why": "Year is blank in FiveThirtyEight. Wikipedia: first appears in 1939, in Marvel Comics #1 (October 1939) among others."
+  },
+  "Loki": {
+   "year": 1962,
+   "why": "FiveThirtyEight lists Aug-49, an earlier version. The Thor villain debuts in Journey into Mystery #85, October 1962 (Wikipedia)."
+  },
+  "Ms. Marvel": {
+   "year": 2013,
+   "why": "Year is blank in FiveThirtyEight. Wikipedia: Captain Marvel #14, August 2013."
+  },
+  "America Chavez": {
+   "year": 2011,
+   "why": "Not in FiveThirtyEight. Wikipedia: Vengeance #1, September 2011."
+  }
+ }
+}

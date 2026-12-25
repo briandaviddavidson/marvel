@@ -1,0 +1,10 @@
+{"note":"Dates from the cached Wikipedia pages Marvel_Entertainment and Marvel_Comics. Prices only where a source states one.",
+"rows":[
+{"owner":"Martin Goodman","detail":"Founder. Publishes as Timely, then Atlas, then Marvel.","start":"1939-10-01","end":"1968-10-01","kind":"founder","price":null},
+{"owner":"Cadence Industries","detail":"A conglomerate first called Perfect Film & Chemical. Sources disagree on what it paid.","start":"1968-10-01","end":"1986-12-01","kind":"conglomerate","price":null},
+{"owner":"New World","detail":"A film and TV company. No reliable price found.","start":"1986-12-01","end":"1989-01-06","kind":"conglomerate","price":null},
+{"owner":"Ronald Perelman","detail":"Bought for $82.5 million. Floated 40% of the stock in 1991. Chapter 11 on December 27, 1996.","start":"1989-01-06","end":"1997-06-01","kind":"financier","price":82.5},
+{"owner":"Court fight","detail":"Carl Icahn wins control of the board in June 1997. A trustee is appointed that December.","start":"1997-06-01","end":"1998-06-02","kind":"court","price":null},
+{"owner":"Public company","detail":"Toy Biz merges with Marvel to end the bankruptcy. It trades as Marvel Enterprises, later Marvel Entertainment.","start":"1998-06-02","end":"2009-12-31","kind":"public","price":null},
+{"owner":"Disney","detail":"Bought for about $4 billion.","start":"2009-12-31","end":null,"kind":"disney","price":4000}],
+"events":[{"date":"1996-12-27","label":"Bankruptcy"}]}

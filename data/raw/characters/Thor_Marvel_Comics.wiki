@@ -1,0 +1,291 @@
+{{Short description|Marvel Comics character}}
+{{Redirect|Thor Odinson|the film character|Thor (Marvel Cinematic Universe)}}
+{{About|the first Thor|successors to the name|Thorlief Golmen|and|Thor (Jane Foster)}}
+{{good article}}
+{{Use American English|date=November 2023}}
+{{Infobox comics character
+|character_name      = Thor Odinson
+|image               = Thor (Marvel Comics).png
+|imagesize           = 
+|caption             = Thor taken from the variant cover of ''[[Thor (comic book)|The Mighty Thor]]'' #16<br />(February 2017).<br />Originally drawn by [[Sal Buscema]] for the corner box of the first volume of the comic book series (1966 - 1996) and painted over by [[Joe Jusko]].
+|publisher           = [[Marvel Comics]]
+|debut               = ''[[Journey into Mystery]]'' #83<br />(August 1962)
+|creators            = [[Stan Lee]] (writer/plotter)<br />[[Larry Lieber]] (writer/scripter)<br />[[Jack Kirby]] (artist)
+|full_name           = Thor Odinson
+|species             = [[Asgard (comics)|Asgardian]]
+|homeworld           = [[Asgard (comics)|Asgard]]
+|alliances           = [[Avengers (comics)|Avengers]]
+|partners            = {{plainlist|
+* [[Sif (character)|Sif]] 
+* [[Warriors Three]]
+* [[Balder the Brave]]
+* [[Jane Foster]]
+* [[Captain America]]
+* [[Iron Man]]
+* [[Beta Ray Bill]]
+* [[Hercules (Marvel Comics)|Hercules]]
+ }}
+|supports            = <!-- optional -->
+|aliases             = Donald Blake<br />Jake Olson<br />[[Thunderstrike (Eric Masterson)|Eric Masterson]]
+|powers              = 
+*[[Superhuman strength]], speed, stamina, agility, durability, reflexes, healing, and longevity
+*Weather manipulation
+*Master [[hand-to-hand combat]]ant
+*Weapon [[Mjolnir (Marvel Comics)|Mjolnir]], with following properties:
+**Near-indestructible and returns to Thor's hand when thrown
+**[[Flight]]
+**Energy Projection
+**Dimensional travel
+}}
+'''Thor Odinson''' is a [[superhero]] appearing in [[American comic book]]s published by [[Marvel Comics]], based on the [[Æsir|Germanic god]] [[Thor|of the same name]]. Created by artist [[Jack Kirby]], writer [[Stan Lee]], and scripter [[Larry Lieber]], the character [[First appearance|first appeared]] in ''[[Journey into Mystery]]'' #83 (1962) and first received his own title with ''[[Thor (comic book)|Thor]]'' #126 (1966). Comic books featuring Thor have been published across several volumes.
+
+Thor is one of the gods of [[Asgard (comics)|Asgard]] and the son of the Asgardian king [[Odin (Marvel Comics)|Odin]]. In addition to his Asgardian strength and extended lifespan, Thor wields control over the weather, including rain and lightning. He also carries the enchanted hammer Mjolnir, that enhances his abilities and grants him the ability to fly. Thor was first introduced as the alter ego of surgeon '''Donald Blake''', who acquired Thor's power, which was later revealed to be a fabrication by Thor's father. Thor has since assumed other human identities and sometimes ruled as king of Asgard.
+
+Thor's cast of supporting characters includes his fellow Asgardians Odin, [[Sif (character)|Sif]], [[The Warriors Three]], and [[Balder the Brave]], as well as other allies such as [[Jane Foster]], [[Beta Ray Bill]], and [[Hercules (Marvel Comics)|Hercules]]. Thor's arch-nemesis is his adoptive brother [[Loki (Marvel Comics)|Loki]]. Thor is a founding member of the superhero team the [[Avengers (comics)|Avengers]], and has played a significant role in Marvel crossover storylines, including "[[Avengers Disassembled]]" (2004), ''[[Siege (comics)|Siege]]'' (2010), "[[Fear Itself (comics)|Fear Itself]]" (2011) and "[[The War of the Realms]]" (2019). 
+
+[[Eric Allan Kramer]] played Thor in the film ''[[The Incredible Hulk Returns]]'' (1988), while [[Chris Hemsworth]] portrays [[Thor (Marvel Cinematic Universe)|the cinematic adaptation of Thor]] in the [[Marvel Cinematic Universe]], first appearing in ''[[Thor (film)|Thor]]'' (2011).
+
+==Publication history==
+{{Further|List of Thor titles}}
+
+=== Creation and premiere ===
+Thor was created by [[Stan Lee]], [[Jack Kirby]], and [[Larry Lieber]].{{Sfn|Mills|2013|p=179}} After initially drafting the character, Lee gave the project to his brother Lieber to write the stories.{{Sfn|Howe|2012|p=41}} Kirby developed Thor's visual design,{{Sfn|Dalton|2011|p=115}} and he had an interest in ancient mythology that lent itself to the character's creation and design. ''[[Bulfinch's Mythology]]'' was used as a reference during Thor's creation.{{Sfn|Horton|Gray|2022|p=99}} As superhero comics became more popular, Marvel began replacing its previous comic book lines with superheroes.{{Sfn|Howe|2012|p=43}} Thor [[first appeared]] in ''[[Journey into Mystery]]'' #83 (1962).{{Sfn|Mills|2013|p=179}} Like other superheroes created at the time, Thor usurped a [[comic book anthology]] that had previously been dedicated to [[monster fiction]].{{Sfn|Howe|2012|p=40}} Thor arose from Lee's desire to create a superhero who was more powerful than [[Hulk]] or the [[Fantastic Four]].{{Sfn|Ridout|2017|p=88}} Lee in 2002 described Thor's genesis early in the Marvel pantheon, following the creation of the Hulk:{{Sfn|Lee|Mair|2002}}
+
+{{blockquote|[H]ow do you make someone stronger than the strongest person? It finally came to me: Don't make him human — make him a god. I decided readers were already pretty familiar with the Greek and Roman gods. It might be fun to delve into the old Norse legends... Besides, I pictured Norse gods looking like Vikings of old, with the flowing beards, horned helmets, and battle clubs. &nbsp;...''Journey into Mystery'' needed a shot in the arm, so I picked Thor ... to headline the book. After writing an outline depicting the story and the characters I had in mind, I asked my brother, Larry, to write the script because I didn't have time. ...and it was only natural for me to assign the penciling to Jack Kirby...}}
+
+The idea for adapting Thor as a superhero was first developed when Lee and Kirby heard of Marvel being discussed as "twentieth-century mythology".{{Sfn|Dalton|2011|p=115}} Thor was well-suited to be recreated as a superhero, as the mythological character already had an established supporting cast, superpowers, and sense of justice. At the time Thor was created, there were approximately 15 million [[Scandinavian Americans]], and the United States had a general cultural awareness of historical Scandinavian culture through ideas of [[Vikings]] and [[Leif Erikson]].{{Sfn|Arnold|2011}} A previous adaptation of Thor had first appeared in ''[[Venus (comic book)|Venus]]'' #11 (November 1950),<ref>{{cite web|url=https://www.comics.org/issue/8540/|title=GCD :: Issue :: Venus #11 |publisher=Comics.org |access-date=9 January 2025}}</ref> published by what is now Marvel Comics.{{Sfn|Ridout|2017|p=39}} Kirby had previously adapted Thor for [[DC Comics]] in ''[[Adventure Comics]]'' #75 (1942), ''[[Boy Commandos]]'' #7 (1944),  ''[[Tales of the Unexpected (comics)|Tales of the Unexpected]]'' #16 (1957).{{Sfn|Middleton|2002|p=13}}
+
+=== 1960s ===
+Shortly after Thor premiered, Lieber moved on to other projects, and Thor was given to other writers.{{Sfn|Howe|2012|p=45}} Various artists worked on Thor in his first issues, including [[Don Heck]] and [[Joe Sinnott]].{{Sfn|Peñalosa|1997|p=4}} Lee soon took over writing duties for several Marvel superhero titles, as the writers did not meet his expectations,{{Sfn|Howe|2012|p=45}} and he became the writer for Thor beginning in ''Journey into Mystery'' #97 (1963). Kirby became the artist shortly afterward, beginning in ''Journey into Mystery'' #101 (1964).{{Sfn|Dalton|2011|p=116}}
+
+When Marvel's distributor allowed them more monthly releases, ''[[The Avengers (comic book)|The Avengers]]'' was developed as a new comic book series.{{Sfn|Ridout|2017|p=94}} Thor was included as an inaugural member of the [[Avengers (comics)|titular superhero team]].{{Sfn|Friedenthal|2021|pp=30–31}} By 1965, the difficulty of maintaining continuity between ''The Avengers'' and the titles of the individual characters prompted Lee to write the original cast out of The Avengers, including Thor.{{Sfn|Howe|2012|p=56}}
+
+Lee created a second series that centered on Norse mythology, "Tales of Asgard".{{Sfn|Ridout|2017|p=95}} First appearing in ''Journey into Mystery'' #97 (1963), this series focused on Thor's mythological adventures and greatly expanded his roster of supporting characters, including [[Sif (character)|Sif]], [[Balder the Brave]], and the [[Warriors Three]].{{Sfn|Peñalosa|1997|p=4}} ''Journey into Mystery'' was eventually renamed to ''[[Thor (comic book)|Thor]]'', beginning with ''Thor'' #126 (1966).{{Sfn|Peñalosa|1997|p=5}} This marked a significant shift in Thor's characterization: the primary setting was moved from Earth to Asgard, Thor's love interest [[Jane Foster]] was written out of the story in favor of Sif, and [[Hercules (Marvel Comics)|Hercules]] became a major character.{{Sfn|Morrow|2002|p=2}} "Tales of Asgard" continued until ''Thor'' #145 (1967).{{Sfn|Peñalosa|1997|p=6}} The character's backstory was changed in ''Thor'' #159 (1968), when it was revealed that Thor was the actual mythological Thor rather than a mortal who obtained Thor's power and that his secret identity of Donald Blake was a fabrication created by Odin to teach him humility.{{Sfn|Horton|Gray|2022|p=90}} As Kirby's work on ''Thor'' came to an end, the setting shifted back to Earth and Jane Foster was reintroduced.{{Sfn|Morrow|2002|p=2}}
+
+=== 1970s–1990s ===
+[[File:WalterSimonson6.13.09ByLuigiNovi1.jpg|thumb|upright|[[Walter Simonson]] wrote a celebrated run of ''Thor'' in the 1980s.]]
+Kirby stayed on as Thor's artist until ''Thor'' #179 (1970).{{Sfn|Peñalosa|1997|p=7}} Lee eventually ceded control of the titles he worked on to other writers, and ''Thor'' was given to [[Gerry Conway]], who at the time was a teenager. [[John Buscema|John]] and [[Sal Buscema]] were the artists for this run.{{Sfn|Howe|2012|p=114–115}} After Conway gave up the series, editor [[Len Wein]] took over as its writer.{{Sfn|Howe|2012|p=167}} After returning to the Avengers, Thor was again removed in ''Avengers'' #151 (1976) because writer [[Steve Englehart]] believed that Thor was too powerful for the group. Fan backlash ensued, and the subsequent writer, [[Jim Shooter]], returned him to the team in ''Avengers'' #159 (1977).{{Sfn|Sacks|2014|p=35}}
+
+In the mid-1970s, Marvel considered giving the character a second series as part of parent company [[Magazine Management]]'s [[List of magazines released by Marvel Comics in the 1970s|line of black-and-white comics magazines]]. A story written by [[Steve Englehart]] for the aborted project appeared in ''Thor'' Annual #5 (1976).{{Sfn|Cronin|2013}}
+
+[[Doug Moench]] wrote for ''Thor'' from 1981 to 1983.{{Sfn|Borenstein|2023|p=97}} This run was poorly received, which Moench argued was due to the limitations imposed by editor [[Mark Gruenwald]].{{Sfn|Howe|2012|p=257}} [[Walter Simonson]] subsequently took over the series, revitalizing it and increasing sales.{{Sfn|Howe|2012|pp=265–266}} Simonson's run was highly regarded by critics, and it included several major milestones in Thor's history, including "The Surtur Saga", "Skurge's Last Stand", "Mjolnir's Song", and "The Ballad of Beta Ray Bill".{{Sfn|Harn|2020b}}{{Sfn|Esposito|2011}}{{Sfn|Ginocchio|2014}}{{Sfn|Lydon|2022}} His introduction of [[Beta Ray Bill]] shifted the dynamic of ''Thor'' introducing a second character who Odin recognized as worthy of Thor's power.{{Sfn|Ginocchio|2014}}{{Sfn|Lydon|2022}} In the 1990s, Marvel briefly supplemented its main superheroes with more violent anti-hero versions. During this time, Thor was replaced with [[Thunderstrike (character)|Eric Masterson]].{{Sfn|Costello|2009|p=179}}
+
+During the [[Heroes Reborn (1996 comic)|Heroes Reborn]] event, many of Marvel's superheroes were given new volumes, restarted at issue #1, but Thor's series was not renewed.{{Sfn|Costello|2009|p=201}} A new volume of ''Thor'' instead launched during the subsequent [[Heroes Return]] event.{{Sfn|Friedenthal|2021|p=68}} This volume was written by [[Dan Jurgens]] and illustrated by [[John Romita Jr.]] To humanize Thor, he was again bound to a mortal, this time giving him the alter-ego of paramedic Jake Olson.{{Sfn|McLauchlin|1998|p=51}}
+
+=== 21st century ===
+The subsequent period of Marvel's history reflected the political turmoil that followed the [[September 11 attacks]] and the [[war on terror]]. For Thor, this involved becoming the king of [[Asgard (comics)|Asgard]], giving him political power that he abused.{{Sfn|Costello|2009|p=200, 223}} An alternate version of the Avengers, the [[Ultimates]], debuted in 2002 as part of the [[Ultimate Marvel]] branding that re-imagined Marvel characters in an alternative universe. This universe's [[Thor (Ultimate Marvel)|version of Thor]] has the same powers, but he is a pacifist and it is left unclear whether he is truly a god or mentally unstable.{{Sfn|O'Rourke|2014|p=121}}
+
+''Thor'' volume two ended with a tie in to the ''[[Avengers Disassembled]]'' storyline that saw major changes to Marvel's main characters. Issues #80–85 (2004) follow the events of [[Ragnarök]] as the story's primary setting, Asgard, is destroyed. This story arc was written by [[Michael Avon Oeming]] and illustrated by [[Andrea Di Vito]].{{Sfn|Esposito|2011}}{{Sfn|Ginocchio|2014}} A third volume of ''Thor'' began publication in 2007, written by [[J. Michael Straczynski]] and illustrated by [[Olivier Coipel]].{{Sfn|Ridout|2017|p=337}} This volume began by addressing the ramifications of ''Avengers Disassembled'' and slowly reintroducing Thor's supporting characters.{{Sfn|Esposito|2011}}{{Sfn|Ginocchio|2014}} Thor was then a central character in the ''[[Siege (comics)|Siege]]'' event in 2010, which featured Marvel's cast of superheroes defending Asgard from [[Norman Osborn]].{{Sfn|Gaber|2021}} The Ultimate Universe version of Thor received a four-issue miniseries, ''Ultimate Thor'', in 2010.{{Sfn|Ridout|2017|p=357}}
+
+To coincide with the ''[[Thor (film)|Thor]]'' film, Marvel launched a number of new series starring the character in mid-2010. These included ''Thor: The Mighty Avenger'' by [[Roger Langridge]] and Chris Samnee,{{Sfn|Mahadeo|2010a}} ''Thor: First Thunder'' by [[Bryan J. L. Glass]] and [[Tan Eng Huat]],{{Sfn|Mahadeo|2010b}} ''Thor: For Asgard'' by [[Robert Rodi]] and [[Simone Bianchi (artist)|Simone Bianchi]],{{Sfn|Richards|2010a}} and ''Iron Man/Thor'' by the writing duo of [[Dan Abnett]] and [[Andy Lanning]].{{Sfn|Richards|2010b}} The limited series ''Thor: The Mighty Avenger'' was published across eight issues from 2010 to 2011, following Thor in his earlier years as a less serious, family friendly interpretation of the character. This series was written by [[Roger Langridge]] and illustrated by [[Chris Samnee]], and was met with critical praise.{{Sfn|Harn|2020b}}{{Sfn|Esposito|2011}}{{Sfn|Ginocchio|2014}}{{Sfn|Lydon|2022}} It was followed by a new ''The Mighty Thor'' series in 2011, written by [[Matt Fraction]] and illustrated by [[Olivier Coipel]]. Thor also appeared in the "[[Fear Itself (comics)|Fear Itself]]" event and was a main character of the ''Fear Itself'' miniseries in 2011.{{Sfn|Ridout|2017|p=361}}
+
+[[File:Jason Aaron (52776742518).jpg|left|thumb|[[Jason Aaron]] was an influential writer for Thor in the 2010s.]]
+The next Thor series, ''{{Visible anchor|Thor: God of Thunder}}'', began publication in 2012 during the [[Marvel Now!]] relaunch. This run was written by [[Jason Aaron]] and illustrated by [[Esad Ribic]].{{Sfn|Ridout|2017|p=369}} The first eleven issues followed Thor, accompanied by an elderly Thor from the future and a young Thor from the past, battling [[Gorr the God Butcher]].{{Sfn|Ginocchio|2014}}{{Sfn|Lydon|2022}} In the 2010s, Marvel began substituting its main characters with a new diverse cast of characters.{{Sfn|Friedenthal|2021|p=90}} Thor was replaced by Jane Foster as part of this trend during the 2014 ''[[Original Sin (comics)|Original Sin]]'' story arc, and she became the main character in the ''Thor'' franchise. The original Thor was called The Odinson during this period, and he starred in a separate series, ''The Unworthy Thor'', written by Aaron and illustrated by Olivier Coipel.{{Sfn|Whitbrook|2016}} ''Thor'' was relaunched with Marvel's [[Fresh Start (comics)|Fresh Start]] branding, still written by Aaron, restoring The Odinson as Thor and leading up to "[[The War of the Realms]]" (2019).{{Sfn|Schedeen|2018}}
+
+A new volume of ''Thor'' began publication in 2020, written by [[Donny Cates]] and illustrated by [[Nic Klein]], which follows Thor as the ruler of Asgard.{{Sfn|Schedeen|2020}} The next series, ''The Immortal Thor'', premiered in 2023.{{Sfn|Schreur|2023}}
+{{clear}}
+
+== Characterization ==
+=== Fictional character biography ===
+[[File:Journey into Mystery no. 83 (cover art).jpg|thumb|upright|left|''[[Journey into Mystery]]'' #83 (Aug. 1962), the debut of Thor. Cover art by [[Jack Kirby]] and [[Joe Sinnott]].]]
+Thor was born to [[Odin (Marvel Comics)|Odin]], the king of Asgard, and [[Gaea (Marvel Comics)|Gaea]], the Earth goddess. He was then raised by Odin's wife, [[Frigga (character)|Frigga]], believing her to be his mother. As Thor comes of age, Odin gifts him a magic hammer, Mjolnir, which is enchanted so that only the worthy may lift it.{{Sfn|Fentiman|2019|p=151}} Thor had existed in a past form more reminiscent of the mythological Thor, but he was eventually reincarnated as a new version.{{Sfn|Arnold|2011}} In the past, Thor fought alongside the Vikings, but he condemned them after an attack on a Christian [[monastery]].{{Sfn|Fentiman|2019|p=376}}
+
+Deeming him too arrogant, Odin banishes Thor to modern day Earth with no memory of his Asgardian origins, giving him the identity of Donald Blake.{{Sfn|Arnold|2011}} As Blake, Thor visits Scandinavia where he stumbles upon a walking stick, which he discovers can turn into Mjolnir and give him the powers of Thor.{{Sfn|Howe|2012|p=40}} In a plot to defeat Thor, Loki provokes the Hulk into attacking a train. While Loki is successful in luring Thor out, he is accompanied by [[Iron Man]], [[Hank Pym|Ant-Man]], and [[Wasp (character)|Wasp]]. After defeating Loki, the heroes come together as a superhero team, forming the Avengers.{{Sfn|Friedenthal|2021|pp=30–31}} Odin eventually restores Thor as an Asgardian, revealing that Blake was a persona that he had invented for Thor.{{Sfn|Horton|Gray|2022|p=90}}{{Sfn|Youngquist|Grünwald|2006}} When Thor is defeated by Beta Ray Bill, Odin transfers the ability to transform into Blake from Thor to Beta Ray Bill.{{Sfn|Youngquist|Grünwald|2006}} To continue living among mortals, Thor takes the name Sigurd Jarlson and becomes a construction worker.{{Sfn|Fentiman|2019|p=377}} Odin later binds Thor to the mortal Eric Masterson to save Masterson's life.{{Sfn|Youngquist|Grünwald|2006}} Thor is exiled for seemingly killing Loki, but Masterson retains the powers of Thor and becomes the superhero [[Thunderstrike (character)|Thunderstrike]].{{Sfn|Fentiman|2019|p=377}}
+
+During the 1996 "[[Onslaught (Marvel Comics)|Onslaught]]" storyline, Thor is one of the heroes who is transported to an alternate dimension by [[Franklin Richards (character)|Franklin Richards]], but they are soon returned.{{Sfn|Friedenthal|2021|p=67}} Thor is again bound to a mortal, this time to Jake Olson, but this connection too is severed.{{Sfn|Costello|2009|p=224}} When Odin seemingly dies, Thor becomes the king of Asgard.{{Sfn|Costello|2009|p=200}} To cure humanity's ills, he relocates Asgard above Earth and takes control of human affairs to give them clean energy, healthcare, and economic prosperity. The extent of the entanglement and the resulting loss of liberties cause strife within Asgard and resentment from humanity. This leads to military conflict that destroys Asgard and [[New York City]].{{Sfn|Costello|2009|pp=223–224}} Such is Thor's hubris that he finds himself unable to lift Mjolnir. He remains steadfast, consolidating his power over Earth for many years before he remorsefully goes back in time to prevent himself from seizing power over Earth.{{Sfn|Costello|2009|p=224}}
+
+As [[Ragnarök]] begins, Thor learns that the Asgardians undergo an endless cycle of death and rebirth through Ragnarök, enforced by higher beings. To break the cycle, Thor destroys the tapestry of the Three Fates, reincarnating the Asgardians as mortals.{{Sfn|Fentiman|2019|p=377}}{{Sfn|Hill|2020}} In the meantime, [[Ragnarok (comics)|a clone of Thor]] is created by the pro-registration faction during the [[Civil War (comics)|civil war]] between superheroes.{{Sfn|Costello|2009|p=237}} While in the afterlife, Thor once again binds himself to Blake to resurrect himself, and creates a new Asgard floating over [[Oklahoma]], gathering the Asgardians who had been reincarnated as mortals.{{Sfn|Fentiman|2019|p=377}} When Loki resurrects Thor's grandfather, [[Bor (comics)|Bor]], Bor goes into a berserker state and Thor is forced to kill him. As Bor was the rightful king of Asgard upon his resurrection, Thor is banished for regicide. While banished, Thor seeks out Sif, who was still lost from the destruction of the Asgardians. After [[Norman Osborn]] seizes power in the United States, he orders an attack on the new Asgard, and Thor returns to his home. Though Asgard is destroyed and Loki is killed after coming to Thor's aid, Thor ends the attack and his banishment is commuted. After Thor discovers that Loki has been reborn as a child with no memories, they reunite as brothers.{{Sfn|Fentiman|2019|p=378}}
+
+In the 2011 "[[Fear Itself (comics)|Fear Itself]]" storyline, Odin's brother [[Serpent (character)|Cul]], who is known as The Serpent, emerges from his imprisonment by Odin, and [[Fear Itself (comics)|wages war on Earth]]. Thor fights and defeats the Serpent, sacrificing his own life.{{Sfn|Fentiman|2019|pp=378–379}} Kid Loki seeks out Blake to resurrect Thor.{{Sfn|Fentiman|2019|p=379}} A revived Thor then faces Gorr the God Butcher and teams with a younger and an older version of himself to defeat Gorr, though Gorr's condemnation of the gods shakes Thor's confidence, and he finds himself unable to lift Mjolnir.{{Sfn|Yang|2020}} The hammer is taken by Thor's ally [[Jane Foster]], who temporarily becomes the new Thor before inspiring his confidence and returning the role to him.{{Sfn|Fentiman|2019|p=379}}
+
+When [[Malekith the Accursed]] wages [[the War of the Realms]], Thor's arm is cut off and he sacrifices his eye in exchange for the wisdom to defeat Malekith, and Thor then reunites with his past and future selves as well as Foster's Thor to win the battle.{{Sfn|Dyce|2019}}
+
+When Galactus arrives to warn of the Black Winter, the destroyer of the previous multiverse that Galactus was born in, he imbues Thor with the Power Cosmic, which automatically restores Thor's missing arm and eye, and enlists him as a herald, only for Thor to kill both him and the Black Winter for their genocidal crimes.{{Sfn|Stone|2020}}
+
+Thor would later engage in battle against a group of [[Elder Gods (Marvel Comics)|elder gods]] led by Utgard-Loki and released by Thor's mother [[Gaea (Marvel Comics)|Gaea]], who wishes to destroy humanity to stop it from [[Environmental degradation|systematically destroying Earth's natural environment and animal species]]. After prevailing against several of his opponents, Thor is assassinated by Loki as a magical blood sacrifice to empower a powerful spell of unknown nature, the [[Bifröst|Bifrost Bridge]] to Earth is shattered in the process, and all memories of Thor and the other Asgardians disappear from all people on Earth as a result. Directly after this, Thor's spirit engages in battle with the [[Midgard Serpent (Marvel Comics)|Jormundgand]]-possessed Donald Blake. Thor frees Blake's spirit from Jormungand, and reincarnates it as an amnesiac mortal on Earth named Sigurd Jarlson. Jarlson undergoes a first trial against several of Thor's earthly enemies, led by [[Minotaur (comics)#Dario Agger|Dario Agger]], the CEO of the environment-destroying [[Roxxon Energy Corporation]], and then a second trial against Thor's prophecised doom, the Midgard Serpent. After escaping with help from Loki, Jarlson is sent on his final test that involves a [[Journey Into Mystery|journey into mystery]] across the other 9 realms of the world tree [[Yggdrasil]], in order to return Thor to life.<ref>{{Cite web |last=Johnston |first=Rich |date=May 7, 2026 |title=Thor #800, Or The Mortal Thor #14, With A Return From Kieron Gillen |url=https://bleedingcool.com/comics/thor-800-or-the-mortal-thor-14-with-a-return-from-kieron-gillen/ |access-date=August 21, 2026 |website=Bleeding Cool |language=en}}</ref>
+
+=== Personality and themes ===
+As with many Marvel superheroes, Thor was created as a flawed character.{{Sfn|Mills|2013|p=108}} He is conflicted between his sense of moral purity and his pride, and his father Odin seeks to teach him humility.{{Sfn|Costello|2009|p=224}} For his arrogance, he was forced by Odin to live as a mortal,{{Sfn|Mills|2013|p=108}}{{Sfn|Costello|2009|p=224}} and Thor's experience with humanity provides his character growth.{{Sfn|Borenstein|2023|p=53}}
+
+When Thor was first created, he was an exception to Marvel's real world approach to storytelling, emphasizing the fantastical over current events and modern social issues.{{Sfn|Friedenthal|2021|p=8}} As he became more connected to the Marvel Universe, social commentary became more common.{{Sfn|Arnold|2011}} Thor was also one of several Marvel characters who underwent physical transformation to explore different aspects of his character, transforming between the mortal Donald Blake and the immortal Thor.{{Sfn|Borenstein|2023|p=22}}
+
+Thor finds himself split between Asgard and Earth, having an established life and loyalty to both.{{Sfn|Dalton|2011|p=115}}{{Sfn|Wright|2001|p=213}} Though he is an Asgardian, he was born to Gaea, the Earth goddess, and he is imbued with an intrinsic connection to Earth.{{Sfn|Hill|2020}}{{Sfn|Youngquist|Grünwald|2006}} While he is bound to Dr. Blake, Thor holds significant responsibilities in both realms, and he is often forced to choose between his role as a prince and as a surgeon.{{Sfn|Dalton|2011|p=116}} Writers have intentionally sought to balance Earth-centric and Asgard-centric stories to keep the character interesting.{{Sfn|Dalton|2011|p=116}}{{Sfn|McLauchlin|1998|p=54}}
+
+Thor has a distinct manner of speech, inspired by the [[King James Version]] of the Bible and by the work of [[William Shakespeare]].{{Sfn|Dalton|2011|p=116}} The extent of this style and how it is implemented has changed between writers.{{Sfn|McLauchlin|1998|p=54}} Thor's origin as a Norse god has allowed for religious themes to be invoked with the character.{{Sfn|Gibbard|2014|p=46, 48}}{{Sfn|Dalton|2011|p=118}} He is also reminiscent of the Vikings and invokes positive aspects of their image, but he has rejected the brutality associated with [[Viking raids]].{{Sfn|Arnold|2011}}
+
+=== Powers and abilities ===
+[[File:Cover of Thor 1 2020.jpg|thumb|upright|right|Cover of ''Thor'' vol. 6, #1 (January 2020), showing Thor's updated costume with visible [[Thurisaz]] rune. Art by [[Olivier Coipel]].]]
+
+Thor is one of the gods of Asgard, granting him exceptional strength, durability, and endurance. Though not fully immortal, Asgardians have immense lifespans and are immune to disease.{{Sfn|Fentiman|2019|p=150}} Until Thor ended the Ragnarok cycle, the Asgardians went through an endless series of deaths and reincarnations.{{Sfn|Hill|2020}} Among the Asgardians, Thor is one of the most powerful.{{Sfn|Youngquist|Grünwald|2006}} He possesses [[superhuman strength]], and centuries of combat have trained him as a proficient warrior.{{Sfn|Youngquist|Grünwald|2006}}{{Sfn|McLauchlin|1998|p=52}} Thor is also educated in human medicine from his experience as Blake, who was a surgeon.{{Sfn|Youngquist|Grünwald|2006}} Thor eventually becomes fully immortal.<ref>''King Thor'' (2019)#4.</ref>
+
+==== Equipment ====
+Thor wields an enchanted hammer called [[Mjölnir]] which is crafted from the fictional metal uru, making it nearly indestructible. Wielding it improves his natural control over wind, rain, thunder, and lightning and weather.{{Sfn|Youngquist|Grünwald|2006}} He can use the hammer to fly by throwing it into the air and grabbing the leather strap to pull himself off the ground. The hammer also allows Thor to travel between dimensions, moving him between Earth and Asgard.{{Sfn|McLauchlin|1998|p=52}} Mjolnir is enchanted so that it may only be lifted by those who are worthy.{{Sfn|McLauchlin|1998|p=54}} Another enchantment causes it to always return to its wielder when thrown. It previously gave Thor the ability to travel through time, but it has since lost this power.{{Sfn|Youngquist|Grünwald|2006}} When Thor transforms into a human, Mjolnir takes the guise of a walking stick that he can use to transform back into Thor.{{Sfn|Arnold|2011}} During these times, being separated from the hammer for sixty seconds reverts him back to his human form.{{Sfn|Youngquist|Grünwald|2006}}
+
+Besides his hammer, Thor possesses a magic belt that doubles his strength, but it drains him of energy and he uses it only sparingly. He also owns a set of uru armor and a pair of iron gauntlets. When traveling with passengers or cargo as a consideration, Thor uses a chariot pulled by his two magic goats, [[Toothgnasher and Toothgrinder]].{{Sfn|Youngquist|Grünwald|2006}}
+
+==Supporting characters==
+{{Main|List of Thor (Marvel Comics) supporting characters|List of Thor (Marvel Comics) enemies|Alternative versions of Thor (Marvel Comics)|label1=List of Thor supporting characters|label2=List of Thor enemies|label3=Alternative versions of Thor}}
+Thor's supporting cast includes the gods of Asgard: his father is the Asgardian king Odin,{{Sfn|Howe|2012|p=71}} he was friends with [[Balder the Brave]] since childhood,{{Sfn|Fentiman|2019|p=376}} and the [[Warriors Three]] sometimes accompany him.{{Sfn|Fentiman|2019|p=402}} Thor is romantically involved with [[Sif (character)|Sif]], a fellow Asgardian. When Thor was banished to Earth as Dr. Blake, he met the nurse Jane Foster. Both Thor and his alter-ego Blake developed an attraction to Foster, creating a [[love triangle]]. When Thor returned to Asgard, he reunited with Sif.{{Sfn|Arnold|2011}} Thor's relationship with Foster has been the subject of disagreement between Thor and his father.{{Sfn|Wright|2001|p=213}} [[Hercules (Marvel Comics)|Hercules]] of the [[Greek pantheon]] was initially introduced as a rival to Thor, but the two eventually became allies.{{Sfn|Arnold|2011}} Beta Ray Bill became an ally of Thor after proving his worthiness and receiving a hammer of his own from Odin, Stormbreaker.{{Sfn|Fentiman|2019|p=377}} On Earth, Thor is allied with the Avengers, of which he is a founding member.{{Sfn|Youngquist|Grünwald|2006}}
+
+Thor's nemesis is his adoptive brother [[Loki (Marvel Comics)|Loki]].{{Sfn|Howe|2012|p=71}} As Thor is the heir to Asgard's throne, Loki envies Thor and engages in plots to seize power over Asgard for himself.{{Sfn|Fentiman|2019|p=376}} Thor regularly fights mythological creatures such as trolls and giants.{{Sfn|Arnold|2011}} Besides his supernatural opponents, Thor also fights human groups such as agents of the Soviet Union.{{Sfn|Arnold|2011}} Other major villains include [[Surtur (character)|Surtur]], [[Enchantress (Marvel Comics)|Enchantress]], [[Executioner (character)|Executioner]], [[Hela (character)|Hela]], [[Malekith the Accursed]], [[Ulik]], [[Mangog]], the [[Destroyer (Thor)|Destroyer]], [[Serpent (character)|Serpent]], [[Ymir (Marvel Comics)|Ymir]], [[Laufey (Marvel Comics)|Laufey]], [[Fafnir (comics)|Fafnir]], Perrikus, [[Gorr the God Butcher]], the [[Midgard Serpent (Marvel Comics)|Midgard Serpent]], [[Kurse (comics)|Kurse]], the [[Wrecking Crew (comics)|Wrecking Crew]], [[Ragnarok (comics)|Ragnarok]], and [[Galactus]].{{Sfn|Magnett|2017}}{{Sfn|Atchison|2021}}{{Sfn|Wooldridge|2022}}
+
+Other characters have taken the title of Thor, including Jane Foster, Beta Ray Bill, Eric Masterson, [[Volstagg]], and [[Storm (Marvel Comics)|Storm]]. The [[Multiverse (Marvel Comics)|Marvel Multiverse]] features many variants of Thor, including [[Thor (Ultimate Marvel)|Ultimate Thor]] in the [[Ultimate Universe]], Thor 2099 in ''[[Marvel 2099]]'', [[Throg]] the Frog of Thunder, and King Thor from the future.{{Sfn|Harn|2020a}}{{Sfn|Harn|2021}} [[Wonder Woman]] of DC Comics wielded Thor's power after lifting Mjolnir in the 1996 miniseries ''[[DC vs. Marvel]]''.{{Sfn|Bacon|2020}}
+
+==Reception and legacy==
+According to Martin Arnold, Thor's existence as a comic book superhero has moved the ideas of Norse mythology from [[high culture]] to [[low culture]], shifting it away from both its reputation as an academic topic and its association with [[Nazi]] iconography.{{Sfn|Arnold|2011}} Although the direct applicability of Marvel's Thor to the mythological Thor is limited,{{Sfn|Arnold|2011}} Marvel's version of the character is a prominent representation of Norse mythology in popular culture, and represents an entry point for the understanding of Norse folklore in modern times.{{Sfn|Mitchell|2023|pp=1–2}} In this way, the character created a 20th-century American audience for Norse myth that expanded significantly when it was adapted to film.{{Sfn|Birkett|2018|p=310}}
+
+Thor has appeared among the top five in several ranked lists of greatest Avengers characters.{{Sfn|IGN|2012}}{{Sfn|Bricken|2015}}{{Sfn|Perpetua|Kibblesmith|2015}}{{Sfn|Marston|2022}} Kirby had intended to replace Thor and his cast of characters with a new pantheon of deities; this idea was nixed by Lee, but it eventually became the ''[[New Gods]]'' and ''[[Fourth World (comics)|Fourth World]]'' stories that Kirby created for DC Comics.{{Sfn|Howe|2012|p=118}} Thor influenced the comic book ''[[Black Hammer (comics)|Black Hammer]]'', which features various homages to the character.{{Sfn|Horton|Gray|2022|p=107}}
+
+== In other media ==
+{{main|Thor (Marvel Comics) in other media}}
+[[File:Chris Hemsworth 3, 2013.jpg|thumb|upright|[[Chris Hemsworth]] portrays Thor in the [[Marvel Cinematic Universe]] (pictured in 2013).]]
+Thor was first adapted in ''[[The Marvel Super Heroes]]'', an animated television serial, in 1966.{{Sfn|Ridout|2017|p=26}} Thor has since appeared in various animated television programs featuring Marvel characters, as a main character in ensemble casts and through guest appearances in other Marvel properties. The character also stars in the animated direct-to-video film ''[[Thor: Tales of Asgard]]''.{{Sfn|Hernandez|2022}}
+
+A live action adaptation of Thor appears in ''[[The Incredible Hulk Returns]]'' (1988), portrayed by [[Eric Allan Kramer]]. This version of Thor was considered for its own spin-off, but this was not seen through due to an [[1988 Writers Guild of America strike|ongoing writers strike]] and concerns about the character's design.{{Sfn|Blumberg|2016|pp=122–123}} A Thor movie was set for production with [[Universal Pictures]] in 1981, but it was one of several planned Marvel projects that were not produced.{{Sfn|Howe|2012|p=244}} Lee also pitched a Thor film to [[Fox Studios]], but it was not accepted.{{Sfn|Goldsmith|2006}}
+
+[[Chris Hemsworth]] portrays [[Thor (Marvel Cinematic Universe)|an adaptation of Thor]] in the [[Marvel Cinematic Universe]], appearing in ''[[Thor (film)|Thor]]'' (2011), ''[[The Avengers (2012 film)|The Avengers]]'' (2012), ''[[Thor: The Dark World]]'' (2013), ''[[Avengers: Age of Ultron]]'' (2015), ''[[Doctor Strange (2016 film)|Doctor Strange]]'' (2016), ''[[Thor: Ragnarok]]'' (2017), ''[[Avengers: Infinity War]]'' (2018), ''[[Avengers: Endgame]]'' (2019), ''[[Thor: Love and Thunder]]'' (2022), and ''[[Avengers: Doomsday]]'' (2026).{{Sfn|Nebens|2023}} This version of Thor was introduced as a member of a technologically advanced alien race, placing less emphasis on the character's fantasy origins.{{Sfn|Blumberg|2016|p=122}} Hemsworth also portrayed Thor in the animated series ''[[What If...? (TV series)|What If...?]]'' and in the ''[[Team Thor]]'' short films.{{Sfn|Bucksbaum|2021}}{{Sfn|Chin|2022}}
+
+Thor is featured in two video games: ''[[Thor: God of Thunder]]'' and ''[[Thor: Son of Asgard (video game)|Thor: Son of Asgard]]''. He also appears in several other video games that feature rosters of Marvel characters.{{Sfn|Lawlor|2021}}
+
+== Collected editions ==
+*''[[Journey into Mystery#Collected editions|Journey into Mystery]]''
+*[[List of Thor titles#Collected editions|Various titles of Thor]]
+*''[[Thor: Son of Asgard#Collected editions|Thor: Son of Asgard]]''
+*''[[Thor: Vikings#Collected editions|Thor: Vikings]]''
+
+==Notes==
+{{reflist}}
+
+== References ==
+=== Books ===
+* {{Cite book |last=Arnold |first=Martin |title=Thor: Myth to Marvel |chapter=Thor in America: From Longfellow to Lee |year=2011 |publisher=[[A&C Black]] |isbn=978-1-4411-0857-9}}
+* {{Cite book |last=Birkett |first=Tom |title=The Norse Myths: Stories of the Norse Gods and Heroes Vividly Retold |year=2018 |publisher=Quercus |isbn=978-1-78648-882-4}}
+* {{Cite book |last=Blumberg |first=Arnold T. |chapter=The Death of the First Marvel Television Universe |editor-last=McEniry |editor-first=Matthew J. |url=https://archive.org/details/marvelcomicsinto0000unse |title=Marvel Comics into Film: Essays on Adaptations Since the 1940s |editor-last2=Peaslee |editor-first2=Robert Moses |editor-last3=Weiner |editor-first3=Robert G. |year=2016 |publisher=[[McFarland & Company]] |isbn=978-0-7864-4304-8}}
+* {{Cite book |last=Borenstein |first=Eliot |title=Marvel Comics in the 1970s: The World inside Your Head |year=2023 |publisher=[[Cornell University Press]] |isbn=978-1-5017-6783-8}}
+* {{Cite book |last=Costello |first=Matthew J. |url=https://archive.org/details/secretidentitycr0000cost |title=Secret Identity Crisis: Comic Books and the Unmasking of Cold War America |year=2009 |publisher=[[Bloomsbury Publishing USA]] |isbn=978-1-4411-0859-3}}
+* {{Cite book |last=Dalton |first=Russell W. |url=https://archive.org/details/marvelousmythsma0000dalt/ |title=Marvelous Myths: Marvel Superheroes and Everyday Faith |year=2011 |publisher=[[Chalice Press]] |isbn=978-0-8272-2360-8}}
+* {{Cite book |last=Darowski |first=Joseph J. |title=The Ages of the Avengers: Essays on the Earth's Mightiest Heroes in Changing Times |year=2014 |publisher=[[McFarland & Company]] |isbn=978-0-7864-7458-5}}
+** {{harvc |last=Gibbard |first=Nathan |c=Madonna's Birth and God's Death |in=Darowski |year=2014}}
+** {{harvc |last=O'Rourke |first=Morgan B. |c=''The Ultimates'' as Superheroes in the Age of Social Media and Celebrity |in=Darowski |year=2014}}
+** {{harvc |last=Sacks |first=Jason |c=Earth's Mightiest (Dysfunctional) Family |in=Darowski |year=2014}}
+* {{Cite book |url=https://archive.org/details/marvel-comics-encyclopedia-new-edition |title=Marvel Encyclopedia |publisher=[[DK Publishing]] |year=2019 |isbn=978-1-4654-7890-0 |editor-last=Fentiman |editor-first=David |edition=New}}
+* {{Cite book |last=Friedenthal |first=Andrew J. |title=The World of Marvel Comics |year=2021 |publisher=[[Routledge]] |isbn=978-1-000-43111-7}}
+* {{Cite book |last=Hill |first=James |title=Marvel Myths and Legends: The Epic Origins of Thor, the Eternals, Black Panther, and the Marvel Universe |chapter=The Asgardians: Death and Rebirth |year=2020 |publisher=[[DK Publishing]] |isbn=978-0-241-43780-3}}
+* {{Cite book |last1=Horton |first1=Ian |title=Art History for Comics: Past, Present and Potential Futures |last2=Gray |first2=Maggie |year=2022 |publisher=[[Palgrave Macmillan]] |isbn=978-3-031-07353-3}}
+* {{Cite book |last=Howe |first=Sean |url=https://archive.org/details/marvelcomicsunto0000howe |title=Marvel Comics: The Untold Story |year=2012 |publisher=[[Harper Collins]] |isbn=978-0-06-221811-7}}
+* {{Cite book |last1=Lee |first1=Stan |last2=Mair |first2=George |title=Excelsior!: The Amazing Life of Stan Lee |publisher=[[Simon & Schuster|Fireside Books]] |year=2002 |isbn=978-0684873053}}
+* {{Cite book |last=Mills |first=Anthony |title=American Theology, Superhero Comics, and Cinema: The Marvel of Stan Lee and the Revolution of a Genre |year=2013 |publisher=[[Routledge]] |isbn=978-1-135-01437-7}}
+* {{Cite book |last=Mitchell |first=Stephen A. |title=Old Norse Folklore |publisher=Cornell University Press |year=2023 |isbn=9781501773488}}
+* {{Cite book |editor-last=Ridout |editor-first=Cefn |title=Marvel Year By Year: A Visual History Updated and Expanded |url=https://archive.org/details/bwb_P8-BHE-921/ |url-access=registration |publisher=[[DK (publisher)|DK]] |year=2017 |orig-year=2008 |isbn=978-1-4654-5550-5}}
+* {{Cite book |last=Wright |first=Bradford W. |url=https://archive.org/details/comicbooknationt00wrig |title=Comic Book Nation: The Transformation of Youth Culture in America |publisher=[[JHU Press]] |year=2001 |isbn=978-0-8018-6514-5}}
+* {{Cite book |title=Marvel Legacy: The 1980s Handbook |publisher=[[Marvel Comics]] |year=2006 |editor-last=Youngquist |editor-first=Jeff |chapter=Thor |editor-last2=Grünwald |editor-first2=Jennifer}}
+
+=== Periodicals ===
+* {{Cite periodical |last=McLauchlin |first=Jim |date=April 1998 |title=Rolling Thunder |url=https://archive.org/details/wizard080/page/n37 |magazine=[[Wizard (magazine)|Wizard]] |issue=80 |pages=50–56}}
+* {{Cite periodical |last=Middleton |first=Brian |editor-last=Morrow |editor-first=John |title=Journey Into Unusual Tales |date=2002 |magazine=Jack Kirby Collector |issue=36 |publisher=[[TwoMorrows Publishing]] |page=13}}
+* {{Cite periodical |last=Morrow |first=John |title=Somewhere Over the Rainbow Bridge  |date=2002 |magazine=Jack Kirby Collector |issue=36 |publisher=[[TwoMorrows Publishing]] |pages=2–3}}
+* {{Cite periodical |last=Peñalosa |first=David |editor-last=Morrow |editor-first=John |title=The Journey Cosmic  |date=February 1997 |magazine=Jack Kirby Collector |issue=14 |publisher=[[TwoMorrows Publishing]] |pages=4–7}}
+
+=== Web ===
+* {{Cite web |last=Atchison |first=Drew |date=2021-05-06 |title=17 Best Thor Villains From The Comics, Ranked Lamest To Coolest |url=https://screenrant.com/thor-main-comic-villains-ranked-lamest-to-coolest/ |access-date=2024-01-08 |website=[[Screen Rant]]}}
+* {{Cite web |last=Bacon |first=Thomas |date=2020-05-23 |title=Wonder Woman Becomes THOR IN Marvel/DC Crossover Art |url=https://screenrant.com/wonder-woman-thor-marvel-dc-crossover/ |access-date=2024-07-08 |website=ScreenRant}}
+* {{Cite web |last=Bricken |first=Rob |date=2015-02-26 |title=Every Member Of The Avengers, Ranked |url=https://gizmodo.com/every-member-of-the-avengers-ranked-1688282767 |access-date=2022-11-15 |website=[[Gizmodo]]}}
+* {{Cite web |last=Bucksbaum |first=Sydney |date=2021-09-21 |title=Meet 'Party Thor' in Marvel's 'What If...?' episode 7 first look |url=https://ew.com/tv/marvel-what-if-episode-7-first-look-party-thor/ |access-date=2024-01-06 |website=[[EW.com]]}}
+* {{Cite web |last=Chin |first=Daniel |date=2022-07-06 |title=The Evolution of Thor, Marvel's Mainstay |url=https://www.theringer.com/marvel-cinematic-universe/2022/7/6/23196318/thor-mcu-evolution-taika-waititi-chris-hemsworth |access-date=2024-01-06 |website=[[The Ringer (website)|The Ringer]]}}
+* {{Cite web |last=Cronin |first=Brian |date=2013-07-12 |title=Comic Book Legends Revealed #427 |url=https://www.cbr.com/comic-book-legends-revealed-427/ |access-date=2024-01-09 |website=[[Comic Book Resources]]}}
+* {{Cite web |last=Dyce |first=Andrew |date=2019-06-26 |title=Thor Just Ended Marvel's Biggest War EVER - With [SPOILER] |url=https://screenrant.com/thor-marvel-war-realms-spoilers-comic/ |access-date=2024-01-09 |website=[[Screen Rant]]}}
+* {{Cite web |last=Esposito |first=Joey |date=2011-05-05 |title=The Greatest Thor Comic Books |url=https://www.ign.com/articles/2011/05/05/the-greatest-thor-comic-books |access-date=2024-01-08 |website=[[IGN]]}}
+* {{Cite web |last=Gaber |first=Nabeel |date=2021-03-06 |title=Avengers: How Asgard's Siege Kickstarted Marvel's Heroic Age |url=https://www.cbr.com/avengers-siege-led-to-marvels-heroic-age/ |access-date=2024-01-09 |website=[[Comic Book Resources]]}}
+* {{Cite web |last=Ginocchio |first=Mark |date=2014-10-01 |title=10 Greatest Thor Stories of All Time |url=https://comicbook.com/news/10-greatest-thor-stories-of-all-time/ |access-date=2024-01-08 |website=[[ComicBook.com]]}}
+* {{Cite web |last=Goldsmith |first=Jeff |date=2006-07-19 |title=Raimi well-suited for fantastic feats |url=https://variety.com/2006/film/markets-festivals/raimi-well-suited-for-fantastic-feats-1200339581/ |access-date=2024-01-06 |website=[[Variety (magazine)|Variety]]}}
+* {{Cite web |last=Harn |first=Darby |date=2020-10-11 |year=2020a |title=Marvel: Every Version Of Thor, Ranked |url=https://www.cbr.com/marvel-thor-best-version-ranked/ |access-date=2024-01-08 |website=[[Comic Book Resources]] }}
+* {{Cite web |last=Harn |first=Darby |date=2020-12-07 |title=Thor: 10 Best Comic Book Runs Ever, Ranked |url=https://www.cbr.com/marvel-thor-best-comic-book-runs/ |access-date=2024-01-08 |website=[[Comic Book Resources]] |year=2020b}}
+* {{Cite web |last=Harn |first=Darby |date=2021-07-23 |title=15 Best Alternative Versions Of Thor (Including Throg) |url=https://screenrant.com/marvel-best-alternate-thor-versions-throg/ |access-date=2024-01-08 |website=[[Screen Rant]]}}
+* {{Cite web |last=Hernandez |first=Gab |date=2022-05-03 |title=Marvel: The 10 Best Adaptations Of Thor In Movies & TV, Ranked |url=https://screenrant.com/marvel-best-thor-adaptations-ranked/ |access-date=2024-01-06 |website=[[Screen Rant]]}}
+* {{cite web |publisher=[[IGN]] |date=April 30, 2012 |title=The Top 50 Avengers |url=https://www.ign.com/top/avengers/1 |url-status=live |archive-url=https://web.archive.org/web/20151003175228/http://www.ign.com/top/avengers/1 |archive-date=October 3, 2015 |access-date=July 28, 2015 |ref={{harvid|IGN|2012}}}}
+* {{Cite web |last=Lawlor |first=Shannon |date=2021-08-15 |title=All of Thor's Major Video Game Appearances |url=https://gamerant.com/thor-video-games-marvel-god-of-war-assassins-creed/ |access-date=2024-01-06 |website=[[Game Rant]]}}
+* {{Cite web |last=Lydon |first=Pierce |date=2022-07-01 |title=10 Best Thor stories of all time |url=https://www.gamesradar.com/best-thor-stories/ |access-date=2024-01-08 |website=[[GamesRadar]]}}
+* {{Cite web |last=Magnett |first=Chase |date=2017-11-09 |title=Top 10 Thor Villains of All Time |url=https://comicbook.com/news/top-10-thor-villains-of-all-time/ |access-date=2024-01-08 |website=[[ComicBook.com]]}}
+* {{cite web |last=Mahadeo |first=Kevin |url=http://www.comicbookresources.com/?page=article&id=25792|title=C2E2: Langridge Teams with ''Thor'' |publisher=[[Comic Book Resources]] |date=2010-04-17 |access-date=July 31, 2010 |archive-url=https://web.archive.org/web/20130521001622/http://www.comicbookresources.com/?page=article&id=25792|archive-date= May 21, 2013|url-status= dead |year=2010a}}
+* {{cite web |last=Mahadeo |first=Kevin |url=http://www.comicbookresources.com/?page=article&id=26657 |title=Bryan J.L. Glass Brings the (God of) Thunder |publisher=[[Comic Book Resources]] |date=2010-06-11 |access-date= July 31, 2010 |archive-url= https://web.archive.org/web/20121013235959/http://www.comicbookresources.com/?page=article&id=26657 |archive-date= October 13, 2012 |url-status= dead |year=2010b}}
+* {{Cite web |last=Marston |first=George |date=2022-08-11 |title=Best Avengers members of all time |url=https://www.gamesradar.com/best-avengers-members-of-all-time/ |access-date=2022-11-15 |website=[[GamesRadar]]}}
+* {{Cite web |last=Nebens |first=Richard |date=2023-08-28 |title=Thor Movies in Order: Every Chris Hemsworth Appearance In the MCU |url=https://thedirect.com/article/thor-movies-order-chris-hemsworth-mcu-appearance |access-date=2024-01-06 |website=The Direct}}
+* {{Cite web |last1=Perpetua |first1=Matthew |last2=Kibblesmith |first2=Daniel |date=30 January 2015 |title=84 Avengers Members Ranked From Worst To Best |url=https://www.buzzfeed.com/perpetua/avengers-ranked-from-worst-to-best |access-date=2022-11-15 |website=[[BuzzFeed]]}}
+* {{cite web |last=Richards |first=Dave |url=http://www.comicbookresources.com/?page=article&id=27079|title= Bianchi Gets Epic With ''Thor: For Asgard'' |publisher=[[Comic Book Resources]] |date=2010-07-09 |access-date=July 31, 2010 |archive-url=https://web.archive.org/web/20121012175513/http://www.comicbookresources.com/?page=article&id=27079 |archive-date=October 12, 2012 |url-status=dead |year=2010a}}
+* {{cite web |last=Richards |first=Dave |url=http://www.comicbookresources.com/?page=article&id=27380 |title=CCI: DnA Go High Tech & Mythic For ''Iron Man/Thor'' |publisher=[[Comic Book Resources]] |date=2010-07-23 |access-date=July 31, 2010 |archive-url=https://web.archive.org/web/20130420005558/http://www.comicbookresources.com/?page=article&id=27380 |archive-date=April 20, 2013 |url-status=dead |year=2010b}}
+* {{Cite web |last=Schedeen |first=Jesse |date=2018-06-13 |title=Thor: New Comic, Same Quality (Thor #1 Review) |url=https://www.ign.com/articles/2018/06/13/thor-new-comic-same-quality-thor-1-review |access-date=2024-01-09 |website=[[IGN]]}}
+* {{Cite web |last=Schedeen |first=Jesse |date=2020-01-02 |title=Marvel Comics Gives Thor a Massive Upgrade for 2020 |url=https://www.ign.com/articles/2020/01/02/marvel-comics-gives-thor-a-massive-upgrade-for-2020 |access-date=2024-01-09 |website=[[IGN]]}}
+* {{Cite web |last=Schreur |first=Brandon |date=2023-06-20 |title=EXCLUSIVE: Ewing and Cóccolo's Immortal Thor Sees a Powerful God Invade New York City |url=https://www.cbr.com/al-ewing-martin-coccolo-immortal-thor-powerful-god/ |access-date=2024-01-09 |website=[[Comic Book Resources]]}}
+* {{Cite web |last=Stone |first=Sam |date=2020-08-19 |title=Thor Just BUTCHERED One of Marvel's Most Powerful Gods |url=https://www.cbr.com/thor-butchered-marvel-god-galactus/ |access-date=2024-01-09 |website=[[Comic Book Resources]]}}
+* {{Cite web |last=Whitbrook |first=James |date=2016-07-07 |title=The Original God of Thunder Is Back and Ready to Prove Himself in The Unworthy Thor |url=https://gizmodo.com/the-original-god-of-thunder-is-back-and-ready-to-prove-1783289116 |access-date=2024-01-09 |website=[[Gizmodo]]}}
+* {{Cite web |last=Wooldridge |first=Zachary |date=2022-07-02 |title=10 Thor Villains Who Haven't Appeared In Live Action Yet |url=https://collider.com/10-thor-villains-who-havent-appeared-in-live-action-yet/ |access-date=2024-01-08 |website=[[Collider (website)|Collider]]}}
+* {{Cite web |last=Yang |first=Paul |date=2020-08-05 |title=Thor: How Nick Fury Made the Avenger Unworthy With Three Words |url=https://www.cbr.com/what-nick-fury-whispered-thor-unworthy/ |access-date=2024-01-09 |website=[[Comic Book Resources]]}}
+
+==External links==
+{{commons category}}
+* {{Marvelwiki|thor-thor-odinson/in-comics|Thor (Thor Odinson)}}
+* {{Marveldatabase|Thor}}
+* [https://www.twomorrows.com/alterego/articles/02lieber.html Larry Lieber interview in ''Alter Ego'' vol. 3, #2 (Fall 1999)]
+
+{{Thor}}
+{{Marvel Comics deities}}
+{{Avengers characters}}
+{{Navboxes
+|title=Related topics
+|list1=
+{{Navboxes top
+|title= Allies
+|state=collapsed
+}}
+{{Black Widow}}
+{{Captain America characters}}
+{{Fantastic Four}}
+{{Guardians of the Galaxy}}
+{{Hawkeye}}
+{{Hulk}}
+{{Iron Man}}
+{{Spider-Man characters}}
+{{Wolverine}}
+{{X-Men characters}}
+{{navboxes bottom}}
+{{Navboxes top
+|title= Creators
+|state=collapsed
+}}
+{{Jack Kirby}}
+{{Stan Lee}}
+{{Larry Lieber}}
+{{navboxes bottom}}
+{{Jason Aaron}}
+{{Marvel Comics deities}}
+{{Þórr}}
+}}
+{{Authority control}}
+
+[[Category:Thor (Marvel Comics)| ]]
+[[Category:Avengers (comics) characters]]
+[[Category:Characters created by Jack Kirby]]
+[[Category:Characters created by Larry Lieber]]
+[[Category:Characters created by Stan Lee]]
+[[Category:Comics characters introduced in 1962]]
+[[Category:Dimensional travelers]]
+[[Category:Fictional characters with air or wind abilities]]
+[[Category:Fictional characters with electric or magnetic abilities]]
+[[Category:Fictional characters who can control the weather]]
+[[Category:Fictional deicides]]
+[[Category:Fictional exiles]]<!--When he was exiled to Earth-->
+[[Category:Fictional hammer fighters]]
+[[Category:Fictional kings]]
+[[Category:Fictional gods]]
+[[Category:Fictional medical doctors]]
+[[Category:Fictional princes]]
+[[Category:Marvel Comics adapted into films]]
+[[Category:Marvel Comics adapted into video games]]
+[[Category:Marvel Comics Asgardians]]
+[[Category:Fictional characters who use magic]]
+[[Category:Marvel Comics characters]]<!--Mjolnir grants him numerous magical abilities-->
+[[Category:Marvel Comics male superheroes]]
+[[Category:Norse mythology in comics]]
+[[Category:Religion in fantasy fiction]]
+[[Category:Thor]]
+[[Category:Viking fantasy]]

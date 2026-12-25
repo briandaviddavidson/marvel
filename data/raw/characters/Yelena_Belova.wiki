@@ -1,0 +1,194 @@
+{{Short description|Marvel Comics character}}
+{{Distinguish|text=[[Elena Belova (fencer)|Elena Belova]] or [[Elena Belova (biathlete)]]. For the film character, see [[Yelena Belova (Marvel Cinematic Universe)]]}}
+{{Infobox comics character
+| character_name = Yelena Belova
+| image          = Comic Still of Yelena Belova as the Super-Adaptoid.png
+| converted      = y
+| caption        = Yelena Belova as depicted in ''[[Secret Avengers]]'' (2013) #5<br />Art by [[Luke Ross]]
+| publisher      = [[Marvel Comics]]
+| debut          = {{ubl|'''Design:'''| ''[[Marvel Knights]]: Wave 2 Sketchbook'' #1 (January [[1998 in comics|1998]])|'''Character:'''|''[[Inhumans]]'' #5 (January [[1999 in comics|1999]])}}
+| creators       = {{ubl|[[Devin Grayson]]|[[J.G. Jones]]|[[Paul Jenkins (writer)|Paul Jenkins]]|[[Jae Lee]]}}
+| species        = Human
+| homeworld      = [[Moscow]], [[Soviet Russia|Russia]]
+| alliances      = {{ubl|[[Russian Federation]]|[[S.H.I.E.L.D.]]|[[Hydra (comics)|Hydra]] / [[Advanced Idea Mechanics|A.I.M.]]|[[Thunderbolts (comics)|Thunderbolts]]}}
+| partners       = <!-- optional -->
+| supports       = <!-- optional -->
+| aliases        = {{ubl|[[Black Widow (Marvel Comics)|Black Widow]]|[[Super-Adaptoid]]|White Widow}}
+| powers         = * Expert marksman and mastery of various weapons
+* Master martial artist and hand-to-hand combatant
+* Expert gymnast, acrobat and aerialist
+| cat            = super
+| subcat         = Marvel Comics
+| hero           = y
+| villain        = y
+| sortkey        = Belova, Yelena
+}}
+'''Yelena Belova''' ({{langx|ru|Еле́на Бело́ва}}) is a character appearing in [[American comic book]]s published by [[Marvel Comics]]. Created by writer [[Devin Grayson]] and artist [[J. G. Jones]], the character appeared as a sketch in ''[[Marvel Knights]]: Wave 2 Sketchbook'' #1 (January 1998) before debuting a year later in the second volume of ''[[Inhumans]]'' #5 (January 1999) by writer [[Paul Jenkins (writer)|Paul Jenkins]] and artist [[Jae Lee]].
+
+Trained as an assassin in the [[Russia]]n-based [[Red Room (comics)|Red Room]], Belova became the second modern-era character to use the '''[[Black Widow (Marvel Comics)|Black Widow]]''' moniker, after [[Black Widow (Natasha Romanova)|Natasha Romanova]]. Originally sent to kill Romanova, the two became allies and have since worked together. Belova also became a version of '''[[Super-Adaptoid]]''' as a member of [[Hydra (comics)|Hydra]] and [[Advanced Idea Mechanics|A.I.M.]], before being freed and adopting the codename '''White Widow'''. Belova has been part of various teams and organisations including [[S.H.I.E.L.D.]] and the [[Thunderbolts (comics)|Thunderbolts]].
+
+[[Florence Pugh]] portrays [[Yelena Belova (Marvel Cinematic Universe)|the character]] in the [[Marvel Cinematic Universe]] (MCU) in the films ''[[Black Widow (2021 film)|Black Widow]]'' (2021), ''[[Thunderbolts*]]'' (2025), ''[[Spider-Man: Brand New Day]]'' (2026) and ''[[Avengers: Doomsday]]'' (2026), and the [[Disney+]] television series ''[[Hawkeye (miniseries)|Hawkeye]]'' (2021) and ''[[Marvel Zombies (TV series)|Marvel Zombies]]'' (2025). Pugh's version is depicted as the adopted sister of [[Natasha Romanoff (Marvel Cinematic Universe)|Natasha Romanoff / Black Widow]], and the adopted daughter of [[Alexei Shostakov (Marvel Cinematic Universe)|Alexei Shostakov / Red Guardian]] and [[Melina Vostokoff (Marvel Cinematic Universe)|Melina Vostokoff]].
+
+==Publication history==
+{{See also|List of Black Widow titles}}
+Yelena Belova first appeared as a sketch in ''Marvel Knights: Wave 2 Sketchbook'' #1 (January 1998) by writer [[Devin Grayson]] and artist [[J.G. Jones]].<ref>{{Cite web|url=https://icv2.com/articles/news/view/54493/yelena-belova-get-first-solo-series-white-widow|title=Yelena Belova to Get First Solo Series as White Widow|date=June 30, 2023|last=Alverson|first=Brigid|accessdate=March 7, 2025|website=IcV2}}</ref> She debuted in ''[[Inhumans]]'' (Vol. 2) #5 (March 1999) by writer [[Paul Jenkins (writer)|Paul Jenkins]] and artist [[Jae Lee]].<ref>{{Cite web|url=https://screenrant.com/marvel-thunderbolts-members-powers-comics-origin-history/|title=Marvel's Thunderbolts* Explained: All Members Powers, Comics Origin & MCU History|accessdate=March 7, 2025|website=[[Screen Rant]]|date=September 23, 2024|last=Craig|first=Richard}}</ref> Belova starred in and was full introduced in the mini-series ''Black Widow'' (1999) by Grayson and Jones, as part of the [[Marvel Knights]] imprint.<ref name="belova1">{{cite web|url=https://www.cbr.com/revisiting-marvels-beezer-belova/|title=Revisiting Marvel's Beezer & Belova|last=De Blieck Jr.|first=Augie|publisher=[[Comic Book Resources]]|date= July 16, 2013|access-date=June 16, 2019|archive-url=https://web.archive.org/web/20190616051339/https://www.cbr.com/revisiting-marvels-beezer-belova/|archive-date=June 16, 2019}}</ref> Belova was introduced as the second incarnation of the [[Black Widow (Marvel Comics)|Black Widow]] after [[Black Widow (Natasha Romanova)|Natasha Romanova]] (Natasha Romanoff), her obsession turned rival.<ref name="belova1"/>
+
+Belova went on to star alongside Romanova and [[Daredevil (Marvel Comics character)|Daredevil]] in a second miniseries titled ''Black Widow'' (2001).<ref>{{Cite web|url=https://www.comicsbookcase.com/features-archive/black-widow-underestimated-solo-comics|title=Black Widow Underestimated - Tortured Beginnings and Solo Black Widow|accessdate=March 7, 2025|website=Comics Book Case|date=March 24, 2022|last=Thomas|first=Paul}}</ref> The next year, she starred in her first solo three-issue miniseries, ''Black Widow: Pale Little Spider'' (2002) by writer [[Greg Rucka]] and artist [[Igor Kordey]], under the mature audience [[MAX (comics)|Marvel MAX]] imprint,<ref name="belova1"/>
+
+==Fictional character biography==
+Yelena Belova was born in [[Moscow]] in [[Soviet Union|Soviet]] times and later recruited into the [[GRU (Russian Federation)|Russian Federation]] (GRU).<ref>''Women of Marvel: Celebrating Decades Handbook #1'' (January 1, 2010)</ref> She was trained to be an [[assassination|assassin]] in the [[Red Room (comics)|Red Room]] by the spymasters who trained [[Black Widow (Natasha Romanova)|Natasha Romanova]], the first Black Widow later turned [[Avengers (comics)|Avenger]].
+
+After the death of her trainer, she is activated and deployed to investigate his death. She tracks down and kills the killer, unaware that the task was a ploy to get Belova to assert herself as the new [[Black Widow (Marvel Comics)|Black Widow]].<ref>''Black Widow: Pale Little Spider'' #3 (Aug. 2002)</ref> Believing herself the rightful successor to the title, Belova volunteers to eliminate Romanova. During their confrontation, Romanova calls Belova "little one", encourages her to explore her personal identity rather than blindly devote herself to her nation, and subjects her to a cruel manipulation to teach her the reality of the espionage industry.<ref>''Black Widow'' ''#1-3'' (June-Aug. 1999)</ref> Belova remains loyal to the GRU<ref>''Widowmakers: Red Guardian and Yelena Belova Vol 1 #1'' (January, 2021)</ref> but retires to Cuba, where she becomes a successful businesswoman and model.<ref>''Black Widow 2'' #1 (Nov. 2005)</ref>
+
+Belova is recruited by the espionage agency [[S.H.I.E.L.D.]], and becomes involved in the agency's [[vibranium]] mining in the [[Savage Land]].<ref>''The New Avengers'' #5 (April 2005)</ref> Shortly afterward, she barely survives an attack by [[Sauron (Marvel Comics)|Sauron]], receiving severe burns and disfiguring injuries. She is later approached by a man working for the terrorist organization [[Hydra (comics)|Hydra]] who offers her revenge against S.H.I.E.L.D. and the [[New Avengers]].<ref>''The New Avengers'' #6 (June 2005)</ref> Belova is experimented on and genetically altered by [[Advanced Idea Mechanics|Advanced Idea Mechanics (A.I.M.)]] scientists working for Hydra, who transform her into a version of the [[Super-Adaptoid]]. With this body, Belova gains the ability to copy the Avengers' powers. She is eventually defeated by a combination of [[Iron Man]]'s armors and the [[Sentry (Robert Reynolds)|Sentry's]] Void persona; in which the latter she absorbs along with the Sentry's powers. After her defeat, Hydra disables her with an implanted remote fail-safe mechanism.<ref name="SP">''The New Avengers'' Annual #1 (June 2006)</ref>
+
+Romanova assumes Belova's identity on behalf of [[Nick Fury]] and works with a vigilante group named the [[Vanguard (Marvel Comics)#Vanguard|Vanguard]].<ref>''[[Marvel Comics Presents]]'' vol. 2 #5 (March 2008)</ref> During the ''[[Dark Reign (comics)|Dark Reign]]'' event, she joins [[Norman Osborn]]'s [[Thunderbolts (comics)|Thunderbolts]].<ref>''Dark Reign Files'' #1 (April 2009)</ref><ref>''Thunderbolts'' #128 (March 2009)</ref> Osborn reveals to [[Nuke (Marvel Comics)|Scourge]] that he has the real body of Belova in stasis, warning her that she could be his replacement on the team.<ref>''Thunderbolts'' #136 (Sept. 2009)</ref> Belova is later freed by A.I.M. and joins their High Council.<ref>''Secret Avengers'' vol. 2 #2 (March 2013)</ref> S.H.I.E.L.D. soon targets A.I.M. and deploys agents Romanova, [[Hawkeye (Clint Barton)|Hawkeye]] and [[Mockingbird (Marvel Comics)|Mockingbird]] to execute A.I.M. member [[Andrew Forson]]. Belova attacks Romanova but is later shot by an A.I.M. agent after being mistaken for Mockingbird.<ref>''Secret Avengers'' #3-15 (2013)</ref>
+
+After the events of ''[[Secret Empire (2017 comic)|Secret Empire]]'', Belova was revived in a clone body and assumed the Black Widow identity once again in Romanova's honor (who she believes is dead). She travels around the world to destroy Hydra's remnants, attracting the attention of Hawkeye and the [[Bucky Barnes|Winter Soldier]].<ref>''Secret Empire: Omega'' #1 (Sept. 2017)</ref><ref>''Tales of Suspense'' #100-#101 (Dec.-Jan. 2018-2019)</ref> Belova later assumed the White Widow moniker.<ref>''White Widow'' #1 (2023)</ref> She is recruited as a member of the Winter Soldier's Thunderbolts team to take down the [[Red Skull]].<ref>''Thunderbolts'' Vol. 5 #4 (2024)</ref>
+
+==Powers and abilities==
+Belova is a trained spy and assassin with extensive training in hand-to-hand combat,<ref>{{Cite web|url=https://www.ign.com/articles/black-widow-florence-pugh-yelena-belova-red-room-explained-hawkeye|title=Florence Pugh in Black Widow: Yelena Belova and the Red Room Explained|accessdate=March 7, 2025|website=[[IGN]]|date=July 9, 2021|last=Knox|first=Kelly}}</ref> [[gymnastics]] and [[martial arts]].<ref>''Black Widow'' #1 (June 1999)</ref> She has often been described to be in "peak athletic condition".<ref>{{Cite web|url=https://www.looper.com/484489/florence-pugh-agreed-to-become-yelena-belova-in-black-widow-under-one-condition/|title=Florence Pugh Agreed To Become Yelena Belova In Black Widow Under One Condition|accessdate=March 7, 2025|website=Looper|date=August 11, 2021|last=Gemmil|first=James}}</ref>
+
+As the Super-Adaptoid, Belova could mimic the abilities of other superheroes and absorb power from those around her.<ref name="SP" /><ref>{{Cite web|url=https://screenrant.com/black-widow-yelena-belova-superman-sentry/|title=Black Widow: Yelena Belova's Strongest Form Beat Marvel's Superman|accessdate=March 7, 2025|website=[[Screen Rant]]|date=November 20, 2021|last=Moure|first=Dylan}}</ref><ref>{{Cite web|url=https://www.cbr.com/black-widow-yelena-new-avengers-super-adaptoid/|title=Black Widow: How Marvel Made the MCU's Newest Hero as Strong as EVERY Avenger|website=[[Comic Book Resources]]|date=July 12, 2021|last=Dodge|first=John}}</ref>
+
+== Reception ==
+=== Listicles ===
+{| class="wikitable sortable plainrowheaders"
+|+List rankings for Yelena Belova
+! scope="col"| Publication
+! scope="col"| List
+! scope="col"| Rank
+! scope="col" class="unsortable"| {{abbr|Ref.|Reference(s)}}
+|-
+!scope=row | ''[[Comic Book Resources]]''
+| 10 Most Powerful Russians In Comics
+| align="center"| 7 
+|align="center"|<ref>{{Cite web|last=Kortenber|first=Sayge|date=December 24, 2019|title=Black Widow: 10 Most Powerful Russians In Comics, Ranked|url=https://www.cbr.com/black-widow-powerful-russian-comics-heroes-marvel-dc/|access-date=December 29, 2022|website=CBR|language=en-US}}</ref>
+|-
+!scope=row | ''[[Scary Mommy]]''
+| 195+ Heroic Marvel Female Characters
+| {{n/a}}
+|align="center"|<ref>{{Cite web|last=Kaye|first=Deirdre|date=November 16, 2020|title=Looking For A Role Model? These 195+ Marvel Female Characters Are Truly Heroic|url=https://www.scarymommy.com/marvel-female-characters|access-date=December 29, 2022|website=Scary Mommy|language=en}}</ref>
+|-
+!scope=row rowspan="2"| ''[[Screen Rant]]''
+| 10 Best Versions Of Black Widow From Marvel Comics
+| {{n/a}}
+|align="center"|<ref>{{Cite web|last=Harn|first=Darby|date=July 15, 2021|title=10 Best Versions Of Black Widow From Marvel Comics|url=https://screenrant.com/best-black-widow-comic-book-versions/|access-date=December 29, 2022|website=ScreenRant|language=en-US}}</ref>
+|-
+| The Red Room's Most Powerful Members
+| {{n/a}}
+|align="center"|<ref>{{Cite web|last=Lealos|first=Shawn S.|date=July 5, 2021|title=Black Widow: The Red Room's Most Powerful Members, Ranked|url=https://screenrant.com/marvel-comics-black-widow-the-red-room-most-powerful-members-ranked/|access-date=December 29, 2022|website=ScreenRant|language=en-US}}</ref>
+|-
+|}
+
+==In other media==
+===Television===
+Yelena Belova appears in ''[[Avengers Assemble (TV series)|Avengers Assemble]]'', voiced by [[Julie Nathanson]].<ref name="btva">{{cite web|title=Black Widow / Yelena Belova Voices (Marvel Universe)|url=http://www.behindthevoiceactors.com/characters/Marvel-Universe/Black-Widow-Yelena-Belova/|archive-url=https://web.archive.org/web/20190420002059/https://www.behindthevoiceactors.com/characters/Marvel-Universe/Black-Widow-Yelena-Belova/|archive-date=April 20, 2019|access-date=April 20, 2019|work=Behind The Voice Actors|postscript=. A green check mark indicates that a role has been confirmed using a screenshot (or collage of screenshots) of a title's list of voice actors and their respective characters found in its credits or other reliable sources of information.|url-status=live}}</ref> This version is the second incarnation of the Black Widow after [[Baron Strucker]] reactivated the Red Room program and the self-proclaimed rival of [[Black Widow (Natasha Romanova)|Natasha Romanoff]]. Belova later rechristens herself the '''Crimson Widow''' while acting as a [[Hydra (comics)|Hydra]] agent.<ref>{{cite episode|title=Seeing Double|series=Avengers Assemble|network=Disney XD|season=3|number=14|airdate=August 28, 2016}}</ref>
+
+===Marvel Cinematic Universe===
+{{Main|Yelena Belova (Marvel Cinematic Universe)}}
+[[File:Florence Pugh (48471906272) (cropped).jpg|thumb|upright|[[Florence Pugh]] promoting ''Black Widow'' at the 2019 San Diego Comic-Con]]
+[[Yelena Belova (Marvel Cinematic Universe)|Yelena Belova]] appears in the [[Marvel Cinematic Universe]] (MCU), portrayed by [[Florence Pugh]] as an adult and [[Violet McGraw]] as a child.<ref name="McGraw">{{cite web|author=MC|date=January 27, 2021|title=Exclusive: Violet McGraw Talks her New Film, Our Friend and her Role in Black Widow!|url=http://www.beautifulballad.org/2021/01/27/exclusive-violet-mcgraw-talks-her-new-film-our-friend-and-her-role-in-black-widow/|url-status=live|archive-url=https://web.archive.org/web/20210220173006/http://www.beautifulballad.org/2021/01/27/exclusive-violet-mcgraw-talks-her-new-film-our-friend-and-her-role-in-black-widow/|archive-date=February 20, 2021|access-date=April 5, 2021|website=Beautiful Ballad}}</ref> This version is an adopted sister to [[Natasha Romanoff (Marvel Cinematic Universe)|Natasha Romanoff]], the adopted daughter of [[Alexei Shostakov (Marvel Cinematic Universe)|Alexei Shostakov]] and [[Melina Vostokoff (Marvel Cinematic Universe)|Melina Vostokoff]], and was trained to be a [[Black Widows (Marvel Cinematic Universe)|Black Widow]] assassin in the [[Red Room (Marvel Cinematic Universe)|Red Room]].<ref name="SDCCDetails">{{Cite magazine|last=Coggan|first=Devan|date=July 20, 2019|title=Black Widow hits Comic-Con with first details of Scarlett Johansson film|url=https://ew.com/comic-con/2019/07/20/black-widow-movie-first-look-scarlett-johansson/|url-status=live|archive-url=https://web.archive.org/web/20190721020135/https://ew.com/comic-con/2019/07/20/black-widow-movie-first-look-scarlett-johansson/|archive-date=July 21, 2019|access-date=July 20, 2019|magazine=[[Entertainment Weekly]]}}</ref><ref name="PughVariety">{{Cite web|last=Kroll|first=Justin|date=March 18, 2019|title=Scarlett Johansson's 'Black Widow' Movie Adds Florence Pugh|url=https://variety.com/2019/film/news/florence-pugh-scarlett-johansson-black-widow-1203165665/|url-status=live|archive-url=https://web.archive.org/web/20190319085011/https://variety.com/2019/film/news/florence-pugh-scarlett-johansson-black-widow-1203165665/|archive-date=March 19, 2019|access-date=March 20, 2019|website=[[Variety (magazine)|Variety]]}}</ref><ref name="BlackWidows">{{Cite web|last=Evangelista|first=Chris|date=July 29, 2019|title='Black Widow' Will Have Multiple Black Widows|url=https://www.slashfilm.com/multiple-black-widows/|url-status=live|archive-url=https://web.archive.org/web/20190730024519/https://www.slashfilm.com/multiple-black-widows/|archive-date=July 30, 2019|access-date=July 30, 2019|website=[[/Film]]}}</ref> The character has appeared in the films ''[[Black Widow (2021 film)|Black Widow]]'' (2021),<ref name="EmpireJuly2020">{{Cite web|last=Travis|first=Ben|date=July 6, 2020|title=Black Widow Movie Will 'Hand The Baton' To Florence Pugh, Says Cate Shortland – Exclusive|url=https://www.empireonline.com/movies/news/black-widow-movie-hand-baton-florence-pugh-says-cate-shortland-exclusive/|url-status=live|archive-url=https://web.archive.org/web/20200706140055/https://www.empireonline.com/movies/news/black-widow-movie-hand-baton-florence-pugh-says-cate-shortland-exclusive/|archive-date=July 6, 2020|access-date=July 6, 2020|website=[[Empire (magazine)|Empire]]}}</ref><ref>{{cite web|url=https://io9.gizmodo.com/heres-what-happened-in-the-black-widow-footage-marvel-s-1836393723|title=Here's What Happened in the Black Widow Footage Marvel Showed at Comic-Con|last=Lussier|first=Germain|website=[[io9]]|date=July 20, 2019|access-date=June 30, 2019|archive-url=https://web.archive.org/web/20190721060738/https://io9.gizmodo.com/heres-what-happened-in-the-black-widow-footage-marvel-s-1836393723|archive-date=July 21, 2019}}</ref>, ''[[Thunderbolts*]]'' (2025)<ref>{{cite web|url=https://variety.com/2022/film/news/thunderbolts-cast-florence-pugh-julia-louis-dreyfus-1235364635/|title= Marvel's 'Thunderbolts' Recruits Florence Pugh, Sebastian Stan, David Harbour, Julia Louis-Dreyfus and More|last=Panaligan|first=EJ|website=[[Variety (magazine)|Variety]]|date=September 10, 2022|access-date=September 10, 2022}}</ref> and ''[[Spider-Man: Brand New Day]]'' (2026). She also appeared in the [[Disney+]] [[miniseries]] ''[[Hawkeye (miniseries)|Hawkeye]]'' (2021).<ref name="VarietyNov2020Cast">{{Cite web|last=Otterson|first=Joe|date=December 3, 2020|title='Hawkeye' Series at Disney Plus Adds Six to Cast, Including Vera Farmiga and Tony Dalton (EXCLUSIVE)|url=https://variety.com/2020/tv/news/hawkeye-disney-plus-florence-pugh-vera-farmiga-cast-1234845371/|url-status=live|archive-url=https://web.archive.org/web/20201203211345/https://variety.com/2020/tv/news/hawkeye-disney-plus-florence-pugh-vera-farmiga-cast-1234845371/|archive-date=December 3, 2020|access-date=December 3, 2020|website=[[Variety (magazine)|Variety]]}}</ref> Pugh voiced an alternate version of Belova in the Disney+ [[adult animated]] television series ''[[Marvel Zombies (TV series)|Marvel Zombies]]'' (2025).<ref name="UpcomingAnimation">{{Cite web|last=Nolan|first=Liam|date=July 22, 2022|title=SDCC Live: Marvel Studios Animation Panel Reveals Future of X-Men '97, What If and Marvel Zombies|url=https://www.cbr.com/marvel-studios-animation-x-men-what-if-zombies-sdcc/|url-status=live|archive-url=https://web.archive.org/web/20220722212921/https://www.cbr.com/marvel-studios-animation-x-men-what-if-zombies-sdcc/|archive-date=July 22, 2022|access-date=July 22, 2022|website=[[Comic Book Resources]]}}</ref> She went on to appear in the film ''[[Avengers: Doomsday]]'' (2026).<ref>{{Cite web|last1=Couch|first1=Aaron|last2=Kit|first2=Borys|date=March 26, 2025|title=Marvel Unveils 'Avengers: Doomsday' Cast with MCU Mainstays and 'X-Men', 'Fantastic Four' Stars|url=https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-cast-announced-1236172556/|url-status=live|archive-url=https://web.archive.org/web/20250326205542/https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-cast-announced-1236172556/|archive-date=March 26, 2025|access-date=March 26, 2025|website=[[The Hollywood Reporter]]}}</ref>
+
+===Video games===
+* Yelena Belova's Black Widow suit appears as an alternate skin for Natasha Romanoff / Black Widow in the [[PlayStation Portable]] version of ''[[Marvel Ultimate Alliance]]'', ''[[Marvel Heroes (video game)|Marvel Heroes]]'', and ''[[Marvel Ultimate Alliance 3: The Black Order]]''.<ref>{{cite web|url=https://www.ign.com/articles/2006/11/04/marvel-ultimate-alliance-review-4|title=Marvel: Ultimate Alliance Review|last=Goldstein|first=Hilary|publisher=[[IGN]]|date=November 3, 2006|access-date=June 16, 2019|archive-url=https://web.archive.org/web/20190425200117/https://www.ign.com/articles/2006/11/04/marvel-ultimate-alliance-review-4|archive-date=April 25, 2019}}</ref><ref>{{cite web|title=Blac Widow – Costumes|url=http://xkmh.weebly.com/black-widow.html|archive-url=https://web.archive.org/web/20170924053337/http://xkmh.weebly.com/black-widow.html|archive-date=September 24, 2017|access-date=May 29, 2019|publisher=Weebly}}</ref>
+* Yelena Belova / Black Widow appears in ''[[The Punisher: No Mercy]]'' as an agent of [[S.H.I.E.L.D.]]<ref>{{cite video game|title=The Punisher: No Mercy| title-link=The Punisher: No Mercy|developer=[[Zen Studios]]|publisher=[[Sony Computer Entertainment]]|date=2 July 2009|platform=[[PlayStation 3]]|version=1.0}}</ref>
+* Yelena Belova / '''Dark Widow''' appears as a [[miniboss]] in ''[[Marvel Avengers Alliance]]''.<ref>{{cite web|url=http://www.bbgsite.com/socialgames/content/marvel-avengers-alliance/guide/spec-ops-12-tasks-list.shtml|title=Marvel: Avengers Alliance Spec Ops 12 Task List|publisher=BBGsite|date=August 26, 2013|access-date=May 30, 2019|archive-url=https://web.archive.org/web/20150912200917/http://www.bbgsite.com/socialgames/content/marvel-avengers-alliance/guide/spec-ops-12-tasks-list.shtml|archive-date=September 12, 2015}}</ref>
+* Yelena Belova / Black Widow appears as a mini-boss and unlockable playable character in ''[[Marvel Puzzle Quest]]'',<ref>{{cite news|url=https://www.pastemagazine.com/articles/2016/11/ranking-every-marvel-puzzle-quest-character.html|title=The Best Marvel Puzzle Quest Characters|last=Gallaway|first=Brad|website=[[Paste (magazine)|Paste]]|date=November 11, 2016|access-date=April 20, 2019|archive-url=https://web.archive.org/web/20190420003138/https://www.pastemagazine.com/articles/2016/11/ranking-every-marvel-puzzle-quest-character.html|archive-date=April 20, 2019}}</ref> with the MCU incarnation being added in a later update.<ref>{{cite web|title=New Character – ***** Yelena Belova (Black Widow) *****|url=https://d3go.helpshift.com/a/marvel-puzzle-quest/?s=news&f=new-character---yelena-belova-black-widow-4-21-20&l=en&fbclid=IwAR2vvzLeg7hqpNgAAevB9TUIGBYM0fRsTom0JAMxBY5J-CSw2_spB-DyqnI|access-date=April 21, 2020|publisher=Demiurge|archive-date=July 9, 2021|archive-url=https://web.archive.org/web/20210709190558/https://d3go.helpshift.com/a/marvel-puzzle-quest/?s=news&f=new-character---yelena-belova-black-widow-4-21-20&l=en&fbclid=IwAR2vvzLeg7hqpNgAAevB9TUIGBYM0fRsTom0JAMxBY5J-CSw2_spB-DyqnI|url-status=dead}}</ref>
+* Yelena Belova / Black Widow appears as a playable character in ''[[Marvel Contest of Champions]]'' as part of the ''Black Widow'' film tie-in update.
+* Yelena Belova / Black Widow appears as a playable character in ''[[Marvel Future Fight]]'' as part of the ''Black Widow'' film tie-in update.
+
+===Miscellaneous===
+* Yelena Belova appears in ''Marvel Knights – Spider-Woman: Agent of S.W.O.R.D.'', voiced by JoEllen Anklam.<ref name="btva"/>
+* Yelena Belova appears in ''Marvel Knights: Inhumans'', voiced by [[Sarah Edmondson]].<ref name="btva"/>
+* Yelena Belova appears in ''New Avengers: Breakout'', written by [[Alisa Kwitney]].<ref>{{cite web|url=https://www.wired.com/2012/12/new-avengers-breakout/|title=New Avengers: Breakout: A Kiss or Kill Dilemma|last=Lawson|first=Corrina|publisher=[[Wired (magazine)|Wired]]|date=December 31, 2012|access-date=May 29, 2019|archive-url=https://web.archive.org/web/20161222154758/https://www.wired.com/2012/12/new-avengers-breakout/|archive-date=December 22, 2016}}</ref><ref>{{cite web|url=http://www.spiderfan.org/review/comics/marvel_books_marvel_press/na_breakout.html|title=New Avengers: Breakout (Prose Novel) – Review|last=Couper|first=Jonathan|publisher=spiderfan.org|access-date= May 29, 2019|archive-url=https://web.archive.org/web/20190529225558/http://www.spiderfan.org/review/comics/marvel_books_marvel_press/na_breakout.html|archive-date=May 29, 2019}}</ref> This version is Natasha Romanoff's former friend and roommate from the Red Room program who joins a rogue [[S.H.I.E.L.D.]] faction.
+* A future incarnation of Yelena Belova appears in ''[[Marvel's Wastelanders]]'', voiced by [[Eva Amurri]].<ref>{{cite web|title=Susan Sarandon and Stephen Lang Cast as Grey Widow and Old Man Hawkeye for Marvel's Wastelanders|last=Lovett|first=Jamie|date=May 24, 2021|website=ComicBook.com|url=https://comicbook.com/marvel/news/marvels-wastelanders-susan-sarandon-stephen-lang-grey-widow-hawkeye/|access-date=June 15, 2021}}</ref> This version uses the alias of Samantha Sugarman.
+
+==Collected editions==
+{| class="wikitable"
+! Title
+! Issues
+! Cover dates
+! Writer
+! Penciller
+! Description
+|-
+| ''Black Widow: The Itsy Bitsy Spider''
+| #1–3
+| June – August [[1999 in comics|1999]]
+| [[Devin Grayson]]
+| [[J. G. Jones]]
+| The [[Marvel Knights]] limited series, titled "The Itsy Bitsy Spider", has Natasha question her claim to the role of Black Widow when she is challenged by the younger spy Yelena as both track down a biotoxin. Grayson and Jones first introduced Yelena in ''Inhumans'' #5 to use her in this series.
+|-
+| ''Black Widow''
+| #1–3
+| January – March [[2001 in comics|2001]]
+| Devin Grayson and [[Greg Rucka]]
+| [[Scott Hampton]]
+| The second volume of ''Black Widow'' to feature Natasha and Yelena.
+|-
+| ''Black Widow: Pale Little Spider''
+| #1–3
+| June – August [[2002 in comics|2002]]
+| Greg Rucka
+| Igor Kordey
+| ''Pale Little Spider'', published under the adults-only [[Max (comics)|Max]] imprint, was the first solo series featuring Yelena on her own.
+|-
+| ''Black Widow: The Things They Say About Her''
+| #1–6
+| November [[2005 in comics|2005]] – April [[2006 in comics|2006]]
+| Richard K. Morgan
+| [[Sean Phillips]]
+| In this series, Natasha goes into hiding as Nick Fury and Daredevil hunt her on behalf of [[S.H.I.E.L.D.]], with Yelena appearing as a supporting character.
+|-
+| ''Widowmakers: Red Guardian and Yelena Belova''
+| #1
+| January [[2021 in comics|2021]]
+| Devin Grayson
+| Michele Bandini
+| A one-shot featuring Yelena and [[Red Guardian]].
+|-
+| ''Wastelanders: Black Widow'' †
+| #1
+| March [[2022 in comics|2022]]
+| Steven S. DeKnight
+| Well-Bee
+| Five one-shot comics were published as an adaptation of the ''[[Marvel's Wastelanders]]'' podcast set in the post-apocalypse world of ''[[Old Man Logan]]''. ''Wastelanders: Black Widow'' features an older version of Yelena.<ref>{{Cite web|last=Christiansen|first=Connor|date=September 6, 2022|title=Wastelanders review|url=https://aiptcomics.com/2022/09/06/wastelanders-review|website=AIPT Comics}}</ref>
+|-
+| ''White Widow: Welcome to Idylhaveven''
+| #1–4
+| January – April [[2024 in comics|2024]]
+| Sarah Gailey
+| Alessandro Miracolo
+| A four-part limited series featuring Yelena.
+|}
+
+==References==
+{{Reflist}}
+
+==External links==
+* {{Marvelwiki|black-widow-yelena/in-comics|Black Widow (Yelena)}}
+* [http://www.marveldirectory.com/individuals/b/blackwidowii.htm Yelena Belova] at the Marvel Directory
+* [http://www.marvunapp.com/Appendix/blackwidowbelova.htm Yelena Belova] at the Appendix to the Handbook of the Marvel Universe
+* {{comicbookdb|type=character|id=2045|title=Yelena Belova}}
+
+{{Black Widow}}
+{{Thunderbolts}}
+{{New Avengers}}
+
+{{DEFAULTSORT:Belova, Yelena}}
+[[Category:Black Widow (Marvel Comics)]]
+[[Category:Comics characters introduced in 1998]]
+[[Category:Comics characters introduced in 1999]]
+[[Category:Fictional assassins in comics]]
+[[Category:Fictional female assassins]]
+[[Category:Fictional female spies]]
+[[Category:Fictional gunfighters]]
+[[Category:Fictional Russian people]]
+[[Category:Fictional special forces personnel]]
+[[Category:Marvel Comics female supervillains]]
+[[Category:Marvel Comics martial artists]]
+[[Category:Marvel Comics spies]]
+[[Category:Marvel Comics titles]]
+[[Category:Russian superheroes]]
+[[Category:S.H.I.E.L.D. agents]]

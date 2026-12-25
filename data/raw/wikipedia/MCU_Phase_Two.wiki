@@ -1,0 +1,920 @@
+{{Short description|2013–2015 group of superhero films}}
+{{Good article}}
+{{Use American English|date=January 2026}}
+{{Use list-defined references|date=January 2026}}
+{{Use mdy dates|date=January 2026}}
+{{Infobox film
+| name           = {{noitalic|Phase Two}}
+| italic_title   = no
+| image          = Marvel Cinematic Universe - Phase Two box set.jpg
+| alt            = Home media packaging in the shape of an orb with a purple center, surrounded by its contents including disc cases and collectibles
+| caption        = Packaging for the "Marvel Cinematic Universe: Phase Two Collection" {{nowrap|[[Blu-ray]] [[box set]]}}
+| producer       = [[Kevin Feige]]
+| based_on       = {{Based on|Characters published|[[Marvel Comics]]}}
+| starring       = ''[[#Recurring cast and characters|See below]]''
+| studio         = [[Marvel Studios]]
+| distributor    = [[Walt Disney Studios Motion Pictures|Walt Disney Studios<br />Motion Pictures]]
+| released       = 2013–2015
+| country        = United States
+| language       = English
+| budget         = '''Total (6 films):'''<br />$1.07–1.291&nbsp;billion
+| gross          = '''Total (6 films):'''<br />$5.272&nbsp;billion
+}}
+{{Marvel Cinematic Universe Phases}}
+'''Phase Two''' of the [[Marvel Cinematic Universe]] (MCU) is a group of American [[superhero film]]s produced by [[Marvel Studios]] based on characters that appear in publications by [[Marvel Comics]]. The MCU is the [[shared universe]] in which all of the films are set. The phase, which began with ''[[Iron Man 3]]'' in May 2013, features individual superhero films that build to a [[Crossover (fiction)|crossover]] film, ''[[Avengers: Age of Ultron]]'' (2015). Phase Two ended with ''[[Ant-Man (film)|Ant-Man]]'' in July 2015. [[Marvel Cinematic Universe: Phase One|Phases One]], Two, and [[Marvel Cinematic Universe: Phase Three|Three]] make up "[[The Infinity Saga]]" storyline.
+
+[[Kevin Feige]] produced every film in the phase, while ''Age of Ultron'' writer and director [[Joss Whedon]] consulted on all the films. The films star [[Robert Downey Jr.]] as [[Tony Stark (Marvel Cinematic Universe)|Tony Stark / Iron Man]] in ''Iron Man 3'', [[Chris Hemsworth]] as [[Thor (Marvel Cinematic Universe)|Thor]] in ''[[Thor: The Dark World]]'' (2013), [[Chris Evans (actor)|Chris Evans]] as [[Steve Rogers (Marvel Cinematic Universe)|Steve Rogers / Captain America]] in ''[[Captain America: The Winter Soldier]]'' (2014), [[Chris Pratt]] as [[Peter Quill (Marvel Cinematic Universe)|Peter Quill / Star-Lord]] in ''[[Guardians of the Galaxy (film)|Guardians of the Galaxy]]'' (2014), and [[Paul Rudd]] as [[Scott Lang (Marvel Cinematic Universe)|Scott Lang / Ant-Man]] in ''Ant-Man''. Downey, Hemsworth, and Evans returned to star in ''Age of Ultron''. Evans has the most appearances in the phase, starring or making [[cameo appearance]]s in four films. [[Walt Disney Studios Motion Pictures]] distributed the films, which grossed over {{US$|5.2}}&nbsp;billion at the global box office and received generally positive critical and public responses, with particular praise going to ''The Winter Soldier''.
+
+In addition to the feature films, the phase also includes two short films that Marvel Studios created for their [[Marvel One-Shots]] program—''[[Agent Carter (film)|Agent Carter]]'' and ''[[All Hail the King]]''—to expand the MCU. Each feature film also received tie-in comic books and some received tie-in video games. ''Ant-Man'' was marketed with the in-universe news show ''[[WHIH Newsfront]]''.
+
+{{TOC limit|3}}
+
+== Development ==
+Following the release of the [[Marvel Cinematic Universe]] (MCU) film ''[[Iron Man 2]]'' (2010), the timing and distribution of a possible third ''Iron Man'' film were brought into question due to a conflict between [[Paramount Pictures]]—the distributor of previous [[Marvel Studios]] films, including the first two ''Iron Man'' films—and [[Marvel Entertainment]]'s new corporate parent, [[the Walt Disney Company]].<ref name="IM3DistribDispute" /> On October 18, 2010, [[Walt Disney Studios (division)|Walt Disney Studios]] agreed to pay Paramount at least $115{{nbsp}}million for the worldwide distribution rights to ''[[Iron Man 3]]'' (2013).<ref name="IM3DistribDisney" /> A year later, Marvel Studios president [[Kevin Feige]] said the studio was beginning to look at the films of the second "phase" of the MCU, which would start with ''Iron Man 3'' and culminate in a sequel to the [[Crossover (fiction)|crossover]] film ''[[The Avengers (2012 film)|The Avengers]]'' (2012).<ref name="ComicCon2011" /> Feige announced the full slate of Phase Two films at [[San Diego Comic-Con]] in July 2012: ''Iron Man 3'', ''[[Thor: The Dark World]]'' (2013), ''[[Captain America: The Winter Soldier]]'' (2014), ''[[Guardians of the Galaxy (film)|Guardians of the Galaxy]]'' (2014), and ''[[Avengers: Age of Ultron]]'' (2015).<ref name="Phase2Slate" /> After stating in January 2013 that ''[[Ant-Man (film)|Ant-Man]]'' (2015) would be the first film of [[Marvel Cinematic Universe: Phase Three|Phase Three]],<ref name="AntManPhase3" /> Feige later said this had changed and ''Ant-Man'' would actually be the final film of Phase Two.<ref name="AntManPhase2" /> This was partially due to the impact that the events of ''Age of Ultron'' have on ''Ant-Man''{{'s}} characters and story.<ref name="FeigeAntManPhase2" />
+
+In August 2012, Marvel signed ''The Avengers'' director [[Joss Whedon]] to an exclusive contract through June 2015 for film and television. With the deal, Whedon would write and direct ''Age of Ultron'', "contribute creatively" on the rest of Phase Two, and develop the first [[List of Marvel Cinematic Universe television series (Marvel Television)|television series set in the MCU]].<ref name="WhedonConsultDeal" /> In March 2013, Whedon explained his consulting responsibilities, saying he would "read the scripts and watch cuts and talk to the directors and writers and give my opinion" for each film in the phase, while also writing material if needed.<ref name="WhedonConsultQuote" /> Once the story for ''Age of Ultron'' was approved, Whedon and Marvel Studios were able to examine the other films of the phase to "really lay it out" so things could be adjusted between the films. Despite this, Whedon did not want to be beholden to the other films of Phase Two because he wanted people to be able to watch ''Age of Ultron'' who had not seen any MCU films since ''The Avengers''. He said his experiences working in television and [[script doctor]]ing were "great training ground[s] for dealing with this... because you're given a bunch of pieces and told to make them fit—even if they don't".<ref name="WhedonConsultInterview" />
+
+A new Marvel Studios logo was created by design studio Imaginary Forces for ''The Dark World'',<ref name="ImaginaryForces" /> featuring a fanfare composed by ''The Dark World'' composer [[Brian Tyler]]. Feige explained that a new logo was commissioned for ''The Dark World'' because it was the first Marvel Studios film to not also begin with a distributor logo, due to the studio's acquisition by Disney.<ref name="LogoFanfare" /> Each film in the phase features a hand or arm being cut off, a reference to the ''[[Star Wars]]'' franchise where that also happens often. Feige said this was not intentional to begin with, but once the studio realized the pattern they ensured it was continued through the end of the phase.<ref name="StarWarsReference" />
+
+== Films ==
+{{See also|List of Marvel Cinematic Universe films}}
+<section begin=Films />{{Film overview
+
+| caption      = {{Screen reader-only|Phase Two films}}
+| country      = U.S.
+| titleR       = <ref name="DigitalSpyPhases" />
+
+| title1       = ''[[Iron Man 3]]''
+| date1        = {{Start date|2013|5|3}}
+| director1    = [[Shane Black]]<ref name="ShaneBlack">{{#invoke:cite|web|last=Vespe |first=Eric |date=March 7, 2011 |title=Shane Black talks direction of Iron Man 3 and whether or not to expect more Marvel cameos! |url=https://www.aintitcool.com/node/48768 |url-status=live |archive-url=https://web.archive.org/web/20121023092823/http://www.aintitcool.com/node/48768 |archive-date=October 23, 2012 |access-date=September 3, 2012 |website=[[Ain't It Cool News]]}}</ref>
+| writer1      = [[Drew Pearce]] & Shane Black<ref name="ShaneBlack" /><ref name="DrewPearce">{{#invoke:cite|web|last=Fleming |first=Mike |date=March 31, 2011 |title=Marvel Taps Its 'Runaways' Scribe Drew Pearce To Write 'Iron Man 3' Script |url=https://deadline.com/2011/03/marvel-taps-its-runaways-scribe-drew-pearce-to-write-iron-man-3-script-119199/ |url-status=live |archive-url=https://web.archive.org/web/20120903223249/http://www.deadline.com/2011/03/marvel-taps-its-runaways-scribe-drew-pearce-to-write-iron-man-3-script/ |archive-date=September 3, 2012 |access-date=September 3, 2012 |website=[[Deadline Hollywood]]}}</ref>
+| producer1    = [[Kevin Feige]]
+| producer1row = 6
+
+| title2       = ''[[Thor: The Dark World]]''
+| date2        = {{Start date|2013|11|8}}
+| director2    = [[Alan Taylor (director)|Alan Taylor]]<ref name="TaylorThorTDW">{{#invoke:cite|web|last=Fleming |first=Mike Jr. |date=December 24, 2011 |title='Thor 2' Director Will Be 'Game of Thrones' Helmer Alan Taylor |url=https://deadline.com/2011/12/thor-2-director-will-be-game-of-thrones-helmer-alan-taylor-208181/ |url-status=live |archive-url=https://web.archive.org/web/20130221211458/http://www.deadline.com/2011/12/thor-2-director-will-be-game-of-thrones-helmer-alan-taylor/ |archive-date=February 21, 2013 |access-date=March 27, 2013 |website=[[Deadline Hollywood]]}}</ref>
+| writer2      = [[Christopher Yost|Christopher L. Yost]] and [[Christopher Markus and Stephen McFeely|Christopher Markus & Stephen McFeely]]<ref name="ThorTDWScreenwriters">{{#invoke:cite|web|last=Chitwood |first=Adam |date=October 12, 2012 |title=Official Synopsis for Thor: The Dark World Revealed |url=https://collider.com/thor-2-the-dark-world-synopsis/ |url-status=live |archive-url=https://web.archive.org/web/20200108092023/https://collider.com/thor-2-the-dark-world-synopsis/ |archive-date=January 8, 2020 |access-date=April 13, 2020 |website=[[Collider (website)|Collider]]}}</ref>
+
+| title3       = ''[[Captain America: The Winter Soldier]]''
+| date3        = {{Start date|2014|4|4}}
+| director3    = [[Russo brothers|Anthony and Joe Russo]]<ref name="EvansJacksonCapTWS">{{Cite magazine |last=Sneider |first=Jeff |author-link=Jeff Sneider |date=June 6, 2012 |title=Russo brothers tapped for 'Captain America 2': Disney and Marvel in final negotiations with 'Community' producers to helm pic |url=https://variety.com/2012/film/news/russo-brothers-tapped-for-captain-america-2-1118055101/ |url-status=live |archive-url=https://web.archive.org/web/20260220202005/https://variety.com/2012/film/news/russo-brothers-tapped-for-captain-america-2-1118055101/ |archive-date=February 20, 2026 |access-date=July 3, 2012 |magazine=[[Variety (magazine)|Variety]]}}</ref>
+| writer3      = Christopher Markus & Stephen McFeely<ref name="MarkusMcFeelyCapSequel">{{#invoke:cite|web|last=Marshall |first=Rick |date=April 14, 2011 |title='Captain America' Writers Talk Sequel, Post-'Avengers' Plans, And The Marvel Movie-Verse |url=http://splashpage.mtv.com/2011/04/14/captain-america-movie-sequel-avengers |url-status=dead |archive-url=https://web.archive.org/web/20110810184309/http://splashpage.mtv.com/2011/04/14/captain-america-movie-sequel-avengers/ |archive-date=August 10, 2011 |access-date=April 14, 2011 |website=[[MTV News]]}}</ref>
+
+| title4       = ''[[Guardians of the Galaxy (film)|Guardians of the Galaxy]]''
+| date4        = {{Start date|2014|8|1}}
+| director4    = [[James Gunn]]<ref name="PressReleaseGotG">{{#invoke:cite|web|date=July 20, 2013 |title=Marvel Studios Begins Production on Guardians of the Galaxy |url=http://marvel.com/news/story/20914/marvel_studios_begins_production_on_guardians_of_the_galaxy |url-status=dead |archive-url=https://web.archive.org/web/20130724015517/http://marvel.com/news/story/20914/marvel_studios_begins_production_on_guardians_of_the_galaxy |archive-date=July 24, 2013 |access-date=July 20, 2013 |website=[[Marvel.com]]}}</ref>
+| writer4      = James Gunn and [[Nicole Perlman]]<ref name="GuardiansSequel2">{{Cite magazine |last=Graser |first=Marc |date=July 25, 2014 |title=James Gunn to Write, Direct 'Guardians of the Galaxy' Sequel |url=https://variety.com/2014/film/news/james-gunn-to-write-direct-guardians-of-the-galaxy-sequel-1201269345/ |url-status=live |archive-url=https://web.archive.org/web/20140729011356/http://variety.com/2014/film/news/james-gunn-to-write-direct-guardians-of-the-galaxy-sequel-1201269345/ |archive-date=July 29, 2014 |access-date=July 26, 2014 |magazine=[[Variety (magazine)|Variety]]}}</ref>
+
+| title5       = ''[[Avengers: Age of Ultron]]''
+| date5        = {{Start date|2015|5|1}}
+| director5    = [[Joss Whedon]]<ref name="VarietyWhedonAvengers2">{{Cite magazine |last=Graser |first=Marc |date=August 7, 2012 |title=Joss Whedon will return for 'The Avengers 2' |url=https://variety.com/2012/film/news/joss-whedon-to-write-direct-avengers-sequel-1118057576/ |url-status=live |archive-url=https://web.archive.org/web/20120810022119/http://www.variety.com/article/VR1118057576 |archive-date=August 10, 2012 |access-date=August 7, 2012 |magazine=[[Variety (magazine)|Variety]]}}</ref>
+| director5col = 2
+
+| title6       = ''[[Ant-Man (film)|Ant-Man]]''
+| date6        = {{Start date|2015|7|17}}
+| director6    = [[Peyton Reed]]<ref name="ReedMcKay">{{#invoke:cite|web|date=June 7, 2014 |title=Director Peyton Reed and Writer Adam McKay Join Marvel's Ant-Man |url=http://marvel.com/news/movies/2014/6/7/22643/director_peyton_reed_and_writer_adam_mckay_join_marvels_ant-man |url-status=dead |archive-url=https://web.archive.org/web/20140608032602/http://marvel.com/news/movies/2014/6/7/22643/director_peyton_reed_and_writer_adam_mckay_join_marvels_ant-man |archive-date=June 8, 2014 |access-date=June 7, 2014 |website=[[Marvel.com]]}}</ref>
+| writer6    = [[Edgar Wright]] & [[Joe Cornish]] and [[Adam McKay]] & [[Paul Rudd]]<ref name="AntManScreenwriters">{{#invoke:cite|web|last=Sneider |first=Jeff |author-link=Jeff Sneider |date=April 22, 2015 |title=Marvel's 'Ant-Man' Resolves Writing Credit Dispute (Exclusive) |url=https://www.thewrap.com/marvels-ant-man-resolves-writing-credit-dispute-exclusive/ |url-status=live |archive-url=https://web.archive.org/web/20150425054742/http://www.thewrap.com/marvels-ant-man-resolves-writing-credit-dispute-exclusive/ |archive-date=April 25, 2015 |access-date=April 22, 2015 |website=[[TheWrap]]}}</ref>
+
+}}<section end=Films />
+
+=== ''Iron Man 3'' (2013) ===
+{{Main|Iron Man 3{{!}}''Iron Man 3''}}
+[[File:Kevin Feige SDCC 2013 1.jpg|thumb|upright=0.75|alt=Picture of producer Kevin Feige in 2013|[[Kevin Feige]] produced every film in Phase Two.]]
+[[Tony Stark (Marvel Cinematic Universe)|Tony Stark]] faces a powerful enemy, the [[Mandarin (Marvel Cinematic Universe)|Mandarin]], who attacks and destroys his mansion. Left to his own devices and battling [[post-traumatic stress disorder]], Stark struggles to get to the bottom of a series of mysterious explosions.<ref name="IM3Synopsis" />
+
+A third ''Iron Man'' film was announced in late 2010.<ref name="IM3ReleaseDate" /> In February 2011, Marvel hired [[Shane Black]] to direct ''Iron Man 3''.<ref name="Feb2011ShaneBlack" /> Black co-wrote the script with [[Drew Pearce]].<ref name="ShaneBlack" /><ref name="DrewPearce" /> [[Robert Downey Jr.]], [[Gwyneth Paltrow]], and [[Don Cheadle]] reprised their roles from the previous ''Iron Man'' films, with [[Guy Pearce]] and [[Ben Kingsley]] joining the cast as [[Aldrich Killian (Marvel Cinematic Universe)|Aldrich Killian]] and [[Trevor Slattery]], respectively.<ref name="IM3ProductionPDF" /> Filming began in May 2012 in [[North Carolina]].<ref name="IM3FilmingNC" /> Additional filming took place in southern [[Florida]],<ref name="IM3FilmingFlorida" /> China,<ref name="IM3FilmingChina" /> and [[Los Angeles]].<ref name="IM3FilmingHollywood" /> ''Iron Man 3'' premiered at [[Le Grand Rex]] in [[Paris, France]], on April 14, 2013, and at the [[El Capitan Theatre]] in [[Hollywood, Los Angeles]], on April 24.<ref name="IM3ParisPremiere" /><ref name="IM3USPremiere" /> The film was released internationally on April 25,<ref name="IM3International" /> and in the United States on May 3.<ref name="IM3ReleaseDate" />
+
+''Iron Man 3'' is set in December 2012,<ref name="IM3TimeFrame" /> after the events of ''The Avengers'',<ref name="CapTWSSynopsis1" /> with Tony Stark experiencing PTSD symptoms following the Battle of New York depicted in that film. Black explained, "that's an anxiety response to feeling inferior to the [[Avengers (Marvel Cinematic Universe)|Avengers]], but also to being humbled by sights he cannot possibly begin to understand or reconcile with the realities he's used to... There's a line in the movie about 'ever since that big guy with the hammer fell out of the sky, the rules have changed'. That's what we're dealing with here."<ref name="IM3Empire" /> [[Bruce Banner (Marvel Cinematic Universe)|Bruce Banner]] appears in a [[post-credits scene]], with [[Mark Ruffalo]] reprising the role from ''The Avengers''. Ruffalo said production on the film was close to [[Wrap (filmmaking)|wrapping]] when he ran into Downey at the [[84th Academy Awards]] and was asked about "coming and doing a day". He said they "sort of spitballed that scene, then I came in and we shot for a couple of hours and laughed".<ref name="RuffaloIM3" />
+
+=== ''Thor: The Dark World'' (2013) ===
+{{Main|Thor: The Dark World{{!}}''Thor: The Dark World''}}
+[[Thor (Marvel Cinematic Universe)|Thor]] reunites with [[Astrophysics|astrophysicist]] [[Jane Foster (Marvel Cinematic Universe)|Jane Foster]] as a series of portals, linking worlds at random, begin to appear. He discovers that [[Malekith (Marvel Cinematic Universe)|Malekith]] and his army of [[Dark Elves (Marvel Cinematic Universe)|Dark Elves]] have returned after thousands of years, and they seek a powerful weapon known as the [[Aether (Marvel Cinematic Universe)|Aether]]. Thor must join forces with his now-imprisoned brother [[Loki (Marvel Cinematic Universe)|Loki]] to stop them.<ref name="ThorTDWScreenwriters" />
+
+A sequel to ''[[Thor (film)|Thor]]'' was announced in June 2011, with [[Chris Hemsworth]] reprising his role as Thor.<ref name="HemsworthThorTDW" /> [[Tom Hiddleston]] confirmed he would return as Loki in September,<ref name="HiddlestonThorTDW" /> and [[Alan Taylor (director)|Alan Taylor]] signed on to direct in December.<ref name="TaylorThorTDW" /> The title was announced as ''Thor: The Dark World'' in July 2012,<ref name="Phase2Slate" /> and [[Christopher Eccleston]] was cast as Malekith a month later.<ref name="EcclestonThorTDW" /> Production started in September 2012 in [[Surrey]], England, with additional filming in [[Iceland]] and [[London]].<ref name="ThorTDWFilmingIceland" /><ref name="ThorTDWFilmingLondon" /> The film premiered at the [[Odeon Leicester Square]] in London on October 22, 2013.<ref name="ThorTDWPremiere" /> It was internationally released on October 30 and in the U.S. on November 8.<ref name="Thor2ReleaseDate" />
+
+The film is set one year after the events of ''The Avengers''.<ref name="ThorTDWSynopsis1" /> [[Chris Evans (actor)|Chris Evans]] briefly makes a cameo appearance as [[Steve Rogers (Marvel Cinematic Universe)|Captain America]] when Loki shapeshifts into him while mocking Thor.<ref name="EvansThorTDW" /> Hiddleston wore the Captain America costume while standing in for Evans, before Evans came to shoot the scene. Hiddleston said, "I did an impression of Loki in the Captain America costume, and then they showed Chris [Evans] my performance on tape. It's him doing an impression of me doing an impression of him."<ref name="EvansThorTDW" /> [[James Gunn]], the director of ''Guardians of the Galaxy'', directed the mid-credits scene that features [[Benicio del Toro]] as the [[Collector (Marvel Cinematic Universe)|Collector]].<ref name="DelToroThorTDW" /> It reveals that the [[Tesseract (Marvel Cinematic Universe)|Tesseract]] from Phase One and the Aether are both [[Infinity Stones]].<ref name="TDWInfinityStones" /> Gunn was given the script for the scene and filmed it at the end of a [[second unit]] shooting day during production on ''Guardians of the Galaxy''.<ref name="DelToroThorTDW" />
+
+=== ''Captain America: The Winter Soldier'' (2014) ===
+{{Main|Captain America: The Winter Soldier{{!}}''Captain America: The Winter Soldier''}}
+[[File:Anthony and Joe Russo by Gage Skidmore.jpg|thumb|left|alt=Picture of directors Joe and Anthony Russo in 2013|[[Joe and Anthony Russo]], directors of ''[[Captain America: The Winter Soldier]]'']]
+Steve Rogers, now working with [[S.H.I.E.L.D. (Marvel Cinematic Universe)|S.H.I.E.L.D.]], teams up with [[Natasha Romanoff (Marvel Cinematic Universe)|Natasha Romanoff / Black Widow]] and [[Sam Wilson (Marvel Cinematic Universe)|Sam Wilson / Falcon]] to expose a conspiracy which involves a mysterious assassin known only as the [[Bucky Barnes (Marvel Cinematic Universe)|Winter Soldier]].<ref name="CapTWSSynopsis2" />
+
+A sequel to ''[[Captain America: The First Avenger]]'' (2011) was announced in April 2012.<ref name="Cap2ReleaseDate" /> [[Russo brothers|Anthony and Joe Russo]] were hired to direct in June,<ref name="EvansJacksonCapTWS" /> and it was officially titled ''Captain America: The Winter Soldier'' in July.<ref name="Phase2Slate" /> Evans and [[Samuel L. Jackson]] were set to reprise their respective roles as Rogers and [[Nick Fury (Marvel Cinematic Universe)|Nick Fury]],<ref name="EvansJacksonCapTWS" /> and [[Scarlett Johansson]] would again play Romanoff.<ref name="JohanssonCapTWS" /> [[Sebastian Stan]], who portrayed [[Bucky Barnes (Marvel Cinematic Universe)|Bucky Barnes]] in ''The First Avenger'', returned as the Winter Soldier,<ref name="Stan" /> and [[Anthony Mackie]] joined the cast as Wilson.<ref name="StanMackieCapTWS" /> Production started in April 2013 in [[Manhattan Beach, California]], and filming also took place in [[Washington, D.C.]], and [[Cleveland]], Ohio.<ref name="CapTWSManhattanBeach" /><ref name="CapTWSCleveland" /> The film premiered in Hollywood, Los Angeles, on March 13, 2014.<ref name="CapTWSPremiere" /> It was released internationally on March 26,<ref name="CapTWSInternational" /> and in the U.S. on April 4.<ref name="Cap2ReleaseDate" />
+
+The film is set two years after the events of ''The Avengers''.<ref name="CapTWSSynopsis1" /> [[Stephen Strange (Marvel Cinematic Universe)|Stephen Strange]] is mentioned by the character [[Jasper Sitwell (Marvel Cinematic Universe)|Jasper Sitwell]], with [[Maximiliano Hernández]] reprising his role as Sitwell from previous MCU media.<ref name="Cap2Strange" /> A remodeled [[Stark Tower]] from ''The Avengers'', now known as Avengers Tower, also makes an appearance in the film.<ref name="Cap2StarkTower" /> [[Joss Whedon]] directed a post-credits scene featuring Baron [[Wolfgang von Strucker (Marvel Cinematic Universe)|Wolfgang von Strucker]] ([[Thomas Kretschmann]]), [[List (Marvel Cinematic Universe)|List]] ([[Henry Goodman]]), [[Pietro Maximoff (Marvel Cinematic Universe)|Pietro Maximoff]] ([[Aaron Taylor-Johnson]]), and [[Wanda Maximoff (Marvel Cinematic Universe)|Wanda Maximoff]] ([[Elizabeth Olsen]]), who appear in his film ''Avengers: Age of Ultron''.<ref name="Kretschmann" /><ref name="OlsenTaylorJohnsonCapTWS" /> The revelation that S.H.I.E.L.D. has been infiltrated by [[Hydra (Marvel Cinematic Universe)|Hydra]] is the main plot point of the final six episodes of the [[Agents of S.H.I.E.L.D. season 1|first season]] of ''[[Agents of S.H.I.E.L.D.]]'', a television series set in the MCU.<ref name="Cap2AoS" /><ref name="GoodmanCapTWS" />
+
+=== ''Guardians of the Galaxy'' (2014) ===
+{{Main|Guardians of the Galaxy (film){{!}}''Guardians of the Galaxy'' (film)}}
+[[Peter Quill (Marvel Cinematic Universe)|Peter Quill / Star-Lord]] and a group of misfits—[[Gamora (Marvel Cinematic Universe)|Gamora]], [[Rocket (Marvel Cinematic Universe)|Rocket]], [[Drax (Marvel Cinematic Universe)|Drax the Destroyer]], and [[Groot (Marvel Cinematic Universe)|Groot]]—fight to keep a powerful orb from the clutches of the villainous [[Ronan the Accuser (Marvel Cinematic Universe)|Ronan]].<ref name="GotGSynopsis1" /><ref name="GotGSynopsis2" />
+
+[[Nicole Perlman]] began writing a screenplay featuring the [[Guardians of the Galaxy (Marvel Cinematic Universe)|Guardians of the Galaxy]] in 2009.<ref name="GuardiansScreenplay" /> Marvel Studios announced it was developing the film in July 2012.<ref name="Phase2Slate" /> It is directed by James Gunn, based on his and Perlman's screenplay.<ref name="PressReleaseGotG" /> In February 2013, [[Chris Pratt]] was cast in the lead role of Peter Quill / Star-Lord.<ref name="PrattGotG" /> The film was shot at [[Shepperton Studios]] and in London from July to October 2013, and post-production work was completed on July 7, 2014.<ref name="ComicCon2013" /><ref name="GotGComplete" /> The film premiered on July 21 in Hollywood.<ref name="GotGPremiere" /> ''Guardians of the Galaxy'' was released in the United Kingdom on July 31,<ref name="GotGInternational" /> and in the U.S. on August 1.<ref name="Phase2Slate" />
+
+The film is set in 2014.<ref name="GotGTimeline" /> [[Josh Brolin]] provided the voice and [[performance capture]] for [[Thanos (Marvel Cinematic Universe)|Thanos]],<ref name="ThanosCast" /> the supervillain who was introduced in ''The Avengers''{{'s}} mid-credits scene. Gunn said the film would be connected to ''[[Avengers: Infinity War]]'' (2018);<ref name="GotGAvengers3" /> the Collector explains the history of the Infinity Stones, and the orb that the characters fight over in the film is revealed to contain one of them.<ref name="InfinityStonesMay2015" /> Several other objects of significance appear in the Collector's museum, including a [[Chitauri (Marvel Cinematic Universe)|Chitauri]] from ''The Avengers'' and a [[Dark Elves (Marvel Cinematic Universe)|Dark Elf]] from ''The Dark World'', among other characters.<ref name="GOTGEasterEggs" /> Ronan's race, the [[Kree (Marvel Cinematic Universe)|Kree]], were first introduced in the ''Agents of S.H.I.E.L.D.'' episode "[[T.A.H.I.T.I.]]" (2014).<ref name="BennetKree" /><ref name="BennetBellKree" />
+
+=== ''Avengers: Age of Ultron'' (2015) ===
+{{Main|Avengers: Age of Ultron{{!}}''Avengers: Age of Ultron''}}
+[[File:Joss Whedon by Gage Skidmore 7.jpg|thumb|upright=0.75|alt=Picture of director Joss Whedon in 2015|[[Joss Whedon]], writer and director of ''[[Avengers: Age of Ultron]]'', consulted on all of the films of Phase Two.]]
+Captain America, Iron Man, Thor, the Hulk, Black Widow, and [[Clint Barton (Marvel Cinematic Universe)|Hawkeye]] must work together as the Avengers to defeat [[Ultron (Marvel Cinematic Universe)|Ultron]], a technological enemy bent on human extinction, while encountering the powerful twins Pietro and Wanda Maximoff, as well as the new entity [[Vision (Marvel Cinematic Universe)|Vision]].<ref name="AoUPremise" /><ref name="AoUPremise2" />
+
+Development on a sequel to ''The Avengers'' began in May 2012 after the success of the first film.<ref name="Avengers2Announced" /> In August 2012, Joss Whedon was signed to return as writer and director.<ref name="VarietyWhedonAvengers2" /> In June 2013, Downey signed a deal to reprise the role of Iron Man for the second and third ''Avengers'' films.<ref name="DowneyAvengers2&3" /> The subtitle ''Age of Ultron'' was announced in July 2013,<ref name="AgeOfUltronTitle" /> and [[James Spader]] was cast as Ultron a month later.<ref name="SpaderAoU" /> Second unit filming began on February 11, 2014, in [[Johannesburg]], South Africa.<ref name="AoUSouthAfricaStart" /><ref name="AoUJohannesburg" /> Principal photography began in March 2014 at Shepperton Studios in Surrey,<ref name="DowneyAvengers2&3" /><ref name="AoUShepperton" /> with additional footage filmed at [[Fort Bard]] and other locations in the [[Aosta Valley]] region of Italy,<ref name="AoUItalyShoot" /> as well as [[Seoul]], South Korea.<ref name="AoUKorea" /> Filming was completed on August 6.<ref name="AoUFilmingComplete" /> ''Age of Ultron'' had its world premiere in Hollywood, Los Angeles, on April 13, 2015,<ref name="AoUWorldPremiere" /> and was released internationally beginning April 22,<ref name="AoUInternationalRelease" /> and in the U.S. on May 1.<ref name="THRAvengers2ReleaseDate" />
+
+[[Loki's scepter]] from ''The Avengers'' is confirmed to be another of the Infinity Stones, specifically the [[Mind Stone]]. Brolin reappears as Thanos in the mid-credits scene wielding an [[Infinity Gauntlet (Marvel Cinematic Universe)|Infinity Gauntlet]], meant to hold all of the Infinity Stones.<ref name="InfinityStonesMay2015" /><ref name="ScepterMindStone" /> [[Andy Serkis]] portrays [[Ulysses Klaue (Marvel Cinematic Universe)|Ulysses Klaue]], traditionally an antagonist of the hero [[T'Challa (Marvel Cinematic Universe)|Black Panther]], and the film also references the Black Panther-related metal [[Vibranium (Marvel Cinematic Universe)|vibranium]] and nation of [[Wakanda (Marvel Cinematic Universe)|Wakanda]]. These references came ahead of the film ''[[Black Panther (film)|Black Panther]]'' (2018), in which Serkis reprised his role as Klaue.<ref name="AoUBlackPanther" />
+
+=== ''Ant-Man'' (2015) ===
+{{Main|Ant-Man (film){{!}}''Ant-Man'' (film)}}
+Thief [[Scott Lang (Marvel Cinematic Universe)|Scott Lang]] plots a heist with Dr. [[Hank Pym (Marvel Cinematic Universe)|Hank Pym]] to safeguard the latter's Ant-Man technology, which allows its user to decrease in size but increase in strength.<ref name="ReedMcKay" />
+
+''Ant-Man'' is directed by [[Peyton Reed]] with a screenplay written by [[Edgar Wright]] & [[Joe Cornish]] and [[Adam McKay]] & [[Paul Rudd]], from a story by Wright & Cornish, that includes both [[Scott Lang (Marvel Cinematic Universe)|Scott Lang]] and Hank Pym.<ref name="ReedMcKay" /><ref name="AntManScreenwriters" /> Wright was initially slated to direct the film, but left the project in May 2014 due to creative differences.<ref name="WrightCornishAntMan" /><ref name="VarietyMay2014" /> In December 2013, Rudd was cast as Ant-Man,<ref name="RuddCast" /> followed in January 2014 with the casting of [[Michael Douglas]] as Pym.<ref name="Douglas" /> [[Pre-production]] started in October 2013,<ref name="AntManIndieWire" /> and principal photography took place from August to December 2014,<ref name="AntManFilmingEnd" /> in [[San Francisco]],<ref name="AntManFilming" /> at [[Pinewood Atlanta Studios]] in [[Fayette County, Georgia]],<ref name="AntManGeorgia" /> and [[Downtown Atlanta]].<ref name="AntManAtlanta" /> ''Ant-Man'' had its world premiere in Hollywood, Los Angeles, on June 29, 2015,<ref name="AntManWP" /> and was released in France on July 14,<ref name="AMInternational" /> and in the U.S. on July 17.<ref name="AntManReleaseDate" />
+
+The film is set several months after ''Age of Ultron''.<ref name="AntManTimeline" /> [[Hayley Atwell]] and [[John Slattery]] reprise their MCU roles as [[Peggy Carter (Marvel Cinematic Universe)|Peggy Carter]] and [[Howard Stark (Marvel Cinematic Universe)|Howard Stark]], respectively.<ref name="AtwellAntMan" /><ref name="SlatteryAntMan" /> Scott Lang attempts to infiltrate the new Avengers headquarters in Upstate New York featured in ''Age of Ultron'', and confronts Mackie's Wilson from ''The Winter Soldier''. McKay and Rudd decided to add Wilson to ''Ant-Man'' after watching that film.<ref name="AntManFalcon" /> The Russo brothers filmed the post-credit scene, which uses footage from ''[[Captain America: Civil War]]'' (2016),<ref name="AMPostCredit" /><ref name="AMPostCredit2" /> and features Mackie as Wilson, Evans as Rogers, and Stan as Barnes.<ref name="EvansStanAntMan" />
+
+== Short films ==
+{{Main|Marvel One-Shots}}
+[[Marvel One-Shots]] are a series of [[direct-to-video]] [[short film]]s that are included as special features in the MCU films' [[Blu-ray]] and [[digital distribution]] releases. They are designed to be self-contained stories that provide more backstory for characters or events introduced in the films.
+
+{{Table alignment}}
+{| class="wikitable plainrowheaders defaultcenter col2left" style="width: 99%;"
+|+ {{Screen reader-only|Phase Two short films}}
+! scope="col" | Film
+! scope="col" | U.S. release date
+! scope="col" | Director
+! scope="col" | Screenwriter
+! scope="col" | Producer
+! scope="col" | Home media release
+|-
+! scope="row" | ''[[Agent Carter (film)|Agent Carter]]''
+| {{Start date|2013|9|3}} (digital)<br />September 24, 2013 (physical)
+| [[Louis D'Esposito]]<ref name="CBRCarter" />
+| [[Eric Pearson]]<ref name="CBRCarter" />
+| rowspan="2" | [[Kevin Feige]]
+| ''[[Iron Man 3]]''
+|-
+! scope="row" | ''[[All Hail the King]]''
+| {{Start date|2014|2|4}} (digital)<br />February 25, 2014 (physical)
+| colspan="2" | [[Drew Pearce]]<ref name="Kingsley" />
+| ''[[Thor: The Dark World]]''
+|}
+
+== Timeline ==
+{{Main|Marvel Cinematic Universe timeline}}
+{{Marvel Cinematic Universe timeline|phase=Two|caption_note=''The First Avenger'' and ''The Avengers'' included for reference|rows=
+{{Marvel Cinematic Universe timeline/row|ends=y|year=1943–1945|(''The First Avenger'')}}
+{{Marvel Cinematic Universe timeline/row|year=1946|''Agent Carter''<ref name="CBRCarter" />}}
+{{Marvel Cinematic Universe timeline/row|break=y|year=1947–2011}}
+{{Marvel Cinematic Universe timeline/row|year=2012|span=2
+|(''The Avengers'')
+|''Iron Man 3''<ref name="10YearTimelineScreenRant" /><ref name="CapTWSSynopsis1" />
+}}
+{{Marvel Cinematic Universe timeline/row|year=2013|span=2
+|''All Hail the King''<ref name="Kingsley" />
+|''The Dark World''<ref name="EndgameTimeHeist" />
+}}
+{{Marvel Cinematic Universe timeline/row|year=2014|span=2
+|''The Winter Soldier''<ref name="10YearTimelineScreenRant" /><ref name="CapTWSSynopsis1" />
+|''Guardians of the Galaxy''<ref name="GotGTimeline" />
+}}
+{{Marvel Cinematic Universe timeline/row|ends=y|year=2015|span=2
+|''Age of Ultron''<ref name="10YearTimelineScreenRant" />
+|''Ant-Man''<ref name="10YearTimelineScreenRant" /><ref name="AntManTimeline" />
+}} 
+}}
+Each film in Phase Two is set roughly in real time relating to ''The Avengers'', simplifying the MCU timeline compared to the films of Phase One. ''Iron Man 3'' is set around six months after ''The Avengers'' during Christmas,<ref name="Phase1Timeline" /><ref name="IM3TimeFrame" /><ref name="CapTWSSynopsis1" /> ''Thor: The Dark World'' is set one year after it,<ref name="ThorTDWSynopsis1" /> and ''Captain America: The Winter Soldier'' is two years after.<ref name="CapTWSSynopsis1" /> ''Guardians of the Galaxy'' is explicitly set in 2014.<ref name="GotGTimeline" /> ''Avengers: Age of Ultron'' and ''Ant-Man'' end the phase in 2015, with several months between them as in real life.<ref name="AntManTimeline" />
+
+The One-Shot ''[[Agent Carter (film)|Agent Carter]]'' is set one year after ''[[Captain America: The First Avenger]]'' (2011),<ref name="CBRCarter" /> while ''[[All Hail the King]]'' takes place after ''Iron Man 3''.<ref name="Kingsley" />
+
+== Recurring cast and characters ==
+{{Main|List of Marvel Cinematic Universe film actors (The Infinity Saga)}}
+{{MCU cast indicator|type=film|tense=past|appeared=multiple Phase Two films, and have appeared in the billing block for at least one film|OS|C|V}}
+Characters are listed alphabetically by last name, as applicable.
+
+{| class="wikitable" style="text-align: center; width: 99%;"
+|+ {{Screen reader-only|Recurring cast and characters of Phase Two}}
+! scope="col" rowspan="2" style="width: 15%;" | Character
+! scope="colgroup" colspan="2" | [[List of American films of 2013|2013]]
+! scope="colgroup" colspan="2" | [[List of American films of 2014|2014]]
+! scope="colgroup" colspan="2" | [[List of American films of 2015|2015]]
+|-
+! scope="col" style="width: 14.2%;" | ''[[Iron Man 3]]''
+! scope="col" style="width: 14.2%;" | ''[[Thor: The Dark World|Thor:<br />{{small|The Dark World}}]]''
+! scope="col" style="width: 14.2%;" | ''[[Captain America: The Winter Soldier|Captain America:<br />{{small|The Winter Soldier}}]]''
+! scope="col" style="width: 14.2%;" | ''[[Guardians of the Galaxy (film)|Guardians of the Galaxy]]''
+! scope="col" style="width: 14.2%;" | ''[[Avengers: Age of Ultron|Avengers:<br />{{small|Age of Ultron}}]]''
+! scope="col" style="width: 14.2%;" | ''[[Ant-Man (film)|Ant-Man]]''
+|-
+! scope="row" | [[Bruce Banner (Marvel Cinematic Universe)|Bruce Banner<br />{{small|Hulk}}]]
+| [[Mark Ruffalo]]{{ref|cameo|C}}<ref name="RuffaloIM3" />
+| colspan="3" {{cEmpty}}
+| Mark Ruffalo<ref name="RuffaloAvengers2" />
+| {{cEmpty}}
+|-
+! scope="row" | [[Bucky Barnes (Marvel Cinematic Universe)|James "Bucky" Barnes<br />{{small|Winter Soldier}}]]
+| colspan="2" {{cEmpty}}
+| [[Sebastian Stan]]<ref name="Stan" />
+| colspan="2" {{cEmpty}}
+| Sebastian Stan{{ref|cameo|C}}<ref name="EvansStanAntMan" />
+|-
+! scope="row" | [[Peggy Carter (Marvel Cinematic Universe)|Peggy Carter]]{{ref|oneshot|OS}}
+| colspan="2" {{cEmpty}}
+| [[Hayley Atwell]]<ref name="Marvel.comTWS" />
+| {{cEmpty}}
+| colspan="2" | Hayley Atwell<ref name="AtwellAntMan" /><ref name="AtwellAoU" />
+|-
+! scope="row" | [[Nick Fury (Marvel Cinematic Universe)|Nick Fury]]
+| colspan="2" {{cEmpty}}
+| [[Samuel L. Jackson]]<ref name="EvansJacksonCapTWS" />
+| {{cEmpty}}
+| Samuel L. Jackson<ref name="JacksonAoU" />
+| {{cEmpty}}
+|-
+! scope="row" | [[Heimdall (Marvel Cinematic Universe)|Heimdall]]
+| {{cEmpty}}
+| [[Idris Elba]]<ref name="ElbaThorTDW" />
+| colspan="2" {{cEmpty}}
+| Idris Elba<ref name="ElbaAoU" />
+| {{cEmpty}}
+|-
+! scope="row" | [[Maria Hill (Marvel Cinematic Universe)|Maria Hill]]
+| colspan="2" {{cEmpty}}
+| [[Cobie Smulders]]<ref name="GrilloSmuldersCapTWS" />
+| {{cEmpty}}
+| Cobie Smulders<ref name="SmuldersAoU" />
+| {{cEmpty}}
+|-
+! scope="row" | [[Pietro Maximoff (Marvel Cinematic Universe)|Pietro Maximoff<br />{{small|Quicksilver}}]]
+| colspan="2" {{cEmpty}}
+| [[Aaron Taylor-Johnson]]{{ref|cameo|C}}<ref name="OlsenTaylorJohnsonCapTWS" />
+| {{cEmpty}}
+| Aaron Taylor-Johnson<ref name="OlsenTaylorJohnsonAoU" />
+| {{cEmpty}}
+|-
+! scope="row" | [[Wanda Maximoff (Marvel Cinematic Universe)|Wanda Maximoff]]
+| colspan="2" {{cEmpty}}
+| [[Elizabeth Olsen]]{{ref|cameo|C}}<ref name="OlsenTaylorJohnsonCapTWS" />
+| {{cEmpty}}
+| Elizabeth Olsen<ref name="OlsenTaylorJohnsonAoU" />
+| {{cEmpty}}
+|-
+! scope="row" | [[James Rhodes (Marvel Cinematic Universe)|James "Rhodey" Rhodes<br />{{small|War Machine / Iron Patriot}}]]
+| [[Don Cheadle]]<ref name="IM3ProductionPDF" />
+| colspan="3" {{cEmpty}}
+| Don Cheadle<ref name="CheadleAoU" /><ref name="SerkisAoU" />
+| {{cEmpty}}
+|-
+! scope="row" | [[Steve Rogers (Marvel Cinematic Universe)|Steve Rogers<br />{{small|Captain America}}]]
+| {{cEmpty}}
+| [[Chris Evans (actor)|Chris Evans]]{{ref|cameo|C}}{{efn|Chris Evans makes a cameo appearance in ''Thor: The Dark World'' as Loki masquerading as Captain America.<ref name="EvansThorTDW" />}}
+| Chris Evans<ref name="EvansJacksonCapTWS" />
+| {{cEmpty}}
+| Chris Evans<ref name="EvansAoU" />
+| Chris Evans{{ref|cameo|C}}<ref name="EvansStanAntMan" />
+|-
+! scope="row" | [[Natasha Romanoff (Marvel Cinematic Universe)|Natasha Romanoff<br />{{small|Black Widow}}]]
+| colspan="2" {{cEmpty}}
+| [[Scarlett Johansson]]<ref name="JohanssonCapTWS" />
+| {{cEmpty}}
+| Scarlett Johansson<ref name="JohanssonAoU" />
+| {{cEmpty}}
+|-
+! scope="row" | [[Erik Selvig]]
+| {{cEmpty}}
+| [[Stellan Skarsgård]]<ref name="SkarsgardThorTDW" />
+| colspan="2" {{cEmpty}}
+| Stellan Skarsgård<ref name="SkarsgardAoU" />
+| {{cEmpty}}
+|-
+! scope="row" | [[Tony Stark (Marvel Cinematic Universe)|Tony Stark<br />{{small|Iron Man}}]]
+| [[Robert Downey Jr.]]<ref name="DowneyIM3" />
+| colspan="3" {{cEmpty}}
+| Robert Downey Jr.<ref name="DowneyAvengers2&3" />
+| {{cEmpty}}
+|-
+! scope="row" | [[Thor (Marvel Cinematic Universe)|Thor]]
+| {{cEmpty}}
+| [[Chris Hemsworth]]<ref name="HemsworthThorTDW" />
+| colspan="2" {{cEmpty}}
+| Chris Hemsworth<ref name="HemsworthAoU" />
+| {{cEmpty}}
+|-
+! scope="row" | [[Taneleer Tivan (Marvel Cinematic Universe)|Taneleer Tivan<br />{{small|The Collector}}]]
+| {{cEmpty}}
+| [[Benicio del Toro]]{{ref|cameo|C|}}<ref name="DelToroThorTDW" />
+| {{cEmpty}}
+| Benicio del Toro<ref name="PressReleaseGotG" />
+| colspan="2" {{cEmpty}}
+|-
+! scope="row" | [[Vision (Marvel Cinematic Universe)|Vision]]<br />{{small|[[J.A.R.V.I.S.]]}}
+| [[Paul Bettany]]{{ref|voice|V}}<ref name="IM3ProductionPDF" />
+| colspan="3" {{cEmpty}}
+| Paul Bettany<ref name="BettanyAoU" />
+| {{cEmpty}}
+|-
+! scope="row" | [[Sam Wilson (Marvel Cinematic Universe)|Sam Wilson<br />{{small|Falcon}}]]
+| colspan="2" {{cEmpty}}
+| [[Anthony Mackie]]<ref name="StanMackieCapTWS" />
+| {{cEmpty}}
+| colspan="2" | Anthony Mackie<ref name="MackieAoU" /><ref name="MackieAnt-Man" />
+|}
+
+==Music==
+{{Transcluded section|Music of the Marvel Cinematic Universe}}
+{{#section:Music of the Marvel Cinematic Universe|Phase Two films}}
+
+== Home media ==
+{{Hatnote|Each film is linked to the "Home media" section of its article.}}
+{| class="wikitable plainrowheaders" style="text-align: left;"
+|+ {{Screen reader-only|Home media releases of Phase Two}}
+! scope="col" | Film
+! scope="col" | Digital release
+! scope="col" | DVD/Blu-ray release
+|-
+! scope="row" | ''[[Iron Man 3#Home media|Iron Man 3]]''
+| {{Start date|2013|9|3}}
+| {{Start date|2013|9|24}}
+|-
+! scope="row" | ''[[Thor: The Dark World#Home media|Thor: The Dark World]]''
+| {{Start date|2014|2|4}}
+| {{Start date|2014|2|25}}
+|-
+! scope="row" | ''[[Captain America: The Winter Soldier#Home media|Captain America: The Winter Soldier]]''
+| {{Start date|2014|8|19}}
+| {{Start date|2014|9|9}}
+|-
+! scope="row" | ''[[Guardians of the Galaxy (film)#Home media|Guardians of the Galaxy]]''
+| {{Start date|2014|11|18}}
+| {{Start date|2014|12|9}}
+|-
+! scope="row" | ''[[Avengers: Age of Ultron#Home media|Avengers: Age of Ultron]]''
+| {{Start date|2015|9|8}}
+| {{Start date|2015|10|2}}
+|-
+! scope="row" | ''[[Ant-Man (film)#Home media|Ant-Man]]''
+| {{Start date|2015|11|17}}
+| {{Start date|2015|12|8}}
+|}
+
+In July 2015, Marvel announced a 13-disc box set titled "Marvel Cinematic Universe: Phase Two Collection", for release on December 8, 2015, exclusive to [[Amazon.com]]. The box set includes all six of the Phase Two films on Blu-ray, Blu-ray 3D, and digital, in a replica of the Orb from ''Guardians of the Galaxy'', plus a bonus disc and exclusive memorabilia. The bonus disc includes all of the Marvel One-Shots with commentary, deleted scenes and pre-production features for each of the films, featurettes on the making of the post-credit scenes, and first looks at ''Captain America: Civil War'', ''[[Doctor Strange (2016 film)|Doctor Strange]]'' (2016), and ''[[Guardians of the Galaxy Vol. 2]]'' (2017).<ref name="PhaseTwoBoxset" /><ref name="PhaseTwoBoxset2" />
+
+==Reception==
+=== Box office performance ===
+{{Hatnote|Each film is linked to the "Box office" section of its article.}}
+<!-- UPDATE ACCESSDATE IN REF WHEN UPDATING A ROW -->
+{| class="wikitable plainrowheaders sortable" style="text-align: center;"
+|+ {{Screen reader-only|Box office performance of Phase Two}}
+! scope="col" rowspan="2" | Film
+! scope="col" rowspan="2" | U.S. release date
+! scope="col" colspan="3" class="sortable" | Box office gross
+! scope="col" colspan="2" style="text: wrap;" class="unsortable" | All-time ranking
+! scope="col" rowspan="2" | Budget
+! scope="col" rowspan="2" class="unsortable" | {{Refh}}
+|-
+! scope="col" | U.S. and Canada
+! scope="col" | Other territories
+! scope="col" | Worldwide
+! scope="col" class="sortable" | [[List of highest-grossing films in Canada and the United States#Not adjusted for inflation|U.S. and Canada]]<ref>{{#invoke:cite|web|title=Top Lifetime Grosses: Domestic |url=https://www.boxofficemojo.com/chart/top_lifetime_gross/ |url-status=live |archive-url=https://web.archive.org/web/20110622042131/http://boxofficemojo.com/alltime/domestic.htm?page=2&p=.htm |archive-date=June 22, 2011 |access-date=April 10, 2022 |website=[[Box Office Mojo]]}}</ref>
+! scope="col" class="sortable" | [[List of highest-grossing films#Highest-grossing films|Worldwide]]<ref>{{#invoke:cite|web|title=Top Lifetime Grosses: Worldwide |url=https://www.boxofficemojo.com/chart/ww_top_lifetime_gross/ |url-status=live |archive-url=https://web.archive.org/web/20221102012318/https://www.boxofficemojo.com/chart/ww_top_lifetime_gross/ |archive-date=November 2, 2022 |access-date=April 10, 2022 |website=[[Box Office Mojo]]}}</ref>
+|-<section begin=BoxOffice />
+! scope="row" | ''[[Iron Man 3#Box office|Iron Man 3]]''
+| {{#invoke:dts|main|2013|5|3}}
+| $409,013,994
+| $806,563,211
+| $1,215,577,205
+| 52
+| 33
+| $200&nbsp;million
+|<ref name="IM3BOM">{{#invoke:cite|web|title=Iron Man 3 |url=https://www.boxofficemojo.com/release/rl1532659201/ |url-status=live |archive-url=https://web.archive.org/web/20250101115320/https://www.boxofficemojo.com/release/rl1532659201/ |archive-date=January 1, 2025 |access-date=January 11, 2025 |website=[[Box Office Mojo]]}}</ref><ref name="FilmLA2013">{{Cite report |url=https://www.census.gov/history/pdf/filmla.pdf#page=13 |title=2013 Feature Film Production Report |page=11 |access-date=October 10, 2020 |archive-url=https://web.archive.org/web/20170723223427/https://www.census.gov/history/pdf/filmla.pdf |archive-date=July 23, 2017 |url-status=live |website=FilmLA}}</ref>
+|-
+! scope="row" | ''[[Thor: The Dark World#Box office|Thor: The Dark World]]''
+| {{#invoke:dts|main|2013|11|8}}
+| $206,362,140
+| $438,421,000
+| $644,783,140
+| 254
+| 188
+| $150–170&nbsp;million
+|<ref name="ThorTDWBOM">{{#invoke:cite|web|title=Thor: The Dark World |url=https://www.boxofficemojo.com/release/rl3111421441/ |url-status=live |archive-url=https://web.archive.org/web/20241213143253/https://www.boxofficemojo.com/release/rl3111421441/ |archive-date=December 13, 2024 |access-date=January 11, 2025 |website=[[Box Office Mojo]]}}</ref><ref name="FilmLA2013" /><ref name="TheNumbersThorTDW">{{Cite The Numbers |id=Thor-The-Dark-World |title=Thor: The Dark World |access-date=June 20, 2021}}</ref>
+|-
+! scope="row" | ''[[Captain America: The Winter Soldier#Box office|Captain America: The Winter Soldier]]''
+| {{#invoke:dts|main|2014|4|4}}
+| $259,766,572
+| $454,654,931
+| $714,421,503
+| 161
+| 158
+| $170–177&nbsp;million
+|<ref name="CapTWSBOM">{{#invoke:cite|web|title=Captain America: The Winter Soldier |url=https://www.boxofficemojo.com/release/rl3194193409/ |url-status=live |archive-url=https://web.archive.org/web/20241216035820/https://www.boxofficemojo.com/release/rl3194193409/ |archive-date=December 16, 2024 |access-date=January 11, 2025 |website=[[Box Office Mojo]]}}</ref>
+|-
+! scope="row" | ''[[Guardians of the Galaxy (film)#Box office|Guardians of the Galaxy]]''
+| {{#invoke:dts|main|2014|8|1}}
+| $333,718,600
+| $439,631,547
+| $773,350,147
+| 98
+| 133
+| $170&nbsp;million
+|<ref name="GotGBOM">{{#invoke:cite|web|title=Guardians of the Galaxy |url=https://www.boxofficemojo.com/title/tt2015381/ |url-status=live |archive-url=https://web.archive.org/web/20250101115419/https://www.boxofficemojo.com/title/tt2015381/ |archive-date=January 1, 2025 |access-date=January 11, 2025 |website=[[Box Office Mojo]]}}</ref><ref name="FilmLA2014">{{Cite report |url=https://www.filmla.com/wp-content/uploads/2017/10/2014_FeatureFilm_study_v10_WEB.pdf#page7 |title=2014 Feature Film Study |page=17 |access-date=November 11, 2017 |archive-url=https://web.archive.org/web/20171112021806/https://www.filmla.com/wp-content/uploads/2017/10/2014_FeatureFilm_study_v10_WEB.pdf#page7 |archive-date=November 12, 2017 |url-status=live |website=FilmLA}}</ref>
+|-
+! scope="row" | ''[[Avengers: Age of Ultron#Box office|Avengers: Age of Ultron]]''
+| {{#invoke:dts|main|2015|5|1}}
+| $459,005,868
+| $946,012,180
+| $1,405,018,048
+| 33
+| 21
+| $250–444&nbsp;million
+|<ref name="AAoUBOM">{{cite Box Office Mojo |id=2395427 |title=Avengers: Age of Ultron |access-date=March 1, 2021}}</ref><ref name="TheNumbersAAoU">{{cite the numbers|id=Avengers-Age-of-Ultron|title=Avengers: Age of Ultron|access-date=April 11, 2022|archive-date=February 8, 2021|archive-url=https://web.archive.org/web/20210208115149/https://www.the-numbers.com/movie/Avengers-Age-of-Ultron|url-status=live}}</ref>
+|-
+! scope="row" | ''[[Ant-Man (film)#Box office|Ant-Man]]''
+| {{#invoke:dts|main|2015|7|17}}
+| $180,202,163
+| $339,109,802
+| $519,311,965
+| 324
+| 271
+| $130&nbsp;million
+|<ref name="AMBOM">{{#invoke:cite|web|title=Ant-Man |url=https://www.boxofficemojo.com/movies/?id=antman.htm |url-status=live |archive-url=https://web.archive.org/web/20170314000009/http://www.boxofficemojo.com/movies/?id=antman.htm |archive-date=March 14, 2017 |access-date=July 26, 2020 |website=[[Box Office Mojo]]}}</ref><ref name="FilmLA2015">{{Cite report |url=https://www.filmla.com/wp-content/uploads/2018/04/2015_film_study_v5_WEB.pdf |title=2015 Feature Film Study |access-date=April 11, 2022 |archive-url=https://web.archive.org/web/20180430182046/https://www.filmla.com/wp-content/uploads/2018/04/2015_film_study_v5_WEB.pdf |archive-date=April 30, 2018 |url-status=dead |website=FilmLA|date=2015}}</ref><section end="BoxOffice" />
+|-style="font-weight: bold;"
+! scope="col" colspan="2"|Total
+! ${{val|fmt=commas|{{#expr:409013994<!--IM3-->+206362140<!--THOR:TDW-->+259766572<!--CAP:TWS-->+333718600<!--GotG-->+459005868<!--AAoU-->+180202163<!--ANTMAN-->}}}}
+! ${{val|fmt=commas|{{#expr:806563211<!--IM3-->+438421000<!--THOR:TDW-->+454654931<!--CAP:TWS-->+439601585<!--GotG-->+946012048<!--AAoU-->+339109802<!--ANTMAN-->}}}}
+! ${{val|fmt=commas|{{#expr:1215577205<!--IM3-->+644783140<!--THOR:TDW-->+714421503<!--CAP:TWS-->+773350147<!--GotG-->+1405018048<!--AAoU-->+519311965<!--ANTMAN-->}}}}
+! –
+! –
+! $1.07–1.291&nbsp;billion
+!
+|}
+
+=== Critical and public response ===
+{{Hatnote|Each film is linked to the "Critical response" section of its article.}}
+{| class="wikitable plainrowheaders sortable" style="text-align: center;"
+|+ {{Screen reader-only|Critical and public response of Phase Two}}
+! scope="col" rowspan="2" | Film
+! scope="col" colspan="2" | Critical
+! scope="col" colspan="2" | Public
+|-
+! scope="col" | [[Rotten Tomatoes]]
+! scope="col" | [[Metacritic]]
+! scope="col" | [[CinemaScore]]
+! scope="col" | [[PostTrak]]
+|-<section begin=Response /><section begin=IM3Response />
+! scope="row" | ''[[Iron Man 3#Critical response|Iron Man 3]]''
+| {{RT data|table|title=Iron Man 3}}<ref>{{Cite Rotten Tomatoes |id=iron_man_3/ |type=m |title=Iron Man 3 |access-date={{RT data|access date|title=Iron Man 3}}}}{{cbignore}}</ref><noinclude>{{RT data|edit|title=Iron Man 3}}</noinclude>
+| 62 (44 reviews)<ref>{{Cite Metacritic |id=iron-man-3 |type=m |title=Iron Man 3 |access-date=May 4, 2022}}{{cbignore}}</ref>
+| {{sort grade|A}}<ref name="IM3PubRes">{{#invoke:cite|web|last=Finke |first=Nikki |author-link=Nikki Finke |date=May 5, 2013 |title='Iron Man 3' Breaks Records: $175.3M Sets 2nd Biggest Domestic Opening Weekend; Worldwide Totals Franchise Best $680.1M |url=https://deadline.com/2013/05/iron-man-3-21-5m-in-china-breaks-all-opening-day-records-263-6m-international-total-without-may-day-yet-u-s-canada-165m-180m-debut-expected-this-weekend-488461/ |url-status=live |archive-url=https://web.archive.org/web/20220429191447/https://deadline.com/2013/05/iron-man-3-21-5m-in-china-breaks-all-opening-day-records-263-6m-international-total-without-may-day-yet-u-s-canada-165m-180m-debut-expected-this-weekend-488461/ |archive-date=April 29, 2022 |access-date=May 4, 2022 |website=[[Deadline Hollywood]]}}</ref><section end=IM3Response />
+| {{N/A}}
+|-<section begin=Thor2Response />
+! scope="row" | ''[[Thor: The Dark World#Critical response|Thor: The Dark World]]''
+| {{RT data|table|title=Thor: The Dark World}}<ref>{{Cite Rotten Tomatoes |id=thor_the_dark_world/ |type=m |title=Thor: The Dark World |access-date={{RT data|access date|title=Thor: The Dark World}}}}{{cbignore}}</ref><noinclude>{{RT data|edit|title=Thor: The Dark World}}</noinclude>
+| 54 (44 reviews)<ref>{{Cite Metacritic |id=thor-the-dark-world |type=m |title=Thor: The Dark World |access-date=May 4, 2022}}{{cbignore}}</ref>
+| {{sort grade|A−}}<ref name="ThorPubRes">{{#invoke:cite|web|last=D'Alessandro |first=Anthony |date=November 6, 2017 |title='Thor: Ragnarok's Strong Sunday Bulks Marvel Pic To $122.7M Opening – Monday Final |url=https://deadline.com/2017/11/thor-ragnarok-a-bad-moms-christmas-huge-box-office-weekend-1202200942/ |url-status=live |archive-url=https://web.archive.org/web/20171103092815/http://deadline.com/2017/11/thor-ragnarok-a-bad-moms-christmas-huge-box-office-weekend-1202200942/ |archive-date=November 3, 2017 |access-date=May 4, 2022 |website=[[Deadline Hollywood]]}}</ref><section end=Thor2Response />
+| {{N/A}}
+|-<section begin=CA2Response />
+! scope="row" | ''[[Captain America: The Winter Soldier#Critical response|Captain America: The Winter Soldier]]''
+| {{RT data|table|title=Captain America: The Winter Soldier}}<ref>{{Cite Rotten Tomatoes |id=captain_america_the_winter_soldier_2014/ |type=m |title=Captain America: The Winter Soldier |access-date={{RT data|access date|title=Captain America: The Winter Soldier}}}}{{cbignore}}</ref><noinclude>{{RT data|edit|title=Captain America: The Winter Soldier}}</noinclude>
+| 70 (48 reviews)<ref>{{Cite Metacritic |id=captain-america-the-winter-soldier |type=m |title=Captain America: The Winter Soldier |access-date=May 4, 2022}}{{cbignore}}</ref>
+| {{sort grade|A}}<ref name="CAWSPubRes">{{Cite magazine |last=Sperling |first=Nicole |date=April 5, 2014 |title=Box office update: 'Captain America' supersizes Friday's box office with $37 million |url=http://insidemovies.ew.com/2014/04/05/box-office-update-captain-america-supersizes-fridays-box-office-with-37-million/ |url-status=live |archive-url=https://web.archive.org/web/20140405171827/http://insidemovies.ew.com/2014/04/05/box-office-update-captain-america-supersizes-fridays-box-office-with-37-million/ |archive-date=April 5, 2014 |access-date=May 4, 2022 |magazine=[[Entertainment Weekly]]}}</ref><section end=CA2Response />
+| {{N/A}}
+|-<section begin=GotG1Response />
+! scope="row" | ''[[Guardians of the Galaxy (film)#Critical response|Guardians of the Galaxy]]''
+| {{RT data|table|title=Guardians of the Galaxy (film)}}<ref>{{Cite Rotten Tomatoes |id=guardians_of_the_galaxy/ |type=m |title=Guardians of the Galaxy |access-date={{RT data|access date|title=Guardians of the Galaxy (film)}}}}{{cbignore}}</ref><noinclude>{{RT data|edit|title=Guardians of the Galaxy (film)}}</noinclude>
+| 76 (53 reviews)<ref>{{Cite Metacritic |id=guardians-of-the-galaxy |type=m |title=Guardians of the Galaxy |access-date=May 4, 2022}}{{cbignore}}</ref>
+| {{sort grade|A}}<ref name="GotG1Response">{{#invoke:cite|web|last=McClintock |first=Pamela |date=August 2, 2014 |title=Box Office: 'Guardians of the Galaxy' Zooms to $37.8M Friday for Likely $92M Debut |url=https://www.hollywoodreporter.com/movies/movie-news/box-office-guardians-galaxy-zooms-723026/ |url-status=live |archive-url=https://web.archive.org/web/20210709184404/https://www.hollywoodreporter.com/movies/movie-news/box-office-guardians-galaxy-zooms-723026/ |archive-date=July 9, 2021 |access-date=January 11, 2025 |website=[[The Hollywood Reporter]]}}</ref><section end=GotG1Response />
+| 90%<ref name="GotG2PubRes">{{#invoke:cite|web|last=D'Alessandro |first=Anthony |date=May 7, 2017 |title='Guardians Vol. 2' Soars To $145M Weekend Opening After $51M+ Super Saturday – Sunday Update |url=https://deadline.com/2017/05/guardians-of-the-galaxy-vol-2-box-office-opening-summer-season-kickoff-1202084714/ |url-status=live |archive-url=https://web.archive.org/web/20170510074223/http://deadline.com/2017/05/guardians-of-the-galaxy-vol-2-box-office-opening-summer-season-kickoff-1202084714/ |archive-date=May 10, 2017 |access-date=May 4, 2022 |website=[[Deadline Hollywood]]}}</ref>
+|-<section begin=Avengers2Response />
+! scope="row" | ''[[Avengers: Age of Ultron#Critical response|Avengers: Age of Ultron]]''
+| {{RT data|table|title=Avengers: Age of Ultron}}<ref>{{Cite Rotten Tomatoes |id=avengers_age_of_ultron |type=m |title=Avengers: Age of Ultron |access-date={{RT data|access date|title=Avengers: Age of Ultron}}}}{{cbignore}}</ref><noinclude>{{RT data|edit|title=Avengers: Age of Ultron}}</noinclude>
+| 66 (49 reviews)<ref>{{Cite Metacritic |id=avengers-age-of-ultron |type=movie |title=Avengers: Age of Ultron |access-date=May 4, 2022}}{{cbignore}}</ref>
+| {{sort grade|A}}<ref name="CWPubRes">{{#invoke:cite|web|last=D'Alessandro |first=Anthony |date=May 9, 2016 |title=Why 'Captain America: Civil War' Is Poised To Be This Summer's Top-Grossing Live-Action Film: B.O. Postmortem |url=https://deadline.com/2016/05/captain-america-civil-war-opening-weekend-box-office-summer-records-1201750394/ |url-status=live |archive-url=https://web.archive.org/web/20160507055919/http://deadline.com/2016/05/captain-america-civil-war-opening-weekend-box-office-summer-records-1201750394/ |archive-date=May 7, 2016 |access-date=May 4, 2022 |website=[[Deadline Hollywood]]}}</ref><section end=Avengers2Response />
+| 90%<ref name="CWPubRes" />
+|-<section begin=AntManResponse />
+! scope="row" | ''[[Ant-Man (film)#Critical response|Ant-Man]]''
+| {{RT data|table|title=Ant-Man (film)}}<ref>{{Cite Rotten Tomatoes |id=antman |type=m |title=Ant-Man |access-date={{RT data|access date|title=Ant-Man (film)}}}}{{cbignore}}</ref><noinclude>{{RT data|edit|title=Ant-Man (film)}}</noinclude>
+| 64 (44 reviews)<ref>{{Cite Metacritic |id=ant-man |type=m |title=Ant-Man |access-date=May 4, 2022}}{{cbignore}}</ref>
+| {{sort grade|A}}<ref name="AMPubRes">{{#invoke:cite|web|last=D'Alessandro |first=Anthony |date=July 19, 2015 |title='Ant-Man' Smaller Than 'Thor' & 'Captain America'; 'Trainwreck' Second High For Judd Apatow – Sunday Final Update |url=https://deadline.com/2015/07/ant-man-trainwreck-amy-schumer-box-office-1201478786/ |url-status=live |archive-url=https://web.archive.org/web/20150718011758/http://deadline.com/2015/07/ant-man-trainwreck-amy-schumer-box-office-1201478786/ |archive-date=July 18, 2015 |access-date=May 4, 2022 |website=[[Deadline Hollywood]]}}</ref><section end=AntManResponse />
+| {{N/A}}
+|-<section end=Response />
+|}
+
+Liam Gaughan at ''[[Collider (website)|Collider]]'' described Phase Two as a "fascinating Marvel era" that focused on developing the franchise's main characters after their introductions in Phase One. He ranked ''The Winter Soldier'' as the best film, enjoying its political commentary and action sequences, and also praised the team dynamic of ''Guardians of the Galaxy'' as well as the depiction of the [[Mandarin (Marvel Cinematic Universe)|Mandarin]] in ''Iron Man 3''. Gaughan ranked ''The Dark World'' as the worst film and criticized some antagonists—Malekith, Ronan, and Darren Cross—for being underdeveloped.<ref name="ColliderRetrospective" /> Looking back on positive elements of the phase, Kevin DelSignore of ''[[Comic Book Resources]]'' said it took "bold chances and the movies were highly entertaining, making this lot of MCU movies quite rewatchable". He praised different parts of each film and said ''The Winter Soldier'' was the best "non-team-up" film from the MCU.<ref name="CBRRetrospective2" /> Looking at some negative elements of the phase, also for ''Comic Book Resources'', David Harth said the "MCU formula [and homogenization] took full effect". He criticized the visual effects-heavy climaxes of each film. Though he praised ''The Winter Soldier'', Harth felt it highlighted the flaws of the other films in the phase.<ref name="CBRRetrospective" /> Writing for ''[[CinemaBlend]]'', Alexandra Ramos was more positive about the phase. She praised the exploration of Stark's mental health in ''Iron Man 3'', said ''The Winter Soldier'' "bridged the gap between superhero movies and compelling drama", and found ''Age of Ultron'' to be underrated with a "gripping villain" and interesting new characters.<ref name="CinemaBlendRetrospective2" />
+
+Several commentators have used ranked lists when revisiting the MCU phases. After [[Marvel Cinematic Universe: Phase Four|Phase Four]] was released, Jeff Ames of ''[[ComingSoon.net]]'' placed Phase Two second-best after [[Marvel Cinematic Universe: Phase Three|Phase Three]]. He felt the phase stumbled with ''The Dark World'' and ''Age of Ultron'', but was positive about the other films and particularly praised ''The Winter Soldier''. Ames stated, "If Joss Whedon gave the MCU its voice [with ''The Avengers''], the Russos packed it full of muscle" with ''The Winter Soldier''.<ref name="CSRetrospective" /> In contrast, Rich Knight at ''[[CinemaBlend]]'' listed Phase Two last on his list and said the reasoning was "pretty clear", pointing to polarized fan responses to ''Iron Man 3'' and its Mandarin twist, arguably "the very worst Marvel movie" in ''The Dark World'', and the "not-as-good follow-up" ''Age of Ultron''. Knight was more positive about the other films, particularly ''The Winter Soldier'', but said while the phase "had its high points, the low points make it feel pretty lopsided... Not every phase can be the best."<ref name="CinemaBlendRetrospective" /> After [[Marvel Cinematic Universe: Phase Five|Phase Five]] was released, ''[[The Mary Sue]]''{{'s}} Rachel Ulatowski also listed Phase Two last on her list. She said it had the least cohesive overarching storyline of all the phases, trying to continue individual franchises while also starting new ones and not coming together in ''Age of Ultron'' as well as Phase One was concluded in ''The Avengers''. Ulatowski was critical of the quality of the films, particularly ''The Dark World'' and ''Age of Ultron'', but did praise ''The Winter Soldier'' and ''Guardians of the Galaxy''. She said those two films "couldn't hold up the disjointed and mediocre" phase.<ref name="MarySueRetrospective" />
+
+=== Accolades ===
+{{Further|List of accolades received by Marvel Cinematic Universe films}}
+The films of Phase Two were nominated for four [[Academy Awards]],<ref name="Phase2Oscars" /> three [[British Academy Film Awards|BAFTA Awards]],<ref name="Phase2BAFTAs" /> one [[Grammy Award]],<ref name="Phase2Grammys" /> forty [[Saturn Awards]] (winning nine),<ref name="Phase2Saturns" /> four [[Hugo Award]]s (winning one),<ref name="Phase2Hugos" /> twenty-two [[MTV Movie & TV Awards]],<ref name="Phase2MTVAwards" /> and fourteen [[Visual Effects Society]] Awards,<ref name="Phase2VESAwards" /> among others.
+
+==Tie-in media==
+===''WHIH Newsfront''===
+{{Main|WHIH Newsfront}}
+''WHIH Newsfront'' is an in-universe current affairs show that serves as a [[viral marketing]] campaign for some of the MCU films, created in partnership with Google for [[YouTube]].<ref name="WHIHPromo" /><ref name="BibbReveal" /> The campaign is an extension of the fictional news network WHIH World News, which is seen reporting on major events in the MCU.<ref name="WHIHWorldNews" /> [[Leslie Bibb]] reprises her role as [[Christine Everhart (Marvel Cinematic Universe)|Christine Everhart]] from the ''Iron Man'' films.<ref name="BibbReveal" /> The initial videos released during July 2015 focus on the immediate aftermath of ''Age of Ultron'' while leading up to the events of ''Ant-Man'', with [[Corey Stoll]] and Paul Rudd appearing in their respective roles of [[Darren Cross (Marvel Cinematic Universe)|Darren Cross]] and Scott Lang from the latter.<ref name="AMWHIH" />
+
+=== Comic books ===
+{{Main|Marvel Cinematic Universe tie-in comics}}
+{{Transcluded section|source=Marvel Cinematic Universe tie-in comics|table=yes}}
+{| class="wikitable plainrowheaders" style="text-align: center; width: 99%;"
+|+ {{Screen reader-only|Tie-in comics of Phase Two}}
+|-
+! scope="col" rowspan="2" | Title
+! scope="col" rowspan="2" | {{Abbr|No.|Number}} of<br />issues
+! scope="col" colspan="2" | Publication date
+! scope="col" rowspan="2" | Writer(s)
+! scope="col" rowspan="2" | Artist(s)
+|-
+! scope="col" | First published
+! scope="col" | Last published
+|-
+{{#section:Marvel Cinematic Universe tie-in comics|"Phase 2"}}
+|}
+
+=== Video games ===
+{{Transcluded section|Marvel Cinematic Universe#Video game tie-ins}}
+{{Table alignment}}
+{| class="wikitable plainrowheaders defaultcenter col2left" style="width: 99%;"
+|+ {{Screen reader-only|Tie-in video games of Phase Two}}
+|-
+! scope="col" | Title
+! scope="col" | U.S. release date
+! scope="col" | Publisher
+! scope="col" | Developer
+! scope="col" | Platforms
+|-
+{{#section:Marvel Cinematic Universe|"Phase2"}}
+|-
+{{#section:Marvel Cinematic Universe|"LEGOMarvelAvengers"}}
+|}
+
+== Notes ==
+<templatestyles src="Reflist/styles.css" /><div class="reflist reflist-lower-alpha"><references group="lower-alpha" /></div>
+
+== References ==
+<references>
+
+<!-- DEVELOPMENT -->
+
+<ref name="IM3DistribDispute">{{#invoke:cite|web|last=Frankel |first=Daniel |date=May 10, 2010 |title=Will There Be an 'Iron Man 3' — and Whose Will It Be? |url=https://www.thewrap.com/will-there-be-iron-man-3-and-whose-will-it-be-17187/ |url-status=live |archive-url=https://web.archive.org/web/20200808213640/https://www.thewrap.com/will-there-be-iron-man-3-and-whose-will-it-be-17187/ |archive-date=August 8, 2020 |access-date=October 21, 2020 |website=[[TheWrap]]}}</ref>
+
+<ref name="IM3DistribDisney">{{#invoke:cite|web|last=Frankel |first=Daniel |date=October 18, 2010 |title=Disney to Distribute 'Iron Man 3,' 'Avengers'; Sets Release Dates (Updated) |url=https://www.thewrap.com/disney-distribute-iron-man-3-and-avengers-21795/ |url-status=live |archive-url=https://web.archive.org/web/20190924083530/https://www.thewrap.com/disney-distribute-iron-man-3-and-avengers-21795/ |archive-date=September 24, 2019 |access-date=October 21, 2020 |website=[[TheWrap]]}}</ref>
+
+<ref name="ComicCon2011">{{#invoke:cite|web|last=Szalai |first=Georg |date=October 15, 2011 |title={{-'}}Avengers' Producer Hints at Sequel at New York Comic-Con |url=https://www.hollywoodreporter.com/movies/movie-news/avengers-sequel-comic-con-mark-ruffalo-249014/ |url-status=live |archive-url=https://web.archive.org/web/20210517111701/https://www.hollywoodreporter.com/movies/movie-news/avengers-sequel-comic-con-mark-ruffalo-249014/ |archive-date=May 17, 2021 |access-date=January 11, 2025 |website=[[The Hollywood Reporter]]}}</ref>
+
+<ref name="Phase2Slate">{{#invoke:cite|web|last=Kit |first=Borys |date=July 14, 2012 |title=Comic-Con 2012: Marvel Names 'Avengers' Follow-Ups; Robert Downey Jr. Makes Surprise Appearance |url=https://www.hollywoodreporter.com/heat-vision/comic-con-2012-marvel-movies-robert-downey-jr-349346 |url-status=live |archive-url=https://web.archive.org/web/20120717012653/https://www.hollywoodreporter.com/heat-vision/comic-con-2012-marvel-movies-robert-downey-jr-349346 |archive-date=July 17, 2012 |access-date=February 17, 2020 |website=[[The Hollywood Reporter]]}}</ref>
+
+<ref name="AntManPhase2">{{#invoke:cite|web|last=Sciretta |first=Peter |date=October 28, 2014 |title=Watch: All Of Your Marvel Phase 3 Questions Answered By Marvel Head Kevin Feige |url=https://www.slashfilm.com/marvel-phase-3-kevin-feige/ |url-status=live |archive-url=https://web.archive.org/web/20141029031302/http://www.slashfilm.com/marvel-phase-3-kevin-feige/ |archive-date=October 29, 2014 |access-date=October 30, 2014 |website=[[/Film]]}}</ref>
+
+<ref name="ImaginaryForces">{{#invoke:cite|web|last=Failes |first=Ian |date=November 18, 2013 |title=The dark side: behind the VFX of Thor: The Dark World |url=https://www.fxguide.com/fxfeatured/the-dark-side-behind-the-vfx-of-thor-the-dark-world/ |url-status=live |archive-url=https://web.archive.org/web/20190823231702/https://www.fxguide.com/fxfeatured/the-dark-side-behind-the-vfx-of-thor-the-dark-world/ |archive-date=August 23, 2019 |access-date=January 11, 2025 |website=[[Fxguide]]}}</ref>
+
+<ref name="LogoFanfare">{{#invoke:cite|web|last=Strom |first=Marc |date=November 12, 2013 |title=Introducing the New Marvel Studios Logo |url=http://marvel.com/news/story/21508/introducing_the_new_marvel_studios_logo |url-status=dead |archive-url=https://web.archive.org/web/20131113054759/https://www.marvel.com/news/story/21508/introducing_the_new_marvel_studios_logo |archive-date=November 13, 2013 |access-date=November 12, 2013 |website=[[Marvel.com]]}}</ref>
+
+<ref name="DigitalSpyPhases">{{#invoke:cite|web|last1=Sandwell |first1=Ian |last2=Longridge |first2=Chris |date=November 10, 2023 |title=Marvel's 'Phases' explained: What is Phase 5? What happened in Phase 3? |url=https://www.digitalspy.com/movies/a871567/marvel-phase-4-3-2-1-mcu/ |url-status=live |archive-url=https://web.archive.org/web/20231114110405/https://www.digitalspy.com/movies/a871567/marvel-phase-4-3-2-1-mcu/ |archive-date=November 14, 2023 |access-date=November 14, 2023 |website=[[Digital Spy]]}}</ref>
+
+<ref name="InfinityStonesMay2015">{{#invoke:cite|web|last=Acuna |first=Kristen |date=May 1, 2015 |title=There is one mid-credits scene in 'Avengers: Age of Ultron' – Here's what it means for future Marvel movies |url=http://www.businessinsider.com/avengers-age-of-ultron-end-credits-2015-4 |url-status=live |archive-url=https://web.archive.org/web/20150501190053/http://www.businessinsider.com/avengers-age-of-ultron-end-credits-2015-4 |archive-date=May 1, 2015 |access-date=May 1, 2015 |website=[[Business Insider]]}}</ref>
+
+<ref name="Phase1Timeline">{{#invoke:cite|web|last=Eisenberg |first=Eric |date=April 27, 2017 |title=Why Marvel Movies Don't Overlap Like They Used To, According To Kevin Feige |url=https://www.cinemablend.com/news/1652489/why-marvel-movies-dont-overlap-like-they-used-to-according-to-kevin-feige |url-status=live |archive-url=https://web.archive.org/web/20170428050856/http://www.cinemablend.com/news/1652489/why-marvel-movies-dont-overlap-like-they-used-to-according-to-kevin-feige |archive-date=April 28, 2017 |access-date=July 30, 2019 |website=[[CinemaBlend]]}}</ref>
+
+<ref name="WhedonConsultDeal">{{#invoke:cite|web|last=Fischer |first=Russ |date=August 8, 2012 |title=Marvel Has Joss Whedon on Contract Through 2015 |url=https://www.slashfilm.com/marvel-statement-joss-whedons-exclusive-contract-2015/ |url-status=live |archive-url=https://web.archive.org/web/20141027030419/http://www.slashfilm.com/marvel-statement-joss-whedons-exclusive-contract-2015/ |archive-date=October 27, 2014 |access-date=August 7, 2014 |website=[[/Film]]}}</ref>
+
+<ref name="WhedonConsultQuote">{{#invoke:cite|web|last=Yamato |first=Jen |date=March 7, 2013 |title=Joss Whedon Q&A on Eve of SXSW |url=https://deadline.com/2013/03/sxsw-interview-joss-whedon-avengers-marvel-much-ado-about-nothin-447149/ |url-status=live |archive-url=https://web.archive.org/web/20140520143051/http://www.deadline.com/2013/03/sxsw-interview-joss-whedon-avengers-marvel-much-ado-about-nothin/ |archive-date=May 20, 2014 |access-date=August 7, 2014 |website=[[Deadline Hollywood]]}}</ref>
+
+<ref name="WhedonConsultInterview">{{Cite magazine |last=Franklin |first=Oliver |date=June 13, 2013 |title=GQ&A: Joss Whedon on S.H.I.E.LD, Shakespeare and Star Wars |url=http://www.gq-magazine.co.uk/entertainment/articles/2013-06/13/joss-whedon-interview-avengers-2-shield |url-status=dead |archive-url=https://web.archive.org/web/20141027014818/http://www.gq-magazine.co.uk/entertainment/articles/2013-06/13/joss-whedon-interview-avengers-2-shield |archive-date=October 27, 2014 |access-date=September 18, 2014 |magazine=[[GQ]]}}</ref>
+
+<ref name="FeigeAntManPhase2">{{#invoke:cite|web|last=Lussier |first=Germain |date=April 11, 2015 |title=Kevin Feige Explains 'Ant-Man's' MCU Significance; New Trailer Out Monday |url=https://www.slashfilm.com/kevin-feige-ant-man-marvel-cinematic-universe/ |url-status=live |archive-url=https://web.archive.org/web/20150415072206/http://www.slashfilm.com/kevin-feige-ant-man-marvel-cinematic-universe/ |archive-date=April 15, 2015 |access-date=April 13, 2015 |website=[[/Film]]}}</ref>
+
+<ref name="StarWarsReference">{{#invoke:cite|web|last=Eisenberg |first=Eric |date=April 21, 2015 |title=Marvel Secretly Cuts Off Hands As A Star Wars Tribute, Here's Proof |url=https://www.cinemablend.com/new/Marvel-Secretly-Cuts-Off-Hands-Star-Wars-Tribute-Here-Proof-70906.html |url-status=live |archive-url=https://web.archive.org/web/20150424231158/https://www.cinemablend.com/new/Marvel-Secretly-Cuts-Off-Hands-Star-Wars-Tribute-Here-Proof-70906.html |archive-date=April 24, 2015 |access-date=June 4, 2025 |website=[[CinemaBlend]]}}</ref>
+
+<!-- IRON MAN 3 -->
+
+<ref name="IM3Synopsis">{{#invoke:cite|web|date=October 18, 2012 |title=Official Iron Man 3 Synopsis Reveals Stark's Personal Crisis |url=http://blastr.com/2012/10/iron-man-3-synopsis-revea.php |url-status=dead |archive-url=https://web.archive.org/web/20121213063647/http://blastr.com/2012/10/iron-man-3-synopsis-revea.php |archive-date=December 13, 2012 |access-date=December 14, 2012 |website=[[Blastr.com]]}}</ref>
+
+<ref name="IM3ReleaseDate">{{Cite magazine |last=Ward |first=Kate |date=October 18, 2010 |title='Iron Man 3' to come to theaters in 2013 |url=http://news-briefs.ew.com/2010/10/18/iron-man-3-to-come-to-theaters-2013/ |url-status=live |archive-url=https://web.archive.org/web/20120401214828/http://news-briefs.ew.com/2010/10/18/iron-man-3-to-come-to-theaters-2013/ |archive-date=April 1, 2012 |access-date=September 3, 2012 |magazine=[[Entertainment Weekly]]}}</ref>
+
+<ref name="Feb2011ShaneBlack">{{#invoke:cite|web|last1=Finke |first1=Nikki |author-link1=Nikki Finke |last2=Fleming |first2=Mike |date=February 17, 2011 |title=Shane Black To Direct Marvel's 'Iron Man 3' |url=https://deadline.com/2011/02/shane-black-to-direct-marvels-iron-man-3-107290/ |url-status=live |archive-url=https://web.archive.org/web/20121006111437/http://www.deadline.com/2011/02/shane-black-to-direct-marvels-iron-man-3/ |archive-date=October 6, 2012 |access-date=September 3, 2012 |website=[[Deadline Hollywood]]}}</ref>
+
+<ref name="IM3FilmingNC">{{#invoke:cite|web|last=Goldberg |first=Matt |date=May 30, 2012 |title=Ben Kingsley to Play the Mandarin in 'Iron Man 3'? Plus First Photos from the Set |url=https://collider.com/iron-man-3-ben-kingsley-mandarin/169986/ |url-status=dead |archive-url=https://web.archive.org/web/20120901232747/http://collider.com/iron-man-3-ben-kingsley-mandarin/169986 |archive-date=September 1, 2012 |access-date=May 30, 2012 |website=[[Collider (website)|Collider]]}}</ref>
+
+<ref name="IM3FilmingFlorida">{{Cite magazine |last=Breznican |first=Anthony |date=October 2, 2012 |title='Iron Man 3' back underway after Robert Downey Jr. injury |url=http://insidemovies.ew.com/2012/10/02/iron-man-3-back-underway/ |url-status=live |archive-url=https://web.archive.org/web/20121004051818/http://insidemovies.ew.com/2012/10/02/iron-man-3-back-underway/ |archive-date=October 4, 2012 |access-date=October 4, 2012 |magazine=[[Entertainment Weekly]]}}</ref>
+
+<ref name="IM3FilmingChina">{{#invoke:cite|web|last=Finke |first=Nikki |author-link=Nikki Finke |date=December 9, 2012 |title='Iron Man 3' Casts China's Wang Xuequi As New 'Dr Wu': Beijing Filming Starts Monday |url=https://deadline.com/2012/12/iron-man-3-casts-chinese-actor-wang-xuequi-as-new-dr-wu-character-filming-in-beijing-starts-monday-385375/ |url-status=live |archive-url=https://web.archive.org/web/20130106184411/http://www.deadline.com/2012/12/iron-man-3-casts-chinese-actor-wang-xuequi-as-new-dr-wu-character-filming-in-beijing-starts-monday/ |archive-date=January 6, 2013 |access-date=December 9, 2012 |website=[[Deadline Hollywood]]}}</ref>
+
+<ref name="IM3FilmingHollywood">{{Cite magazine |last=McNary |first=Dave |author-link=Dave McNary |date=January 22, 2013 |title='Iron Man 3' shoots at Chinese Theater |url=https://variety.com/2013/film/news/iron-man-3-shoots-at-chinese-theater-1118064992/ |url-status=live |archive-url=https://web.archive.org/web/20130129085952/http://www.variety.com/article/VR1118064992/ |archive-date=January 29, 2013 |access-date=January 24, 2013 |magazine=[[Variety (magazine)|Variety]]}}</ref>
+
+<ref name="IM3ParisPremiere">{{#invoke:cite|web|date=April 14, 2013 |title=Gwyneth Paltrow at the 'Iron Man 3' Red Carpet Premiere: Pepper Potts Goes Floral (PHOTOS) |url=https://www.huffpost.com/archive/ca/entry/gwyneth-paltrow-at-the-iron-man-3-red-carpet-premiere-pepper_n_3084339 |url-status=live |archive-url=https://web.archive.org/web/20130418115441/http://www.huffingtonpost.ca/2013/04/15/gwyneth-paltrow-iron-man-3-red-carpet_n_3084339.html |archive-date=April 18, 2013 |access-date=April 16, 2013 |magazine=[[The Huffington Post]]}}</ref>
+
+<ref name="IM3USPremiere">{{#invoke:cite|web|last=Clark |first=Noelene |date=April 24, 2013 |title='Iron Man 3' Hollywood red carpet premiere: Watch it live |url=http://herocomplex.latimes.com/movies/iron-man-3-hollywood-red-carpet-premiere-watch-it-live-at-6-p-m/ |url-status=dead |archive-url=https://web.archive.org/web/20130426231544/http://herocomplex.latimes.com/movies/iron-man-3-hollywood-red-carpet-premiere-watch-it-live-at-6-p-m/ |archive-date=April 26, 2013 |access-date=April 25, 2013 |website=[[Los Angeles Times]]}}</ref>
+
+<ref name="IM3International">{{#invoke:cite|web|last=Vlessing |first=Etan |date=January 22, 2013 |title=Marvel's 'Iron Man 3' to Get Imax Release |url=https://www.hollywoodreporter.com/news/general-news/marvel-s-iron-man-3-414238/ |url-status=live |archive-url=https://web.archive.org/web/20211026132200/https://www.hollywoodreporter.com/news/general-news/marvel-s-iron-man-3-414238/ |archive-date=October 26, 2021 |access-date=January 11, 2025 |website=[[The Hollywood Reporter]]}}</ref>
+
+<ref name="IM3Empire">{{#invoke:cite|web|last=Hewitt |first=Chris |title=Kevin Feige and Shane Black talk Iron Man 3 |url=https://www.empireonline.com/interviews/interview.asp?IID=1671 |url-status=dead |archive-url=https://web.archive.org/web/20130612052442/http://www.empireonline.com/interviews/interview.asp?IID=1671 |archive-date=June 12, 2013 |access-date=May 9, 2013 |website=[[Empire (magazine)|Empire]]}}</ref>
+
+<ref name="RuffaloIM3">{{#invoke:cite|web|date=May 12, 2013 |title=IAR Exclusive: Mark Ruffalo Talks Marvel Cameos and the Future of The Hulk |url=http://www.iamrogue.com/news/movie-news/item/8867-iar-exclusive-mark-ruffalo-talks-the-future-of-the-hulk.html |url-status=dead |archive-url=https://web.archive.org/web/20130611040510/http://www.iamrogue.com/news/movie-news/item/8867-iar-exclusive-mark-ruffalo-talks-the-future-of-the-hulk.html |archive-date=June 11, 2013 |access-date=May 13, 2013 |website=[[IAmRogue.com]]}}</ref>
+
+<ref name="IM3TimeFrame">{{#invoke:cite|web|last=Sciretta |first=Peter |date=April 30, 2013 |title=Why 'Iron Man 3' is a Christmas Movie |url=https://www.slashfilm.com/why-iron-man-3-is-a-christmas-movie/ |url-status=live |archive-url=https://web.archive.org/web/20180305063712/http://www.slashfilm.com/why-iron-man-3-is-a-christmas-movie/ |archive-date=March 5, 2018 |access-date=March 4, 2018 |website=[[/Film]]}}</ref>
+
+<!-- THOR: THE DARK WORLD -->
+
+<ref name="ThorTDWSynopsis1">{{#invoke:cite|web|last=O'Hara |first=Helen |date=February 1, 2013 |title=New Thor: The Dark World Set Photo |url=https://www.empireonline.com/news/story.asp?NID=36371 |url-status=dead |archive-url=https://web.archive.org/web/20130619154956/http://www.empireonline.com/news/story.asp?NID=36371 |archive-date=June 19, 2013 |access-date=February 1, 2013 |website=[[Empire (magazine)|Empire]]}}</ref>
+
+<ref name="Thor2ReleaseDate">{{#invoke:cite|web|last=Masters |first=Kim |date=October 13, 2011 |title=Official: Disney's 'Lone Ranger' Sets May 31, 2013 Release Date |url=https://www.hollywoodreporter.com/news/general-news/disneys-lone-ranger-sets-may-31-release-date-248191/ |url-status=live |archive-url=https://web.archive.org/web/20211019034927/https://www.hollywoodreporter.com/news/general-news/disneys-lone-ranger-sets-may-31-release-date-248191/ |archive-date=October 19, 2021 |access-date=January 11, 2025 |website=[[The Hollywood Reporter]]}}</ref>
+
+<ref name="EcclestonThorTDW">{{#invoke:cite|web|last=Fleming |first=Mike |date=August 1, 2012 |title=We Have A 'Thor 2' Villain: Christopher Eccleston To Play Malekith The Accursed |url=https://deadline.com/2012/08/we-have-a-thor-2-villain-christopher-eccleston-to-play-malekith-the-accursed-311782/ |url-status=live |archive-url=https://web.archive.org/web/20120803002119/http://www.deadline.com/2012/08/we-have-a-thor-2-villain-christopher-eccleston-to-play-malekith-the-accursed/ |archive-date=August 3, 2012 |access-date=August 1, 2012 |website=[[Deadline Hollywood]]}}</ref>
+
+<ref name="ThorTDWFilmingIceland">{{#invoke:cite|web|date=October 12, 2012 |title=Chris Hemsworth Arrives to Shoot 'Thor' in Iceland |url=http://www.icelandreview.com/icelandreview/search/news/Default.asp?ew_0_a_id=394327 |url-status=dead |archive-url=https://web.archive.org/web/20131024003426/http://www.icelandreview.com/icelandreview/search/news/Default.asp?ew_0_a_id=394327 |archive-date=October 24, 2013 |access-date=October 15, 2012 |website=[[Iceland Review]]}}</ref>
+
+<ref name="ThorTDWFilmingLondon">{{#invoke:cite|web|date=October 22, 2012 |title=Photos from the Thor 2 filming in Greenwich |url=http://www.greenwich.co.uk/magazine/09405-photos-from-the-thor-2-filming-in-greenwich/ |url-status=live |archive-url=https://web.archive.org/web/20121026035204/http://www.greenwich.co.uk/magazine/09405-photos-from-the-thor-2-filming-in-greenwich/ |archive-date=October 26, 2012 |access-date=October 22, 2012 |website=Greenwich.co.uk}}</ref>
+
+<ref name="ThorTDWPremiere">{{Cite magazine |last=Jackson |first=Helen |date=October 22, 2013 |title=Chris Hemsworth and Tom Hiddleston Bring 'Godly Testosterone' to 'Thor: The Dark World' Premiere |url=https://variety.com/2013/film/news/chris-hemsworth-and-tom-hiddleston-bring-godly-testosterone-to-thor-the-dark-world-premiere-1200752403/ |url-status=live |archive-url=https://web.archive.org/web/20131026143902/https://variety.com/2013/film/news/chris-hemsworth-and-tom-hiddleston-bring-godly-testosterone-to-thor-the-dark-world-premiere-1200752403/ |archive-date=October 26, 2013 |access-date=January 11, 2025 |magazine=[[Variety (Magazine)|Variety]]}}</ref>
+
+<ref name="EvansThorTDW">{{#invoke:cite|web|last=Sullivan |first=Kevin P |date=November 7, 2013 |title='Thor: The Dark World': You Won't Believe The Story Behind The Cameo |url=http://www.mtv.com/news/articles/1716999/thor-dark-world-chris-hemsworth-tom-hiddleston-spoiler.jhtml |url-status=dead |archive-url=https://web.archive.org/web/20140218080258/http://www.mtv.com/news/articles/1716999/thor-dark-world-chris-hemsworth-tom-hiddleston-spoiler.jhtml |archive-date=February 18, 2014 |access-date=November 9, 2013 |website=[[MTV News]]}}</ref>
+
+<ref name="DelToroThorTDW">{{#invoke:cite|web|last=Sullivan |first=Kevin P |date=November 6, 2013 |title='Guardians of the Galaxy': Latest on Vin, Bradley and the Scene Everyone's Talking About |url=http://www.mtv.com/news/articles/1716870/guardians-of-the-galaxy-director-james-gunn.jhtml |url-status=dead |archive-url=https://web.archive.org/web/20131106013638/http://www.mtv.com/news/articles/1716870/guardians-of-the-galaxy-director-james-gunn.jhtml |archive-date=November 6, 2013 |access-date=November 6, 2013 |website=[[MTV News]]}}</ref>
+
+<ref name="TDWInfinityStones">{{Cite magazine |last=McMillan |first=Graeme |date=November 9, 2013 |title=Everything You Need to Know About Thor: The Dark World's End Credits Scene |url=https://www.wired.com/2013/11/thor-2-end-credit-scene-infinity-gem/ |url-status=live |archive-url=https://web.archive.org/web/20140404232259/https://www.wired.com/2013/11/thor-2-end-credit-scene-infinity-gem/ |archive-date=April 4, 2014 |access-date=November 1, 2024 |magazine=[[Wired (magazine)|Wired]]}}</ref>
+
+<!-- CAPTAIN AMERICA: THE WINTER SOLDIER -->
+
+<ref name="CapTWSSynopsis1">{{#invoke:cite|web|last=Lussier |first=Germain |date=September 30, 2013 |title='Captain America: The Winter Soldier' Takes Place Two Years After 'The Avengers' |url=https://www.slashfilm.com/captain-america-the-winter-soldier-takes-place-two-years-after-the-avengers/ |url-status=live |archive-url=https://web.archive.org/web/20131001005624/http://www.slashfilm.com/captain-america-the-winter-soldier-takes-place-two-years-after-the-avengers/ |archive-date=October 1, 2013 |access-date=September 30, 2013 |website=[[/Film]]}}</ref>
+
+<ref name="CapTWSSynopsis2">{{#invoke:cite|web|date=August 10, 2013 |title=D23 Expo: Disney Reveals Logos for Upcoming Releases |url=https://www.comingsoon.net/news/d23exponews.php?id=107624 |url-status=dead |archive-url=https://web.archive.org/web/20130919112312/http://www.comingsoon.net/news/d23exponews.php?id=107624 |archive-date=September 19, 2013 |access-date=August 10, 2013 |website=[[ComingSoon.net]]}}</ref>
+
+<ref name="Cap2ReleaseDate">{{#invoke:cite|web|last=Boucher |first=Geoff |date=April 5, 2012 |title='Captain America' sequel set for April 2014 |url=http://herocomplex.latimes.com/2012/04/05/captain-america-sequel-april-2014/ |url-status=dead |archive-url=https://web.archive.org/web/20120406211614/http://herocomplex.latimes.com/2012/04/05/captain-america-sequel-april-2014/ |archive-date=April 6, 2012 |access-date=April 6, 2012 |website=[[Los Angeles Times]]}}</ref>
+
+<ref name="CapTWSManhattanBeach">{{#invoke:cite|web|last=Freed |first=Benjamin R. |date=May 15, 2013 |title=Captain America Filming Tonight in Dupont Circle |url=https://dcist.com/story/13/05/16/captain-america-filming-tonight-in/ |url-status=live |archive-url=https://web.archive.org/web/20190326054033/https://dcist.com/story/13/05/16/captain-america-filming-tonight-in/ |archive-date=March 26, 2019 |access-date=January 11, 2025 |website=[[Gothamist]]}}</ref>
+
+<ref name="CapTWSCleveland">{{#invoke:cite|news|last=Sangiacomo |first=Michael |date=May 17, 2013 |title='Captain America: The Winter Soldier' starts shooting in Cleveland |url=https://www.cleveland.com/comic-books/2013/05/captain_america_operation_deep_1.html |url-status=live |archive-url=https://web.archive.org/web/20190326054030/https://www.cleveland.com/comic-books/2013/05/captain_america_operation_deep_1.html |archive-date=March 26, 2019 |access-date=January 11, 2025 |work=[[The Plain Dealer]]}}</ref>
+
+<ref name="CapTWSPremiere">{{#invoke:cite|web|last=Kim |first=Ji-soo |date=March 5, 2014 |title=Soo-hyun to star in ''Avengers'' sequel |url=https://www.koreatimes.co.kr/www/news/culture/2014/03/386_152796.html |url-status=live |archive-url=https://web.archive.org/web/20140328214303/https://www.koreatimes.co.kr/www/news/culture/2014/03/386_152796.html |archive-date=March 28, 2014 |access-date=March 6, 2014 |website=[[The Korea Times]]}}</ref>
+
+<ref name="CapTWSInternational">{{#invoke:cite|web|last=Villasor |first=Tim G. |date=February 6, 2014 |title=Marvel releases new theatrical posters, trailers for 'Captain America: The Winter Soldier' |url=https://www.gmanetwork.com/news/scitech/technology/347314/marvel-releases-new-theatrical-posters-trailers-for-captain-america-the-winter-soldier/story/ |url-status=live |archive-url=https://web.archive.org/web/20171201132146/https://www.gmanetwork.com/news/scitech/technology/347314/marvel-releases-new-theatrical-posters-trailers-for-captain-america-the-winter-soldier/story/ |archive-date=December 1, 2017 |access-date=January 11, 2025 |website=[[GMA Network]]}}</ref>
+
+<ref name="Kretschmann">{{#invoke:cite|web|last=McWeeny |first=Drew |date=March 21, 2014 |title=Review: Captain America meets his match in the smart and stylish 'Winter Soldier' |url=http://www.hitfix.com/motion-captured/review-captain-america-meets-his-match-in-the-smart-and-stylish-winter-soldier/2 |url-status=dead |archive-url=https://web.archive.org/web/20140322224409/http://www.hitfix.com/motion-captured/review-captain-america-meets-his-match-in-the-smart-and-stylish-winter-soldier/2 |archive-date=March 22, 2014 |access-date=March 22, 2014 |website=[[HitFix]]}}</ref>
+
+<ref name="OlsenTaylorJohnsonCapTWS">{{Cite magazine |last=Milly |first=Jenna |date=March 14, 2014 |title='Captain America: The Winter Soldier' premiere: Crossover is the word |url=http://popwatch.ew.com/2014/03/14/captain-america-the-winter-soldier-premiere/ |url-status=live |archive-url=https://web.archive.org/web/20140315010847/http://popwatch.ew.com/2014/03/14/captain-america-the-winter-soldier-premiere/ |archive-date=March 15, 2014 |access-date=March 17, 2014 |magazine=[[Entertainment Weekly]]}}</ref>
+
+<ref name="Stan">{{#invoke:cite|web|last=Keyes |first=Rob |date=March 9, 2014 |title=Captain America 2: Sebastian Stan Talks About The Future of 'The Winter Soldier' |url=https://screenrant.com/captain-america-2-set-visit-sebastian-stan-future/ |url-status=live |archive-url=https://web.archive.org/web/20140309112423/http://screenrant.com/captain-america-2-set-visit-sebastian-stan-future/ |archive-date=March 9, 2014 |access-date=March 9, 2014 |website=[[Screen Rant]]}}</ref>
+
+<ref name="StanMackieCapTWS">{{Cite magazine |last=Graser |first=Marc |date=July 16, 2012 |title=Mackie mulls Falcon in 'Captain America' |url=https://variety.com/2012/film/news/mackie-mulls-falcon-in-captain-america-1118056643/ |url-status=live |archive-url=https://web.archive.org/web/20120720020619/http://www.variety.com/article/VR1118056643 |archive-date=July 20, 2012 |access-date=February 24, 2015 |magazine=[[Variety (magazine)|Variety]]}}</ref>
+
+<ref name="Cap2Strange">{{#invoke:cite|web|last=Plumb |first=Ali |date=April 9, 2014 |title=Joe And Anthony Russo Share 15 Captain America: The Winter Soldier Secrets |url=https://www.empireonline.com/features/captain-america-the-winter-soldier-spoilers-easter-eggs/p9 |url-status=dead |archive-url=https://web.archive.org/web/20140711141931/http://www.empireonline.com/features/captain-america-the-winter-soldier-spoilers-easter-eggs/p9 |archive-date=July 11, 2014 |access-date=April 8, 2014 |website=[[Empire (magazine)|Empire]]}}</ref>
+
+<ref name="Cap2StarkTower">{{#invoke:cite|web|last=Lussier |first=Germain |date=March 14, 2014 |title=Exclusive: Tony Stark's Avengers Tower Debuts As Easter Egg In 'Captain America: The Winter Soldier' |url=https://www.slashfilm.com/avengers-tower-tony-stark/ |url-status=live |archive-url=https://web.archive.org/web/20140320004958/http://www.slashfilm.com/avengers-tower-tony-stark/ |archive-date=March 20, 2014 |access-date=April 10, 2014 |website=[[/Film]]}}</ref>
+
+<ref name="Cap2AoS">{{#invoke:cite|web|last=Truitt |first=Brian |date=April 6, 2014 |title=Film reveal retools TV's 'Agents of S.H.I.E.L.D.' |url=https://www.usatoday.com/story/life/tv/2014/04/06/captain-america-agents-of-shield-tv-series/7313369/ |url-status=live |archive-url=https://web.archive.org/web/20140406131644/http://www.usatoday.com/story/life/tv/2014/04/06/captain-america-agents-of-shield-tv-series/7313369/ |archive-date=April 6, 2014 |access-date=April 6, 2014 |website=[[USA Today]]}}</ref>
+
+<ref name="GoodmanCapTWS">{{#invoke:cite|web|last=Fitzpatrick |first=Kevin |date=April 7, 2015 |title='Agents of S.H.I.E.L.D.' 'Afterlife': What Does That Major Marvel Return Mean for 'Age of Ultron'? |url=https://screencrush.com/agents-of-shield-afterlife-review-deathlok-age-of-ultron/ |url-status=live |archive-url=https://web.archive.org/web/20150408224756/http://screencrush.com/agents-of-shield-afterlife-review-deathlok-age-of-ultron/ |archive-date=April 8, 2015 |access-date=April 29, 2015 |website=[[ScreenCrush]]}}</ref>
+
+<!-- GUARDIANS OF THE GALAXY -->
+
+<ref name="GotGSynopsis1">{{#invoke:cite|web|last=Kit |first=Borys |date=August 18, 2012 |title=James Gunn in Talks to Direct Marvel's 'Guardians of the Galaxy' |url=https://www.hollywoodreporter.com/heat-vision/james-gunn-marvel-guardians-of-the-galaxy-363928 |url-status=live |archive-url=https://web.archive.org/web/20120818201740/http://www.hollywoodreporter.com/heat-vision/james-gunn-marvel-guardians-of-the-galaxy-363928 |archive-date=August 18, 2012 |access-date=August 18, 2012 |website=[[The Hollywood Reporter]]}}</ref>
+
+<ref name="GotGSynopsis2">{{#invoke:cite|web|date=January 3, 2014 |title=Read the Official Synopsis For Marvel's Guardians of the Galaxy |url=http://marvel.com/news/movies/2014/1/3/21707/read_the_official_synopsis_for_marvels_guardians_of_the_galaxy |url-status=dead |archive-url=https://web.archive.org/web/20140221221947/http://marvel.com/news/movies/2014/1/3/21707/read_the_official_synopsis_for_marvels_guardians_of_the_galaxy |archive-date=February 21, 2014 |access-date=February 17, 2014 |website=[[Marvel.com]]}}</ref>
+
+<ref name="GuardiansScreenplay">{{#invoke:cite|web|last=Sharan Shetty |date=August 4, 2014 |title=Who Deserves Credit for Guardians of the Galaxy's Great Script? |url=https://slate.com/culture/2014/08/guardians-of-the-galaxy-co-writer-nicole-perlman-vs-director-james-gunn-who-deserves-credit-for-writing-marvels-surprise-blockbuster-hit.html |url-status=live |archive-url=https://web.archive.org/web/20190217144642/https://slate.com/culture/2014/08/guardians-of-the-galaxy-co-writer-nicole-perlman-vs-director-james-gunn-who-deserves-credit-for-writing-marvels-surprise-blockbuster-hit.html |archive-date=February 17, 2019 |access-date=January 11, 2025 |website=[[Slate (magazine)|Slate]]}}</ref>
+
+<ref name="PrattGotG">{{#invoke:cite|web|last=Fleming |first=Mike Jr. |date=February 5, 2013 |title=Chris Pratt Getting 'Guardians of the Galaxy' Lead |url=https://deadline.com/2013/02/chris-pratt-getting-guardians-of-the-galaxy-lead-422253/ |url-status=live |archive-url=https://web.archive.org/web/20130206140911/http://www.deadline.com/2013/02/chris-pratt-getting-guardians-of-the-galaxy-lead/ |archive-date=February 6, 2013 |access-date=February 5, 2013 |website=[[Deadline Hollywood]]}}</ref>
+
+<ref name="ComicCon2013">{{#invoke:cite|web|last=Siegel |first=Lucas |date=July 20, 2013 |title=SDCC '13: Marvel Reveals Avengers: Age of Ultron, Guardians Cast, More |url=http://www.newsarama.com/18439-sdcc-13-marvel-studios-thor-cap-more-live.html |url-status=dead |archive-url=https://web.archive.org/web/20141018162409/http://www.newsarama.com/18439-sdcc-13-marvel-studios-thor-cap-more-live.html |archive-date=October 18, 2014 |access-date=July 20, 2013 |website=[[Newsarama]]}}</ref>
+
+<ref name="GotGComplete">{{Cite magazine |last=Khatchatourian |first=Maane |date=July 7, 2014 |title=James Gunn Just Finished Work on 'Guardians of the Galaxy' |url=https://variety.com/2014/film/news/james-gunn-finished-guardians-of-the-galaxy-1201258910/ |url-status=live |archive-url=https://web.archive.org/web/20140711124412/http://variety.com/2014/film/news/james-gunn-finished-guardians-of-the-galaxy-1201258910/ |archive-date=July 11, 2014 |access-date=July 8, 2014 |magazine=[[Variety (magazine)|Variety]]}}</ref>
+
+<ref name="GotGPremiere">{{#invoke:cite|web|last=Ryder |first=Taryn |date=July 22, 2014 |title=On the Red Carpet at the 'Guardians of the Galaxy' Premiere |url=https://www.yahoo.com/movies/-guardians-of-the-galaxy-c1405981627543.html |url-status=live |archive-url=https://web.archive.org/web/20140723033150/https://www.yahoo.com/movies/-guardians-of-the-galaxy-c1405981627543.html |archive-date=July 23, 2014 |access-date=July 22, 2014 |website=[[Yahoo]]}}</ref>
+
+<ref name="GotGInternational">{{#invoke:cite|web|last=Tilly |first=Chris |date=May 16, 2014 |title=15 Reasons To Get Excited About Guardians of the Galaxy |url=https://www.ign.com/articles/2014/05/16/why-guardians-of-the-galaxy-will-rock-your-world-this-summer?page=2 |url-status=live |archive-url=https://web.archive.org/web/20140519100305/http://www.ign.com/articles/2014/05/16/why-guardians-of-the-galaxy-will-rock-your-world-this-summer?page=2 |archive-date=May 19, 2014 |access-date=May 19, 2014 |website=[[IGN]]}}</ref>
+
+<ref name="GotGAvengers3">{{#invoke:cite|web|last=Lussier |first=Germain |date=April 11, 2014 |title='Guardians of The Galaxy' Connects to 'Avengers 3;' Plus New Image |url=https://www.slashfilm.com/avengers-3-guardians-connection/ |url-status=live |archive-url=https://web.archive.org/web/20140413143713/http://www.slashfilm.com/avengers-3-guardians-connection/ |archive-date=April 13, 2014 |website=[[/Film]]}}</ref>
+
+<ref name="ThanosCast">{{#invoke:cite|web|last=Weintraub |first=Steve |date=July 22, 2014 |title=Kevin Feige Talks Guardians of the Galaxy, Thor 3, Captain America 3, Doctor Strange, Casting Josh Brolin as Thanos, Comic-Con Plans, and More |url=https://collider.com/kevin-feige-iron-man-4-guardians-of-the-galaxy/ |url-status=live |archive-url=https://web.archive.org/web/20140724163640/http://collider.com/kevin-feige-iron-man-4-guardians-of-the-galaxy/ |archive-date=July 24, 2014 |website=[[Collider (website)|Collider]]}}</ref>
+
+<ref name="GOTGEasterEggs">{{#invoke:cite|web|last=Lussier |first=Germain |date=July 29, 2014 |title=James Gunn and Kevin Feige Tease 'Guardians of the Galaxy' Easter Eggs |url=https://www.slashfilm.com/guardians-of-the-galaxy-easter-eggs-quotes/ |url-status=live |archive-url=https://web.archive.org/web/20140730013447/http://www.slashfilm.com/guardians-of-the-galaxy-easter-eggs-quotes/ |archive-date=July 30, 2014 |website=[[/Film]]}}</ref>
+
+<ref name="BennetKree">{{#invoke:cite|web|last=Lovett |first=Jamie |date=March 26, 2014 |title=Agents of S.H.I.E.L.D.: Blue Alien Confirmed As Kree |url=https://comicbook.com/blog/2014/03/26/agents-of-s-h-i-e-l-d-blue-alien-confirmed-as-kree/ |url-status=live |archive-url=https://web.archive.org/web/20141211233845/http://comicbook.com/blog/2014/03/26/agents-of-s-h-i-e-l-d-blue-alien-confirmed-as-kree |archive-date=December 11, 2014 |access-date=December 4, 2014 |website=[[ComicBook.com]]}}</ref>
+
+<ref name="BennetBellKree">{{#invoke:cite|web|last=Logan |first=Michael |date=November 19, 2014 |title=It's All Connected: Marvel's Agents of S.H.I.E.L.D.'s Alien Revealed |url=https://www.tvguide.com/News/Marvels-Agents-Alien-1089443.aspx |url-status=live |archive-url=https://web.archive.org/web/20141202174020/http://www.tvguide.com/news/marvels-agents-alien-1089443.aspx |archive-date=December 2, 2014 |access-date=December 4, 2014 |website=[[TV Guide]]}}</ref>
+
+<ref name="GotGTimeline">{{#invoke:cite|web|last=Armitage |first=Hugh |date=August 24, 2016 |title=Guardians of the Galaxy 2 is set Before Civil War |url=https://www.digitalspy.com/movies/a805726/guardians-of-the-galaxy-set-before-captain-america-civil-war/ |url-status=live |archive-url=https://web.archive.org/web/20190713133915/https://www.digitalspy.com/movies/a805726/guardians-of-the-galaxy-set-before-captain-america-civil-war/ |archive-date=July 13, 2019 |access-date=November 1, 2024 |website=[[Digital Spy]]}}</ref>
+
+<!-- AVENGERS: AGE OF ULTRON -->
+
+<ref name="AoUPremise">{{Cite magazine |last=Breznican |first=Anthony |date=July 16, 2014 |title=This week's cover: Meet the new boss in Marvel's 'Avengers: Age of Ultron' |url=http://popwatch.ew.com/2014/07/16/this-weeks-cover-avengers-age-of-ultron/ |url-status=live |archive-url=https://web.archive.org/web/20140716203311/http://popwatch.ew.com/2014/07/16/this-weeks-cover-avengers-age-of-ultron/ |archive-date=July 16, 2014 |access-date=July 16, 2014 |magazine=[[Entertainment Weekly]]}}</ref>
+
+<ref name="AoUPremise2">{{#invoke:cite|web|date=September 15, 2014 |title=Marvel's 'Avengers: Age of Ultron' Official Synopsis Spells Big Trouble for Tony Stark |url=http://www.stitchkingdom.com/disney-marvels-avengers-age-ultron-official-synopsis-spells-big-trouble-tony-stark-72694/ |url-status=dead |archive-url=https://web.archive.org/web/20140917235856/http://www.stitchkingdom.com/disney-marvels-avengers-age-ultron-official-synopsis-spells-big-trouble-tony-stark-72694/ |archive-date=September 17, 2014 |access-date=September 15, 2014 |website=Stitch Kingdom}}</ref>
+
+<ref name="Avengers2Announced">{{#invoke:cite|web|last=Lieberman |first=David |date=May 8, 2012 |title=Disney Announces ''Avengers 2'' In Development |url=https://deadline.com/2012/05/disney-announces-avengers-2-in-development-268528/ |url-status=dead |archive-url=https://web.archive.org/web/20140815052937/https://deadline.com/2012/05/disney-announces-avengers-2-in-development-268528/ |archive-date=August 15, 2014 |access-date=July 19, 2012 |website=[[Deadline Hollywood]]}}</ref>
+
+<ref name="DowneyAvengers2&3">{{#invoke:cite|web|date=June 20, 2013 |title=Robert Downey Jr. To Return As Marvel's Iron Man |url=http://marvel.com/news/story/20786/robert_downey_jr_to_return_as_marvels_iron_man |url-status=dead |archive-url=https://web.archive.org/web/20130624102338/http://marvel.com/news/story/20786/robert_downey_jr_to_return_as_marvels_iron_man |archive-date=June 24, 2013 |access-date=June 20, 2013 |website=[[Marvel.com]]}}</ref>
+
+<ref name="AgeOfUltronTitle">{{#invoke:cite|web|date=July 20, 2013 |title=SDCC 2013: Joss Whedon Reveals Avengers: Age of Ultron |url=http://marvel.com/news/story/20910/sdcc_2013_joss_whedon_reveals_avengers_age_of_ultron |url-status=dead |archive-url=https://web.archive.org/web/20130724015512/http://marvel.com/news/story/20910/sdcc_2013_joss_whedon_reveals_avengers_age_of_ultron |archive-date=July 24, 2013 |access-date=July 21, 2013 |website=[[Marvel.com]]}}</ref>
+
+<ref name="THRAvengers2ReleaseDate">{{#invoke:cite|web|last=Kit |first=Borys |date=August 16, 2012 |title=Disney Sets Release Date for 'Avengers 2' |url=https://www.hollywoodreporter.com/heat-vision/avengers-disney-release-date-363250 |url-status=live |archive-url=https://web.archive.org/web/20120817221418/http://www.hollywoodreporter.com/heat-vision/avengers-disney-release-date-363250 |archive-date=August 17, 2012 |access-date=August 16, 2012 |website=[[The Hollywood Reporter]]}}</ref>
+
+<ref name="SpaderAoU">{{#invoke:cite|web|date=August 29, 2013 |title='Avengers Age of Ultron' Casts James Spader as the Film's Legendary Villain |url=http://marvel.com/news/story/21099/exclusive_avengers_age_of_ultron_casts_james_spader_as_the_films_legendary_villain |url-status=dead |archive-url=https://web.archive.org/web/20130904043715/http://marvel.com/news/story/21099/exclusive_avengers_age_of_ultron_casts_james_spader_as_the_films_legendary_villain |archive-date=September 4, 2013 |access-date=August 30, 2013 |website=[[Marvel.com]]}}</ref>
+
+<ref name="AoUShepperton">{{#invoke:cite|web|last=Wiseman |first=Andreas |date=April 2, 2013 |title=Avengers 2 to assemble in UK |url=http://www.screendaily.com/news/avengers-2-to-assemble-in-uk/5053499.article |url-status=live |archive-url=https://web.archive.org/web/20130406010551/http://www.screendaily.com/news/avengers-2-to-assemble-in-uk/5053499.article |archive-date=April 6, 2013 |access-date=April 2, 2013 |website=[[Screen Daily]]}}</ref>
+
+<ref name="AoUItalyShoot">{{#invoke:cite|web|last=Vejvoda |first=Jim |date=January 24, 2014 |title=Joss Whedon Likens Avengers 2 to The Godfather Part II |url=https://www.ign.com/articles/2014/01/25/joss-whedon-likens-avengers-2-to-the-godfather-part-ii |url-status=live |archive-url=https://web.archive.org/web/20140223063812/http://www.ign.com/articles/2014/01/25/joss-whedon-likens-avengers-2-to-the-godfather-part-ii |archive-date=February 23, 2014 |access-date=January 25, 2014 |website=[[IGN]]}}</ref>
+
+<ref name="AoUJohannesburg">{{#invoke:cite|news|date=February 1, 2014 |title=Whedon's Avengers heading to Joburg |url=http://www.channel24.co.za/Movies/News/Whedons-Avengers-heading-to-Joburg-20140201 |url-status=live |archive-url=https://web.archive.org/web/20140301211115/http://www.channel24.co.za/Movies/News/Whedons-Avengers-heading-to-Joburg-20140201 |archive-date=March 1, 2014 |access-date=February 1, 2014 |work=Channel 24}}</ref>
+
+<ref name="AoUKorea">{{#invoke:cite|web|date=February 18, 2014 |title=Marvel Studios Announces Filming of Marvel's Avengers: Age of Ultron in South Korea |url=http://marvel.com/news/movies/2014/2/18/21967/marvel_studios_announces_filming_of_marvels_avengers_age_of_ultron_in_south_korea |url-status=dead |archive-url=https://web.archive.org/web/20140221102239/http://marvel.com/news/movies/2014/2/18/21967/marvel_studios_announces_filming_of_marvels_avengers_age_of_ultron_in_south_korea |archive-date=February 21, 2014 |access-date=February 18, 2014 |website=[[Marvel.com]]}}</ref>
+
+<ref name="AoUSouthAfricaStart">{{#invoke:cite|news|last=Sapa |date=February 10, 2014 |title='Avengers' filming postponed, roads not closed |url=http://www.timeslive.co.za/entertainment/2014/02/10/avengers-filming-postponed-roads-not-closed |url-status=live |archive-url=https://web.archive.org/web/20140210100952/http://www.timeslive.co.za/entertainment/2014/02/10/avengers-filming-postponed-roads-not-closed |archive-date=February 10, 2014 |access-date=February 10, 2014 |work=[[The Sunday Times (South Africa)|The Sunday Times]]}}</ref>
+
+<ref name="AoUFilmingComplete">{{#invoke:cite|web|last=Alan Orange |first=B. |date=August 6, 2014 |title=Avengers: Age of Ultron Wraps Production |url=https://movieweb.com/avengers-age-of-ultron-wraps-production/ |url-status=live |archive-url=https://web.archive.org/web/20140902001030/https://movieweb.com/avengers-age-of-ultron-wraps-production/ |archive-date=September 2, 2014 |access-date=January 15, 2025 |website=[[MovieWeb]]}}</ref>
+
+<ref name="AoUInternationalRelease">{{#invoke:cite|web|last=Kozlov |first=Vladimir |date=January 30, 2015 |title=Disney Moves Up 'Avengers: Age of Ultron' Russia Release |url=https://www.hollywoodreporter.com/news/general-news/disney-moves-up-avengers-age-768537/ |url-status=live |archive-url=https://web.archive.org/web/20210515104911/https://www.hollywoodreporter.com/news/general-news/disney-moves-up-avengers-age-768537/ |archive-date=May 15, 2021 |access-date=January 11, 2025 |website=[[The Hollywood Reporter]]}}</ref>
+
+<ref name="AoUWorldPremiere">{{Cite magazine |last=Breznican |first=Anthony |date=April 2, 2015 |title='Avengers: Age of Ultron': Secret roles for Julie Delpy and Linda Cardellini |url=https://www.ew.com/article/2015/04/02/avengers-age-ultron-secret-roles-julie-delpy-and-linda-cardellini |url-status=live |archive-url=https://web.archive.org/web/20150403142913/http://www.ew.com/article/2015/04/02/avengers-age-ultron-secret-roles-julie-delpy-and-linda-cardellini |archive-date=April 3, 2015 |access-date=April 2, 2015 |magazine=[[Entertainment Weekly]]}}</ref>
+
+<ref name="AoUBlackPanther">{{#invoke:cite|web|last=McMillian |first=Graeme |date=May 1, 2015 |title=How 'Age of Ultron' Lays the Groundwork for 'Black Panther' |url=https://www.hollywoodreporter.com/heat-vision/how-age-ultron-lays-groundwork-792807 |url-status=live |archive-url=https://web.archive.org/web/20150626092438/http://www.hollywoodreporter.com/heat-vision/how-age-ultron-lays-groundwork-792807 |archive-date=June 26, 2015 |access-date=July 17, 2015 |website=[[The Hollywood Reporter]]}}</ref>
+
+<ref name="ScepterMindStone">{{#invoke:cite|web|last=Prestia |first=Julian |date=July 31, 2021 |title=MCU: Every Character To Use Or Handle The Mind Stone |url=https://www.cbr.com/mcu-characters-used-mind-stone/ |url-status=live |archive-url=https://web.archive.org/web/20210731203918/https://www.cbr.com/mcu-characters-used-mind-stone/ |archive-date=July 31, 2021 |access-date=January 25, 2025 |website=[[Comic Book Resources]]}}</ref>
+
+<!-- ANT-MAN -->
+
+<ref name="AntManReleaseDate">{{Cite magazine |last=Kroll |first=Justin |date=January 23, 2014 |title=Marvel's 'Ant-Man' Moves into Former Superman-Batman Release Date |url=https://variety.com/2014/film/news/marvels-ant-man-moves-to-batman-superman-release-dates-1201068471/ |url-status=dead |archive-url=https://web.archive.org/web/20140226185114/http://variety.com/2014/film/news/marvels-ant-man-moves-to-batman-superman-release-dates-1201068471/ |archive-date=February 26, 2014 |access-date=January 23, 2014 |magazine=[[Variety (magazine)|Variety]]}}</ref>
+
+<ref name="WrightCornishAntMan">{{#invoke:cite|web|last=Douglas |first=Edward |date=July 25, 2006 |title=Exclusive: Edgar Wright Talks Ant-Man |url=https://www.superherohype.com/features/91587-exclusive-edgar-wright-talks-ant-man |url-status=live |archive-url=https://web.archive.org/web/20140118033358/https://www.superherohype.com/features/91587-exclusive-edgar-wright-talks-ant-man |archive-date=January 18, 2014 |access-date=January 11, 2025 |website=[[SuperHeroHype]]}}</ref>
+
+<ref name="AntManPhase3">{{#invoke:cite|web|last=Wigler |first=Josh |date=January 25, 2013 |title='Ant-Man,' 'Doctor Strange' Lead Marvel's Phase Three |url=http://splashpage.mtv.com/2013/01/25/ant-man-doctor-strange-marvel/ |url-status=dead |archive-url=https://web.archive.org/web/20130305013537/http://splashpage.mtv.com/2013/01/25/ant-man-doctor-strange-marvel |archive-date=March 5, 2013 |access-date=January 28, 2013 |website=[[MTV News]]}}</ref>
+
+<ref name="AntManIndieWire">{{#invoke:cite|web|last=Taylor |first=Drew |date=August 21, 2013 |title=Interview: Edgar Wright Talks 'The World's End,' Completing The Cornetto Trilogy, 'Ant-Man' & Much More |url=http://blogs.indiewire.com/theplaylist/interview-edgar-wright-talks-about-the-worlds-end-ending-the-cornetto-trilogy-and-offers-updates-on-ant-man-collider-night-stalker-and-his-horror-movie-20130820 |url-status=dead |archive-url=https://web.archive.org/web/20130822101831/http://blogs.indiewire.com/theplaylist/interview-edgar-wright-talks-about-the-worlds-end-ending-the-cornetto-trilogy-and-offers-updates-on-ant-man-collider-night-stalker-and-his-horror-movie-20130820 |archive-date=August 22, 2013 |access-date=August 21, 2013 |website=[[IndieWire]]}}</ref>
+
+<ref name="AntManFilming">{{#invoke:cite|web|date=August 18, 2014 |title=Production Begins on Marvel's Ant-Man |url=http://marvel.com/news/movies/2014/8/18/23096/production_begins_on_marvels_ant-man |url-status=dead |archive-url=https://web.archive.org/web/20140819164234/http://marvel.com/news/movies/2014/8/18/23096/production_begins_on_marvels_ant-man |archive-date=August 19, 2014 |access-date=August 19, 2014 |website=[[Marvel.com]]}}</ref>
+
+<ref name="AntManGeorgia">{{#invoke:cite|web|last=Brett |first=Jennifer |date=January 18, 2014 |title=Michael Douglas, Paul Rudd heading back to Atlanta for 'Ant Man' |url=http://www.accessatlanta.com/weblogs/buzz/2014/jan/18/michael-douglas-paul-rudd-heading-back-atlanta-ant/ |url-status=dead |archive-url=https://web.archive.org/web/20140123062414/http://www.accessatlanta.com/weblogs/buzz/2014/jan/18/michael-douglas-paul-rudd-heading-back-atlanta-ant/ |archive-date=January 23, 2014 |access-date=January 18, 2014 |website=[[Access Atlanta]]}}</ref>
+
+<ref name="AntManAtlanta">{{#invoke:cite|news|date=October 6, 2014 |title=Trees removed for Atlanta film production sparks outrage |url=http://www.wsbtv.com/news/news/local/residents-upset-after-trees-removed-atlanta-film-p/nhc96/ |url-status=dead |archive-url=https://web.archive.org/web/20141007233159/http://www.wsbtv.com/news/news/local/residents-upset-after-trees-removed-atlanta-film-p/nhc96/ |archive-date=October 7, 2014 |access-date=October 7, 2014 |work=[[WSB-TV]]}}</ref>
+
+<ref name="RuddCast">{{#invoke:cite|web|date=December 19, 2013 |title=Paul Rudd Set to Star in Marvel's Ant-Man |url=http://marvel.com/news/movies/2013/12/19/21669/paul_rudd_set_to_star_in_marvels_ant-man |url-status=dead |archive-url=https://web.archive.org/web/20140519214458/http://marvel.com/news/movies/2013/12/19/21669/paul_rudd_set_to_star_in_marvels_ant-man |archive-date=May 19, 2014 |access-date=December 19, 2013 |website=[[Marvel.com]]}}</ref>
+
+<ref name="Douglas">{{Cite magazine |last=Kroll |first=Justin |date=January 13, 2014 |title=Michael Douglas to Star as Hank Pym in Marvel's Ant-Man |url=https://variety.com/2014/film/news/michael-douglas-ant-man-1201052848/ |url-status=live |archive-url=https://web.archive.org/web/20131222175149/http://variety.com/2013/film/news/paul-rudd-marvel-ant-man-1200756440/ |archive-date=December 22, 2013 |access-date=January 13, 2014 |magazine=[[Variety (magazine)|Variety]]}}</ref>
+
+<ref name="VarietyMay2014">{{Cite magazine |last=Graser |first=Mark |date=May 23, 2014 |title=Edgar Wright Exits Marvel's 'Ant-Man' as Director |url=https://variety.com/2014/film/news/edgar-wright-exits-marvels-ant-man-as-director-1201190458/ |url-status=live |archive-url=https://web.archive.org/web/20140524005911/http://variety.com/2014/film/news/edgar-wright-exits-marvels-ant-man-as-director-1201190458/ |archive-date=May 24, 2014 |access-date=May 23, 2014 |magazine=[[Variety (magazine)|Variety]]}}</ref>
+
+<ref name="AntManFilmingEnd">{{#invoke:cite|web|last=Chitwood |first=Adam |date=December 6, 2014 |title=Marvel's Ant-Man Wraps Filming |url=https://collider.com/ant-man-movie-filming-wraps/ |url-status=live |archive-url=https://web.archive.org/web/20141209073315/https://collider.com/ant-man-movie-filming-wraps/ |archive-date=December 9, 2014 |access-date=January 15, 2025 |website=[[Collider (website)|Collider]]}}</ref>
+
+<ref name="AntManWP">{{#invoke:cite|web|date=June 26, 2015 |title=Marvel To Broadcast ANT-MAN Premiere Red Carpet Online |url=http://www.newsarama.com/24957-marvel-to-broadcast-ant-man-premiere-red-carpet-online.html |url-status=dead |archive-url=https://web.archive.org/web/20150629191317/http://www.newsarama.com/24957-marvel-to-broadcast-ant-man-premiere-red-carpet-online.html |archive-date=June 29, 2015 |access-date=June 27, 2015 |website=[[Newsarama]]}}</ref>
+
+<ref name="AntManFalcon">{{#invoke:cite|web|last=Davis |first=Erik |date=July 7, 2015 |title=Interview: Marvel Studios President Kevin Feige on 'Ant-Man,' 'Doctor Strange' and More |url=http://www.fandango.com/movie-news/interview-marvel-studios-president-kevin-feige-on-ant-man-doctor-strange-and-more-749486 |url-status=live |archive-url=https://web.archive.org/web/20150716012233/http://www.fandango.com/movie-news/interview-marvel-studios-president-kevin-feige-on-ant-man-doctor-strange-and-more-749486 |archive-date=July 16, 2015 |access-date=July 17, 2015 |website=[[Fandango (website)|Fandango]]}}</ref>
+
+<ref name="AMPostCredit">{{#invoke:cite|web|last=Sciretta |first=Peter |date=June 29, 2015 |title=When Will You See the First Clip From 'Captain America: Civil War'? |url=https://www.slashfilm.com/first-civil-war-clip/ |url-status=live |archive-url=https://web.archive.org/web/20150702174125/http://www.slashfilm.com/first-civil-war-clip/ |archive-date=July 2, 2015 |access-date=July 16, 2015 |website=[[/Film]]}}</ref>
+
+<ref name="AMPostCredit2">{{#invoke:cite|web|last=Weintraub |first=Steve |date=July 23, 2015 |title=Kevin Feige on ANT-MAN Post-Credits Scenes, SPIDER-MAN, Marvel at Disneyland, and More |url=https://collider.com/kevin-feige-on-ant-man-post-credits-scenes-spider-man-and-marvel-disneyland/ |url-status=live |archive-url=https://web.archive.org/web/20150726013828/http://collider.com/kevin-feige-on-ant-man-post-credits-scenes-spider-man-and-marvel-disneyland/ |archive-date=July 26, 2015 |access-date=July 23, 2015 |website=[[Collider (website)|Collider]]}}</ref>
+
+<ref name="AMInternational">{{#invoke:cite|web|last1=D'Alessandro |first1=Anthony |last2=Tartaglione |first2=Natalie |date=July 14, 2015 |title='Ant-Man' Will Grow To $115M-$125M in Global Bow, But Will Bump Heads With 'Minions' In U.S. – Box Office Preview |url=https://deadline.com/2015/07/antman-trainwreck-minions-box-office-1201475572/ |url-status=live |archive-url=https://web.archive.org/web/20150715113907/http://deadline.com/2015/07/antman-trainwreck-minions-box-office-1201475572/ |archive-date=July 15, 2015 |access-date=July 16, 2015 |website=[[Deadline Hollywood]]}}</ref>
+
+<ref name="EvansStanAntMan">{{#invoke:cite|web|date=July 8, 2015 |title=Ant-Man post credit scenes revealed – spoilers in here! |url=http://www.irishexaminer.com/breakingnews/entertainment/ant-man-post-credit-scenes-revealed--spoilers-in-here-685499.html |url-status=dead |archive-url=https://web.archive.org/web/20150710213105/http://www.irishexaminer.com/breakingnews/entertainment/ant-man-post-credit-scenes-revealed--spoilers-in-here-685499.html |archive-date=July 10, 2015 |access-date=July 17, 2015 |website=[[Irish Examiner]]}}</ref>
+
+<ref name="AntManTimeline">{{#invoke:cite|web|last=Lussier |first=Germain |date=June 22, 2015 |title=65 Things We Learned on the Set of Marvel's 'Ant-Man' |url=https://www.slashfilm.com/ant-man-set-visit/ |url-status=live |archive-url=https://web.archive.org/web/20150623002154/http://www.slashfilm.com/ant-man-set-visit/ |archive-date=June 23, 2015 |access-date=June 22, 2015 |website=[[/Film]]}}</ref>
+
+<ref name="AtwellAntMan">{{#invoke:cite|web|last=Ching |first=Albert |date=March 29, 2015 |title=ECCC: Hayley Atwell Talks "Marvel's Agent Carter", "Ant-Man" Appearance |url=http://www.comicbookresources.com/article/eccc-hayley-atwell-talks-marvels-agent-carter |url-status=dead |archive-url=https://web.archive.org/web/20150328122031/http://www.comicbookresources.com/article/eccc-hayley-atwell-talks-marvels-agent-carter |archive-date=March 28, 2015 |access-date=March 29, 2015 |website=[[Comic Book Resources]]}}</ref>
+
+<ref name="SlatteryAntMan">{{#invoke:cite|web|last=Truitt |first=Brian |date=August 19, 2014 |title=First look: Rudd's on the road to being 'Ant-Man' |url=https://www.usatoday.com/story/life/movies/2014/08/19/paul-rudd-ant-man-exclusive-first-look/14280629/ |url-status=live |archive-url=https://web.archive.org/web/20140820144553/http://www.usatoday.com/story/life/movies/2014/08/19/paul-rudd-ant-man-exclusive-first-look/14280629/ |archive-date=August 20, 2014 |access-date=August 19, 2014 |website=[[USA Today]]}}</ref>
+
+<!-- AGENT CARTER -->
+
+<ref name="CBRCarter">{{#invoke:cite|web|last=Manning |first=Shaun |date=July 22, 2013 |title=SDCC: Marvel Debuts Atwell's 'Agent Carter One-Shot' |url=http://www.comicbookresources.com/?page=article&id=46815 |url-status=live |archive-url=https://web.archive.org/web/20140409002242/http://www.comicbookresources.com/?page=article&id=46815 |archive-date=April 9, 2014 |access-date=January 11, 2014 |website=[[Comic Book Resources]]}}</ref>
+
+<!-- ALL HAIL THE KING -->
+
+<ref name="Kingsley">{{Cite magazine |last=Breznican |first=Anthony |date=January 9, 2014 |title=Marvel One-Shot: First Look at Ben Kingsley's Mandarin encore in 'All Hail the King' short film – Exclusive |url=http://insidemovies.ew.com/2014/01/09/marvel-one-shot-ben-kingsley-mandarin-all-hail-the-king/ |url-status=live |archive-url=https://web.archive.org/web/20140110023625/http://insidemovies.ew.com/2014/01/09/marvel-one-shot-ben-kingsley-mandarin-all-hail-the-king/ |archive-date=January 10, 2014 |access-date=January 9, 2014 |magazine=[[Entertainment Weekly]]}}</ref>
+
+<!-- TIMELINE -->
+
+<ref name="10YearTimelineScreenRant">{{#invoke:cite|web|last=Bacon |first=Thomas |date=November 17, 2018 |title=Marvel Has Released An Official MCU Timeline |url=https://screenrant.com/mcu-timeline-official/ |url-status=live |archive-url=https://web.archive.org/web/20181118012612/https://screenrant.com/mcu-timeline-official/ |archive-date=November 18, 2018 |access-date=November 20, 2018 |website=[[Screen Rant]]}}</ref>
+
+<ref name="EndgameTimeHeist">{{#invoke:cite|web|last=Bacon |first=Thomas |date=April 27, 2019 |title=Every Previous Marvel Movie Visited In Avengers: Endgame |url=https://screenrant.com/avengers-endgame-marvel-movies-visited-time-travel/ |url-status=live |archive-url=https://web.archive.org/web/20210109084006/https://screenrant.com/avengers-endgame-marvel-movies-visited-time-travel/ |archive-date=January 9, 2021 |access-date=February 15, 2021 |website=[[Screen Rant]]}}</ref>
+
+<!-- CAST AND CHARACTERS -->
+
+<ref name="IM3ProductionPDF">{{#invoke:cite|web|title=Iron Man 3 Notes |url=http://i.annihil.us/u/prod/avengersmovie/ironman3/fullsite1/pdf/Iron_Man_3_Notes.pdf |url-status=live |archive-url=https://web.archive.org/web/20130418092520/http://i.annihil.us/u/prod/avengersmovie/ironman3/fullsite1/pdf/Iron_Man_3_Notes.pdf |archive-date=April 18, 2013 |access-date=March 18, 2013 |website=[[Marvel.com]]}}</ref>
+
+<ref name="HiddlestonThorTDW">{{#invoke:cite|web|last=Warner |first=Kara |date=September 1, 2011 |title='Thor 2' Director Not Set Yet, Says Tom Hiddleston |url=http://splashpage.mtv.com/2011/09/01/thor-2-tom-hiddleston/ |url-status=dead |archive-url=https://web.archive.org/web/20120609185911/http://splashpage.mtv.com/2011/09/01/thor-2-tom-hiddleston/ |archive-date=June 9, 2012 |access-date=September 19, 2011 |website=[[MTV News]]}}</ref>
+
+<ref name="RuffaloAvengers2">{{#invoke:cite|web|last=McMillan |first=Graeme |date=June 5, 2014 |title=Mark Ruffalo Says 'Avengers 2' Hulk Is 'More Complex' |url=https://www.hollywoodreporter.com/movies/movie-news/mark-ruffalo-says-avengers-2-709657/ |url-status=live |archive-url=https://web.archive.org/web/20220221012007/https://www.hollywoodreporter.com/movies/movie-news/mark-ruffalo-says-avengers-2-709657/ |archive-date=February 21, 2022 |access-date=January 15, 2025 |website=[[The Hollywood Reporter]]}}</ref>
+
+<ref name="Marvel.comTWS">{{#invoke:cite|web|date=April 8, 2013 |title='Captain America: The Winter Soldier' filming begins |url=http://marvel.com/news/story/20435/captain_america_the_winter_soldier_begins_filming/ |url-status=dead |archive-url=https://web.archive.org/web/20130410211853/http://marvel.com/news/story/20435/captain_america_the_winter_soldier_begins_filming |archive-date=April 10, 2013 |access-date=April 8, 2013 |website=[[Marvel.com]]}}</ref>
+
+<ref name="AtwellAoU">{{#invoke:cite|web|last=Orange |first=Alan |date=July 21, 2014 |title=Hayley Atwell Says Agent Carter Is Back in 'Avengers 2' |url=http://movieweb.com/hayley-atwell-says-agent-carter-is-back-in-avengers-2/ |url-status=live |archive-url=https://web.archive.org/web/20160821102439/http://movieweb.com/hayley-atwell-says-agent-carter-is-back-in-avengers-2/ |archive-date=August 21, 2016 |access-date=February 5, 2016 |website=[[MovieWeb]]}}</ref>
+
+<ref name="JacksonAoU">{{#invoke:cite|web|last=Truitt |first=Brian |date=August 18, 2013 |title=Sunday Geekersation: Jackson unleashes the Fury |url=https://www.usatoday.com/story/life/movies/2013/08/18/samuel-l-jackson-sunday-conversation/2665355/ |url-status=live |archive-url=https://web.archive.org/web/20130819112049/http://www.usatoday.com/story/life/movies/2013/08/18/samuel-l-jackson-sunday-conversation/2665355/ |archive-date=August 19, 2013 |access-date=August 18, 2013 |website=[[USA Today]]}}</ref>
+
+<ref name="ElbaThorTDW">{{#invoke:cite|web|last=Dibdin |first=Emma |date=August 30, 2012 |title=Idris Elba on his expanded role in 'Thor: The Dark World' |url=https://www.digitalspy.com/movies/a402719/idris-elba-on-his-expanded-role-in-thor-the-dark-world/ |url-status=live |archive-url=https://web.archive.org/web/20181213171656/https://www.digitalspy.com/movies/a402719/idris-elba-on-his-expanded-role-in-thor-the-dark-world/ |archive-date=December 13, 2018 |access-date=January 11, 2025 |website=[[Digital Spy]]}}</ref>
+
+<ref name="ElbaAoU">{{#invoke:cite|news|last=McLean |first=Craig |date=November 2, 2014 |title=Idris Elba interview: Marvel movies are 'torture' |url=https://www.telegraph.co.uk/culture/film/11195704/Idris-Elba-interview-Marvel-movies-are-torture.html |url-status=live |archive-url=https://web.archive.org/web/20141102163937/http://www.telegraph.co.uk/culture/film/11195704/Idris-Elba-interview-Marvel-movies-are-torture.html |archive-date=November 2, 2014 |access-date=November 2, 2014 |work=[[The Daily Telegraph]]}}</ref>
+
+<ref name="GrilloSmuldersCapTWS">{{Cite magazine |last=Graser |first=Marc |date=October 29, 2012 |title=Frank Grillo to play Crossbones in 'Captain America' sequel |url=https://variety.com/2012/film/news/frank-grillo-to-play-crossbones-in-captain-america-sequel-1118061391/ |url-status=live |archive-url=https://web.archive.org/web/20121101194207/http://www.variety.com/article/VR1118061391?refCatId=13 |archive-date=November 1, 2012 |access-date=October 29, 2012 |magazine=[[Variety (magazine)|Variety]]}}</ref>
+
+<ref name="SmuldersAoU">{{#invoke:cite|web|last=Goldman |first=Eric |date=January 21, 2014 |title=Cobie Smulders on Reaching the End of How I Met Your Mother: "I Know the Whole Thing." |url=https://www.ign.com/articles/2014/01/22/cobie-smulders-on-reaching-the-end-of-how-i-met-your-mother-i-know-the-whole-thing |url-status=live |archive-url=https://web.archive.org/web/20140223175139/http://www.ign.com/articles/2014/01/22/cobie-smulders-on-reaching-the-end-of-how-i-met-your-mother-i-know-the-whole-thing |archive-date=February 23, 2014 |access-date=March 10, 2014 |website=[[IGN]]}}</ref>
+
+<ref name="CheadleAoU">{{#invoke:cite|web|last=Thompson |first=Arienne |date=December 12, 2013 |title=Don Cheadle mellow, 'barely awake' after Globes news |url=https://www.usatoday.com/story/life/people/2013/12/12/don-cheadle-mellow-barely-awake-after-globes-news/3999859/ |url-status=live |archive-url=https://web.archive.org/web/20131213094317/http://www.usatoday.com/story/life/people/2013/12/12/don-cheadle-mellow-barely-awake-after-globes-news/3999859/ |archive-date=December 13, 2013 |access-date=December 12, 2013 |website=[[USA Today]]}}</ref>
+
+<ref name="SerkisAoU">{{#invoke:cite|web|date=February 3, 2015 |title='The Avengers: Age of Ultron' New Stills, Behind-the-Scenes in High Resolution; Serkis Confirmed as Klaw |url=http://www.stitchkingdom.com/disney-the-avengers-age-ultron-stills-behindthescenes-high-resolution-watermark-free-74269/ |url-status=dead |archive-url=https://web.archive.org/web/20150204021528/http://www.stitchkingdom.com/disney-the-avengers-age-ultron-stills-behindthescenes-high-resolution-watermark-free-74269/ |archive-date=February 4, 2015 |access-date=February 4, 2015 |website=Stitch Kingdom}}</ref>
+
+<ref name="EvansAoU">{{#invoke:cite|web|last=Flemming |first=Mike Jr. |date=August 1, 2013 |title=Chris Evans To Helm '1:30 Train' Before Reprising Captain America In 'Avengers 2' |url=https://deadline.com/2013/08/chris-evans-to-helm-130-train-before-reprising-captain-america-in-avengers-2-554782/ |url-status=live |archive-url=https://web.archive.org/web/20130804204542/http://www.deadline.com/2013/08/chris-evans-to-helm-130-train-before-reprising-captain-america-in-avengers-2/ |archive-date=August 4, 2013 |website=[[Deadline Hollywood]]}}</ref>
+
+<ref name="JohanssonCapTWS">{{#invoke:cite|web|last=Fleming |first=Mike |date=October 2, 2012 |title=Five Actresses Testing For 'Captain America 2' Role; Black Widow Might Drop By As Well |url=https://deadline.com/2012/10/five-actresses-testing-for-captain-america-2-role-black-widow-might-drop-by-as-well-347013/ |url-status=live |archive-url=https://web.archive.org/web/20121004165957/http://www.deadline.com/2012/10/five-actresses-testing-for-captain-america-2-role-black-widow-might-drop-by-as-well/ |archive-date=October 4, 2012 |access-date=October 2, 2012 |website=[[Deadline Hollywood]]}}</ref>
+
+<ref name="JohanssonAoU">{{#invoke:cite|web|last=Maresca |first=Rachel |date=September 29, 2013 |title=Scarlett Johansson flaunts curves in new magazine photo shoot, reveals details on 'The Avengers' sequel |url=https://www.nydailynews.com/2013/09/29/scarlett-johansson-flaunts-curves-in-new-magazine-photo-shoot-reveals-details-on-the-avengers-sequel/ |url-status=live |archive-url=https://web.archive.org/web/20231008144435/https://www.nydailynews.com/2013/09/29/scarlett-johansson-flaunts-curves-in-new-magazine-photo-shoot-reveals-details-on-the-avengers-sequel/ |archive-date=October 8, 2023 |access-date=January 11, 2025 |url-access=limited |website=[[New York Daily News]]}}</ref>
+
+<ref name="SkarsgardThorTDW">{{#invoke:cite|web|last=Pape |first=Stefan |date=June 28, 2012 |title=King of Devil's Island Interview – Stellan Skarsgård |url=https://www.heyuguys.com/king-devils-island-interview-stellan-skarsgard/ |url-status=live |archive-url=https://web.archive.org/web/20141027072208/https://www.heyuguys.com/king-devils-island-interview-stellan-skarsgard/ |archive-date=October 27, 2014 |access-date=January 11, 2025 |website=HeyUGuys}}</ref>
+
+<ref name="SkarsgardAoU">{{#invoke:cite|news|date=August 16, 2014 |title=Skarsgard fine with Avengers nudity |url=https://www.independent.ie/entertainment/movies/skarsgard-fine-with-avengers-nudity/30512798.html |url-status=live |archive-url=https://web.archive.org/web/20230708191115/https://www.independent.ie/entertainment/movies/skarsgard-fine-with-avengers-nudity/30512798.html |archive-date=July 8, 2023 |access-date=January 11, 2025 |work=[[Irish Independent]]}}</ref>
+
+<ref name="DowneyIM3">{{#invoke:cite|news|last=Boucher |first=Geoff |date=August 18, 2011 |title='Iron Man 3' and Robert Downey Jr. start Shane Black era |url=http://herocomplex.latimes.com/2011/08/18/iron-man-3-and-robert-downey-jr-start-shane-black-era/ |url-status=dead |archive-url=https://web.archive.org/web/20120721081959/http://herocomplex.latimes.com/2011/08/18/iron-man-3-and-robert-downey-jr-start-shane-black-era/ |archive-date=July 21, 2012 |access-date=September 3, 2012 |work=[[Los Angeles Times]]}}</ref>
+
+<ref name="HemsworthThorTDW">{{#invoke:cite|web|last=Fleming |first=Mike |date=June 30, 2011 |title=Marvel And Disney Setting 'Thor 2' For Summer 2013; Chris Hemsworth's Back But Kenneth Branagh Won't Return |url=https://deadline.com/2011/06/marvel-and-disney-sets-thor-2-for-summer-2013-kenneth-branagh-wont-return-144674/ |url-status=live |archive-url=https://web.archive.org/web/20110704104857/http://www.deadline.com/2011/06/marvel-and-disney-sets-thor-2-for-summer-2013-kenneth-branagh-wont-return/ |archive-date=July 4, 2011 |access-date=July 1, 2011 |website=[[Deadline Hollywood]]}}</ref>
+
+<ref name="HemsworthAoU">{{#invoke:cite|web|last1=Malec |first1=Brett |last2=Malkin |first2=Marc |date=September 9, 2013 |title=Chris Hemsworth Talks "Awkward" Naked Movie Scenes, Snow White Sequel With Kristen Stewart |url=http://www.eonline.com/news/456925/chris-hemsworth-talks-awkward-naked-movie-scenes-snow-white-sequel-with-kristen-stewart |url-status=live |archive-url=https://web.archive.org/web/20130911022151/http://www.eonline.com/news/456925/chris-hemsworth-talks-awkward-naked-movie-scenes-snow-white-sequel-with-kristen-stewart |archive-date=September 11, 2013 |access-date=September 10, 2013 |website=[[E! Online]]}}</ref>
+
+<ref name="OlsenTaylorJohnsonAoU">{{#invoke:cite|web|date=November 25, 2013 |title=Official: Elizabeth Olsen & Aaron Taylor-Johnson Join 'Avengers: Age of Ultron' |url=http://marvel.com/news/story/21563/official_elizabeth_olsen_aaron_taylor-johnson_join_avengers_age_of_ultron |url-status=dead |archive-url=https://web.archive.org/web/20140228083152/http://marvel.com/news/movies/2013/11/25/21563/official_elizabeth_olsen_aaron_taylor-johnson_join_avengers_age_of_ultron |archive-date=February 28, 2014 |access-date=November 25, 2013 |website=[[Marvel.com]]}}</ref>
+
+<ref name="MackieAoU">{{#invoke:cite|web|last=Lussier |first=Germain |date=February 24, 2015 |title=The Gang's All Here in the Official 'Avengers: Age of Ultron' Poster [Updated] |url=https://www.slashfilm.com/the-gangs-all-here-in-the-official-avengers-age-of-ultron-poster/ |url-status=live |archive-url=https://web.archive.org/web/20150225030819/http://www.slashfilm.com/the-gangs-all-here-in-the-official-avengers-age-of-ultron-poster/ |archive-date=February 25, 2015 |access-date=February 24, 2015 |website=[[/Film]]}}</ref>
+
+<ref name="MackieAnt-Man">{{#invoke:cite|web|last=Libbey |first=Dirk |date=July 5, 2015 |title=Ant-Man Clip Confirms A Major Marvel Cameo |url=https://www.cinemablend.com/new/Ant-Man-Clip-Confirms-Major-Marvel-Cameo-72403.html |url-status=live |archive-url=https://web.archive.org/web/20150706002909/http://www.cinemablend.com/new/Ant-Man-Clip-Confirms-Major-Marvel-Cameo-72403.html |archive-date=July 6, 2015 |access-date=July 5, 2015 |website=[[CinemaBlend]]}}</ref>
+
+<ref name="BettanyAoU">{{Cite magazine |last=Kroll |first=Justin |date=February 6, 2014 |title=Paul Bettany to Play the Vision in Marvel's 'Avengers: Age of Ultron' |url=https://variety.com/2014/film/news/paul-bettany-to-play-the-vision-in-marvels-avengers-age-of-ultron-1201090635/ |url-status=dead |archive-url=https://web.archive.org/web/20140207035430/http://variety.com/2014/film/news/paul-bettany-to-play-the-vision-in-marvels-avengers-age-of-ultron-1201090635/ |archive-date=February 7, 2014 |access-date=February 7, 2014 |magazine=[[Variety (magazine)|Variety]]}}</ref>
+
+<!-- HOME MEDIA -->
+
+<ref name="PhaseTwoBoxset">{{Cite magazine |last=Towers |first=Andrea |date=July 17, 2015 |title=Marvel's Cinematic Universe gets the DVD collector's treatment for Phase Two |url=https://www.ew.com/2015/07/17/marvel-phase-two-collector-dvd-set |url-status=dead |archive-url=https://web.archive.org/web/20150719151112/http://www.ew.com/2015/07/17/marvel-phase-two-collector-dvd-set |archive-date=July 19, 2015 |access-date=July 17, 2015 |magazine=[[Entertainment Weekly]]}}</ref>
+
+<ref name="PhaseTwoBoxset2">{{#invoke:cite|web|last=Goldberg |first=Matt |date=October 23, 2015 |title='Marvel Cinematic Universe: Phase Two Collection' Unveiled; Contains First Look at Phase 3 |url=https://collider.com/mcu-phase-2-box-set-image-bonus-features/ |url-status=live |archive-url=https://web.archive.org/web/20151024121506/http://collider.com/mcu-phase-2-box-set-image-bonus-features/ |archive-date=October 24, 2015 |access-date=October 23, 2015 |website=[[Collider (website)|Collider]]}}</ref>
+
+<!-- CRITICAL AND PUBLIC RESPONSE -->
+
+<ref name="ColliderRetrospective">{{#invoke:cite|web|last=Gaughan |first=Liam |date=November 3, 2021 |title=The MCU's Phase 2 Ranked, From 'Ant-Man' to 'Age of Ultron' |url=https://collider.com/mcu-phase-2-movies-ranked/ |url-status=live |archive-url=https://web.archive.org/web/20230814174345/https://collider.com/mcu-phase-2-movies-ranked/ |archive-date=August 14, 2023 |access-date=August 7, 2024 |website=[[Collider (website)|Collider]]}}</ref>
+
+<ref name="CBRRetrospective">{{#invoke:cite|web|last=Harth |first=David |date=May 4, 2022 |title=10 Harsh Realities Of Rewatching The MCU: Phase Two |url=https://www.cbr.com/mcu-phase-two-reqatch-harsh-realities/ |url-status=live |archive-url=https://web.archive.org/web/20230814174348/https://www.cbr.com/mcu-phase-two-reqatch-harsh-realities/ |archive-date=August 14, 2023 |access-date=August 7, 2024 |website=[[Comic Book Resources]]}}</ref>
+
+<ref name="CinemaBlendRetrospective2">{{#invoke:cite|web|last=Ramos |first=Alexandra |date=April 14, 2024 |title=I Spent A Whole Month Rewatching Every Phase Of The MCU (So Far) – And Boy, Do I Have Thoughts |url=https://www.cinemablend.com/superheroes/marvel-cinematic-universe/i-rewatched-every-phase-of-the-mcu-and-boy-do-i-have-thoughts |url-status=live |archive-url=https://web.archive.org/web/20240804101731/https://www.cinemablend.com/superheroes/marvel-cinematic-universe/i-rewatched-every-phase-of-the-mcu-and-boy-do-i-have-thoughts |archive-date=August 4, 2024 |access-date=August 18, 2024 |website=[[CinemaBlend]]}}</ref>
+
+<ref name="CBRRetrospective2">{{#invoke:cite|web|last=DelSignore |first=Kevin |date=July 7, 2021 |title=MCU: Every Phase Two Movie (& Why Each Is Worth Revisiting) |url=https://www.cbr.com/mcu-phase-two-movies-worth-rewatching/ |url-status=live |archive-url=https://web.archive.org/web/20210707030824/https://www.cbr.com/mcu-phase-two-movies-worth-rewatching/ |archive-date=July 7, 2021 |access-date=June 4, 2025 |website=[[Comic Book Resources]]}}</ref>
+
+<ref name="CSRetrospective">{{#invoke:cite|web|last=Ames |first=Jeff |date=November 28, 2022 |title=Marvel Cinematic Universe Phases Ranked Following MCU Phase 4 |url=https://www.comingsoon.net/movies/features/1251428-mcu-phases-ranked-cinematic-universe |url-status=live |archive-url=https://web.archive.org/web/20221129105328/https://www.comingsoon.net/movies/features/1251428-mcu-phases-ranked-cinematic-universe |archive-date=November 29, 2022 |access-date=June 3, 2025 |website=[[ComingSoon.net]]}}</ref>
+
+<ref name="CinemaBlendRetrospective">{{#invoke:cite|web|last=Knight |first=Rich |date=December 4, 2022 |title=The First Four Phases Of The MCU, Ranked |url=https://www.cinemablend.com/superheroes/marvel-cinematic-universe/the-first-four-phases-of-the-mcu-ranked |url-status=live |archive-url=https://web.archive.org/web/20221204164941/https://www.cinemablend.com/superheroes/marvel-cinematic-universe/the-first-four-phases-of-the-mcu-ranked |archive-date=December 4, 2022 |access-date=June 3, 2025 |website=[[CinemaBlend]]}}</ref>
+
+<ref name="MarySueRetrospective">{{#invoke:cite|web|last=Ulatowski |first=Rachel |date=November 16, 2023 |title=How Is the MCU's Phase Five Faring Compared To Past Phases? |url=https://www.themarysue.com/all-marvel-phases-ranked-worst-to-best/ |url-status=live |archive-url=https://web.archive.org/web/20241203082456/https://www.themarysue.com/all-marvel-phases-ranked-worst-to-best/ |archive-date=December 3, 2024 |access-date=June 3, 2025 |website=[[The Mary Sue]]}}</ref>
+
+<!-- ACCOLADES -->
+
+<ref name="Phase2Oscars">References for Academy Award nominees and winners:
+* {{#invoke:cite|web|title=The 86th Academy Awards (2014) Nominees and Winners |url=http://www.oscars.org/oscars/ceremonies/2014 |url-status=dead |archive-url=https://web.archive.org/web/20141014193700/http://www.oscars.org/oscars/ceremonies/2014 |archive-date=October 14, 2014 |access-date=April 12, 2014 |publisher=[[Academy of Motion Picture Arts and Sciences]]}}
+* {{#invoke:cite|web|title=The 87th Academy Awards (2015) Nominees and Winners |url=http://www.oscars.org/oscars/ceremonies/2015 |url-status=dead |archive-url=https://web.archive.org/web/20150223171100/http://www.oscars.org/oscars/ceremonies/2015 |archive-date=February 23, 2015 |access-date=February 23, 2015 |publisher=[[Academy of Motion Picture Arts and Sciences]]}}</ref>
+
+<ref name="Phase2BAFTAs">References for BAFTA nominees and winners:
+* {{#invoke:cite|news|date=January 9, 2015 |title=Bafta Film Awards 2015: Winners |url=https://www.bbc.co.uk/news/entertainment-arts-30741418 |url-status=live |archive-url=https://web.archive.org/web/20150109092137/https://www.bbc.co.uk/news/entertainment-arts-30741418 |archive-date=January 9, 2015 |access-date=January 11, 2025 |work=[[BBC News]]}}
+* {{#invoke:cite|news|date=February 14, 2016 |title=Bafta Film Awards 2016: Winners |url=https://www.bbc.com/news/entertainment-arts-35260399 |url-status=live |archive-url=https://web.archive.org/web/20160110014848/https://www.bbc.com/news/entertainment-arts-35260399 |archive-date=January 10, 2016 |access-date=January 11, 2025 |work=[[BBC News]]}}</ref>
+
+<ref name="Phase2Grammys">{{Cite magazine |last=Lynch |first=Joe |date=December 5, 2014 |title=Grammys 2015: And the Nominees Are... |url=https://www.billboard.com/music/music-news/grammys-2015-nominations-57th-annual-6363565/ |url-status=live |archive-url=https://web.archive.org/web/20220216101844/https://www.billboard.com/music/music-news/grammys-2015-nominations-57th-annual-6363565/ |archive-date=February 16, 2022 |access-date=November 1, 2024 |magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+
+<ref name="Phase2Saturns">References for Saturn Award nominees and winners:
+* {{#invoke:cite|web|last=Johns |first=Nikara |date=February 25, 2014 |title='Gravity,' 'The Hobbit: The Desolation of Smaug' Lead Saturn Awards Noms |url=https://variety.com/2014/film/news/gravity-the-hobbit-the-desolation-of-smaug-lead-saturn-awards-noms-1201120744/ |url-status=live |archive-url=https://web.archive.org/web/20140301223317/http://variety.com/2014/film/news/gravity-the-hobbit-the-desolation-of-smaug-lead-saturn-awards-noms-1201120744/ |archive-date=March 1, 2014 |access-date=April 8, 2019 |website=[[Variety (magazine)|Variety]]}}
+* {{#invoke:cite|web|last=Cohen |first=David S. |date=June 27, 2014 |title=Saturn Awards: A Genre Reunion and More Gold for 'Gravity' |url=https://variety.com/2014/scene/news/saturn-awards-winners-gravity-her-iron-man-3-breaking-bad-walking-dead-1201251893/ |url-status=live |archive-url=https://web.archive.org/web/20190430111730/https://variety.com/2014/scene/news/saturn-awards-winners-gravity-her-iron-man-3-breaking-bad-walking-dead-1201251893/ |archive-date=April 30, 2019 |access-date=April 17, 2019 |website=[[Variety (magazine)|Variety]]}}
+* {{#invoke:cite|web|date=March 3, 2015 |title=Saturn Awards: List of 2015 nominations |url=http://www.saturnawards.org/ |url-status=live |archive-url=https://web.archive.org/web/20151105074143/http://www.saturnawards.org/ |archive-date=November 5, 2015 |access-date=March 3, 2015}}
+* {{#invoke:cite|web|last=Mueller |first=Matthew |date=February 24, 2016 |title=Saturn Awards 2016 Nominees Announced |url=https://comicbook.com/2016/02/24/saturn-2016-nominees-announced/ |url-status=live |archive-url=https://web.archive.org/web/20160225215231/http://comicbook.com/2016/02/24/saturn-2016-nominees-announced/ |archive-date=February 25, 2016 |access-date=February 24, 2016 |website=[[ComicBook.com]]}}</ref>
+
+<ref name="Phase2Hugos">References for Hugo Award nominees and winners:
+* {{#invoke:cite|web|date=April 18, 2014 |title=2014 Hugo Awards |url=http://www.thehugoawards.org/hugo-history/2014-hugo-awards/ |url-status=live |archive-url=https://web.archive.org/web/20150906071016/http://www.thehugoawards.org/hugo-history/2014-hugo-awards/ |archive-date=September 6, 2015 |access-date=April 20, 2014 |publisher=[[World Science Fiction Society]]}}
+* {{#invoke:cite|web|title=2015 Hugo Awards |date=March 31, 2015 |url=http://www.thehugoawards.org/hugo-history/2015-hugo-awards/ |url-status=live |archive-url=https://web.archive.org/web/20150905132816/http://www.thehugoawards.org/hugo-history/2015-hugo-awards/ |archive-date=September 5, 2015 |access-date=September 6, 2015 |publisher=[[World Science Fiction Society]]}}
+* {{#invoke:cite|web|title=2016 Hugo Awards |date=December 29, 2015 |url=http://www.thehugoawards.org/hugo-history/2016-hugo-awards/ |url-status=live |archive-url=https://web.archive.org/web/20170816091759/http://www.thehugoawards.org/hugo-history/2016-hugo-awards/ |archive-date=August 16, 2017 |access-date=April 27, 2016 |publisher=[[World Science Fiction Society]]}}</ref>
+
+<ref name="Phase2MTVAwards">References for MTV Movie Award nominees and winners:
+* {{#invoke:cite|web|date=March 6, 2014 |title=2014 MTV Movie Awards: Full Nominations List |url=http://www.mtv.com/news/articles/1723587/2014-mtv-movie-awards-nominations.jhtml |url-status=dead |archive-url=https://web.archive.org/web/20140306175042/http://www.mtv.com/news/articles/1723587/2014-mtv-movie-awards-nominations.jhtml |archive-date=March 6, 2014 |access-date=March 6, 2014 |website=[[MTV News]]}}
+* {{#invoke:cite|web|title=Here Are Your 2015 MTV Movie Awards Nominees |url=http://www.mtv.com/news/2095540/mtv-movie-awards-nominations-2015/|url-status=dead |archive-url=https://web.archive.org/web/20150412072632/http://www.mtv.com/news/2095540/mtv-movie-awards-nominations-2015/ |archive-date=April 12, 2015 |access-date=March 14, 2015 |website=[[MTV News]]}}
+* {{Cite magazine |last=Khatchatourian |first=Maane |date=March 8, 2016 |title=MTV Movie Awards 2016: Complete List of Nominees |url=https://variety.com/2016/film/news/mtv-movie-awards-nominations-2016-full-list-nominees-1201725166/ |url-status=live |archive-url=https://web.archive.org/web/20160309035935/http://variety.com/2016/film/news/mtv-movie-awards-nominations-2016-full-list-nominees-1201725166/ |archive-date=March 9, 2016 |access-date=March 8, 2016 |magazine=[[Variety (magazine)|Variety]]}}</ref>
+
+<ref name="Phase2VESAwards">References for VES Awards nominees and winners:
+* {{#invoke:cite|web|title=12th Annual VES Awards |url=https://www.vesglobal.org/event/12th-annual-ves-awards/ |url-status=live |archive-url=https://web.archive.org/web/20220715210901/https://www.vesglobal.org/event/12th-annual-ves-awards/ |archive-date=July 15, 2022 |access-date=January 11, 2025 |website=[[Visual Effects Society]]}}
+* {{#invoke:cite|web|title=13th Annual VES Awards |url=https://www.vesglobal.org/event/13th-annual-ves-awards/ |url-status=live |archive-url=https://web.archive.org/web/20230405131312/https://www.vesglobal.org/event/13th-annual-ves-awards/ |archive-date=April 5, 2023 |access-date=January 11, 2025 |website=[[Visual Effects Society]]}}
+* {{#invoke:cite|web|date=February 2, 2016 |title=14th Annual VES Awards |url=https://www.fxguide.com/quicktakes/14th-annual-ves-awards-all-the-winners/ |url-status=live |archive-url=https://web.archive.org/web/20160428190826/https://www.fxguide.com/quicktakes/14th-annual-ves-awards-all-the-winners/ |archive-date=April 28, 2016 |access-date=January 11, 2025 |website=[[Fxguide]]}}</ref>
+
+<!-- WHIH NEWSFRONT -->
+
+<ref name="WHIHPromo">{{#invoke:cite|web|last=Collinson |first=Gary |date=July 2, 2015 |title=Leslie Bibb's Christine Everhart returns in Ant-Man viral video, plus new featurette |url=http://www.flickeringmyth.com/2015/07/leslie-bibbs-christine-everhart-returns-in-ant-man-viral-video-plus-new-featurette/ |url-status=dead |archive-url=https://archive.today/20160513223412/http://www.flickeringmyth.com/2015/07/leslie-bibbs-christine-everhart-returns-in-ant-man-viral-video-plus-new-featurette/ |archive-date=May 13, 2016 |access-date=April 23, 2016 |website=Flickering Myth}}</ref>
+
+<ref name="BibbReveal">{{#invoke:cite|web|last=Garcia |first=James |date=June 25, 2015 |title=Iron Man actress Leslie Bibb teases return to the Marvel Cinematic Universe |url=http://www.flickeringmyth.com/2015/06/iron-man-actress-leslie-bibb-teases-return-to-the-marvel-cinematic-universe/ |url-status=live |archive-url=https://ghostarchive.org/archive/71kmv |archive-date=May 13, 2016 |access-date=March 11, 2026 |website=Flickering Myth}}</ref>
+
+<ref name="WHIHWorldNews">{{#invoke:cite|web|last=Smith |first=Alanna |date=July 19, 2015 |title=WHiH Newsfront is a Real Marvel Cinematic Universe News Channel |url=http://www.geekchicelite.com/whih-newsfront-is-a-real-marvel-cinematic-universe-news-channel/ |url-status=live |archive-url=https://web.archive.org/web/20160420100842/http://www.geekchicelite.com/whih-newsfront-is-a-real-marvel-cinematic-universe-news-channel/ |archive-date=April 20, 2016 |access-date=April 23, 2016 |website=Geek Chic Elite}}</ref>
+
+<ref name="AMWHIH">{{#invoke:cite|web|last1=Fischer |first1=Ross |last2=Sciretta |first2=Peter |date=July 16, 2015 |title='Ant-Man' Viral: Interviews With Scott Lang and Pym Technologies CEO Darren Cross |url=https://www.slashfilm.com/538684/ant-man-viral-backstory/ |url-status=live |archive-url=https://web.archive.org/web/20210824082336/https://www.slashfilm.com/538684/ant-man-viral-backstory/ |archive-date=August 24, 2021 |access-date=January 11, 2025 |website=[[/Film]]}}</ref>
+
+<!-- COMIC BOOK TIE-INS -->
+
+<ref name="IM3">{{#invoke:cite|web|title=Marvel's Iron Man 3 Prelude (2012) #1 |url=https://www.marvel.com/comics/issue/42669/marvels_iron_man_3_prelude_2012_1 |url-status=live |archive-url=https://web.archive.org/web/20130310082832/https://www.marvel.com/comics/issue/42669/marvels_iron_man_3_prelude_2012_1 |archive-date=March 10, 2013 |access-date=January 11, 2025 |website=[[Marvel.com]]}}</ref>
+
+</references>
+
+== Further reading ==
+{{Refbegin}}
+* {{#invoke:cite|web|last=Fujikawa |first=Jenn |date=April 26, 2018 |title=The Essential Marvel Cinematic Universe Guide: Phase Two |url=https://www.marvel.com/articles/movies/the-essential-marvel-cinematic-universe-guide-phase-two |url-status=live |archive-url=https://web.archive.org/web/20190721215252/https://www.marvel.com/articles/movies/the-essential-marvel-cinematic-universe-guide-phase-two |archive-date=July 21, 2019 |website=[[Marvel.com]]}}
+{{Refend}}
+
+== External links ==
+* [https://www.disneyplus.com/browse/page-e7252ee8-88e3-47b3-9548-0962d1cbe796 The Infinity Saga] collection, including Marvel Cinematic Universe Phase Two, on [[Disney+]]
+* {{YouTube|XkcP5Fc8QGY|Marvel Cinematic Universe: Phase 2 Preview}}
+
+{{Marvel Cinematic Universe: Phase Two}}
+{{Live-action theatrical films based on Marvel Comics}}
+
+[[Category:Marvel Cinematic Universe: Phase Two| ]]
+[[Category:Marvel Cinematic Universe phases|Phase 2]]

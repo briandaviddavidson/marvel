@@ -1,0 +1,598 @@
+{{Short description|Marvel Comics fictional character}}
+{{Redirect|Clint Barton|the Marvel Cinematic Universe character|Clint Barton (Marvel Cinematic Universe)}}{{Infobox comics character
+| character_name = Hawkeye
+| image          = Hawkeye (circa 2022).webp
+| caption        = Variant cover art of ''[[Thunderbolts (comic book)|Thunderbolts]]'' (Vol. 5) #1 (August 2022)<br>Art by Stefano Caselli and Federico Blee
+| publisher      = [[Marvel Comics]]
+| debut          = {{Plainlist|
+* '''As Hawkeye:'''
+* ''[[Tales of Suspense]]'' #57 (September 1964)
+* '''As Goliath:'''
+* ''[[The Avengers (comic book)|Avengers]]'' #63 (April 1969)
+* '''As Golden Archer:'''
+* ''[[Captain America (comic book)|Captain America]]'' #179 (November 1974)
+* '''As Ronin:'''
+* ''[[New Avengers]]'' #27 (April 2007)
+}}
+| creators       = [[Stan Lee]] (writer)<br>[[Don Heck]] (artist)
+| species        = Human
+| homeworld      = [[Waverly, Iowa]]
+| alliances      = {{Plainlist|
+* [[Avengers (comics)|Avengers]]
+* [[Avengers Academy]]
+* [[Defenders (comics)|Defenders]]
+* [[Great Lakes Avengers]]
+
+* [[Secret Avengers]]<ref>''Secret Avengers'' #21.1</ref>
+* [[S.H.I.E.L.D.]]
+* [[West Coast Avengers]]
+* [[Wild Pack]]
+* [[World Counter-terrorism Agency]]
+}}
+| partners       = {{Plainlist|
+* [[Mockingbird (Marvel Comics)|Mockingbird]] (ex-wife)
+* [[Hawkeye (Kate Bishop)|Kate Bishop]]
+* [[Black Widow (Natasha Romanova)|Black Widow]]
+}}
+| aliases        = [[Hawkeye (comics)|Hawkeye]]. [[Golden Archer]], [[Goliath (Marvel Comics)|Goliath]], [[Ronin (Marvel Comics)|Ronin]]
+| powers         = * Master archer and marksman
+* Expert martial artist, hand-to-hand combatant, and acrobat
+* Skilled strategist and tactician
+* Utilizes high-tech equipment, armor, compound bow, and various types of specialty arrows
+| hero           = y
+| villain        = y
+| module         = {{infobox comic book title | subbox = yes | italic title = no
+| title          = Hawkeye
+| caption        = Hawkeye's first self-titled comic book and first appearance with [[Mockingbird (Marvel Comics)|Mockingbird]] on the cover of ''Hawkeye'' #1 (September 1983). Art by [[Mark Gruenwald]].
+| date           = {{Plainlist|
+* '''Vol. 1:'''
+* September 1983 – December 1983
+* '''Vol. 2:'''
+* January 1994 – April 1994
+* '''Vol. 3:'''
+* December 2003–August 2004
+* '''Vol. 4:'''
+* August 2012–July 2015
+}}
+| issues         = {{Plainlist|
+* 4 ('''Vol. 1''')
+* 4 ('''Vol. 2''')
+* 8 ('''Vol. 3''')
+* 22 ('''Vol. 4''')
+}}
+| main_char_team = Clint Barton/Hawkeye<br>[[Mockingbird (Marvel Comics)|Bobbi Morse/Mockingbird]]
+| limited        = Y
+| ongoing        = Y
+| 1shot          = Y
+| genre          = [[Superhero fiction|Superhero]]
+| writers        = {{Plainlist|
+* '''Vol. 1:'''
+* [[Mark Gruenwald]]
+* '''Vol. 2:'''
+* [[Chuck Dixon]]
+* '''Vol. 3:'''
+* [[Fabian Nicieza]]
+* '''Vol. 4:'''
+* [[Matt Fraction]]
+*  '''Vol. 5'''
+* [[Jeff Lemire]]
+}}
+| artists        = {{Plainlist|
+* '''Vol. 1:'''
+* [[Mark Gruenwald]]
+* '''Vol. 2:'''
+* [[Scott Kolins]]
+* '''Vol. 3:'''
+* [[Stefano Raffaele]]
+* [[Joe Bennett (artist)|Joe Bennett]]
+* '''Vol. 4:'''
+* [[David Aja]]
+* '''Vol. 5'''
+* Ramon Perez
+}}
+| sort           = Hawkeye
+}}
+|full_name=Clinton Francis "Clint" Barton}}
+
+'''Hawkeye''' ('''Clinton Francis "Clint" Barton''') is a [[superhero]] appearing in [[American comic book]]s published by [[Marvel Comics]]. Created by writer [[Stan Lee]] and artist [[Don Heck]], the character debuted as an antagonist of [[Iron Man]] in ''[[Tales of Suspense]]'' #57 (September 1964) before joining the [[Avengers (comics)|Avengers]] in [[The Old Order Changeth!|''The Avengers'' #16]] (May 1965). Hawkeye has appeared as a regular member of multiple Avengers titles since 1965 and received his first solo miniseries in 1983. A fourth volume of his self-titled series, launched in 2012 by writer [[Matt Fraction]] and artist [[David Aja]], brought significant critical reappraisal of the character.
+
+Barton is introduced as an orphan who trains as an archer with a traveling carnival before being inspired by [[Iron Man]] to pursue costumed heroism. A misunderstanding leads him into a brief criminal career under the influence of the Soviet spy [[Black Widow (Natasha Romanova)|Black Widow]], after which he reforms and joins the Avengers. He subsequently co-founds and leads the [[West Coast Avengers]], marries fellow superhero [[Mockingbird (Marvel Comics)|Mockingbird]], and later leads both the [[Thunderbolts (comics)|Thunderbolts]] and various other Avengers configurations. He has no superhuman powers, relying instead on world-class archery, a supply of customized trick arrows, and combat training. He has sustained [[Hearing loss|partial hearing loss]] on two separate occasions during his publication history, which has been depicted with increasing depth since Matt Fraction and David Aja's 2012 run.
+
+Hawkeye stories have explored the psychological tension between the extreme confidence required of a non-powered hero operating alongside superhumans and the deep insecurity that the same powerlessness produces. Early stories established his abrasive relationship with authority and his pattern of quitting and rejoining teams in response to perceived slights. His redemption arc, from inadvertent villain to trusted Avenger and eventual mentor to [[Hawkeye (Kate Bishop)|Kate Bishop]], has been described by scholars as among the most developed examples of character rehabilitation in the Avengers franchise. The Fraction/Aja run represented a significant shift in emphasis, foregrounding his vulnerability and engaging seriously with his deafness as both a formal and thematic element. The run's treatment of disability, particularly the 2014 issue told substantially through untranslated [[American Sign Language]], has received sustained academic attention for its shift from the medical to the social model of disability.
+
+Hawkeye has been adapted into a variety of other media, including film, animated series, and video games. [[Clint Barton (Marvel Cinematic Universe)|A version of the character]] was portrayed by [[Jeremy Renner]] in the [[Marvel Cinematic Universe]] from his first appearance in ''[[Thor (film)|Thor]]'' (2011) to his most recent one in ''[[Hawkeye (miniseries)|Hawkeye]]'' (2021).
+
+==Publication history==
+
+=== Creation ===
+Hawkeye was created as part of Marvel's rapid expansion of its superhero line in the mid-1960s. [[Kurt Busiek]], who later wrote the character in ''[[Thunderbolts (comic book)|Thunderbolts]]'' and ''[[The Avengers (comic book)|Avengers]]'', has said that Clint Barton was probably intended as a single-use [[Iron Man]] villain, but that [[Stan Lee]], after the finished artwork came back, saw enough potential in the character to bring him back.{{Sfn|Shutt|1997}}
+
+According to ''[[The Avengers (comic book)|Avengers]]'' and ''[[West Coast Avengers]]'' penciler [[Bob Hall (comics)|Bob Hall]], the character was conceived as Marvel's take on [[DC Comics]]' archer hero [[Green Arrow]]. Hall described Hawkeye as an example of "how Marvel could take a DC character... and make him even better," characterizing him as "a blatant rip-off" that nonetheless "really worked."{{Sfn|Besenyodi|2012|p=36}}
+
+Hawkeye, in his civilian identity later revealed as Clint Barton, first appeared in ''[[Tales of Suspense]]'' #57 (cover-dated September 1964) as an adversary of [[Iron Man]]. Over his next two appearances, in ''Tales of Suspense'' #60 (December 1964) and #64 (April 1965), the character was portrayed as an inexperienced archer manipulated into opposing Iron Man by the Soviet operative [[Black Widow (Natasha Romanova)|Black Widow]], establishing him initially as a foil to Tony Stark's superhero persona rather than a hero in his own right.{{Sfn|Besenyodi|2012|pp=36-37}}
+
+=== 1960s ===
+Hawkeye appeared twice more as a villain in ''Tales of Suspense'' before joining the [[Avengers (comics)|Avengers]]. By early 1965, Stan Lee's insistence on maintaining continuity across all Marvel titles had created what [[Sean Howe]] describes as an unmanageable choreography problem. [[Thor (Marvel Comics)|Thor]], Iron Man, [[Hank Pym|Giant-Man]], and the [[Wasp (character)|Wasp]] were each starring in their own ongoing series, making their concurrent membership in ''The Avengers'' a scheduling and continuity burden Lee could no longer sustain.<ref name=":3">Howe, Sean (2012). ''Marvel Comics: The Untold Story''. Harper Collins. ISBN 978-0-06-221811-7.</ref> His solution, introduced in [[The Old Order Changeth!|''The Avengers'' #16]] (May 1965), was to replace the founding members with three reformed former villains: Hawkeye, [[Quicksilver (Marvel Comics)|Quicksilver]], and the [[Scarlet Witch]], led by [[Captain America]]. No superhero team in American comics had previously undergone such a comprehensive roster overhaul.<ref name=":4">Ridout, Cefn, ed. (2017) [2008]. ''Marvel Year By Year: A Visual History Updated and Expanded''. DK. ISBN 978-1-4654-5550-5.</ref> Writer [[Kurt Busiek]] later suggested that Hawkeye's elevation from disposable antagonist to permanent Avenger was unplanned, and that Lee "saw Hawkeye's potential was too good to waste" only after receiving Don Heck's original art boards.<ref>"Where have all the bad guys gone?" ''Wizard Magazine'' (72).</ref>
+
+The new lineup, quickly dubbed "Cap's Kooky Quartet" by readers and eventually by the characters themselves, proved durable.<ref name=":4" /> Hawkeye's inclusion showed his confrontational relationship with Captain America's authority and his persistent, unrequited romantic pursuit of the Scarlet Witch. [[Roger Stern]], who wrote ''The Avengers'' in the early 1980s, later characterized this behavior not as deliberate [[sexism]] but as an expression of the character's self-centeredness. Hawkeye was, in Stern's assessment, "not so much a sexist as an all-purpose butt-head."<ref name=":2">Besenyodi, Adam (May 2012). "Quips and Quivers: A Non-Superpowered Hero in a Superpowered World". ''[[Back_Issue!]]'' (56). TwoMorrows Publishing.</ref> Writer [[Roy Thomas]], who took over ''The Avengers'' from Lee in the late 1960s, tailored his scripts to [[John Buscema]]'s richly illustrative style, resulting in a succession of mythological and cosmic adventures in which Hawkeye, Quicksilver, and the Scarlet Witch functioned primarily as ensemble members rather than protagonists.<ref name=":3" /> Hawkeye briefly adopted of the [[Goliath (Marvel Comics)|Goliath]] identity in ''The Avengers'' #63 (April 1969), when, feeling inadequate alongside his powered teammates, he secretly took [[Hank Pym]]'s growth formula and snapped his own bow in two to signal the abandonment of his Hawkeye persona. Philosopher [[Christopher Robichaud]] later identified this act as telling of Clint's "need to live up to the example of his peers and earn their acceptance as well as his own."<ref>Robichaud, Christopher. "The Way of the Arrow: Hawkeye Meets the Taoist". In White, Mark D. (ed.). ''The Avengers and Philosophy: Earth's Mightiest Thinkers''. Wiley-Blackwell, 2012.</ref>
+
+=== 1980s ===
+The direct-market revolution of the early 1980s created demand for limited series as both collectible commodities and low-risk tests of characters' solo viability. Direct-market sales increased 46 percent in 1982 and a further 32 percent in 1983, and Marvel responded with a wave of four-issue miniseries for characters outside its top tier.<ref name=":3" /> Among those greenlit was a Hawkeye miniseries, published from September through December 1983, written and penciled by [[Mark Gruenwald]] with inks by [[Brett Breeding]]. The series introduced [[Mockingbird (Marvel Comics)|Mockingbird]] as Clint's professional partner and romantic interest, and ended with their marriage. This development Gruenwald compressed into the final issue at a pace critics noted as premature. The series also introduced Hawkeye's partial deafness as a permanent character trait. By using one of his own sonic arrows to counter the villain [[Crossfire (comics)|Crossfire]]'s mind-control weapon, Clint was left with significant hearing loss requiring hearing aids in both ears. ''[[Wizard (magazine)|Wizard Magazine]]'' later cited the issue directly: "To override the sonic mind-control device of the villain Crossfire, Hawkeye put the head of one of his sonic arrows in his mouth, drowning out the machine... Unfortunately, it cost the archer part of his hearing."<ref>"I Said, 'HAWKEYE IS PARTIALLY DEAF!'" ''Wizard Magazine'' (78).</ref>
+
+The Gruenwald miniseries was commercially successful enough to prompt further solo publication. In September 1984, Hawkeye and Mockingbird were tasked with establishing a West Coast branch of the Avengers in a four-issue limited series; the series "proved so popular that it became a regular monthly book that ran for 102 issues." The ongoing ''[[West Coast Avengers]]'' (retitled ''Avengers West Coast'' from issue #46 in August 1989) ran until 1994, with Hawkeye serving throughout as founder and team leader. Writer Roy Thomas, who worked on the title during the late 1980s, noted that the West Coast location created constant motivational problems for bringing in guest characters from the broader Marvel Universe, though it also allowed him to develop characters with fewer obligations to other ongoing series.<ref>Thomas, Roy, interviewed in ''Wizard Magazine'' (19).</ref>
+
+Hawkeye's solo publication continued with ''[[Solo Avengers]]'' in December 1987, a split book that gave the character an eleven-page feature while using the second half of each issue to showcase supporting Avengers characters.<ref name=":4" /> The title provided Hawkeye with a regular narrative venue while functioning as an incubator for new creative talent and untested characters. The book ran for 40 issues (retitled ''Avengers Spotlight'' from issue #21 in August 1989) before concluding in January 1991.
+
+=== 1990s ===
+The 1990s saw Hawkeye's solo publication stall. A second volume of ''Hawkeye'' ran for four issues in 1994, written by [[Chuck Dixon]] and set during Clint's period of isolation in the Canadian wilderness following Mockingbird's death; it failed to generate an ongoing series. ''Hawkeye: Earth's Mightiest Marksman'' #1 appeared in 1998 as a standalone one-shot. A third volume, launched in December 2003, lasted only eight issues before cancellation.
+
+Hawkeye's most significant 1990s development came in ''[[Thunderbolts (comic book)|Thunderbolts]]'', where writer Kurt Busiek cast him as the leader of a team of former supervillains attempting rehabilitation. Clint, himself a former criminal whose redemption had been sponsored by Iron Man, was now replicating Captain America's mentorship relationship for a new generation of reformed antagonists. Busiek's successor on the title, [[Fabian Nicieza]], identified the creative risk of the casting openly: "Hawkeye — much as I love the character — has been too perfect. He's been batting 1,000, but he'll strike out with the bases loaded and shake the team's confidence in him as a leader."<ref name=":5">Nicieza, Fabian, quoted in ''Wizard Magazine'' (97).</ref> Nicieza's stated intention was to introduce moral and leadership failures that would test rather than simply affirm Clint's competence.<ref name=":5" />
+
+The character died in ''The Avengers'' #502 (2004), during the "[[Avengers Disassembled]]" event, sacrificing himself by flying into the engines of a [[Kree]] warship conjured by the mentally destabilized Scarlet Witch.
+
+=== 2000s ===
+Hawkeye was resurrected during the "[[House of M]]" storyline and returned to publication in [[Brian Michael Bendis]]'s ''[[New Avengers]]'', initially operating under the alias [[Ronin (Marvel Comics)|Ronin]] rather than resuming his previous name. The Ronin persona allowed Clint to participate in the team's covert operations without the associations attached to his established costumed identity. Writer [[Jim McCann (writer)|Jim McCann]], who later worked extensively with the character, described this period as one of genuine psychological instability for Clint: "He went through a lot during that time... He acknowledged as much in that same issue [of ''New Avengers'']. That, and having Bobbi and Cap back, are the things that have led him back to being Hawkeye. Now he is more grounded, sure of himself, and his place in the world."<ref>McDermott, Mike. "Another Visit with Jim McCann". 2010.</ref>
+
+McCann's ''[[New Avengers: The Reunion]]'' (2009), a four-issue limited series co-starring Mockingbird, who had been revealed to have survived the [[Mephisto (Marvel Comics)|Mephisto]] confrontation that apparently killed her, was the result of McCann's active editorial advocacy. McCann later described pushing aggressively for Mockingbird to be the character returned at the end of ''[[Secret Invasion]]'', pitching the series as "the Mr. and Mrs. Smith of the Marvel Universe."<ref name=":6">"Jim McCann on Hawkeye & Mockingbird". ''Comic Vine''. 2010.</ref> Its critical and commercial success led directly to the ''[[Hawkeye & Mockingbird]]'' ongoing series in 2010, the first sustained solo publication for either character in over a decade. McCann noted that the series converted from a planned miniseries to an ongoing specifically because of fan and retailer response: "it was the fans' and retailers' support of ''The Reunion'' that made this possible."<ref name=":6" /> The ongoing was cancelled after six issues.
+
+=== 2010s ===
+{{Blockquote|text=He's the Avenger that's Just A Dude, under it all. No healing powers, no flight, no rays, no serums, not invulnerable, not magical, not gamma-irradiated or anything else. And yet he stands with Earth's Mightiest Heroes... so who is he in-between? When the mask comes off?|author=[[Matt Fraction]]}}
+
+The character received a creative shift with the launch of ''Hawkeye'' volume four in August 2012 by writer [[Matt Fraction]] and artist [[David Aja]]. The series was a deliberate departure from the event-driven storytelling that dominated Marvel's publishing line. Fraction's pitch, stated at the [[Chicago Comic & Entertainment Expo|C2E2]] convention in Chicago, was that the series would explore what Hawkeye does when he is not an Avenger.<ref name=":7">Fraction, Matt (April 15, 2012). "Matt Fraction Takes Aim at 'Hawkeye'". ''ComicsAlliance''. Archived from the original on June 6, 2014.</ref> The creative process was collaborative: Aja described a working method in which Fraction would develop a rough plot, Aja would sketch visual ideas and produce full-issue thumbnails, and Fraction would then write dialogue responsive to those images.<ref>Arrant, Chris (December 28, 2012). "Conversing on Comics with David Aja". ''Comic Book Resources''.</ref> "I love Matt," Aja said in a 2012 interview. "We've been working very closely since the very beginning, so much so that there's been a point where I don't know where some of our ideas come from first — him or I." Fraction had initially declined the assignment before finding his conceptual entry point in the first page of a planned second issue.<ref name=":7" />
+
+==Fictional character biography==
+Clint Barton was born in [[Waverly, Iowa]]. At a young age he lost both of his parents in a car crash. After six years in an orphanage, Clint and his brother [[Barney Barton]] ran away to join the Carson Carnival of Traveling Wonders.<ref name="Hawkeye1">''Hawkeye'' #1</ref> Clint soon caught the eye of the [[Swordsman (character)|Swordsman]], who took the young boy on as his assistant. Along with the help of [[Trick Shot (character)|Trick Shot]], the Swordsman trained Clint to become a master [[Archery|archer]].<ref>''Solo Avengers'' #2</ref> Clint later found the Swordsman embezzling money from the carnival. Before he could turn his mentor over to the authorities, Clint was beaten and left for dead, allowing the Swordsman to escape town.<ref>''Avengers'' #19</ref> Clint's relationship with his brother Barney and Trick Shot soon deteriorated as well.<ref name="Hawkeye: Blindspot #1">''Hawkeye: Blindspot'' #1</ref>
+
+Clint adapted his archery skills to become a star carnival attraction, a master archer called "Hawkeye", otherwise known as "The World's Greatest Marksman". He spent some time as a member of [[Ringmaster (comics)|Tiboldt]]'s Circus,<ref name="ReferenceA">''Hawkeye'' vol. 3 #7-8</ref> before joining the [[Coney Island]] Circus. He witnessed [[Iron Man]] in action and was inspired to become a costumed hero. However, after a misunderstanding on his first outing, Hawkeye was accused of theft and believed to be a criminal. On the run, the naive Hawkeye met [[Black Widow (Natasha Romanoff)|Black Widow]], a spy for the [[Soviet Union]], with whom he fell in love. Mindlessly following Black Widow, Hawkeye aided her attempts to steal technology developed by Tony Stark (Iron Man). In one of their battles with Iron Man, Black Widow was seriously injured. Hawkeye rescued her and fled the battle to save her life. But before Hawkeye could take her to a hospital, Black Widow disappeared. Hawkeye decided to be a "straight-shooter" from then on.<ref>''Tales of Suspense'' #57 (1964), #60 + 64 (Dec. 1964 and Apr. 1965)</ref>
+
+===Avengers===
+Hawkeye later rescues [[Edwin Jarvis]] and his mother from a mugger. In gratitude, Jarvis invites Hawkeye to [[Avengers Mansion]] and stages a confrontation to allow the archer to clear his name and gain the trust of the Avengers.<ref>''Hawkeye: Blindspot'' #2 (2011)</ref> Hawkeye is then sponsored by his former enemy Iron Man, who sees that he is serious about becoming a hero. Led by [[Captain America]], Hawkeye joins the team along with [[Quicksilver (Marvel Comics)|Quicksilver]] and the [[Scarlet Witch]] to form the second incarnation of the Avengers.<ref>''The Avengers'' #16 (May 1965)</ref> Almost straight away, Hawkeye clashes with his fellow Avengers. His romantic intentions towards the Scarlet Witch are met with hostility from her brother, Quicksilver. Hawkeye rebels against Captain America's leadership (due to his past problems with authority figures), but over time comes to respect him as a mentor and a friend.<ref>''The Avengers'' #55</ref> When the [[Swordsman (character)|Swordsman]] attempted to join the Avengers, Hawkeye warned them of his previous history with the villain.<ref>''The Avengers'' #19 (Aug. 1965)</ref>
+
+[[File:Avengers no. 63 (Marvel Comics - 1969).jpg|thumb|180px|left|Clint Barton as the second [[Goliath (Marvel Comics)|Goliath]] on the cover of ''[[Avengers (comics)|Avengers]]'' #63 (April 1969). Art by [[Gene Colan]].]]
+Hawkeye enjoys many adventures with the Avengers and proves himself a hero on numerous occasions. However, when his bow breaks during a crucial moment in a battle, Clint decides to adopt the '''[[Goliath (Marvel Comics)|Goliath]]''' costume and identity, succeeding [[Hank Pym]].<ref name="auto">''The Avengers'' #63 (April 1969)</ref> Barton (as Goliath) was later approached by his brother [[Barney Barton]] who was now a big-time racketeer. Barney had learned of [[Egghead (Marvel Comics)|Egghead]]'s plans to construct an orbiting laser death-ray to extort money from the United States and came to the Avengers for help. The Avengers confronted Egghead's allies, the [[Mad Thinker]] and the [[Puppet Master (Marvel Comics)|Puppet Master]]. Tragically, Barney died in the ensuing battle;<ref>''The Avengers'' #64–65 (May–April 1969)</ref> It was later revealed that Barney Barton was actually an undercover FBI agent.<ref>''Hawkeye'' vol. 3 #6</ref> Soon after this encounter, Egghead hires the Swordsman to capture Goliath (thinking him to be Pym instead of Clint). Clint defeats and captures both criminals, finding justice for his brother at last. At the conclusion of the [[Kree-Skrull War]] Clint resumes the identity of Hawkeye with a new costume. After several adventures, Hawkeye quits the Avengers after a bitter rift with the [[Vision (Marvel Comics)#Silver Age|Vision]] over the affections of the Scarlet Witch. Barton returns to his original Hawkeye costume and strikes out on his own.<ref>''The Avengers'' #109 (Mar. 1973)</ref>
+
+Hawkeye returns to the Avengers when the current members of the team begin to mysteriously disappear.<ref>''The Avengers'' #172 (June 1978)</ref> The remaining Avengers discover it to be the work of the [[Collector (character)|Collector]] of the [[Elders of the Universe]]. After his teammates were all defeated, Hawkeye single-handedly defeats the Collector,<ref>''The Avengers'' #174 (Aug. 1978)</ref> and joins the team for the final battle against [[Korvac]].<ref>''The Avengers'' #175–177 (Sept.–Nov. 1978)</ref> Afterwards, Hawkeye's victory is dashed when the Avengers' new government liaison [[Henry Peter Gyrich]] limits the roster and replaces him with the [[Falcon (comics)|Falcon]], in an attempt to make the team more "politically acceptable". After initially failing to find work in his civilian identity, Hawkeye gains employment with [[Cross Technological Enterprises]] as the Head of Security.
+
+===Marriage to Mockingbird===
+Returning to Cross Technological Enterprises, Hawkeye meets the former [[S.H.I.E.L.D.]] agent Barbara "Bobbi" Morse, also known as the hero [[Mockingbird (Marvel Comics)|Mockingbird]]. Together, they discover that [[Crossfire (comics)|Crossfire]], cousin of the company's original owner [[Darren Cross]], was hatching a plot to destroy the superhero community via an aggression-inducing sonic weapon. Hawkeye and Mockingbird manage to defeat him (although Hawkeye is rendered 80% [[deaf]] when he uses a sonic arrow to counter Crossfire's weapon) and the two heroes get married shortly afterwards.<ref>''Hawkeye'' #1–4</ref> At the direction of then-Avengers chair the Vision, Hawkeye (now using a [[hearing aid]]) and Mockingbird travel to [[Los Angeles]] to establish a west coast branch of the Avengers, known as the [[West Coast Avengers]].<ref>''The West Coast Avengers'' #1–4</ref> While searching for a base of operations, Hawkeye and Mockingbird battle a vengeful Crossfire, who had recently broken out of prison. They manage to defeat the supervillain, aided by former actress [[Moira Brandon]], who later allows her mansion to become the new Avengers Compound.<ref>''Avengers West Coast'' vol. 2 #100</ref> On one of the West Coast Avengers adventures, when the team was lost in time, Mockingbird was kidnapped by an [[American Old West|Old Western]] hero called Lincoln Slade, the [[Phantom Rider]]. The Phantom Rider drugs Mockingbird, convinces her that they are in love, and forces her to engage in a sexual relationship. Mockingbird soon regains her senses. In the resulting battle between the two, Mockingbird allows the Phantom Rider to fall to his death.<ref>''The West Coast Avengers'' vol. 2 #17-23</ref> Afterwards, when Mockingbird confesses what she did, Hawkeye is stunned that his wife would allow a man to die instead of facing justice. Their relationship becomes frayed as Mockingbird leaves the West Coast Avengers and separates from Hawkeye.<ref>''The West Coast Avengers'' vol. 2 #37</ref>
+
+Hawkeye is challenged to a duel to the death by his former mentor Trick Shot. Hawkeye reluctantly accepts the challenge and wins. Trick Shot reveals that he is dying of cancer and wants to die honorably in battle. Hawkeye, instead of granting his former mentor's wish, promises to fund his medical care.<ref>''Solo Avengers'' #3-5</ref> Later, when Crossfire places a bounty on Hawkeye's right arm, Trick Shot (whose cancer had gone into remission) returns to aid his former pupil. Along with Mockingbird, the two archers defeat an army of supervillains looking to lay claim to the bounty.<ref>''Avengers Spotlight'' #22-25</ref> After this altercation with Crossfire, Hawkeye tells Mockingbird that he was wrong to blame her for what happened with the Phantom Rider. The pair soon reconcile.<ref>''Avengers Spotlight'' #25</ref>
+
+The West Coast Avengers are then caught in the middle of a supernatural battle between [[Mephisto (Marvel Comics)|Mephisto]] and [[Satannish]]. The team are able to defeat the two demons and force them back to their own realms. However, Mephisto retaliates by firing energy blasts at the escaping West Coast Avengers. Mockingbird sacrifices herself to save Hawkeye and dies in her husband's arms.<ref>''Avengers West Coast'' #100 (1993)</ref> Embittered by Mockingbird's death, Hawkeye leaves the team, which is disbanded almost immediately afterwards.<ref>''Avengers West Coast'' #102 (Jan. 1994)</ref> Hawkeye isolates himself in the Canadian Rockies to separate himself from the world. He is soon forced to battle the [[Secret Empire (organization)|Secret Empire]]. He manages to defeat [[Viper (Marvel Comics)|Viper]], the leader of the Secret Empire, and her hired supervillains, [[Javelynn (comics)|Javelynn]] and his old mentor Trick Shot.<ref>''Hawkeye'' #1–4 (Jan.–Apr. 1994)</ref>
+
+Hawkeye returns to the Avengers just prior to the battle with the entity [[Onslaught (Marvel Comics)|Onslaught]], in which the Avengers (including Hawkeye) are apparently killed.<ref>''The Avengers'' #397 (Apr. 1996)</ref><ref>''The Avengers'' #402 (Sept. 1996)</ref> [[Franklin Richards (character)|Franklin Richards]], however, transported them all to a [[pocket universe]] where the heroes led altered lives.<ref>''Heroes Reborn: Avengers'' #1 (Nov. 1996)</ref> The heroes eventually learned the truth and they were returned to their own universe. Hawkeye's hearing was fully restored because, when Franklin Richards recreated the heroes in the new universe, he based them on how he remembered them.<ref>''Heroes Reborn: The Return'' #1–4 (Nov. 1997–Feb. 1998)</ref>
+
+===Thunderbolts===
+When the Avengers returned, they were abducted by [[Morgan le Fay (Marvel Comics)|Morgan le Fay]]<ref>''The Avengers'' vol. 3 #1-3</ref> and later they fought the [[Squadron Supreme]].<ref>''The Avengers'' vol. 3 #5-6</ref> Then Hawkeye aids Avenger trainees [[Justice (Marvel Comics)|Justice]] and [[Firestar (Marvel Comics)|Firestar]] to defeat the Taskmaster and [[Albino (comics)|Albino]].<ref>''Hawkeye: Earth's Mightiest Archer'' #1</ref> but he later resigns the team to assume leadership of the first generation of the [[Thunderbolts (comics)|Thunderbolts]], who had broken away from the influence of [[Helmut Zemo]].<ref>''The Avengers'' vol. 3 #12</ref> Disguised as [[Dreadknight]],<ref>''Thunderbolts'' #20</ref> he contacted the team and later he trained them in the fashion of former teammate Captain America, to try to shaped them into a cohesive fighting unit. Hawkeye begins a romantic relationship with fellow Thunderbolts member [[Karla Sofen|Moonstone]] who Hawkeye is proving to be a good influence on.<ref>''Thunderbolts'' #30</ref> Later, Hawkeye and the Thunderbolts travel to Hell to save the soul of Mockingbird. They defeat the demonic Mephisto, but Hawkeye is unable to find his wife.<ref>''Thunderbolts'' Annual 2000</ref> To ensure that his Thunderbolts are given full pardons, Hawkeye allows himself to be arrested in their place. The Thunderbolts' past crimes are erased on the condition that they retire from costumed heroics. The team reluctantly agrees.<ref>''Thunderbolts'' #50</ref> Later, when Hawkeye had gotten out of prison, the team comes back together to defeat Graviton once again. Convinced that they are ready to be heroes in their own right, Hawkeye hands leadership of the Thunderbolts to [[Citizen V]] (whose mind was actually under the control of Baron Zemo) and leaves the team.<ref>''Thunderbolts'' #51–75</ref>
+
+===Death===
+Hawkeye joins the Avengers once more, and begins a brief romantic relationship with team member [[Wasp (character)|Wasp]].<ref>''The Avengers'' #489–503 (Oct. 2003–Nov. 2004)</ref> He also embarks on some solo adventures where he uncovers a plot to steal an ancient artifact in Laos,<ref>''Hawkeye'' Vol. 3 #1–6</ref> and investigates the murder of a former Soviet colonel.<ref name="ReferenceA"/> The Scarlet Witch, driven mad by her powers, causes a [[Kree]] warship to appear over the skies of New York. The Avengers, surprised by the appearance of the spacecraft, spring into battle. During the battle, Hawkeye's quiver of arrows is set on fire. Knowing that the explosive arrows were going to blow up faster than he could remove them, Hawkeye flies into the engines of the Kree warship, destroying the spacecraft and sacrificing himself to save his teammates.<ref>''The Avengers'' #502</ref> A past version of Hawkeye is also plucked from time by the [[Time Variance Authority]] to serve as a juror in a case involving former Avengers teammate [[She-Hulk]]. She-Hulk tries unsuccessfully to warn Hawkeye as to his future.<ref>''She-Hulk'' vol. 2 #2 (Jan. 2006)</ref>
+
+===Revival===
+When the Scarlet Witch inadvertently [[House of M|alters reality]], Hawkeye is resurrected with no memory of previous events.<ref>[[Christos Gage]] (w), [[Mike Perkins]] (p), ''House of M: Avengers'' #2–5 (Nov. 2007–Feb. 2008), [[New York City|New York, NY]]: [[Marvel Comics]].</ref> When young [[Mutant (Marvel Comics)|mutant]] [[Layla Miller]] gives several heroes (including Hawkeye) the ability to remember, he is horrified at the Scarlet Witch's actions. Hawkeye shoots Wanda in the back with an arrow. In retaliation, one of her recreated children wipes Hawkeye from existence, killing him once more. When the Scarlet Witch's reality is eventually undone, Hawkeye is still presumed dead. However, the recently formed [[New Avengers]] find his bow and arrows on the site of the old Avengers Mansion, pinning up an article about his death.<ref>[[Brian Michael Bendis]] (w), [[Oliver Coipel]] (p), ''House of M'' #1–8 (Jun. 2005–Jan. 2006), [[New York City|New York, NY]]: [[Marvel Comics]].</ref>
+
+===Return and New Avengers===
+Unknown to the New Avengers, Hawkeye is resurrected once reality was restored. He seeks out [[Doctor Strange]] who offers Hawkeye shelter while he comes to terms with his new life. Against the advice of Dr. Strange, Hawkeye eventually travels to [[Mount Wundagore]] and finds the [[Scarlet Witch]] living a normal life with no memory of her past and apparently without mutant abilities. The two become intimate and Hawkeye then leaves Wanda to her normal life.<ref>''The New Avengers'' #26 (Jan. 2007)</ref> Returning to the United States, Hawkeye learns about the assassination of [[Captain America]]. He confronts [[Iron Man|Tony Stark]], who then offers Hawkeye the Captain America shield and costume to continue the legacy. Hawkeye is later inspired by the words of [[Hawkeye (Kate Bishop)|Kate Bishop]], whom he met while hiding his identity, and rejects Stark's offer.<ref>''Fallen Son: The Death of Captain America'' #3 (July 2007)</ref>
+
+Hawkeye returns to see Dr. Strange and meets the New Avengers. The team invites Hawkeye to join the team. Hawkeye accepts, and accompanies the team on a mission to Japan to rescue [[Echo (Marvel Comics)|Echo]]. However, leaving behind his Hawkeye identity, Clint Barton takes on the disguise of '''[[Ronin (Marvel Comics)|Ronin]]'''.<ref>''The New Avengers'' #26-30 (2007)</ref> Echo, the original Ronin, later gives Barton her blessing to adopt her old identity.<ref>''The New Avengers'' #33 (Aug. 2007)</ref> Clint later meets Kate Bishop again, but this time reveals his true identity, much to Kate's surprise. Impressed with Kate's skill with a bow, and the fact she reminds him of himself at her age, Clint blesses Kate to continue using the Hawkeye codename.<ref>''Young Avengers Presents'' #6</ref>
+
+Clint (as Ronin) was part of the New Avengers team that head to the [[Savage Land]] after a tip from [[Veranke|Spider-Woman]] that a [[Skrull]] ship had crash landed there. Emerging from the crashed ship was a selection of heroes claiming to have been abducted, one of which was Mockingbird. Clint believes that she is the real Mockingbird until [[Mister Fantastic]]'s invention proves that the heroes from the Skrull ship were all imposters. Later, after the war for Earth was won, Clint is reunited with the real Mockingbird, who was revealed to have been held captive by the Skrulls for years.<ref>[[Brian Bendis]] (w), [[Leinil Francis Yu]] (p), Mark Morales (i), ''Secret Invasion'' #1–8 (June–Jan. 2008), [[New York City|New York, NY]]: [[Marvel Comics]].</ref>
+
+===Dark Reign and Siege===
+Clint attempts to help Mockingbird as she tries to adapt to life back on Earth. He accompanies her to [[Zaragoza]], Spain, to battle [[Monica Rappaccini]] and the hordes of [[Advanced Idea Mechanics|A.I.M.]] in an effort to deactivate a "dirty bomb" designed by the evil scientific group. Despite their years apart, Clint and Mockingbird battle with comfort and understanding. They manage to defeat A.I.M. and foil their evil plot.<ref>[[Jim McCann (writer)|Jim McCann]] (w), [[Jo Chen]] (p), [[David Lopez (artist)|David Lopez]] (p), ''New Avengers: The Reunion'' #1–4 (March–June 2009), [[New York City|New York, NY]]: [[Marvel Comics]].</ref>
+
+At the conclusion of the Skrull war, [[S.H.I.E.L.D.]] is dissolved and [[Norman Osborn]] is [[Dark Reign (comics)|placed in power of national security]].<ref>''Secret Invasion'' #8</ref> Osborn creates his own team of [[Dark Avengers|villainous Avengers]] by stealing the costumed identities of previous Avengers. The supervillain assassin [[Bullseye (Marvel Comics)|Bullseye]] joins the team and takes on the Hawkeye mantle.<ref>''Dark Avengers'' #1</ref> Watching the Avengers news coverage on television with the rest of the New Avengers, Clint is stunned to see the events taking place. Clint unmasked himself on network television and publicly denounces Osborn's regime.<ref>''The New Avengers'' #50 (Apr. 2009)</ref> He is later elected as the leader of the New Avengers and makes toppling Osborn and the Hood from power his number one priority.<ref>''The New Avengers'' #51 (May 2009)</ref> Clint argues that the only way to beat Osborn is to kill him, although the rest of the team disagrees. Clint attempts to storm Avengers Tower single-handedly to achieve his goal. He defeats the Dark Avengers, but is captured and arrested when, after failing to kill Osborn, he is attacked from behind by [[Ares (Marvel Comics)|Ares]].<ref>''Dark Reign: The List - Avengers'' (Nov. 2009)</ref> Clint was imprisoned and tortured at the hands of [[Mentallo]]. He was later freed by his teammates and apologized for his actions.<ref>''The New Avengers'' Annual #3 (2010)</ref>
+
+===Heroic Age===
+During the "[[Heroic Age (comics)|Heroic Age]]", Steve Rogers puts together a new team of Avengers. Clint joins the team and returns to his Hawkeye identity.<ref>''The Avengers'' vol. 4 #1 (2010)</ref> Although he encourages [[Hawkeye (Kate Bishop)|Kate Bishop]] to keep the Hawkeye identity as well.<ref>''I Am An Avenger'' #1</ref> He and Mockingbird are also members of the New Avengers,<ref>''The New Avengers'' vol. 2 #1</ref> Although Hawkeye later leaves the New Avengers when he receives an Avengers priority call from the main team, claiming that he was only there to spend time with his wife.<ref>''The New Avengers'' vol. 2 #5</ref>
+
+Hawkeye aids Mockingbird and her anti-terrorist organization, the [[World Counter-terrorism Agency]]. Together, they thwart Crossfire's illegal arms operation, and encounter Lincoln Slade's descendant, Jaime Slade, who later goes onto become the new Phantom Rider.<ref>''Hawkeye & Mockingbird'' #1</ref> Crossfire and the new Phantom Rider team-up to battle the heroes. This feud has its casualties with Mockingbird's mother being severely wounded<ref>''Hawkeye & Mockingbird'' #2</ref> and the death of Hamilton Slade,<ref>''Hawkeye & Mockingbird'' #5</ref> both at the hands of Crossfire. Hawkeye leaves the W.C.A. after it becomes clear that his relationship with Mockingbird has become too strained. However, he quickly rejoins after being informed by Steve Rogers that a kill list of international spies includes Mockingbird.<ref>''Hawkeye & Mockingbird'' #6</ref>
+
+Hawkeye and Mockingbird team up with Black Widow to take on the mysterious new Ronin and the Dark Ocean Society.<ref>''Widowmaker'' #1</ref> The new Ronin is later revealed to be Alexei Shostakov, the former [[Red Guardian]] and ex-husband of Black Widow.<ref>''Widowmaker'' #3</ref> During the final battle with the new Ronin, Hawkeye receives a strong blow to the head. When the battle is won, he assures Mockingbird and Black Widow that he suffered no ill effects from the blow.<ref>''Widowmaker'' #4</ref> The blow to the head that Hawkeye received proves to be more serious than first thought. While battling the [[Lethal Legion]] with the Avengers, Hawkeye's aim is shown to be faltering. After the battle, Tony Stark, [[Thor (Marvel Comics)|Donald Blake]] and Steve Rogers examine Hawkeye to discover what is causing it. Their diagnosis is that Hawkeye is steadily losing his sight and will soon go blind. Barney Barton, who has since taken up the Trick Shot mantle, agrees to a bone marrow transplant to save his brother's sight, but only so he could battle Hawkeye again in the future.<ref>''Hawkeye: Blindspot'' #4</ref>
+
+===Shattered Heroes===
+Following the "[[Fear Itself (comics)|Fear Itself]]" storyline, the [[Avengers Academy]] is reopened in [[Palos Verdes]] at the former West Coast Avengers headquarters, where Barton accepts an offer to become a teacher.<ref>''Avengers Academy'' #21 (November 2011)</ref> The character receives a new costume in ''Avengers'' vol. 4 #18.<ref>''Avengers'' vol. 4 #18 (October 2011)</ref> [[Cullen Bunn]], writer of ''Captain America & Hawkeye'', stated the costume was influenced slightly by ''[[The Avengers (2012 film)|The Avengers]]'' film.<ref>{{cite web |last=Sunu |first=Steve |date=2012-01-11 |title=Cullen Bunn on "Captain America & Hawkeye" |url=http://www.comicbookresources.com/?page=article&id=36364 |archive-url=https://web.archive.org/web/20120113222122/http://www.comicbookresources.com/?page=article&id=36364 |url-status=dead |archive-date=January 13, 2012 |website=[[Comic Book Resources]] |access-date=2012-01-17}}</ref> In 2012, Hawkeye becomes the leader of the [[Secret Avengers]].<ref>''Secret Avengers'' #22 (February 2012)</ref> The 2012 [[Matt Fraction#Awards|critically acclaimed]] ''Hawkeye'' vol. 4 solo series<ref>{{cite web |title=Farewell, Bro: How Matt Fraction and David Aja's 'Hawkeye' changed Marvel Comics |url=https://ew.com/article/2015/03/02/farewell-bro-how-matt-fractions-hawkeye-changed-marvel-comics/ |archive-url=https://web.archive.org/web/20250305044041/https://ew.com/article/2015/03/02/farewell-bro-how-matt-fractions-hawkeye-changed-marvel-comics |archive-date=5 March 2025 |website=EW.com}}</ref> focuses on Hawkeye defending an apartment building from the [[Tracksuit Mafia]] with the assistance of Kate and his brother Barney.<ref>''Hawkeye'' vol. 4</ref> This series also reintroduces Hawkeye as a deaf character after a mercenary known as [[Kazi (comics)|Kazi the Clown]] jammed two of Hawkeye's arrows into his ears.
+
+Hawkeye became a member of the New Avengers led by [[Sunspot (character)|Sunspot]] at the request of S.H.I.E.L.D., who are suspicious of Sunspot's activities and want Clint to spy on them. However, during a conflict, Hawkeye is fired from S.H.I.E.L.D. due to deciding to side with the New Avengers against them and following Songbird's betrayal of the team as a S.H.I.E.L.D. double agent.{{citation needed|date=February 2017}}
+
+===Civil War II===
+During the ''[[Civil War II]]'' storyline, Hawkeye shoots Bruce Banner in the head with an arrow in light of [[Ulysses Cain]]'s vision of a rampaging Hulk standing over the corpses of the dead superheroes. During the Avengers-presided trial, Hawkeye stated that Banner approached him and asked for Hawkeye to kill him if he ever became Hulk again.<ref>''Civil War II'' #3</ref> Hawkeye is acquitted of all charges, though his actions heavily divided the superhero community in the Ulysses conflict.<ref>''Civil War II: The Accused'' one-shot (2016)</ref><ref>''Civil War II'' #4</ref>
+
+===Occupy Avengers===
+In the pages of "[[Occupy Avengers]]", Clint starts traveling the country and focuses his efforts towards helping the underprivileged with community based problems in an effort to redeem his actions from the event, beginning with the water supply in Santa Rosa. He eventually gains the aid of the [[Red Wolf (comics)|Red Wolf]] of Earth-51920 to help him fight for those who cannot defend themselves.<ref>''Occupy Avengers'' #1</ref>
+
+===Secret Empire===
+In the "[[Secret Empire (2017 comic)|Secret Empire]]" storyline, Captain America leads [[Hydra (comics)|Hydra]]'s takeover of the United States. Hawkeye becomes the leader of the few free heroes left in the country (the others are either trapped outside Earth's atmosphere, trapped in New York, or working with Hydra).<ref>''Secret Empire'' #1</ref> After [[Rick Jones (character)|Rick Jones]] is able to send information to the heroes revealing that Captain America has been "brainwashed" by [[Kobik]] to believe that he has been a Hydra agent since childhood, Hawkeye is one of the heroes favoring the idea that they can recover the fragmented cube and use it to restore Rogers to normal, in opposition to Black Widow's plan to just kill Rogers and stop him.<ref>''Secret Empire'' #2</ref> Despite their opposing viewpoints, Hawkeye falls back in love with Black Widow and is devastated by her supposed death at the hands of the evil Steve Rogers.<ref>''Secret Empire'' #10</ref>
+
+===Fresh Start===
+Shortly after Natasha's supposed death, a number of her enemies have been killed off. Hawkeye and [[Bucky Barnes|Winter Soldier]] start investigating the trail of bodies left behind to uncover the mysterious assassin and determine if Black Widow is still alive.<ref>''Tales of Suspense'' #100</ref> They eventually discover that she was cloned by the Black Widow Ops Program following her death. When Winter Soldier and Hawkeye arrive at the [[Red Room (comics)|Red Room]], the Black Widow clone drops her cover and begins killing her superiors, liberating the recruits, and destroying all the clones and Epsilon Red. When authorities arrive, Black Widow leaves the Red Room, leaving a note for Hawkeye to stop following her and for Winter Soldier to join her in ending the Red Room.<ref>''Tales of Suspense'' #104</ref>
+
+During the "[[Fresh Start (comics)|Fresh Start]]" relaunch, Clint and Kate decided to revive the [[West Coast Avengers]] following an attack by land sharks in [[Santa Monica, California|Santa Monica]]. For that, they recruited [[America Chavez]] and Kate's boyfriend Johnny "Fuse" Watts, who helped in the mission, and were eventually joined by [[Gwenpool]] and [[Kid Omega]]. Given their lack of funds, the newly formed team tried to get financiers by starring in a [[reality show]] following their exploits.<ref>{{cite comic|writer= [[Kelly Thompson|Thompson, Kelly]]|penciller= Caselli, Stefano|story=|title=West Coast Avengers|volume=3|issue=#1|date=August 2018}}</ref>
+
+===Freefall===
+After successfully arresting [[The Hood (Marvel Comics)|Hood]], Clint is outraged to learn that the court let Hood go free while sending his underlings to jail. During this time, he is also dating [[Night Nurse (comics)|Linda Carter]]. Shortly afterwards, someone dressed as Ronin begins attacking and robbing the Hood's facilities around New York.<ref>''Hawkeye: Freefall'' #1-3</ref>  As Hood hunts down Ronin, Clint struggles to maintain his relationship with Linda and continue to lie to the other heroes. This comes to a head when Hood hires Bullseye, who steals Clint's Ronin costume to frame him for murder. Clint confronts Hood and defeats him by removing his powers with [[Count Nefaria]]'s help.<ref>''Hawkeye: Freefall'' #4-6</ref>
+
+===Thunderbolts (Revival)===
+Following the events of "Freefall", [[Luke Cage]], now mayor of New York City, asks Clint to lead a new Thunderbolts team that would operate as the only legally sanctioned super-hero team in the city, to which Clint accepts. The team consists of [[America Chavez]], [[Power Man (Victor Alvarez)|Power Man]] (Víctor Álvarez), Guston Glory, Eegro the Unbreakable, [[Persuasion (comics)|Persuasion]] and [[Monica Rambeau|Spectrum]].<ref>''Thunderbolts 2022'' #1-2. Marvel Comics</ref> At a press meeting, Clint hallucinates Black Widow and Mockingbird berating him for his past. His hallucination is cut short when the city is attacked by [[Nightmare (Marvel Comics)|Nightmare]]. Nightmare reveals that most of the events are a product of Nightmare's manipulations, including Clint rekindling his relationship with Mockingbird. Nightmare wants to use America Chavez's powers to dimension-hop to absorb the nightmares of the [[Multiverse (Marvel Comics)|multiverse]]. Nightmare causes the team to hear voices that prey on their insecurities. Nightmare mocks Clint, commenting on his leadership skills and selfishness, going as far as to urge Clint to die. The team ultimately prevails and is put on a probation due to their property damage. Clint agrees to keep leading the team. Clint contacts Mockingbird, asking her to get coffee with him, to which she agrees.<ref>''Thunderbolts 2022'' #3-5</ref>
+
+==Skills and abilities==
+While Clint Barton has no superhuman powers (with the exception of the period when using [[Hank Pym#Powers and abilities|Pym particles]] as Goliath), he is at the very peak of human conditioning. He is an exceptional fencer, acrobat and marksman, having been trained from childhood in the circus and by the criminals [[Trick Shot (character)|Trick Shot]] and [[Swordsman (character)#Jacques Duquesne|Swordsman]]. This includes considerable strength, as an employee of [[Cross Technological Enterprises]] found out when he tried to use the superhero's {{convert|250|lb-f|N|lk=on|abbr=off}} draw-weight bow and found that he could not draw back the string to launch an arrow.<ref>{{cite journal|journal=Hawkeye|last=Gruenwald|first=Mark|author2=Layton, Bob|title=Till Death Do Us Part|year=1983|volume=|issue=#4}}</ref>
+
+Hawkeye has also been thoroughly trained by Captain America in tactics, martial arts, and hand-to-hand combat. Hawkeye excels in the use of ranged weapons, especially the bow and arrow and carries a quiver containing a number of customized "trick arrows". As Ronin, he shows great proficiency with the [[katana]] and other [[melee]] weapons. He has gained a reputation for being able to "turn any object into a weapon", and has been seen using items such as tin plates, coins, sticks, and other debris to great effect against his enemies.
+
+Hawkeye is also known to use a "Sky-Cycle" as his mode of transportation. The Sky-Cycle is modeled after a commercial snowmobile and is fitted with anti-gravitational technology. It is voice-operated and has an auto-pilot steering system. The original Sky-Cycle was custom-made for Hawkeye by Jorge Latham while employed by Cross Technological Enterprises.<ref name="Hawkeye1"/> Latham was later employed by the [[West Coast Avengers]] and built several more.<ref>''The Official Handbook of the Marvel Universe Deluxe Edition'' #1</ref>
+
+==Supporting characters==
+{{Main list|List of Hawkeye supporting characters
+}}
+
+==Other versions==
+A number of alternate versions of Hawkeye appear in stories set outside the main Marvel continuity
+
+===Amalgam Comics===
+[[Green Arrow|Oliver Queen]] in the [[Amalgam Comics]] universe is Goliath, a [[composite character]] with elements of Hawkeye.<ref>''JLX'' #1</ref>
+
+===All-New Hawkeye===
+In ''All-New Hawkeye'', Clint and Kate give up Project Communion ([[Inhumans|Inhuman]] orphans with powerful and dangerous psionic abilities) to Hydra after failing to protect them. An alternate future is shown where Clint and Kate split up for twenty years. An older Clint has retired from heroics until Kate arrives and forces Clint to help with a mission. Kate at this point has made an entire organization stemmed from the Hawkeye name, and is generally recognized as Hawkeye by other heroes and villains due to Clint's absence. This future is averted when Clint and Kate rescue the children in the past.<ref>''All-New Hawkeye (series)''</ref>
+
+===Earth-398===
+In the Avengers storyline "Queen's Vengeance," [[Morgan le Fay (Marvel Comics)|Morgan Le Fay]] creates a medieval alternate universe where Clint Barton is part of her elite guard, the Queen's Vengeance. Barton is the second Avenger to break free from the illusion with help from Captain America.<ref>''Avengers'' vol. 3 #2</ref>
+
+====Earth-13584====
+On Earth-13584, Hawkeye appears as a member of Spider-Man's gang.<ref>''Dark Avengers'' #187</ref>
+
+===Marvel Zombies===
+In ''[[Marvel Zombies]]'' Hawkeye was one of the first heroes zombified by [[Sentry (Robert Reynolds)|Sentry]], and goes on a rampage with the other zombified Avengers. During the fight against [[Magneto (Marvel Comics)|Magneto]], Hawkeye is beheaded by Magneto. 40 years later, his still-living head is discovered by [[T'Challa]]'s grandson and given a robotic body as it appears his hunger has diminished. He is killed by a rampaging [[Hulk]] and given a funeral with the other fallen heroes.<ref>''Marvel Zombies (series)''</ref>
+
+===MC2===
+In the [[Marvel Comics 2|MC2 universe]], Hawkeye is retired from superhero work due to his blindness. He continues to serve as a combat trainer for new heroes.<ref>''Last Hero Standing'' #2</ref>
+
+===Old Man Logan===
+In the alternate future of ''[[Old Man Logan]]'', an old and blind Hawkeye hires [[Old Man Logan|Logan]] to help him deliver a secret package to New Babylon (formerly [[Washington D.C.]]). He has had three ex-wives, the third of which was [[Spider-Man|Peter Parker]]'s youngest daughter Tonya. He had a daughter with her named [[Spider-Bitch (Ashley Barton)|Ashley]]; after learning that Ashley has been captured by the [[Kingpin (character)#Old Man Logan|Kingpin]] after attempting to overthrow him as a new [[Spider-Woman]], alongside a new [[Daredevil (Marvel Comics character)|Daredevil]] and [[Punisher]], Hawkeye convinces Logan to take a detour with him to rescue her. However, upon doing so, Ashley kills the Kingpin. Barton attempts to deliver a batch of Super Soldier Serums to a supposed underground league planning to form a group similar to the Avengers, but it turns out it was a set-up by the [[Red Skull#Old Man Logan|Red Skull]], which results in Hawkeye's death.<ref>[[Wolverine (comic book)#Volume 3|''Wolverine'' vol. 3 #66–71]] – "[[Old Man Logan]]"</ref>
+
+This version of Hawkeye received his own miniseries titled ''Old Man Hawkeye'', which explores his life five years before the events of ''Old Man Logan''.<ref>{{cite web|last1=Anderson|first1=Jenna|title='Old Man Hawkeye' Prequel Comic Coming From Marvel|url=https://comicbook.com/marvel/2017/10/01/marvel-comics-old-man-hawkeye-prequel-series-old-man-logan/|website=[[ComicBook.com]]|date=October 2017 |access-date=1 October 2017}}</ref>
+
+===Secret Wars===
+Several alternate universe versions of Hawkeye appear in the "[[Secret Wars (2015 comic book)|Secret Wars]]" storyline:
+
+* In ''[[Amazing Spider-Man: Renew Your Vows]],'' Hawkeye is the leader of a resistance against [[Regent (comics)|Regent]].<ref>''The Amazing Spider-Man: Renew Your Vows'' #1-4</ref>
+* In the ''Secret Wars'' version of ''[[House of M]]'', Hawkeye is part of a resistance against the mutant-dominated society.<ref>''House of M'' vol. 2</ref>
+* In ''[[Civil War (comics)|Civil War]]'', Hawkeye was bonded to the [[Venom (character)|Venom]] symbiote and sided with Captain America during the Civil War conflict.<ref>''Secret Wars: Civil War'' #3</ref>
+* A [[Marvel 2099|2099]] version of Hawkeye appears as part of [[Alchemax]]'s Avengers team in ''Secret Wars 2099''. His name is Max and his DNA was mixed with a [[hawk]] giving him the claws and wings of a hawk.<ref>''Secret Wars 2099'' #1</ref>
+
+===Ultimate Marvel===
+{{Main|Ultimates}}
+
+The [[Ultimate Marvel]] imprint title the ''[[Ultimates]]'' features a version of Hawkeye who uses a cover story of being a former [[Olympic Games|Olympic]] archer to hide his conviction of an unexplained murder charge. When he was recruited by [[Nick Fury (Ultimate Marvel character)|Nick Fury]] into the Ultimates program, a government sponsored program made up of humans with extraordinary abilities and super-human operatives. During his time with the Ultimates, most, if not all, of his missions were of the Black Ops variety in which he partnered with [[Black Widow (Natasha Romanova)#Ultimate Marvel|Black Widow]], who turned out to be a traitor to the group and killed Barton's wife and children.
+
+===Ultimate Universe===
+An alternate version of Clint Barton appears in the [[Ultimate Universe]] imprint. This version owed money to [[Roxxon]] and was forced to work for them as [[Ronin (Marvel Comics)#Ultimate Universe|Ronin]]. [[Hawkeye (comics)#Ultimate Universe|Hawkeye (Charli Ramsay)]] faces off against Ronin in [[Exterminatrix]]'s Pit of Despair and wins, but refuses to kill Clint. In response, Exterminatrix shoots Clint, turning him to gold.<ref>''Ultimate Hawkeye'' (vol. 2) #1</ref>
+
+===Warp World===
+In "[[Infinity Wars]]", '''Cat's Eye''' is a composite character with elements of [[Patsy Walker|Hellcat]].<ref>''Infinity Wars: Infinity Warps'' #1</ref>
+
+===What If? Dark Reign===
+In ''[[What If (comics)#Volume 9|What If? Dark Reign]]'', Clint Barton succeeds in killing [[Norman Osborn]]. The superhero community then hunts him down for his crimes, while the public and the government turn completely against superheroes. While Mockingbird gives him what he needs to escape, he ends up being shot and killed by a mentally unstable man who wants to prove a point against superheroes.<ref>''What If? Dark Reign'' #1</ref>
+
+==In other media==
+===Television===
+* Clint Barton / Hawkeye appears in ''[[The Marvel Super Heroes]]'', voiced by [[Chris Wiggins]].<ref>''The Marvel Super Heroes on TV! Book One: Iron Man'' (2017) - by J. Ballmann, ISBN 9 781545 345658</ref>
+* Clint Barton / Hawkeye appears in ''[[Iron Man (TV series)|Iron Man]]'', voiced by [[John Reilly (actor, born 1934)|John Reilly]].<ref name="btva">{{cite web|url=http://www.behindthevoiceactors.com/characters/Marvel-Universe/Hawkeye/|title=Voice Of Hawkeye - Marvel Universe franchise|website=Behind the Voice Actors|access-date=October 16, 2019|type= Check marks indicates role has been confirmed using screenshots of closing credits and other reliable sources}}</ref> This version is a member of [[Force Works]].
+* Clint Barton / Goliath makes a cameo appearance in the ''[[Fantastic Four (1994 TV series)|Fantastic Four]]'' episode "To Battle the Living Planet".{{Citation needed|date=October 2019}}
+* Clint Barton / Hawkeye appears in ''[[The Avengers: United They Stand]]'', voiced by [[Tony Daniels]].{{Citation needed|date=October 2019}} This version is a member of the [[Avengers (comics)|Avengers]].
+* Clint Barton / Hawkeye appears in ''[[The Super Hero Squad Show]]'', voiced by [[Adrian Pasdar]].<ref name="btva"/>
+* Clint Barton / Hawkeye appears in ''[[The Avengers: Earth's Mightiest Heroes]]'', voiced by [[Chris Cox (voice actor)|Chris Cox]].<ref>{{cite news|title=AVENGERS Animated Assembling w/ Phil Lamarr |first=Jenna |last=Bush |date=February 8, 2010|url= http://www.newsarama.com/tv/Lamarr-Avengers-Animated-100208.html |archive-url= https://archive.today/20100211013131/http://www.newsarama.com/tv/Lamarr-Avengers-Animated-100208.html |url-status= dead |archive-date= February 11, 2010 |work=[[Newsarama]] |access-date=September 7, 2010}}</ref> This version is initially a member of [[S.H.I.E.L.D.]] before joining the Avengers.
+* A teenage Clint Barton / Hawkeye appears in ''[[Iron Man: Armored Adventures]]'', voiced by [[Andrew Francis]].<ref name="btva"/> This version is initially a freelancer before joining S.H.I.E.L.D.
+* Clint Barton / Hawkeye appears in ''[[Ultimate Spider-Man (TV series)|Ultimate Spider-Man]]'', voiced by [[Troy Baker]].<ref>{{cite web|url=http://www.tvguide.com/News/Disney-XDs-Ultimate-Spider-Man-1058098.aspx|archive-url=https://web.archive.org/web/20121231182332/http://www.tvguide.com/News/Disney-XDs-Ultimate-Spider-Man-1058098.aspx|url-status=dead|archive-date=December 31, 2012|title=Disney XD's Ultimate Spider-Man Swing Back Into Action in 2013|first=Rich|last=Sands|date=20 December 2012|work=TVGuide.com}}</ref><ref name="btva" /> This version is a member of the Avengers.
+* Clint Barton / Hawkeye appears in ''[[Avengers Assemble (TV series)|Avengers Assemble]]'', voiced again by Troy Baker.<ref>{{cite web|url=http://www.superherohype.com/news/articles/173171-nycc-marvel-to-premiere-avengers-assemble-a-agents-of-smash-next-summer|title=NYCC: Marvel to Premiere Avengers Assemble & Agents of S.M.A.S.H. Next Summer|work=SuperHeroHype|date=14 October 2012}}</ref><ref name="btva" /> This version is a member of the Avengers. Additionally, he temporarily becomes Goliath following an accident in the episode "One Little Thing".<ref>{{cite episode|title=One Little Thing|series=Avengers Assemble|network=Disney XD|season=1|number=23|airdate=April 13, 2014}}</ref>
+* Clint Barton / Hawkeye appears in ''[[Marvel Disk Wars: The Avengers]]'', voiced by [[Eiji Takemoto]] in the Japanese version and by [[Christopher Corey Smith]] in the English dub.<ref name="btva" />
+* Clint Barton / Hawkeye appears in ''[[Guardians of the Galaxy (TV series)|Guardians of the Galaxy]]'', voiced again by Troy Baker.<ref name="btva" /> This version is a member of the Avengers.
+* Clint Barton / Hawkeye appears in ''[[Marvel Future Avengers]]'', voiced by Kiyoshi Katsunuma in the Japanese version and voiced again by [[Christopher Corey Smith]] in the English dub.<ref name="btva" />
+* Clint Barton / Hawkeye appears in ''[[Iron Man and His Awesome Friends]]'', voiced by Nick A. Fisher.<ref>{{Cite web |last=Couch |first=Aaron |date=November 6, 2025 |title=Hawkeye Gets His Closeup on 'Iron Man and His Awesome Friends' |url=https://www.hollywoodreporter.com/tv/tv-news/iron-man-and-his-awesome-friends-hawkeye-1236419140/ |access-date=November 7, 2025 |website=The Hollywood Reporter |language=en-US}}</ref>
+
+===Film===
+* Clint Barton / Hawkeye and his son Francis Barton both appear in ''[[Next Avengers: Heroes of Tomorrow]]''.
+* Clint Barton / Hawkeye appears in ''[[Iron Man: Rise of Technovore]]'',<ref>{{cite web|url=http://www.newsarama.com/tv/iron-man-rise-of-technovore-anime.html|archive-url=https://web.archive.org/web/20121010200914/http://www.newsarama.com/tv/iron-man-rise-of-technovore-anime.html|url-status=dead|archive-date=October 10, 2012|title=Marvel and Sony Announce New IRON MAN Animated Feature|work=[[Newsarama]]|date=29 June 2023 }}</ref> voiced by [[Troy Baker]].{{citation needed|date=April 2013}}
+* Clint Barton / Hawkeye appears in ''[[Avengers Confidential: Black Widow & Punisher]]'',<ref>{{cite magazine|last=Busis|first=Hillary|date=2014-01-21|title='Marvel's Avengers Confidential: Black Widow & Punisher': See the trailer here! EXCLUSIVE|url=http://family-room.ew.com/2014/01/21/marvels-avengers-confidential-black-widow-punisher-see-the-trailer-here-exclusive|magazine=[[Entertainment Weekly]]|access-date=2014-01-21|archive-date=2014-10-23|archive-url=https://web.archive.org/web/20141023040511/http://family-room.ew.com/2014/01/21/marvels-avengers-confidential-black-widow-punisher-see-the-trailer-here-exclusive/|url-status=dead}}</ref> voiced by an uncredited [[Matthew Mercer]].{{citation needed|date=June 2014}}
+* Clint Barton / Hawkeye appears in ''[[Lego Marvel Super Heroes: Avengers Reassembled]]'', voiced again by Troy Baker.<ref name="btva" />
+
+===Marvel Cinematic Universe===
+{{Main|Clint Barton (Marvel Cinematic Universe)}}
+
+[[Jeremy Renner]] portrays Clint Barton as Hawkeye and Ronin in the live-action [[Marvel Cinematic Universe]] films ''[[Thor (film)|Thor]]'', ''[[The Avengers (2012 film)|The Avengers]]'', ''[[Avengers: Age of Ultron]]'', ''[[Captain America: Civil War]]'', and ''[[Avengers: Endgame]]'', as well as the live-action [[Disney+]] series ''[[Hawkeye (miniseries)|Hawkeye]]''.<ref>{{Cite web|url=https://variety.com/2019/tv/news/hawkeye-series-jeremy-renner-disney-plus-1203183398/|title=Hawkeye Series Starring Jeremy Renner in the Works at Disney+ (EXCLUSIVE)|last=Otterson|first=Joe|date=2019-04-10|website=Variety|language=en|access-date=2019-04-10}}</ref> Additionally, Renner voices alternate timeline versions of the character in the animated Disney+ series ''[[What If...? (TV series)|What If...?]]''.<ref>{{cite web |last1=Hughes |first1=William |title=Marvel just released an extremely intriguing cast list for Disney+'s animated What If...? |url=https://www.avclub.com/marvel-just-released-an-extremely-intriguing-cast-list-1836569935 |website=A.V. Club |date=21 July 2019 |access-date=21 July 2019 |archive-date=21 July 2019 |archive-url=https://web.archive.org/web/20190721041330/https://news.avclub.com/marvel-just-released-an-extremely-intriguing-cast-list-1836569935 |url-status=live }}</ref> 
+
+===Video games===
+* Clint Barton / Hawkeye appears as a playable character in ''[[Spider-Man: The Video Game]]''.<ref name="CBR">{{cite web|url=https://www.cbr.com/spider-mans-top-10-video-game-appearances/|title=Spider-Man's Top 10 Video Game Appearances|last=Workman|first=Robert|website=[[Comic Book Resources]]|date=May 12, 2011|access-date=October 16, 2019|archive-url=https://web.archive.org/web/20190831153321/https://www.cbr.com/spider-mans-top-10-video-game-appearances/|archive-date=August 31, 2019|url-status=live}}</ref>
+* Clint Barton / Hawkeye appears as a playable character in ''[[Captain America and The Avengers]]''.<ref name="CBR" />
+* Clint Barton / Hawkeye appears as an assist character in ''[[Venom/Spider-Man: Separation Anxiety]]''.<ref>{{cite web|url=https://www.syfy.com/syfywire/revisiting-venomspider-man-separation-anxiety-a-16-bit-mess|title=Revisiting Venom/Spider-Man: Separation Anxiety, a 16-bit mess |last=Williams|first=Stephanie|website=[[Syfy]]|date=October 4, 2018|access-date=October 16, 2019|archive-url=https://web.archive.org/web/20181005015306/https://www.syfy.com/syfywire/revisiting-venomspider-man-separation-anxiety-a-16-bit-mess|archive-date=October 5, 2018|url-status=live}}</ref>
+* Evil clones of Clint Barton / Hawkeye appear in ''[[Marvel Super Heroes in War of the Gems]]''.<ref>{{cite web|url=https://www.inverse.com/article/44105-avengers-infinity-war-marvel-super-heroes-super-nintendo-snes|title='Avengers: Infinity War' Already Happened in 1996 on Super Nintendo|last=Francisco|first=Eric|website=[[Inverse (website)|Inverse]]|date=April 25, 2018 |access-date=October 16, 2019|archive-url=https://web.archive.org/web/20190727110948/https://www.inverse.com/article/44105-avengers-infinity-war-marvel-super-heroes-super-nintendo-snes|archive-date=July 27, 2019|url-status=live}}</ref>
+* Clint Barton / Hawkeye appears as a playable character in the [[PlayStation Portable|PSP]] version of ''[[Marvel: Ultimate Alliance]]'',<ref name="IGN PSP review">{{cite web|url=https://www.ign.com/articles/2006/11/04/marvel-ultimate-alliance-review-4|title=Marvel: Ultimate Alliance Review (PSP)|first=Hillary|last=Goldstein|website=[[IGN]]|date=November 11, 2009|access-date=October 16, 2019|archive-url=https://web.archive.org/web/20190518001136/https://www.ign.com/articles/2006/11/04/marvel-ultimate-alliance-review-4|archive-date=May 18, 2019|url-status=live}}</ref> voiced by [[Nolan North]].<ref name="btva"/><ref>{{cite web|url=https://www.makeuseof.com/tag/guardians-galaxy-game/|title=Why You Should Play the Guardians of the Galaxy Game |last=Bates|first=Phillip|website=Make Úse Of|date=May 4, 2017|access-date=October 16, 2019|archive-url=https://web.archive.org/web/20181115005952/https://www.makeuseof.com/tag/guardians-galaxy-game/|archive-date=November 15, 2018|url-status=live}}</ref> He also appears in the downloadable "Heroes and Villains" version for the [[Xbox 360]].{{cn|date=December 2026}}
+* Clint Barton / Hawkeye appears as a playable character in ''[[Ultimate Marvel vs. Capcom 3]]'', voiced by [[Chris Cox (voice actor)|Chris Cox]].<ref>{{cite web|url=https://archive.org/details/bliptv-20131011-203730-918thefan-ChrisCox684|title=Kana's Korner - Interview with Chris Cox|last=Scott|first=Jason|website=archive|date=November 14, 2013|access-date=October 16, 2019|archive-url=https://web.archive.org/web/20191016091647/https://archive.org/details/bliptv-20131011-203730-918thefan-ChrisCox684|archive-date=October 16, 2019|url-status=live}}</ref> Additionally, his Ronin identity appears as an alternate costume.<ref>{{cite web|url=https://www.gamespot.com/videos/ultimate-marvel-vs-capcom-3-firebrand-vs-hawkeye-g/2300-6324546/|title=Ultimate Marvel vs. Capcom 3 - Firebrand vs. Hawkeye Gameplay Video|last=Tao|first=Mike|website=[[GameSpot]]|date=July 20, 2011|access-date=October 16, 2019|archive-url=https://web.archive.org/web/20191016091444/https://www.gamespot.com/videos/ultimate-marvel-vs-capcom-3-firebrand-vs-hawkeye-g/2300-6324546/|archive-date=October 16, 2019|url-status=live}}</ref>
+* Clint Barton / Hawkeye appears as a playable character in ''[[Marvel Super Hero Squad Online]]'', voiced by [[Sam Riegel]].{{citation needed|date=March 2017}}
+* Clint Barton / Hawkeye appears as a playable character in ''[[Marvel Avengers Alliance]]''.{{citation needed|date=March 2017}}
+* Clint Barton / Hawkeye appears as a playable character in ''[[Marvel Avengers: Battle for Earth]]'', voiced by [[Troy Baker]].{{citation needed|date=March 2017}}
+* Clint Barton / Hawkeye appears in ''[[LittleBigPlanet]]'' as part of the "Marvel Costume Kit 6" [[downloadable content|DLC]].<ref name="LittleBigPlanetMCK6">{{cite web|url=http://us.playstation.com/games-and-media/add-ons/littlebigplanet-2-marvel-costume-pack-6.html|title=Marvel Costume Kit 6|publisher=[[Sony]]|access-date=January 10, 2013 |archive-date=January 12, 2013 |archive-url=https://web.archive.org/web/20130112202743/http://us.playstation.com/games-and-media/add-ons/littlebigplanet-2-marvel-costume-pack-6.html |url-status=live }}</ref>
+* Clint Barton / Hawkeye appears as a playable character in ''[[Marvel Heroes (video game)|Marvel Heroes]]'', voiced again by Chris Cox.<ref name="btva" /><ref name="MarvelHeroesMMORPG">{{cite web |url=https://www.marvelheroes.com/news/news-articles/hawkeye-joins-marvel-heroes|title=Hawkeye joins Marvel Heroes|publisher=[[Gazillion Entertainment]]|date=May 12, 2012|access-date=October 16, 2019|archive-url=https://web.archive.org/web/20120708115914/http://www.marvelheroes.com/news/news-articles/hawkeye-joins-marvel-heroes|archive-date=July 8, 2012|url-status=dead}}</ref><ref>{{cite web|url=https://www.denofgeek.com/us/games/marvel-heroes/83315/heres-all-of-the-announced-marvel-heroes-voice-cast|title=Here's all of the Announced Marvel Heroes Voice Cast|last=Bernstein|first=Robert|website=[[Den of Geek]]|date=March 22, 2013|access-date=October 16, 2019|archive-url=https://web.archive.org/web/20191016084620/https://www.denofgeek.com/us/games/marvel-heroes/83315/heres-all-of-the-announced-marvel-heroes-voice-cast|archive-date=October 16, 2019|url-status=dead}}</ref> Additionally, his Ronin identity appears as an alternate costume.
+* Clint Barton / Hawkeye appears as a playable character in ''[[Lego Marvel Super Heroes]]'',<ref name="LegoMarvelvideogame">{{cite web|url=http://marvel.com/news/story/19916/lego_marvel_super_heroes_on_the_way |title=LEGO Marvel Super Heroes On the Way |publisher=[[Marvel.com]] |date=January 8, 2013 |access-date=January 8, 2013 |archive-date=January 12, 2013 |archive-url=https://web.archive.org/web/20130112141252/http://marvel.com/news/story/19916/lego_marvel_super_heroes_on_the_way |url-status=dead }}</ref> voiced again by Troy Baker.<ref name="btva" />
+* Clint Barton, as Hawkeye and Ronin, appears as a playable character in ''[[Marvel Contest of Champions]]''.<ref name=":0">{{Cite web|title=Prepare For the Fight Of Your Lives As 'Avengers: Endgame' Sweeps Across Marvel Games|url=https://www.marvel.com/articles/games/avengers-endgame-sweeps-across-marvel-games|access-date=2021-03-20|website=Marvel Entertainment|language=en}}</ref>
+* Clint Barton / Hawkeye appears as a playable character in ''Marvel Avengers Alliance Tactics''.{{citation needed|date=March 2017}}
+* Clint Barton / Hawkeye appears in ''[[Disney Infinity 2.0]]'', voiced again by Troy Baker.<ref name="btva" />
+* Clint Barton, as Hawkeye and Ronin, appears as a playable character in ''[[Marvel: Future Fight]]''.<ref name=":0" />
+* Clint Barton / Hawkeye appears as a playable character in ''[[Lego Marvel's Avengers]]'', voiced by [[Jeremy Renner]].{{citation needed|date=January 2016}}
+* Clint Barton / Hawkeye appears in ''[[Disney Infinity 3.0]]'', voiced again by Troy Baker.<ref name="btva" />
+* A teenage version of Clint Barton / Hawkeye appears in ''[[Marvel Avengers Academy]]'', voiced by [[Gus Sorola]].<ref>[https://www.marvel.com/articles/games/ultron-brings-a-robot-revolution-to-marvel-avengers-academy Ultron brings a robot revolution to 'Marvel Avengers Academy']</ref>
+* Five incarnations of Clint Barton / Hawkeye appear as playable characters in ''[[Marvel Puzzle Quest]]''.<ref>{{cite web|url=https://www.marvel.com/articles/games/piecing-together-marvel-puzzle-quest-hawkeye-ronin|title=Piecing Together Marvel Puzzle Quest: Hawkeye (Ronin)|website=Marvel Entertainment}}</ref>
+* Clint Barton / Hawkeye appears as a playable character in ''[[Marvel vs. Capcom: Infinite]]'', voiced again by Chris Cox.<ref name="btva" /><ref name=Gamespot-MvsCI>{{cite web|url=https://www.gamespot.com/articles/marvel-vs-capcom-infinite-release-date-and-new-cha/1100-6449560/|date=April 25, 2017|access-date=April 25, 2017|last=Hussain|first=Tamoor|website=[[GameSpot]]|publisher=[[CBS Interactive]]|title=Marvel Vs. Capcom: Infinite Release Date And New Characters Revealed}}</ref><ref>{{cite video game | developer=[[Capcom]] | publisher=[[Capcom]] | scene=Credits, "Cast" | title=[[Marvel vs. Capcom: Infinite]] | year=2017}}</ref>
+* Clint Barton / Hawkeye appears as a playable character in ''Marvel Powers United VR'', voiced again by Chris Cox.<ref name="btva"/>
+* Clint Barton / Hawkeye appears as a playable character in ''[[Lego Marvel Super Heroes 2]],'' voiced by [[Dar Dash]].<ref name="btva" />
+* Clint Barton / Hawkeye appears as a playable character in ''[[Marvel Ultimate Alliance 3: The Black Order]]'', voiced again by Chris Cox.<ref name="btva"/>
+* Clint Barton / Hawkeye appears as a playable DLC character in ''[[Avengers (2020 video game)|Marvel's Avengers]],''<ref>{{Citation|title=Marvel's Avengers: Hawkeye Revealed as Post-Launch Hero - IGN|date=29 July 2020|url=https://www.ign.com/articles/marvels-avengers-hawkeye-dlc-post-launch-character-free|language=en|access-date=2020-08-03}}</ref> voiced by [[Giacomo Gianniotti|Giacomo Gionniotti]].<ref>{{Cite web|title=Avengers game Hawkeye actor Giacomo Gianniotti on dogs, dystopia and "difficult" Hulk fight|url=https://www.radiotimes.com/technology/gaming/avengers-game-hawkeye-voice-actor-interview-exclusive/|access-date=2021-03-20|website=Radio Times|language=en}}</ref>
+* Clint Barton / Hawkeye appears as a cosmetic outfit in ''[[Fortnite Battle Royale|Fortnite]]''.<ref>{{cite web |title=THE TWO HAWKEYES: CLINT BARTON AND KATE BISHOP TAKE AIM IN FORTNITE |url=https://www.fortnite.com/fortnite/en-US/news/the-two-hawkeyes-clint-barton-and-kate-bishop-take-aim-in-fortnite |website=fortnite.com |access-date=20 January 2022}}</ref>
+* Clint Barton / Hawkeye appears as a playable character in ''[[Marvel Rivals]]'', voiced by [[Andrew Kishino]].<ref>{{Cite web|title=Hawkeye: The Unmatched Sharpshooter &vert; Character Reveal &vert; Marvel Rivals|url=https://www.youtube.com/watch?v=XMmZ8wuXNG0/|access-date=2024-12-07|website=YouTube.com}}</ref> Additionally, his Ronin and ''Hawkeye: Freefall'' outfits are available as alternate costumes.<ref>{{Cite web |title=Hawkeye Cosmetics |url=https://rivalskins.com/hero/hawkeye/ |access-date=2025-04-15 |website=Marvel Rivals Skins |language=en-US}}</ref>
+
+===Miscellaneous===
+* Clint Barton / Hawkeye appears in ''[[Marvel Universe Live!]]'' as a member of the [[Avengers (comics)|Avengers]].<ref>{{cite web|url=http://marvel.com/news/story/21561/character_reveals_for_marvel_universe_live|archive-url=https://web.archive.org/web/20131129182829/http://marvel.com/news/story/21561/character_reveals_for_marvel_universe_live|url-status=dead|archive-date=November 29, 2013|title=Character Reveals for Marvel Universe LIVE! - News - ''Marvel.com''|work=marvel.com}}</ref>
+* Old Man Hawkeye appears in ''[[Marvel's Wastelanders|Marvel's Wastelanders: Old Man Hawkeye]]'', voiced by [[Stephen Lang]].<ref>{{cite web|title=Susan Sarandon and Stephen Lang Cast as Grey Widow and Old Man Hawkeye for Marvel's Wastelanders|last=Lovett|first=Jamie|date=May 24, 2021|website=[[ComicBook.com]]|url=https://comicbook.com/marvel/news/marvels-wastelanders-susan-sarandon-stephen-lang-grey-widow-hawkeye/|access-date=June 15, 2021}}</ref>
+
+==Reception and legacy==
+Hawkeye was ranked as the 45th Greatest Comic Book Character of All Time by ''[[Wizard (magazine)|Wizard]]'' magazine.<ref>{{cite magazine|url=http://herochat.com/forum/index.php?topic=170859.0 |title=Wizard's top 200 characters. External link consists of a forum site summing up the top 200 characters of Wizard Magazine since the real site that contains the list is broken. |magazine=[[Wizard (magazine)|Wizard magazine]]. |access-date=May 19, 2011 |url-status=dead |archive-url=https://web.archive.org/web/20110608020121/http://herochat.com/forum/index.php?topic=170859.0 |archive-date=June 8, 2011 }}</ref> [[IGN]] also ranked Hawkeye as the 44th Greatest Comic Book Hero of All Time opining that only it takes a special kind of hero to parade around in blue and purple and battle deadly villains with nothing more than a satchel of arrows and only Hawkeye can successfully pull it off,<ref>{{cite web|title=Top 100 Comic Book Heroes – IGN|url=http://www.ign.com/top/comic-book-heroes/44|access-date=27 September 2012|archive-date=24 November 2016|archive-url=https://web.archive.org/web/20161124093046/http://www.ign.com/top/comic-book-heroes/44|url-status=dead}}</ref><ref>{{cite web | url=http://www.ign.com/top/comic-book-heroes/44 | title=Hawkeye is number 44 | website=[[IGN]] | access-date=May 19, 2011 | archive-date=November 24, 2016 | archive-url=https://web.archive.org/web/20161124093046/http://www.ign.com/top/comic-book-heroes/44 | url-status=dead }}</ref> and as #9 on their list of "The Top 50 Avengers" in 2012.<ref>{{cite web |date=April 30, 2012 |title=The Top 50 Avengers |url=http://www.ign.com/top/avengers/9 |website=[[IGN]] |access-date=July 28, 2015 |archive-date=October 25, 2016 |archive-url=https://web.archive.org/web/20161025151845/http://www.ign.com/top/avengers/9 |url-status=dead }}</ref> In 2013, [[ComicsAlliance]] ranked Hawkeye as #27 on their list of the "50 Sexiest Male Characters in Comics".<ref>{{cite news|last=Wheeler |first=Andrew |url=http://comicsalliance.com/comics-sexiest-male-characters |title=ComicsAlliance Presents The 50 Sexiest Male Characters in Comics |work=[[ComicsAlliance]] |date=2013-02-14 |access-date=2015-07-28 |url-status=dead |archive-url=https://web.archive.org/web/20151018024021/http://comicsalliance.com/comics-sexiest-male-characters |archive-date=2015-10-18 }}</ref>
+
+The fourth volume of ''Hawkeye'' has received favorable reviews for its focus on what Hawkeye does when he's not an Avenger, playing up his status as the "[[everyman]]" on the team. Praising the series in an article titled, "How did Hawkeye become Marvel's best comic?", ''[[The A.V. Club]]'' wrote, "Spider-Man has long been considered Marvel's superhero everyman, but Hawkeye has stolen that title with this series."<ref>{{cite news |url=http://www.avclub.com/article/how-did-ihawkeye-ibecome-marvels-best-comic-89607 |title=How did Hawkeye become Marvel's best comic? |last=Sava |first=Oliver |date=7 Dec 2012 |newspaper=[[The A.V. Club]] |access-date=3 June 2014}}</ref> [[ComicsAlliance]]'s Chris Sims summarized it as, "For (Hawkeye), everything that happens in the book is a pain, but it's something he deals with because he wants to help the people around him, to the degree that he's driven to do so even on his days off from literally saving the world."<ref>{{cite news|url=http://comicsalliance.com/hawkeye-number-1-review-david-aja-matt-fraction-marvel/?trackback=tsmclip |title=Matt Fraction and David Aja's 'Hawkeye' #1: The Avenger Who's Just A Dude |last=Sims |first=Chris |date=1 August 2012 |work=[[ComicsAlliance]] |access-date=30 January 2013 |url-status=dead |archive-url=https://web.archive.org/web/20140606222509/http://comicsalliance.com/hawkeye-number-1-review-david-aja-matt-fraction-marvel/?trackback=tsmclip |archive-date=6 June 2014 }}</ref> In 2013, ''Hawkeye'' was nominated for five [[Eisner Awards]],<ref>{{cite news|url=http://comicsalliance.com/eisner-awards-2013-building-stories-fatale-hawkeye/ |title=Eisner Awards 2013: 'Building Stories' & 'Fatale' Sweep Nominations, ComicsAlliance Gets A Nod |last=Hughes |first=Joseph |date=16 April 2013 |work=[[ComicsAlliance]] |access-date=3 June 2014 |url-status=dead |archive-url=https://web.archive.org/web/20140606223252/http://comicsalliance.com/eisner-awards-2013-building-stories-fatale-hawkeye/ |archive-date=6 June 2014 }}</ref> winning two: Best Cover Artist and Best Penciler/Inker,<ref>{{cite news |url=http://www.newsarama.com/18436-2013-eisner-awards-winners-full-list.html |archive-url=https://web.archive.org/web/20130724200306/http://www.newsarama.com/18436-2013-eisner-awards-winners-full-list.html |url-status=dead |archive-date=July 24, 2013 |title=2013 EISNER Awards Winners (Full List) |date=20 July 2013 |work=[[Newsarama]] |access-date=3 June 2014}}</ref> and nominated for seven [[Harvey Awards]], winning one.<ref>{{cite web |url=http://www.comicsreporter.com/index.php/your_2013_harvey_awards_winners/ |title=Your 2013 Harvey Awards Winners |date=8 September 2013 |publisher=Comics Reporter |access-date=3 June 2014}}</ref> In 2014, ''Hawkeye'' was nominated for five Eisner Awards,<ref>{{cite news |url=http://herocomplex.latimes.com/comics/eisner-awards-hawkeye-the-wake-saga-lead-nominations-field/#/0 |title=Eisner Awards: 'Hawkeye,' 'The Wake,' 'Saga' lead nominations field |date=15 April 2014 |newspaper=LA Times |access-date=3 June 2014}}</ref> winning two,<ref>{{cite news|url=http://comicsalliance.com/2014-eisner-awards-full-list-of-winners-and-nominees/ |title=2014 Eisner Awards: Full List Of Winners And Nominees |date=26 July 2014 |work=[[ComicsAlliance]] |access-date=28 July 2014 |url-status=dead |archive-url=https://web.archive.org/web/20141006085623/http://comicsalliance.com/2014-eisner-awards-full-list-of-winners-and-nominees/ |archive-date=6 October 2014 }}</ref> and nominated for five Harvey Awards,<ref name="ComicsAlliance">{{cite news|url=http://comicsalliance.com/harvey-award-announces-2014-nominees-congratulations-in-advance-to-hawkeye-11/ |title=Harvey Awards Announces 2014 Nominees, Congratulations In Advance To 'Hawkeye' #11 |last=Sims |first=Chris |date=16 July 2014 |work=[[ComicsAlliance]] |access-date=18 July 2014 |url-status=dead |archive-url=https://web.archive.org/web/20141006153215/http://comicsalliance.com/harvey-award-announces-2014-nominees-congratulations-in-advance-to-hawkeye-11/ |archive-date=6 October 2014 }}</ref> winning one.<ref name="Previews World">{{cite web |url=https://www.previewsworld.com/Home/1/1/71/977?articleID=153506 |title=2014 Harvey Award Winners Announced |publisher=Previews World |access-date=22 September 2014}}</ref>
+
+One of the series' most well received issues was the "Pizza Dog" issue (No. 11), which is told from the perspective of Barton's dog, Lucky. ''[[Wired Magazine]]'' said of the issue, "The conceit is a high-concept, high-wire act for a comic to carry off, but Fraction and Aja stick the landing with a poise and grace that deserves full marks ... It manages to be both a functional murder mystery loaded with noir sensibilities – from the bloody paw prints that blot across the cover to a rooftop gun scuffle with neighborhood thugs – and a book that is as entertaining as it is experimental and worth reading a time or ten."<ref>{{cite magazine |url=https://www.wired.com/2013/06/fraction-hawkeye-pizza-dog/ |title=The Best Superhero Comic of the Year Is About a Crime-Solving Dog Who Loves Pizza |last=Hudson |first=Laura |date=27 June 2013 |magazine=Wired |access-date=3 June 2014}}</ref>
+
+The character gained renewed visibility in December 2012 with the founding of [[The Hawkeye Initiative]], a [[Tumblr]] page in which artists and cosplayers redrew the exaggerated, sexualized poses commonly given to female superheroes using Hawkeye's body instead, intending to expose such poses as impractical and [[Objectification|objectifying]] when performed by a male character.{{Sfn|Cicci|2015|p=75}} Matthew Cicci has linked the project's choice of Hawkeye specifically to his long-established status as the Avengers' physically ordinary "everyman," arguing that his status made the substitution viable in a way a more [[Masculinity|masculine]] hero would not.{{Sfn|Cicci|2015|p=75}} The project drew coverage from mainstream outlets including [[Vulture (website)|Vulture]] and [[Wired (magazine)|Wired]].{{Sfn|Cicci|2015|p=77}}
+
+In 2012, the mother of 4-year-old Anthony Smith contacted [[Marvel Comics|Marvel]] because her son would not wear his hearing aid, as superheroes do not have to. Marvel responded with a custom comic book of the superhero [[Blue Ear (comics)|Blue Ear]] for Anthony, and also pointed out that for years Hawkeye was deaf and used hearing aids.<ref>{{cite web|url=https://www.boston25news.com/news/marvel-comics-creates-superhero-in-honor-of-nh-boy/138352360/ |title=Marvel Comics creates superhero in honor of NH boy |publisher=MyFoxBoston |date=2012-05-22 |access-date=2012-08-13}}</ref>
+
+==Collected editions==
+Hawkeye's solo appearances have been collected in a number of [[trade paperback (comics)|trade paperbacks]]:
+
+=== Marvel Epic Collections ===
+{| class="wikitable sortable" width=98%
+|-
+! Volume
+ ! width="18%" | Subtitle
+! Years covered
+! class="unsortable" width="50%" | Issues collected 
+! Pages
+! Publication date
+! class="unsortable" | ISBN
+|-
+| 1
+| ''The Avenging Archer''
+| 1964–1988
+| ''Hawkeye #''1-4; ''Avengers'' #16, 63–65, 189, 223; ''Marvel Team-Up'' #22, 92, 95; ''Captain America''  #317; material from ''Tales of Suspense'' #57, 60, 64; ''Marvel Tales'' #100; ''Marvel Fanfare'' #3, 39; ''Marvel Super Action'' #1
+| 432
+| {{dts|January 11, 2022}}
+| {{ISBNT|978-1302934484}}<ref>{{cite book | isbn=978-1302934484 | title=Hawkeye Epic Collection: The Avenging Archer | last1=Lee | first1=Stan | last2=Thomas | first2=Roy | last3=Gruenwald | first3=Mark | last4=Grant | first4=Steven | date=18 January 2022 | publisher=Marvel Worldwide, Incorporated }}</ref>
+|-
+| 2
+| ''The Way of the Arrow''
+| 1987–1989
+| ''Solo Avengers'' #1-20, ''Avengers Spotlight'' #21
+| 496
+| {{dts|October 10, 2023}}
+| {{ISBNT|978-1302953348}}
+|-
+| 3
+| ''Marked for Death''
+| 1989–1991
+| ''Avengers Spotlight'' #22-40; material from ''[[Marvel Comics Presents]]'' vol. 1 #83
+| 456
+| {{dts|December 16, 2025}}
+| {{ISBNT|978-1302965198}}
+|-
+| 4
+| ''Shafted''
+| 1994–2008
+| ''Hawkeye'' (vol. 2) #1-4; ''Hawkeye'' (vol. 3) #1-8; ''Hawkeye: Earth's Mightiest Marksman'' #1; ''Avengers'' #502; ''The Pulse'' #10; ''New Avengers'' #26, 30; ''Young Avengers Presents'' #6; and material from ''Marvel Comics Presents'' #159-161
+| 480
+| {{dts|December 10, 2024}}
+| {{ISBNT|978-1302956516}}
+|-
+|}
+
+=== Modern Era Epic Collections ===
+{| class="wikitable sortable" width=98%
+|-
+! Volume
+ ! width="18%" | Subtitle
+! Years covered
+! class="unsortable" width="50%" | Issues collected 
+! Pages
+! Publication date
+! class="unsortable" | ISBN
+|-
+| 1
+| ''The Reunion''
+| 2009–2011
+| ''New Avengers: The Reunion'' #1-4; ''Hawkeye & Mockingbird'' #1-6; ''Widowmaker'' #1-4; ''Hawkeye: Blindspot'' #1-4; ''Hawkeye & Mockingbird Sketchbook'' #1; and material from ''Dark Reign: New Nation'' #1; ''Enter the Heroic Age'' #1
+| 480
+| {{dts|July 2, 2024}}
+| {{ISBNT|978-1302956530}}
+|-
+|}
+
+===Main collections===
+{| class="wikitable"
+|-
+! Title !! Material collected !! Publication date !! ISBN
+|-
+| '''Hawkeye'''
+| ''Hawkeye'' Vol.1 #1–4
+| June 1988
+| {{ISBNT|978-0871353641}}
+|-
+| '''Avengers: Hawkeye'''
+| ''Hawkeye'' Vol.1 #1–4, ''Tales of Suspense'' #57, ''Marvel Super Action'' #1, ''Avengers'' #189, ''Marvel Team-Up'' #95
+| March 2010
+| {{ISBNT|978-0785137238}}
+|-
+| '''Hawkeye & Mockingbird: Ghosts'''
+| ''Hawkeye & Mockingbird'' #1–6, ''Enter the Heroic Age'' #1
+| January 2011
+| {{ISBNT|978-0785144182}}
+|-
+| '''Avengers: Hawkeye: Earth's Mightiest Marksman'''
+| ''Hawkeye'' Vol. 2 #1-4, ''Hawkeye: Earth's Mightiest Marksman'' #1; Material from ''Marvel Comics Presents'' #159-161
+| February 2012
+| {{ISBNT|978-0785159391}}
+|-
+| '''Widowmaker'''
+| ''Widowmaker'' #1–4
+| style="white-space:nowrap" | April 2011
+| style="white-space:nowrap" | {{ISBNT|978-0785152057}}
+|-
+| '''Hawkeye: Blindspot'''
+| ''Hawkeye: Blindspot'' #1–4
+| July 2011
+| {{ISBNT|978-0785156000}}
+|-
+| '''New Avengers: The Reunion'''
+| ''New Avengers: The Reunion'' #1–4, ''Dark Reign: New Nation'' #1
+| March 2010
+| {{ISBNT|978-0785138556}}
+|-
+| '''Hawkeye: Avenging Archer'''
+| ''New Avengers: The Reunion'' 1–4, ''Hawkeye & Mockingbird'' 1–6, ''Widowmaker'' 1–4, ''Hawkeye: Blindspot'' 1–4, ''Hawkeye & Mockingbird Saga''
+|  April 2015
+| {{ISBNT|978-0785194057}}
+|-
+| '''Avengers: Hawkeye Solo'''
+| ''Avengers Solo'' #1-5
+| April 2012
+| {{ISBNT|978-0785160717}}
+|-
+| '''Hawkeye, Vol. 1: My Life as a Weapon'''
+| ''Hawkeye'' Vol. 4 #1-5, Young Avengers Presents #6
+| March 2013
+| {{ISBNT|978-0785165620}}
+|-
+| '''Hawkeye, Vol. 2: Little Hits'''
+| ''Hawkeye'' Vol. 4 #6-11
+| June 2013
+| {{ISBNT|978-0785165637}}
+|-
+| '''Hawkeye, Vol. 3: L.A. Woman'''
+| ''Hawkeye'' Vol. 4 #14, 16, 18, 20, Annual #1
+| October 21, 2014<ref>{{cite book|title=Current Amazon release date|date=21 October 2014 |publisher=Marvel |isbn=978-0785183907}}</ref>
+| {{ISBNT|978-0785183907}} 
+|-
+| '''Hawkeye, Vol. 4: Rio Bravo'''
+| ''Hawkeye'' Vol. 4 #12-13, #15, #17, #19, #21-22
+| August 4, 2015<ref>{{cite web|url=http://smile.amazon.com/dp/0785185313|title=Current Amazon release date|access-date=2015-04-22}}</ref>
+| {{ISBNT|978-0785185314}}
+|-
+| '''Hawkeye, Vol. 5: All-New Hawkeye'''
+| ''All-New Hawkeye'', Vol. 1 #1-5
+| November 17, 2015
+| {{ISBNT|978-0785194033}}
+|-
+| '''Hawkeye, Vol. 6: Hawkeyes'''
+| ''All-New Hawkeye'', Vol. 2 #1-6
+| July 5, 2016
+| {{ISBNT|978-0785199465}}
+|-
+| '''Hawkeye, Vol. 1 Hardcover'''
+| ''Hawkeye'' Vol. 4 #1-11, Young Avengers Presents #6
+| November 19, 2013
+| {{ISBNT|978-0785184874}}
+|-
+| '''Hawkeye, Vol. 2 Hardcover'''
+| ''Hawkeye'' Vol. 4 #12-22, Annual #1
+| December 22, 2015
+| {{ISBNT|978-0785154617}}
+|-
+| '''Hawkeye, Vol. 3 Hardcover'''
+| ''All-New Hawkeye'' #1-5, ''All-New Hawkeye'', Vol. 2 #1-6
+| October 18, 2016
+| {{ISBNT|978-1302902193}}
+|-
+| '''Hawkeye by Matt Fraction & David Aja Omnibus'''
+| ''Hawkeye'' Vol. 4 #1-22, Annual #1, Young Avengers Presents #6
+| November 3, 2015
+| {{ISBNT|978-0785192190}}
+|-
+| '''Occupy Avengers Vol. 1: Taking Back Justice'''
+| ''Occupy Avengers'' #1-4 and ''Avengers'' (1963) #80-81
+| July 3, 2017
+| {{ISBNT|978-1302906382}}
+|-
+| '''Occupy Avengers Vol. 2: In Plain Sight'''
+| ''Occupy Avengers'' #5-9
+| October 10, 2017 
+| {{ISBNT|978-1302906399}}
+|-
+| '''Old Man Hawkeye Vol. 1: An Eye for an Eye'''
+| ''Old Man Hawkeye'' #1-6
+| August 28, 2018 
+| {{ISBNT|978-1302911249}}
+|-
+| '''Old Man Hawkeye Vol. 2: The Whole World Blind'''
+| ''Old Man Hawkeye'' #7-12
+| March 12, 2019 
+| {{ISBNT|978-1302911256}}
+|}
+
+==References==
+{{Reflist|30em}}
+
+=== Bibliography ===
+
+* {{Cite magazine |last=Besenyodi |first=Adam |date= |year=2012 |title=Quips and Quivers: A Non-Superpowered Hero in a Superpowered World |magazine=Back Issue! |publisher=[[TwoMorrows Publishing]] |pages=35–47 |issue=56}}
+* {{Cite thesis |last=Cicci |first=Matthew |title=Turning The Page: Fandoms, Multimodality, And The Transformation Of The 'comic Book' Superhero |date=January 1, 2015 |access-date=November 20, 2026 |degree=PhD |publisher=[[Wayne State University]] |url=https://digitalcommons.wayne.edu/oa_dissertations/1331/}}
+* {{Cite book |last=Howe |first=Sean |author-link=Sean Howe |url=https://archive.org/details/marvelcomicsunto0000howe |title=Marvel Comics: The Untold Story |publisher=[[HarperCollins]] |year=2012 |isbn=978-0-06-221811-7}}
+* {{Cite magazine |last=O'Neill |first=Patrick Daniel |date=March 1993 |title=Assembling the Avengers West Coast |url=https://archive.org/details/wizard-magazine-019 |magazine=[[Wizard (magazine)|Wizard]] |page= |pages=44–49 |issue=19}}
+
+* {{Cite book |url=https://archive.org/details/bwb_P8-BHE-921/ |title=Marvel Year By Year: A Visual History Updated and Expanded |publisher=[[DK (publisher)|DK]] |year=2017 |isbn=978-1-4654-5550-5 |editor-last=Ridout |editor-first=Cefn |orig-year=2008}}
+* {{Cite magazine |last=Shutt |first=Craig |author-link=Craig Shutt |date=August 1997 |title=Bad Is Good |url=https://archive.org/details/wizard-magazine-072 |magazine=[[Wizard (magazine)|Wizard]] |page=38 |issue=72}}
+
+==External links==
+* {{Marvelwiki|hawkeye-clint-barton/in-comics|Hawkeye (Clint Barton)}}
+* {{Marvelwiki|hawkeye-earth-58163|Hawkeye (Earth-58163)}}
+* {{Marvelwiki|hawkeye-ultimate|Hawkeye (Ultimate)}}
+
+{{Hawkeye}}
+{{Avengers characters}}
+{{Navboxes
+|title= Related topics
+|state=collapsed
+|list1= 
+{{Defenders}}
+{{Fantastic Four}}
+{{S.H.I.E.L.D.}}
+{{Thunderbolts}}
+{{X-Men characters}}
+{{Stan Lee}}
+}}
+{{Navboxes
+|title= Related characters
+|list1= 
+{{Ant-Man and Wasp}}
+{{Black Widow}}
+{{Captain America characters}}
+{{Hulk}}
+{{Iron Man}}
+{{Nick Fury}}
+{{Scarlet Witch}}
+{{Spider-Man characters}}
+{{Wolverine}}
+}}
+
+[[Category:Avengers (comics) characters]]
+[[Category:Characters created by Don Heck]]
+[[Category:Characters created by Stan Lee]]
+[[Category:Comics characters introduced in 1964]]
+[[Category:Fictional acrobats]]
+[[Category:Fictional archers]]
+[[Category:Fictional characters from Iowa]]
+[[Category:Fictional circus performers]]
+[[Category:Fictional deaf characters]]
+[[Category:Fictional ninja]]
+[[Category:Hawkeye (comics)]]
+[[Category:Marvel Comics American superheroes]]
+[[Category:Marvel Comics male superheroes]]
+[[Category:Marvel Comics martial artists]]
+[[Category:Marvel Comics orphans]]
+[[Category:Marvel Comics superheroes who debuted as supervillains]]

@@ -1,0 +1,139 @@
+{
+ "unit": "USD millions",
+ "note": "Net sales by segment, transcribed from Marvel's SEC filings. 1998 includes publishing and licensing only from October 1, 1998. 2006-07 use the segments as first reported, before Marvel folded Toys into Licensing and All Other. 'Film' appears only in 2008, the first year of self-produced films. 'Other' in 2008 is the filing's All Other line.",
+ "rows": [
+  {
+   "year": 1998,
+   "Toys": 212.436,
+   "Publishing": 14.707,
+   "Licensing": 4.933,
+   "Film": 0,
+   "Other": 0,
+   "total": 232.076,
+   "src": "fy2000"
+  },
+  {
+   "year": 1999,
+   "Toys": 245.775,
+   "Publishing": 43.007,
+   "Licensing": 30.863,
+   "Film": 0,
+   "Other": 0,
+   "total": 319.645,
+   "src": "fy2000"
+  },
+  {
+   "year": 2000,
+   "Toys": 167.309,
+   "Publishing": 45.183,
+   "Licensing": 19.159,
+   "Film": 0,
+   "Other": 0,
+   "total": 231.651,
+   "src": "fy2000"
+  },
+  {
+   "year": 2001,
+   "Toys": 91.708,
+   "Publishing": 49.504,
+   "Licensing": 40.012,
+   "Film": 0,
+   "Other": 0,
+   "total": 181.224,
+   "src": "fy2003"
+  },
+  {
+   "year": 2002,
+   "Toys": 154.983,
+   "Publishing": 64.501,
+   "Licensing": 79.562,
+   "Film": 0,
+   "Other": 0,
+   "total": 299.046,
+   "src": "fy2003"
+  },
+  {
+   "year": 2003,
+   "Toys": 149.9,
+   "Publishing": 73.2,
+   "Licensing": 124.5,
+   "Film": 0,
+   "Other": 0,
+   "total": 347.626,
+   "src": "fy2005"
+  },
+  {
+   "year": 2004,
+   "Toys": 212.8,
+   "Publishing": 86,
+   "Licensing": 214.7,
+   "Film": 0,
+   "Other": 0,
+   "total": 513.468,
+   "src": "fy2005"
+  },
+  {
+   "year": 2005,
+   "Toys": 68,
+   "Publishing": 92.4,
+   "Licensing": 230.1,
+   "Film": 0,
+   "Other": 0,
+   "total": 390.507,
+   "src": "fy2005"
+  },
+  {
+   "year": 2006,
+   "Toys": 116.1,
+   "Publishing": 108.5,
+   "Licensing": 127.2,
+   "Film": 0,
+   "Other": 0,
+   "total": 351.798,
+   "src": "q42007"
+  },
+  {
+   "year": 2007,
+   "Toys": 87.4,
+   "Publishing": 125.7,
+   "Licensing": 272.7,
+   "Film": 0,
+   "Other": 0,
+   "total": 485.807,
+   "src": "q42007"
+  },
+  {
+   "year": 2008,
+   "Toys": 0,
+   "Publishing": 125.4,
+   "Licensing": 292.8,
+   "Film": 254.6,
+   "Other": 3.4,
+   "total": 676.177,
+   "src": "fy2008"
+  }
+ ],
+ "net_income": {
+  "1999": -33.791,
+  "2000": -89.858,
+  "2001": 5.265,
+  "2002": 22.61,
+  "2003": 151.648,
+  "2004": 124.877,
+  "2005": 102.819,
+  "2006": 58.704,
+  "2007": 139.823,
+  "2008": 205.535
+ },
+ "toys_operating_income": {
+  "2006": 21.1,
+  "2007": 54.7
+ },
+ "sources": {
+  "fy2000": "https://www.sec.gov/Archives/edgar/data/933730/000093373001000004/0001.txt",
+  "fy2003": "https://www.sec.gov/Archives/edgar/data/0000933730/000093373004000004/form10k122003.txt",
+  "fy2005": "https://www.sec.gov/Archives/edgar/data/933730/000111667906000702/marv10k.htm",
+  "q42007": "https://www.sec.gov/Archives/edgar/data/933730/000111667908000416/earnings.htm",
+  "fy2008": "https://www.sec.gov/Archives/edgar/data/0000933730/000136231009002976/c81637e10vk.htm"
+ }
+}

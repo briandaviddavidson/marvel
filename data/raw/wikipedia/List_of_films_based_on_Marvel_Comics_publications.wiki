@@ -1,0 +1,1952 @@
+{{Short description|none}}
+{{Use American English|date=July 2020}}
+{{Use mdy dates|date=October 2019}}
+{{Redirect-2|Marvel movie|Marvel films|the company previously known as Marvel Films|Marvel Studios|the Marvel Cinematic Universe films|List of Marvel Cinematic Universe films|the 2023 film|The Marvels{{!}}''The Marvels''}}
+[[Marvel Comics]] is a publisher of [[American comic book]]s and related media. It counts among [[List of Marvel Comics characters|its characters]] such well-known superheroes as [[Spider-Man]], [[Wolverine (character)|Wolverine]], [[Iron Man]], [[Captain America]], [[Thor (Marvel Comics)|Thor]], [[Hulk]], [[Black Panther (character)|Black Panther]], [[Doctor Strange]], [[Ant-Man]], [[Daredevil (Marvel Comics character)|Daredevil]], and [[Deadpool]], and such teams as the [[Avengers (comics)|Avengers]], the [[X-Men]], the [[Fantastic Four]], and the [[Guardians of the Galaxy]]. Most of Marvel's fictional characters are depicted in a shared [[fictional universe]], with most locations mirroring real-life places. Many major characters are based in [[New York City]].<ref>[[Sanderson, Peter]] (November 20, 2007). ''The Marvel Comics Guide to New York City''. Gallery Books.</ref><ref>{{cite web |url=http://www.dorkly.com/article/14649/8-real-fictional-addresses-of-superheroes-in-new-york-city |title=8 Real & Fictional Addresses of Superheroes in New York City |archive-url=https://web.archive.org/web/20140513011703/http://www.dorkly.com/article/14649/8-real-fictional-addresses-of-superheroes-in-new-york-city |archive-date=May 13, 2014 |website=[[Dorkly]] |date=April 27, 2011}}</ref>
+
+Films based on Marvel Comics properties have included theatrically released [[film serial]]s, [[live action]] and [[Animation|animated]] feature films, [[direct-to-video]] releases, and [[television film]]s.
+
+{{TOC limit}}
+
+==Live-action films==
+===Feature films===
+Live-action feature films and shorts produced by [[Marvel Studios]] are set within the [[Marvel Cinematic Universe]] (MCU) unless otherwise noted.
+{| class="wikitable sortable"
+! Year
+! Title
+! Studio(s)
+! Notes
+|-
+| 1986
+| ''[[Howard the Duck (film)|Howard the Duck]]''
+| [[Lucasfilm]]
+| Distributed by [[Universal Pictures]]
+|-
+| 1998
+| ''[[Blade (1998 film)|Blade]]''
+| [[New Line Cinema]]
+| rowspan="3"|
+|-
+| 2000
+| ''[[X-Men (film)|X-Men]]''
+| [[20th Century Fox]]
+|-
+| rowspan="2"|2002
+| ''[[Blade II]]''
+| New Line Cinema
+|-
+| ''[[Spider-Man (2002 film)|Spider-Man]]''
+| [[Columbia Pictures]]
+| Nominated for 2 [[75th Academy Awards|Oscars]]
+|-
+| rowspan="3"|2003
+| ''[[Daredevil (film)|Daredevil]]''
+| rowspan="2"|20th Century Fox
+| Co-produced by [[Regency Enterprises]]
+|-
+| ''[[X2 (film)|X2]]''
+| rowspan="2"|
+|-
+| ''[[Hulk (film)|Hulk]]''
+| Universal Pictures
+|-
+| rowspan="3"|2004
+| {{sort|Punisher|''[[The Punisher (2004 film)|The Punisher]]''}}
+| [[Artisan Entertainment]]
+| Distributed by [[Lionsgate Films]] in the U.S. and Canada and [[Columbia TriStar Film Distributors International]] in other territories
+|-
+| ''[[Spider-Man 2]]''
+| Columbia Pictures
+| Won 1 [[77th Academy Awards|Oscar]], nominated for 2 more
+|-
+| ''[[Blade: Trinity]]''
+| New Line Cinema
+|
+|-
+| rowspan="2"|2005
+| ''[[Elektra (2005 film)|Elektra]]''
+| rowspan="3"|20th Century Fox
+| Co-produced by Regency Enterprises
+|-
+| ''[[Fantastic Four (2005 film)|Fantastic Four]]''
+| rowspan="5"|
+|-
+| 2006
+| ''[[X-Men: The Last Stand]]''
+|-
+| rowspan="3"|2007
+| ''[[Ghost Rider (2007 film)|Ghost Rider]]''
+| rowspan="2"|Columbia Pictures
+|-
+| ''[[Spider-Man 3]]''
+|-
+| ''[[Fantastic Four: Rise of the Silver Surfer]]''
+| 20th Century Fox
+|-
+| rowspan="3"|2008
+| ''[[Iron Man (2008 film)|Iron Man]]''
+| rowspan="2"|Marvel Studios
+| Distributed by [[Paramount Pictures]]; nominated for 2 [[81st Academy Awards|Oscars]]
+|-
+| {{sort|Incredible Hulk|''[[The Incredible Hulk (film)|The Incredible Hulk]]''}}
+| Distributed by Universal Pictures
+|-
+| ''[[Punisher: War Zone]]''
+| Lionsgate Films 
+| Produced under the [[Marvel Knights#In other media|Marvel Knights]] banner; distributed by Columbia Pictures outside the United States
+|-
+| 2009
+| ''[[X-Men Origins: Wolverine]]''
+| 20th Century Fox
+|
+|-
+| 2010
+| ''[[Iron Man 2]]''
+| rowspan="2"|Marvel Studios
+| Distributed by Paramount Pictures; nominated for 1 [[83rd Academy Awards|Oscar]]
+|-
+| rowspan="4"|2011
+| ''[[Thor (film)|Thor]]''
+| Distributed by Paramount Pictures
+|-
+| ''[[X-Men: First Class]]''
+| 20th Century Fox
+|
+|-
+| ''[[Captain America: The First Avenger]]''
+| Marvel Studios
+| Distributed by Paramount Pictures
+|-
+| ''[[Ghost Rider: Spirit of Vengeance]]''
+| Columbia Pictures
+| Produced under the Marvel Knights banner
+|-
+| rowspan="2"|2012
+| {{sort|Avengers|''[[The Avengers (2012 film)|The Avengers]]''}}
+| Marvel Studios
+| First Marvel Studios film distributed by [[Walt Disney Studios Motion Pictures]]; nominated for 1 [[85th Academy Awards|Oscar]]
+|-
+| {{sort|Amazing Spider-Man|''[[The Amazing Spider-Man (film)|The Amazing Spider-Man]]''}}
+| Columbia Pictures
+|
+|-
+| rowspan="3"|2013
+| ''[[Iron Man 3]]''
+| Marvel Studios
+| Nominated for 1 [[86th Academy Awards|Oscar]]
+|-
+| {{sort|Wolverine|''[[The Wolverine (film)|The Wolverine]]''}}
+| 20th Century Fox
+| rowspan="2"|
+|-
+| ''[[Thor: The Dark World]]''
+| rowspan="2"|Marvel Studios
+|-
+| rowspan="4"|2014
+| ''[[Captain America: The Winter Soldier]]''
+| Nominated for 1 [[87th Academy Awards|Oscar]]
+|-
+| {{sort|Amazing Spider-Man 2|''[[The Amazing Spider-Man 2]]''}}
+| Columbia Pictures
+|
+|-
+| ''[[X-Men: Days of Future Past]]'' 
+| 20th Century Fox
+| Nominated for 1 [[87th Academy Awards|Oscar]]
+|-
+| ''[[Guardians of the Galaxy (film)|Guardians of the Galaxy]]''
+| rowspan="3"|Marvel Studios
+| Nominated for 2 [[87th Academy Awards|Oscars]]
+|-
+| rowspan="3"|2015
+| ''[[Avengers: Age of Ultron]]''
+| rowspan="6"|
+|-
+| ''[[Ant-Man (film)|Ant-Man]]''
+|-
+| ''[[Fantastic Four (2015 film)|Fantastic Four]]''
+| rowspan="2"|20th Century Fox
+|-
+| rowspan="4"|2016
+| ''[[Deadpool (film)|Deadpool]]''
+|-
+| ''[[Captain America: Civil War]]''
+| Marvel Studios
+|-
+| ''[[X-Men: Apocalypse]]''
+| 20th Century Fox
+|-
+| ''[[Doctor Strange (2016 film)|Doctor Strange]]''
+| Marvel Studios
+| Nominated for 1 [[89th Academy Awards|Oscar]]
+|-
+| rowspan="4"|2017
+| ''[[Logan (film)|Logan]]''
+| 20th Century Fox
+| Nominated for 1 [[90th Academy Awards|Oscar]]
+|-
+| ''[[Guardians of the Galaxy Vol. 2]]''
+| Marvel Studios
+| Nominated for 1 [[90th Academy Awards|Oscar]]
+|-
+| ''[[Spider-Man: Homecoming]]''
+| Columbia Pictures /<br />Marvel Studios
+|
+|-
+| ''[[Thor: Ragnarok]]''
+| rowspan="3"|Marvel Studios
+|
+|-
+| rowspan="5"|2018
+| ''[[Black Panther (film)|Black Panther]]''
+| Won 3 [[91st Academy Awards|Oscars]], nominated for 4 more
+|-
+| ''[[Avengers: Infinity War]]''
+| Nominated for 1 [[91st Academy Awards|Oscar]]
+|-
+| ''[[Deadpool 2]]''
+| 20th Century Fox
+| An alternate, PG-13 rated cut of the film entitled ''Once Upon a Deadpool'' was released later the same year.
+|-
+| ''[[Ant-Man and the Wasp]]''
+| Marvel Studios
+| rowspan="3"|
+|-
+| ''[[Venom (2018 film)|Venom]]''
+| Columbia Pictures
+|-
+| rowspan="4"|2019
+| ''[[Captain Marvel (film)|Captain Marvel]]''
+| rowspan="2"|Marvel Studios
+|-
+| ''[[Avengers: Endgame]]''
+| Nominated for 1 [[92nd Academy Awards|Oscar]]. A theatrical extended cut, ''[[Avengers Endgame: Encore]]'', was released in September 2026.<ref>{{Cite web |last=D'Alessandro |first=Anthony |date=June 24, 2026 |title=Disney Ramping Up Infinity Vision For Upcoming Tentpoles; 'Avengers: Endgame' Re-Release Gets New Title – CineEurope |url=https://deadline.com/2026/06/avengers-endgame-re-release-retitle-disney-infinity-vision-1236966128/ |url-status=live |archive-url=https://web.archive.org/web/20260624172743/https://deadline.com/2026/06/avengers-endgame-re-release-retitle-disney-infinity-vision-1236966128/ |archive-date=June 24, 2026 |access-date=August 25, 2026 |website=[[Deadline Hollywood]]}}</ref>
+|-
+| ''[[Dark Phoenix (film)|Dark Phoenix]]''
+| 20th Century Fox
+|
+|-
+| ''[[Spider-Man: Far From Home]]''
+| Columbia Pictures /<br />Marvel Studios
+|
+|-
+| 2020
+| {{sort|New Mutants|''[[The New Mutants (film)|The New Mutants]]''}}
+| 20th Century Studios
+|
+|-
+| rowspan="5"|2021
+| ''[[Black Widow (2021 film)|Black Widow]]''
+| rowspan="2"|Marvel Studios
+| Released simultaneously in theaters and on [[Disney+]]
+|-
+| ''[[Shang-Chi and the Legend of the Ten Rings]]''
+| Nominated for 1 [[94th Academy Awards|Oscar]]
+|-
+| ''[[Venom: Let There Be Carnage]]''
+| Columbia Pictures
+| rowspan="2"|
+|-
+| ''[[Eternals (film)|Eternals]]''
+| Marvel Studios
+|-
+| ''[[Spider-Man: No Way Home]]''
+| Columbia Pictures /<br />Marvel Studios
+| Nominated for 1 [[94th Academy Awards|Oscar]].
+|-
+| rowspan="4"|2022
+| ''[[Morbius (film)|Morbius]]''
+| Columbia Pictures
+| rowspan="3"|
+|-
+| ''[[Doctor Strange in the Multiverse of Madness]]''
+| rowspan="6"|Marvel Studios
+|-
+| ''[[Thor: Love and Thunder]]''
+|-
+| ''[[Black Panther: Wakanda Forever]]''
+| Won 1 [[95th Academy Awards|Oscar]], nominated for 4 more
+|-
+| rowspan="3"|2023
+| ''[[Ant-Man and the Wasp: Quantumania]]''
+|
+|-
+| ''[[Guardians of the Galaxy Vol. 3]]''
+| Nominated for 1 [[96th Academy Awards|Oscar]]
+|-
+| {{sort|Marvels|''[[The Marvels]]''}}
+| rowspan="10"|
+|-
+| rowspan="4"|2024
+| ''[[Madame Web (film)|Madame Web]]''
+| Columbia Pictures
+|-
+| ''[[Deadpool & Wolverine]]''
+| Marvel Studios
+|-
+| ''[[Venom: The Last Dance]]''
+| rowspan="2"|Columbia Pictures
+|-
+| ''[[Kraven the Hunter (film)|Kraven the Hunter]]''
+|-
+| rowspan="3"|2025
+| ''[[Captain America: Brave New World]]''
+| rowspan="3"| Marvel Studios
+|-
+| ''[[Thunderbolts*]]''
+|-
+| {{sort|Fantastic Four: First Steps|''[[The Fantastic Four: First Steps]]''}}
+|-
+| rowspan="2"|2026
+| ''[[Spider-Man: Brand New Day]]''
+| Columbia Pictures /<br />Marvel Studios
+|-
+| ''[[Avengers: Doomsday]]''
+| Marvel Studios
+|- style="background:#b0c4de;" 
+! colspan="5"|Upcoming
+|-
+| 2027
+| ''[[Avengers: Secret Wars]]''
+| Marvel Studios
+| Filming<ref>{{Cite web |last=Dean Books |first=Jonathan |date=December 3, 2026 |title='We were all in tears' — Patrick Stewart's last film |url=https://www.thetimes.com/culture/film/article/patrick-stewart-avengers-doomsday-hwcrrn5tp |url-access=subscription |url-status=live |archive-url=https://web.archive.org/web/20261204001239/https://www.thetimes.com/culture/film/article/patrick-stewart-avengers-doomsday-hwcrrn5tp |archive-date=December 4, 2026 |access-date=December 4, 2026 |website=[[The Times]] |quote=I speak to Joe and Anthony Russo, the film's directors, in Pinewood Studios, where the brothers are already filming ''Secret Wars'', the sequel to ''Doomsday''}}</ref>
+|-
+<!-- Per [[WP:FILM]], we only add Marvel films to this list ONLY when filming starts, NOT when they get a release date. Please do NOT edit this section until you have at least discussed it on the Talk Page. -->
+|}
+
+===Serials and short films===
+{| class="wikitable sortable"
+|- style="background:#b0c4de;"
+! Year
+! Title
+! Studio(s)
+! Original<br />release
+! Length
+! Notes
+|-
+| 1944
+| ''[[Captain America (serial)|Captain America]]''
+| [[Republic Pictures]] 
+| rowspan="2"|Theatrical
+| align="right"|15 minutes per chapter
+| 15-chapter [[serial film|serial]]; Marvel was then known as [[Timely Comics]]
+|-
+| 1978
+| ''[[Spider-Man (1978 film)|Spider-Man]]''
+| [[Toei Company]]
+| align="right"|24 minutes
+| Toei Manga Matsuri festival Summer 1978
+|-
+| rowspan="2" | 2011
+| {{sort|Consultant|''[[The Consultant (film)|The Consultant]]''}}
+| rowspan="2" | Marvel Studios / [[Mick Ebeling|Ebeling Group]]
+| Blu-ray (''[[Thor (film)|Thor]]'')  
+| align="right" | 4 minutes
+| align="center" rowspan="7" | [[Marvel One-Shots]]
+|-
+| ''[[A Funny Thing Happened on the Way to Thor's Hammer]]''
+| Blu-ray (''[[Captain America: The First Avenger]]'')
+| align="right" | 4 minutes
+|-
+| 2012
+| ''[[Item 47]]''
+| Marvel Studios / M3 Creative
+| Blu-ray (''[[The Avengers (2012 film)|The Avengers]]'')
+| align="right"|12 minutes
+|-
+| 2013
+| ''[[Agent Carter (film)|Agent Carter]]''
+| rowspan="4"|Marvel Studios
+| Blu-ray (''[[Iron Man 3]]'') and digital download
+| align="right"|15 minutes
+|-
+| 2014
+| ''[[All Hail the King]]''
+| Blu-ray (''[[Thor: The Dark World]]'') and digital download
+| align="right"|14 minutes
+|-
+| 2016
+| ''[[Team Thor]]''
+| Blu-ray (''[[Captain America: Civil War]]'') 
+| align="right"|4 minutes
+|-
+| rowspan="2"|2017
+| ''[[Team Thor: Part 2]]''
+| Blu-ray (''[[Doctor Strange (2016 film)|Doctor Strange]]'')
+| align="right"|5 minutes
+|-
+| ''[[No Good Deed (2017 film)|No Good Deed]]''
+| 20th Century Fox
+| Theatrically with ''[[Logan (film)|Logan]]'' and free online ([[YouTube]])
+| align="right"|4 minutes
+|
+|-
+| 2018
+| ''[[Team Darryl]]''
+| Marvel Studios
+| Blu-ray (''[[Thor: Ragnarok]]'')
+| align="right"|6 minutes
+| align="center"|Marvel One-Shots
+|-
+| 2019
+| ''[[Peter's To-Do List]]''
+| Columbia Pictures / Marvel Studios
+| Blu-ray (''[[Spider-Man: Far From Home]]'')
+| align="right"|3 minutes
+| rowspan="2"|
+|-
+| 2021
+| ''[[Deadpool and Korg React]]''
+| [[Maximum Effort]]
+| Online ([[YouTube]])
+| align="right"|4 minutes
+|}
+
+===From Marvel imprints===
+;Icon Comics
+{{Main|Icon Comics}}
+{| class="wikitable"
+|-
+! Year
+! Title
+! Studio(s)
+! Notes
+|-
+| 2010
+| ''[[Kick-Ass (film)|Kick-Ass]]''
+| rowspan="2"|[[Marv Films]] / [[Plan B Entertainment]]
+| Distributed by Lionsgate Films in the U.S. and Canada and Universal Pictures in other territories
+|-
+| 2013
+| ''[[Kick-Ass 2 (film)|Kick-Ass 2]]''
+| Distributed by Universal Pictures
+|-
+| 2014
+| ''[[Kingsman: The Secret Service]]''
+| Marv Films / Cloudy Productions / [[Shangri-La Entertainment]]
+| rowspan="2"|Distributed by 20th Century Fox
+|-
+| 2017
+| ''[[Kingsman: The Golden Circle]]''
+| Marv Films / Cloudy Productions
+|-
+| 2021
+| {{sort|King's Man|''[[The King's Man]]''}}
+| Marv Studios / Cloudy Productions
+| Distributed by 20th Century Studios; prequel to the [[Kingsman (franchise)#Kingsman films|''Kingsman'' film series]]
+|-
+| 2024
+| ''[[Argylle]]''
+| [[List of Apple TV+ original films|Apple Original Films]] / Marv Studios / Cloudy Productions
+| Distributed by Universal Pictures and Apple Original Films; spin-off to the ''Kingsman'' film series<ref>{{cite web|url=https://screenrant.com/kingsman-argylle-spy-movie-franchise-universe-crossover-director|work=[[Screen Rant]]|title=''Kingsman'' Spy Movie Universe Could Include Argylle & Mysterious Third Franchise|last=Northrup|first=Ryan|date=October 19, 2023|access-date=February 15, 2024|archive-date=October 19, 2023|archive-url=https://web.archive.org/web/20231019143738/https://screenrant.com/kingsman-argylle-spy-movie-franchise-universe-crossover-director/|url-status=live}}</ref><ref>{{cite web|url=https://www.gq-magazine.co.uk/article/argylle-post-credits-scene|work=[[GQ Magazine]]|title=Unpacking that deranged, universe-expanding ''Argylle'' post-credits scene|last=Ford|first=Lucy|date=February 1, 2024|access-date=February 15, 2024|archive-date=February 1, 2024|archive-url=https://web.archive.org/web/20240201134222/https://www.gq-magazine.co.uk/article/argylle-post-credits-scene|url-status=live}}</ref><ref name="ArgylleKickAss">{{cite web|url=https://collider.com/argyle-ending-explained-matthew-vaughn/|work=Collider|title=Matthew Vaughn Explains 'Argylle's Ending and Updates Us on 'Kick-Ass', 'Kingsman', and More [Exclusive]|last1=Weintraub|first1=Steve|last2=Jones|first2=Tamera|date=February 9, 2024|access-date=February 15, 2024}}</ref>
+|- style="background:#b0c4de;" 
+! colspan="4"|Upcoming
+|-
+| rowspan="2"|TBA
+| ''[[Stuntnuts: The Movie]]''
+| rowspan="2"|Marv Studios / Zebbo Productions
+| rowspan="2"|Spin-offs to the ''[[Kick-Ass (franchise)|Kick-Ass]]'' film series; Completed<ref>{{cite web |last=Bamigboye |first=Baz |title=Breaking Baz: Chris Hemsworth & Sam Rockwell Bring Star Power To Support Stunt Artists In First 'Stuntnuts' Movie, Part Of New Matthew Vaughn Marv Films Franchise |url=https://deadline.com/2024/09/chris-hemsworth-sam-rockwell-stunt-artists-matthew-vaughn-stuntnuts-movie-1236099372/ |website=[[Deadline Hollywood]] |access-date=September 25, 2024 |date=September 25, 2024}}</ref><ref>{{cite web |url=https://movieweb.com/kick-ass-spin-off-sequel-footage/ |title=Footage From Mysterious 'Kick-Ass' Spin-off With Chris Hemsworth Resurfaces |website=[[MovieWeb]] |first=Jonathan |last=Fuge |date=February 25, 2026 |access-date=August 1, 2026}}</ref>
+|-
+| ''[[Stuntnuts Does School Fight]]''
+|-
+|}
+
+;Malibu Comics
+{{Main|Malibu Comics}}
+{| class="wikitable"
+|-
+! Year
+! Title
+! Studio(s)
+! Notes
+|-
+| 1997
+| ''[[Men in Black (1997 film)|Men in Black]]''
+| rowspan="2"|Columbia Pictures / [[Amblin Entertainment]] / Parkes + MacDonald Productions
+| Won 1 [[70th Academy Awards|Oscar]], nominated for 2 more
+|-
+| 2002
+| ''[[Men in Black II]]''
+| rowspan="2"|
+|-
+| 2012
+| ''[[Men in Black 3]]''
+| Columbia Pictures / Amblin Entertainment / P+M Image Nation / Hemisphere Media Capital
+|-
+| 2019
+| ''[[Men in Black: International]]''
+| Columbia Pictures / Amblin Entertainment / Parkes + MacDonald Productions / [[Image Nation]] / [[Tencent Pictures]]
+| Spin-off of the [[Men in Black (film series)|''Men in Black'' film series]]
+|}
+
+====Short films====
+{| class="wikitable"
+|-
+! Year
+! Title
+! Studio(s)
+! Notes
+|-
+| rowspan="2"|1993
+| ''[[Ultraforce|Hardcase]]''
+| rowspan="2"|Malibu Films
+| 6-minute short film; VHS released by ''[[Wizard (magazine)|Wizard]]'' to promote the launch of the Ultraverse line
+|-
+| ''[[Firearm (comics)|Firearm]]''
+| 35-minute short film; VHS released with ''Firearm'' comic book issue #0
+|}
+
+===Direct-to-video and television films===
+{| class="wikitable"
+|-
+! Year
+! Title
+! Studio(s)
+! Notes
+|-
+| 1978
+| ''[[Dr. Strange (1978 film)|Dr. Strange]]''
+| rowspan="3"|[[Universal Television]]
+| [[Pilot episode]] for an unproduced TV series
+|-
+| rowspan="2"|1979
+| ''[[Captain America (1979 film)|Captain America]]''
+| rowspan="2"|
+|-
+| ''[[Captain America II: Death Too Soon]]''
+|-
+| 1988
+| {{sort|Incredible Hulk Returns|''[[The Incredible Hulk Returns]]''}}
+| rowspan="2"|[[New World Television]] /<br />Bixby-Brandon Productions
+| rowspan="2"|Backdoor pilots for unproduced ''Thor'' and ''Daredevil'' series', respectively.<ref>{{cite web |url=https://www.slashfilm.com/909251/remembering-that-80s-tv-movie-where-thor-fought-the-hulk/ | title=Remembering That '80s TV Movie Where Thor Fought The Hulk | publisher=[[SlashFilm]] | date=July 5, 2022 | access-date=April 10, 2022}}</ref><ref>{{cite web |url=https://www.esquire.com/entertainment/tv/a34282/daredevil-incredible-hulk-1989-movie/ | title=Revisiting the Awesomely Cheesy 1989 Hulk TV Movie Featuring Daredevil | publisher=[[Esquire (magazine)|Esquire]] | date=April 11, 2015 | access-date=April 10, 2022}}</ref>
+|-
+| rowspan="2"|1989
+| {{sort|Trial of the Incredible Hulk|''[[The Trial of the Incredible Hulk]]''}}
+|-
+| {{sort|Punisher|''[[The Punisher (1989 film)|The Punisher]]''}}
+| New World Pictures
+| Direct-to-video in U.S.; limited theatrical release internationally
+|-
+| rowspan="2"|1990
+| {{sort|Death of the Incredible Hulk|''[[The Death of the Incredible Hulk]]''}}
+| New World Television /<br />Bixby-Brandon Productions
+|
+|-
+| ''[[Captain America (1990 film)|Captain America]]''
+| [[21st Century Film Corporation]]
+| Co-produced by [[Jadran Film]]; direct-to-video in U.S.; limited theatrical release internationally
+|-
+| 1994
+| {{sort|Fantastic Four|''[[The Fantastic Four (unreleased film)|The Fantastic Four]]''}}
+| [[Constantin Film]]
+| Unreleased. Available in [[bootleg recordings]] and on [[YouTube]].<ref>{{cite web |url=http://www.newsarama.com/20178-doomed-the-untold-story-of-roger-cormans-the-fantastic-four.html |archive-url=https://web.archive.org/web/20140302035529/http://www.newsarama.com/20178-doomed-the-untold-story-of-roger-cormans-the-fantastic-four.html |url-status=dead |archive-date=March 2, 2014 | title=DOOMED! The Untold Story of Roger Corman's THE FANTASTIC FOUR | publisher=[[Newsarama]] | date=January 29, 2014 | access-date=June 20, 2021}}</ref>
+|-
+| 1996
+| ''[[Generation X (film)|Generation X]]''
+| New World Television
+| Pilot episode for an unproduced TV series
+|-
+| 1998
+| ''[[Nick Fury: Agent of S.H.I.E.L.D. (film)|Nick Fury: Agent of S.H.I.E.L.D.]]''
+| [[20th Century Fox Television]]
+| Pilot episode for an unproduced TV series
+|-
+| 2005
+| ''[[Man-Thing (film)|Man-Thing]]''
+| Lionsgate Films /<br />Artisan Entertainment
+| Television premiere in U.S. on the [[Syfy]] channel; limited theatrical release internationally; originally intended for direct-to-video and U.S. theatrical release.<ref>{{cite web |url=http://www.superherohype.com/news/83141-man-thing-probably-going-straight-to-video |title=Man-Thing Probably Going Straight-to-Video |work=Superherohype |date=September 5, 2003 |access-date=July 16, 2016 |url-status=live |archive-url=https://web.archive.org/web/20160304065637/http://www.superherohype.com/news/83141-man-thing-probably-going-straight-to-video |archive-date=March 4, 2016}}</ref><ref name=schroeder2006>{{cite web |url=http://www.lonely.geek.nz/mtmovie.html |first=Darren |last=Schroeder |work=Lonely.Geek.nz |title=Movie Things > ''Man-Thing'' |access-date=March 3, 2015 |year=2006 |archive-date= January 21, 2015 |archive-url=https://web.archive.org/web/20150121084525/http://www.lonely.geek.nz/fording_the_mainstream/man-thing/movie-thing.html |url-status=live}}</ref>
+|}<!-- Do NOT add Werewolf by Night or the Guardians of the Galaxy Holiday Special, per talk page at Talk:List of films based on Marvel Comics publications#Werewolf by Night. Television specials are on the List of television series based on Marvel Comics publications page, and should not be duplicated here. -->
+
+====Episodes as films====
+The following films were television series episodes released as theatrical feature films, television films, or direct-to-video movies.
+{| class="wikitable"
+|-
+! Year
+! Title
+! Series
+! Studio(s)
+! Notes
+|-
+| 1977
+| ''[[Spider-Man (1977 film)|Spider-Man]]''
+| ''[[The Amazing Spider-Man (TV series)|The Amazing Spider-Man]]''
+| Charles Fries Productions /<br />Dan Goodman Productions /<br />[[Columbia Pictures Television]]
+| [[Television pilot#Backdoor pilot|Backdoor pilot]] episode of ''[[The Amazing Spider-Man (TV series)|The Amazing Spider-Man]]'' TV series; limited theatrical release internationally
+|-
+| rowspan="2"|1977
+| {{sort|Incredible Hulk|''[[The Incredible Hulk (1978 TV series)#Made-for-TV movies|The Incredible Hulk]]''}}
+| rowspan="3"|''[[The Incredible Hulk (1978 TV series)#Made-for-TV movies|The Incredible Hulk]]''
+| rowspan="3"|[[Universal Television]]
+| rowspan="2"|Backdoor pilot episodes of ''[[The Incredible Hulk (1978 TV series)|The Incredible Hulk]]'' TV series; limited theatrical releases internationally
+|-
+| ''[[The Incredible Hulk (1978 TV series)#Made-for-TV movies|Return of the Incredible Hulk]]''
+|-
+| rowspan="2"|1978
+| {{sort|Incredible Hulk: Married|''[[List of The Incredible Hulk (1978 TV series) episodes#Season 2 (1978–79)|The Incredible Hulk: Married]]''}}
+| First aired as a two-hour special; shown in two parts in syndication; titled ''The Bride of the Incredible Hulk'' for some video releases
+|-
+| ''[[Spider-Man Strikes Back]]''
+| rowspan="2"|''[[The Amazing Spider-Man (TV series)|The Amazing Spider-Man]]''
+| rowspan="2"|Charles Fries Productions /<br />Dan Goodman Productions /<br />[[Columbia Pictures Television]]
+| Composite of the two-part episode ''Deadly Dust''; limited theatrical release in some European and South American markets; VHS release in 1980.
+|-
+| 1981
+| ''[[Spider-Man: The Dragon's Challenge]]''
+| Composite of the two-part episode ''The Chinese Web''; limited theatrical release in Australia, Brazil, and some European markets;<ref>{{cite book|url=https://books.google.com/books?id=V6_uCwAAQBAJ&q=Spider-man+1978+japanese+theatrical&pg=PT13|title=Marvel Comics into Film: Essays on Adaptations Since the 1940s|first1=Matthew J.|last1=McEniry|first2=Robert Moses|last2=Peaslee|first3=Robert G.|last3=Weiner|date=March 30, 2016|publisher=McFarland|isbn=9780786443048|via=Google Books}}</ref> VHS release in 1982.
+|-
+| 2006
+| ''[[Blade: The Series|Blade: House of Chthon]]''
+| ''[[Blade: The Series]]''
+| [[New Line Television]]
+| Released on DVD in unrated expanded format with harsher language and frontal nudity
+|- style="background:#b0c4de;"
+|-
+| 2017
+| [[Inhumans premiere|''Inhumans'']]<!--Please do not change to the ABC titles. The IMAX release did not have an official name for the release of the episodes, only calling them onscreen as Part 1 and Part 2. Hence, it should be noted as such in this context here.-->
+| ''[[Inhumans (TV series)|Inhumans]]''
+| [[ABC Studios]] /<br />[[Marvel Television]]
+| The first two episodes of the series, ''Behold... The Inhumans'' and ''Those Who Would Destroy Us'', debuted in [[IMAX]] theaters,<ref>{{cite tweet|author=[[IMAX Corporation]]|user=IMAX|number=837762369107419136|title=The full cast is set for @Marvel's #Inhumans, premiering exclusively in IMAX theatres September 1!|date=March 3, 2017|access-date=March 4, 2017|archive-url=https://www.webcitation.org/6oiVpTCmA?url=https://twitter.com/IMAX/status/837762369107419136|archive-date=March 4, 2017|url-status=live}}</ref> and ran for two weeks before its television premiere on [[American Broadcasting Company|ABC]];<ref>{{cite web|url=https://www.hollywoodreporter.com/news/imax-renews-call-more-tv-deals-abcs-pact-marvels-inhumans-951191 |title=Imax Renews Call for More TV Deals After ABC's Pact With Marvel's 'The Inhumans' |last=Vlessing |first=Etan |work=[[The Hollywood Reporter]] |date=November 29, 2016 |access-date=November 30, 2016 |archive-url=https://web.archive.org/web/20161130192843/https://www.hollywoodreporter.com/news/imax-renews-call-more-tv-deals-abcs-pact-marvels-inhumans-951191 |archive-date=November 30, 2016 |url-status=live}}</ref> episodes were billed as "The First Chapter" of ''Inhumans: A Marvel Television Series'';<ref>{{cite magazine |url=https://www.wired.co.uk/article/inhumans-review-marvels-first-major-misstep |title=Review: Inhumans is Marvel's first major misstep |last=Kamen |first=Matt |magazine=[[Wired UK]] |date=September 1, 2017 |access-date=March 5, 2018 |url-status=live |archive-url=https://web.archive.org/web/20180414233914/https://www.wired.co.uk/article/inhumans-review-marvels-first-major-misstep |archive-date=April 14, 2018}}</ref> part of the [[Marvel Cinematic Universe]]
+|}
+
+====From Malibu Comics====
+{| class="wikitable"
+|-
+! Year
+! Title
+! Series
+! Studio(s)
+! Notes
+|-
+| 1997
+| ''[[List of Night Man episodes|Nightman: World Premiere]]''
+| ''[[Night Man (TV series)|Night Man]]''
+| [[Alliance Films]]
+| Two-part pilot from ''[[Night Man (TV series)|Night Man]]'' series aired as television film
+|}
+
+==Animated films==
+===Feature films===
+====Theatrical====
+{| class="wikitable"
+|-
+! Year
+! Title
+! Studio(s)
+! Notes
+|-
+| 2014
+| ''[[Big Hero 6 (film)|Big Hero 6]]''
+| [[Walt Disney Animation Studios]]
+| CGI animation; loosely based on the Marvel Comics superhero team ''[[Big Hero 6 (comics)|Big Hero 6]]'', respectively.
+|-
+| 2018
+| ''[[Spider-Man: Into the Spider-Verse]]''
+| rowspan="2"|[[Sony Pictures Animation]]
+| CGI animation; won the [[91st Academy Awards|Oscar]] for [[Academy Award for Best Animated Feature|Best Animated Feature]].
+|-
+| 2023
+| ''[[Spider-Man: Across the Spider-Verse]]''
+| CGI animation; nominated for the [[96th Academy Awards|Oscar]] for [[Academy Award for Best Animated Feature|Best Animated Feature]].
+|-
+|- style="background:#b0c4de;" 
+! colspan="4"|Upcoming
+|-
+| 2027
+| ''[[Spider-Man: Beyond the Spider-Verse]]''
+| Sony Pictures Animation
+| CGI animation; in production<ref>{{Cite web |last=D'Alessandro |first=Anthony |date=September 25, 2025 |title=''Spider-Man: Beyond The Spider-Verse'' Swings Onto Pixar's ''Gatto'' Father's Day Weekend 2027 |url=https://deadline.com/2025/09/spider-man-beyond-the-spider-verse-release-date-1236462687/ |url-status=live |archive-url=https://web.archive.org/web/20250925003227/https://deadline.com/2025/09/spider-man-beyond-the-spider-verse-release-date-1236462687/ |archive-date=September 25, 2025 |access-date=August 17, 2026 |website=[[Deadline Hollywood]]}}</ref>
+|}
+
+====Direct-to-video and television====
+{| class="wikitable sortable"
+|- style="background:#b0c4de;"
+! Year
+! Title
+! Studio(s)
+! Notes
+|-
+| 1980
+| ''[[The Tomb of Dracula#TV movie|Dracula: Sovereign of the Damned]]''
+| rowspan="2"|[[Toei Animation]]
+| rowspan="2"|[[Anime]]; television movies loosely based on ''[[The Tomb of Dracula]]'' and ''[[Frankenstein's Monster (Marvel Comics)|The Monster of Frankenstein]]'', respectively.
+|-
+| 1981
+| ''[[Kyoufu Densetsu Kaiki! Frankenstein]]''
+|-
+| rowspan="2"|2006
+| ''[[Ultimate Avengers]]''
+| rowspan="8"|[[Marvel Animation#Units|MLG Productions]]
+| rowspan="8"|[[Marvel Animated Features]]; distributed by [[Lions Gate Entertainment]]
+|-
+| ''[[Marvel Animated Features#Ultimate Avengers 2: Rise of the Panther|Ultimate Avengers 2]]''
+|-
+| rowspan="2"|2007
+| {{sort|Invincible Iron Man|''[[Marvel Animated Features#The Invincible Iron Man|The Invincible Iron Man]]''}}
+|-
+| ''[[Marvel Animated Features#Doctor Strange: The Sorcerer Supreme|Doctor Strange: The Sorcerer Supreme]]''
+|-
+| 2008
+| ''[[Next Avengers: Heroes of Tomorrow]]''
+|-
+| 2009
+| ''[[Marvel Animated Features#Hulk Vs.|Hulk Versus]]''
+|-
+| 2010
+| ''[[Marvel Animated Features#Planet Hulk|Planet Hulk]]''
+|-
+| 2011
+| ''[[Marvel Animated Features#Thor: Tales of Asgard|Thor: Tales of Asgard]]''
+|-
+| rowspan="2"|2013
+| ''[[Iron Man: Rise of Technovore]]''
+| [[Madhouse (company)|Madhouse]]
+| [[Marvel Anime]]; distributed by [[Sony Pictures Home Entertainment]].
+|-
+| ''[[Heroes United#Iron Man and Hulk|Iron Man & Hulk: Heroes United]]''
+| [[Marvel Animation]]
+| [[Computer animation|CGI]] and hand drawn animation
+|-
+| rowspan="2"|2014
+| ''[[Avengers Confidential: Black Widow & Punisher]]''
+| Madhouse
+| Marvel Anime; distributed by Sony Pictures Home Entertainment
+|-
+| ''[[Heroes United#Iron Man and Captain America|Iron Man & Captain America: Heroes United]]''
+| rowspan="4"|Marvel Animation
+| CGI and hand-drawn animation; digital release only
+|-
+| 2015
+| ''[[Marvel Super Hero Adventures: Frost Fight!]]''
+| Digital HD and on-demand; Christmas special.<ref>{{cite news|title=Marvel's Super Hero Adventures: Frost Fight Clip: Loki Fights Captain America|url=https://ign.com/videos/2015/11/19/marvels-super-hero-adventures-frost-fight-clip-loki-fights-captain-america|access-date=September 11, 2016|work=IGN|publisher=Ziff Davis|date=November 19, 2015|url-status=live|archive-url=https://web.archive.org/web/20160921152657/https://ign.com/videos/2015/11/19/marvels-super-hero-adventures-frost-fight-clip-loki-fights-captain-america|archive-date=September 21, 2016}}</ref>
+|-
+| 2016
+| ''[[Hulk: Where Monsters Dwell]]''
+| Digital HD and on-demand<ref>{{cite web |url=http://www.comicmix.com/2016/10/07/marvel-to-release-animated-feature-hulk-where-monsters-dwell/ |title=Marvel to Release Animated Feature Hulk: Where Monsters Dwell |website=ComicMix |date=October 7, 2016 |access-date=October 31, 2016 |url-status=live |archive-url=https://web.archive.org/web/20161106000454/http://www.comicmix.com/2016/10/07/marvel-to-release-animated-feature-hulk-where-monsters-dwell/ |archive-date=November 6, 2016 |df=mdy-all}}</ref><ref>{{cite web |url=https://comicbook.com/marvel/2016/10/10/first-clip-from-marvels-hulk-where-monsters-dwell/ |title=First Clip From Marvel's Hulk: Where Monsters Dwell |website=Comicbook.com |date=October 10, 2016 |access-date=October 31, 2016 |last=Jayson |first=Jay |url-status=live |archive-url=https://web.archive.org/web/20161026191026/https://comicbook.com/marvel/2016/10/10/first-clip-from-marvels-hulk-where-monsters-dwell |archive-date=October 26, 2016 |df=mdy-all}}</ref>
+|-
+| 2018
+| ''[[Marvel Rising: Secret Warriors]]''
+| Television movie; first film of the ''[[Marvel Rising]]'' franchise; released simultaneously on [[Disney Channel]] and [[Disney XD]]
+|}
+
+====Episodes as films====
+{| class="wikitable"
+|-
+! Year
+! Title
+! Studio(s)
+! Notes
+|-
+| 2017
+| ''[[Big Hero 6: The Series#Season 1 (2017–18)|Baymax Returns]]''
+| [[Disney Television Animation]] 
+| First episode of ''Big Hero 6: The Series''; premiered on Disney XD and Disney Channel.
+|}
+
+===Short films===
+{| class="wikitable"
+|-
+! Year
+! Title
+! Studio(s)
+! Notes
+|-
+| 2010
+| ''[[Marvel Super Heroes 4D]]'' (London)
+| rowspan="5"|[[Threshold Animation Studios]]
+| rowspan="5"|Part of an attraction at [[Madame Tussauds]].
+|-
+| 2012
+| ''[[Marvel Super Heroes 4D]]'' (New York)
+|-
+| rowspan="2"|2013
+| ''[[Marvel Super Heroes 4D]]'' (Las Vegas)
+|-
+| ''[[Marvel Super Heroes 4D]]'' (Bali)
+|-
+| 2017
+| ''[[Marvel Super Heroes 4D]]'' (Sentosa)<ref>{{Cite web|url=https://www.straitstimes.com/lifestyle/entertainment/marvel-4-d-cinema-and-figures-at-madame-tussauds-singapore|title=Marvel 4D cinema and figures at Madame Tussauds Singapore|last=Wai Yee|first=Yip|date=December 14, 2017|website=The Straits Times|access-date=July 17, 2024}}</ref>
+|-
+| rowspan="6"|2019
+| ''[[Marvel Rising#Specials|Marvel Rising: Chasing Ghosts]]''
+| Marvel Animation / Marvel Entertainment
+| Premiered on Marvel HQ YouTube Channel; 22 minutes
+|-
+| ''[[Spider-Ham: Caught in a Ham]]''
+| [[Sony Pictures Animation]]
+| Prequel to ''Spider-Man: Into the Spider-Verse''; 4 minutes
+|-
+| ''[[Marvel Rising#Specials|Marvel Rising: Heart of Iron]]''
+| rowspan="4"|Marvel Animation / Marvel Entertainment
+| Premiered on Marvel HQ YouTube Channel; 44 minutes
+|-
+| ''[[Marvel Rising#Specials|Marvel Rising: Battle of the Bands]]''
+| Premiered on Marvel HQ YouTube Channel; 22 minutes
+|-
+| ''[[Marvel Rising#Specials|Marvel Rising: Operation Shuri]]''
+| Premiered on Marvel HQ YouTube Channel; 22 minutes
+|-
+| ''[[Marvel Rising#Specials|Marvel Rising: Playing with Fire]]''
+| Premiered on Marvel HQ YouTube Channel; 44 minutes
+|-
+| 2023
+| {{sort|Spider Within: A Spider-Verse Story|''[[The Spider Within: A Spider-Verse Story]]''}}
+| Sony Pictures Animation
+| Prequel to ''Spider-Man: Across the Spider-Verse''; 6 minutes
+|}
+
+====Lego short films====
+{| class="wikitable"
+|-
+! Year
+! Title
+! Studio(s)
+! Notes
+|-
+| 2013
+| ''Lego Marvel Super Heroes: Maximum Overload''
+| rowspan="2"|[[Arc Productions]]
+| Released on [[Disney.com]]<ref>{{Cite web|url=http://comicsalliance.com/lego-marvel-super-heroes-animated-series-shorts-maximum-overload-online-video/|title=New 'LEGO Marvel Super Heroes' Animated Series 'Maximum Overload' Smashes Online &#91;Video&#93;|first=Matt D. WilsonMatt D.|last=Wilson|date=November 5, 2013|website=ComicsAlliance}}</ref>
+|-
+| 2015
+| ''Lego Marvel Super Heroes: Avengers Reassembled''
+| rowspan="5"|Released on [[Disney XD]]<ref>{{cite web|url=http://marvel.com/news/tv/25429/ultron_crashes_the_party_in_first_lego_marvel_super_heroes_avengers_reassembled_clip/|title=Ultron Crashes the Party in First 'LEGO Marvel Super Heroes: Avengers Reassembled!' Clip|work=Marvel|access-date=December 5, 2022|archive-date=December 20, 2015|archive-url=https://web.archive.org/web/20151220002625/http://marvel.com/news/tv/25429/ultron_crashes_the_party_in_first_lego_marvel_super_heroes_avengers_reassembled_clip|url-status=dead}}</ref><ref>{{cite web|last=Trumbore|first=Dave|url=https://collider.com/spider-man-animated-series-cast-release-date/#guardians-of-the-galaxy-animated-series-season-3|title=Marvel Confirms 'Spider-Man' Cast, Release Date and 'Guardians of the Galaxy' Season 3|date=14 July 2017|website=Collider|access-date=December 5, 2022|archive-date=15 July 2017|archive-url=https://web.archive.org/web/20170715053815/http://collider.com/spider-man-animated-series-cast-release-date/#guardians-of-the-galaxy-animated-series-season-3|url-status=live}}</ref><ref>{{cite web|last1=Spencer|first1=Christopher|title='Black Panther' Will Have His Own LEGO Movie Called 'Trouble In Wakanda'|url=https://heroichollywood.com/black-panther-lego-movie/|publisher=Heroic Hollywood|date=9 October 2017|access-date=December 5, 2022|archive-date=26 October 2017|archive-url=https://web.archive.org/web/20171026040130/https://heroichollywood.com/black-panther-lego-movie/|url-status=live}}</ref><ref>{{cite web|title=LEGO Spider-Man on Marvel HQ! - TRAILER|url=https://www.youtube.com/watch?v=wDax7PYhzEg|work=[[YouTube]]|date=March 31, 2019|access-date=December 5, 2022|archive-date=June 12, 2019|archive-url=https://web.archive.org/web/20190612090020/https://www.youtube.com/watch?v=wDax7PYhzEg|url-status=live}}</ref><ref>{{cite web |url=https://www.brickfanatics.com/lego-marvel-avengers-loki-in-training/ |title=LEGO Marvel Avengers: Loki in Training announced |website=Brick Fanatics |date=30 October 2021 |access-date=5 December 2022 |archive-date=31 October 2021 |archive-url=https://web.archive.org/web/20211031061600/https://www.brickfanatics.com/lego-marvel-avengers-loki-in-training/ |url-status=live}}</ref>
+|-
+| 2017
+| ''Lego Marvel Super Heroes - Guardians of the Galaxy: The Thanos Threat''
+| rowspan="7" |[[The Lego Group]]
+|-
+| 2018
+| ''Lego Marvel Super Heroes - Black Panther: Trouble in Wakanda''
+|-
+| 2019
+| ''Lego Marvel Spider-Man: Vexed by Venom''
+|-
+| 2021
+| ''Lego Marvel Avengers: Loki in Training''
+|-
+| 2022
+| ''Lego Marvel Avengers: Time Twisted''
+| Released on [[YouTube]]<ref>{{cite web |url=https://www.brickfanatics.com/new-lego-marvel-avengers-time-twisted-out/ |title=New LEGO Marvel Avengers: Time Twisted movie out now |website=Brick Fanatics |date=22 January 2022 |access-date=5 December 2022 |archive-date=23 January 2022 |archive-url=https://web.archive.org/web/20220123061741/https://www.brickfanatics.com/new-lego-marvel-avengers-time-twisted-out/ |url-status=live}}</ref>
+|-
+| 2023
+| ''Lego Marvel Avengers: Code Red''
+| rowspan="2" |Released on Disney+<ref>{{Cite magazine |last=Tingley |first=Anna |date=September 18, 2023 |title=''Lego Marvel Avengers: Code Red'' to Arrive on Disney+ in October |url=https://variety.com/2023/shopping/news/lego-marvel-avengers-code-red-how-to-watch-online-1235726631/ |url-status=live |archive-url=https://web.archive.org/web/20230918233158/https://variety.com/2023/shopping/news/lego-marvel-avengers-code-red-how-to-watch-online-1235726631/ |archive-date=September 18, 2023 |access-date=September 19, 2023 |magazine=[[Variety (magazine)|Variety]]}}</ref><ref>{{Cite web|url=https://collider.com/lego-marvel-avengers-mission-demolition-poster/|title=Demolition Man Is Front and Center in New 'LEGO Marvel Avengers: Mission Demolition' Poster|date=September 19, 2024|access-date=October 6, 2024|website=Collider|first=Adam|last=Blevins}}</ref>
+|-
+| 2024
+| ''Lego Marvel Avengers: Mission Demolition'' 
+|-
+|}
+
+====From Icon Comics====
+{| class="wikitable
+! Year
+! Title
+! Studio(s)
+! Notes
+|-
+| 2017
+| ''[[Kingsman (franchise)#Short film|#TBT to That Time Archer Met Kingsman]]''
+| [[20th Television]]
+| Animated crossover short film between ''[[Kingsman (franchise)#Kingsman films|Kingsman]]'' and [[FX (TV channel)|FX's]] ''[[Archer (2009 TV series)|Archer]]''; 2 minutes
+|-
+|}
+
+==Reception==
+===Box office===
+{| class="wikitable sortable"
+|-
+! rowspan="2"| Title
+! rowspan="2"| Distributor(s)
+! rowspan="2"| Release date<br />(United States)
+! rowspan="2"| Bud{{shy}}get (mil{{shy}}lions)
+! colspan="4"| Box office gross<ref>{{cite web |url=https://boxofficemojo.com/franchises/chart/?id=marvelcomics.htm |title=Box Office Mojo Franchises – Marvel Comics |publisher=Boxofficemojo.com |access-date=October 24, 2013 |url-status=live |archive-url=http://archive.wikiwix.com/cache/20131025224308/https://boxofficemojo.com/franchises/chart/?id=marvelcomics.htm |archive-date=October 25, 2013}}</ref>
+|-
+! Opening weekend<br />(North America)
+! North America
+! Other territories
+! Worldwide
+|-
+| ''Howard the Duck''
+| Universal Pictures
+| August 1, 1986
+| $37
+| $5,070,136
+| $16,295,774
+| $21,667,000
+| $37,962,774
+|-
+| ''Blade''
+| New Line Cinema
+| August 21, 1998
+| $45
+| $17,073,856
+| $70,087,718
+| $61,095,812	
+| $131,183,530
+|-
+| ''X-Men''
+| 20th Century Fox
+| July 14, 2000
+| $75
+| $54,471,475
+| $157,299,717
+| $139,039,810	
+| $296,339,527
+|-
+| ''Blade II''
+| New Line Cinema
+| March 22, 2002
+| $54
+| $32,528,016
+| $82,348,319
+| $72,661,713
+| $155,010,032
+|-
+| ''Spider-Man''
+| Sony Pictures
+| May 3, 2002
+| $139
+| $114,844,116
+| $403,706,375
+| $418,002,176	
+| $821,708,551
+|-
+| ''Daredevil''
+| rowspan="2" | 20th Century Fox
+| February 14, 2003
+| $78
+| $40,310,419
+| $102,543,518
+| $76,636,200	
+| $179,179,718
+|-
+| ''X2''
+| May 2, 2003
+| $110
+| $85,558,731
+| $214,949,694
+| $192,761,855
+| $407,711,549
+|-
+| ''Hulk''
+| Universal Pictures
+| June 20, 2003
+| $137
+| $62,128,420
+| $132,177,234
+| $113,183,246
+| $245,360,480
+|-
+| ''The Punisher''
+| Lionsgate Films
+| April 16, 2004
+| $33
+| $13,834,527
+| $33,810,189
+| $20,889,916	
+| $54,700,105
+|-
+| ''Spider-Man 2''
+| Sony Pictures
+| June 30, 2004
+| $200
+| $88,156,227
+| $373,585,825
+| $415,390,628
+| $788,976,453
+|-
+| ''Blade: Trinity''
+| New Line Cinema
+| December 8, 2004
+| $65
+| $16,061,271
+| $52,411,906
+| $76,493,460
+| $128,905,366
+|-
+| ''Elektra''
+| rowspan="3" | 20th Century Fox
+| January 14, 2005
+| $43
+| $12,804,793
+| $24,409,722
+| $32,271,844
+| $56,681,566
+|-
+| ''Fantastic Four''
+| July 8, 2005
+| $100
+| $56,061,504
+| $154,696,080
+| $175,883,639	
+| $330,579,719
+|-
+| ''X-Men: The Last Stand''
+| May 26, 2006
+| $210
+| $102,750,665
+| $234,362,462
+| $224,997,093
+| $459,359,555
+|-
+| ''Ghost Rider''
+| rowspan="2" | Sony Pictures
+| February 16, 2007
+| $110
+| $45,388,836
+| $115,802,596
+| $112,935,797
+| $228,738,393
+|-
+| ''Spider-Man 3''
+| May 4, 2007
+| $258
+| $151,116,516
+| $336,530,303
+| $554,341,323
+| $890,871,626
+|-
+| ''Fantastic Four: Rise of the Silver Surfer''
+| 20th Century Fox
+| June 15, 2007
+| $130
+| $58,051,684
+| $131,921,738
+| $169,991,393
+| $301,913,131
+|-
+| ''Iron Man''
+| Paramount Pictures
+| May 2, 2008
+| $140
+| $98,618,668
+| $318,412,101
+| $266,762,121
+| $585,174,222
+|-
+| ''The Incredible Hulk''
+| Universal Pictures
+| June 13, 2008
+| $150
+| $55,414,050
+| $134,806,913
+| $128,620,638	
+| $263,427,551
+|-
+| ''Punisher: War Zone''
+| Lionsgate Films
+| December 5, 2008
+| $35
+| $4,271,451
+| $8,050,977
+| $2,049,059	
+| $10,100,036
+|-
+| ''X-Men Origins: Wolverine''
+| 20th Century Fox
+| May 1, 2009
+| $150
+| $85,058,003
+| $179,883,157
+| $193,179,707
+| $373,062,864
+|-
+| ''Iron Man 2''
+| rowspan="2" | Paramount Pictures
+| May 7, 2010
+| $200
+| $128,122,480
+| $312,433,331
+| $311,500,000
+| $623,933,331
+|-
+| ''Thor''
+| May 6, 2011
+| $150
+| $65,723,338
+| $181,030,624
+| $268,295,994
+| $449,326,618
+|-
+| ''X-Men: First Class''
+| 20th Century Fox
+| June 3, 2011
+| $160
+| $55,101,604
+| $146,408,305
+| $207,215,819
+| $353,624,124
+|-
+| ''Captain America: The First Avenger''
+| Paramount Pictures
+| July 22, 2011
+| $140
+| $65,058,524
+| $176,654,505
+| $193,915,269
+| $370,569,774
+|-
+| ''Ghost Rider: Spirit of Vengeance''
+| Sony Pictures
+| February 17, 2012
+| $57
+| $22,115,334
+| $51,774,002
+| $80,789,928	
+| $132,563,930
+|-
+| ''The Avengers''
+| Walt Disney Studios Motion Pictures
+| May 4, 2012
+| $220
+| $207,438,708
+| $623,357,910
+| $895,455,078
+| $1,518,812,988
+|-
+| ''The Amazing Spider-Man''
+| Sony Pictures
+| July 3, 2012
+| $230
+| $62,004,688
+| $262,030,663
+| $495,900,000
+| $757,930,663
+|-
+| ''Iron Man 3''
+| Walt Disney Studios Motion Pictures
+| May 3, 2013
+| $200
+| $174,144,585
+| $409,013,994
+| $805,797,258
+| $1,214,811,252
+|-
+| ''The Wolverine''
+| 20th Century Fox
+| July 26, 2013
+| $120
+| $53,113,752
+| $132,550,960
+| $282,271,394
+| $414,828,246
+|-
+| ''Thor: The Dark World''
+| rowspan="2" | Walt Disney Studios Motion Pictures
+| November 8, 2013
+| $170
+| $85,737,841
+| $206,362,140
+| $438,209,262
+| $644,571,402
+|-
+| ''Captain America: The Winter Soldier''
+| April 4, 2014
+| $170
+| $95,023,721
+| $259,766,572
+| $454,497,695
+| $714,264,267
+|-
+| ''The Amazing Spider-Man 2''
+| Sony Pictures
+| May 2, 2014
+| $255
+| $91,608,337
+| $202,853,933
+| $506,128,390
+| $708,982,323
+|-
+| ''X-Men: Days of Future Past''
+| 20th Century Fox
+| May 23, 2014
+| $200
+| $90,823,660
+| $233,921,534
+| $513,941,241	
+| $747,862,775
+|-
+| ''Guardians of the Galaxy''
+| rowspan="4" | Walt Disney Studios Motion Pictures
+| August 1, 2014
+| $170
+| $94,320,883
+| $333,176,600
+| $440,152,029
+| $773,328,629
+|-
+| ''Big Hero 6''
+| November 7, 2014
+| $165
+| $56,215,889
+| $222,527,828
+| $435,300,000
+| $657,827,828
+|-
+| ''Avengers: Age of Ultron''
+| May 1, 2015
+| $250
+| $191,271,109
+| $459,005,868
+| $946,397,826
+| $1,405,403,694
+|-
+| ''Ant-Man''
+| July 17, 2015
+| $130
+| $57,225,526
+| $180,202,163
+| $339,109,802
+| $519,311,965
+|-
+| ''Fantastic Four''
+| rowspan="2" | 20th Century Fox
+| August 7, 2015
+| $120
+| $25,685,737
+| $56,117,548
+| $111,765,333
+| $167,882,881
+|-
+| ''Deadpool''
+| February 12, 2016
+| $58
+| $132,434,600
+| $363,070,709
+| $420,042,270
+| $783,112,979
+|-
+| ''Captain America: Civil War''
+| Walt Disney Studios Motion Pictures
+| May 6, 2016
+| $250
+| $179,139,142
+| $408,084,349
+| $745,220,146
+| $1,153,304,495
+|-
+| ''X-Men: Apocalypse''
+| 20th Century Fox
+| May 27, 2016
+| $178
+| $65,769,562
+| $155,442,489
+| $388,491,616
+| $543,934,105
+|-
+| ''Doctor Strange''
+| Walt Disney Studios Motion Pictures
+| November 4, 2016
+| $165
+| $85,058,311
+| $232,641,920
+| $445,076,475
+| $677,718,395
+|-
+| ''Logan''
+| 20th Century Fox
+| March 3, 2017
+| $97
+| $88,411,916
+| $226,277,068
+| $390,518,532
+| $616,795,600
+|-
+| ''Guardians of the Galaxy Vol. 2''
+| Walt Disney Studios Motion Pictures
+| May 5, 2017
+| $200
+| $146,510,104
+| $389,813,101
+| $473,942,950
+| $863,756,051
+|-
+| ''Spider-Man: Homecoming''
+| Sony Pictures
+| July 7, 2017
+| $175
+| $117,027,503
+| $334,201,140
+| $545,965,784
+| $880,166,924
+|-
+| ''Inhumans''
+| IMAX Entertainment
+| September 1, 2017
+| {{n/a}}
+| $1,500,000
+| $1,521,787
+| $1,330,495 
+| $2,852,282
+|-
+| ''Thor: Ragnarok''
+| rowspan="3" | Walt Disney Studios Motion Pictures
+| November 3, 2017
+| $180
+| $122,744,989
+| $315,058,289
+| $538,918,837
+| $853,977,126
+|-
+| ''Black Panther''
+| February 16, 2018
+| $200
+| $202,003,951
+| $700,059,566
+| $646,853,595
+| $1,346,913,161
+|-
+| ''Avengers: Infinity War''
+| April 27, 2018
+| $316
+| $257,698,183
+| $678,815,482
+| $1,369,544,272
+| $2,048,359,754
+|-
+| ''Deadpool 2''
+| 20th Century Fox
+| May 18, 2018
+| $110
+| $125,507,153
+| $324,591,735
+| $460,455,185
+| $785,046,920
+|-
+| ''Ant-Man and the Wasp''
+| Walt Disney Studios Motion Pictures
+| July 6, 2018
+| $162
+| $75,812,205
+| $216,648,740
+| $406,025,399
+| $622,674,139
+|-
+| ''Venom''
+| rowspan="2" | Sony Pictures
+| October 5, 2018
+| $100
+| $80,255,756
+| $213,515,506
+| $642,569,655
+| $856,085,161
+|-
+| ''Spider-Man: Into the Spider-Verse''
+| December 14, 2018
+| $90
+| $35,363,376
+| $190,241,310
+| $185,299,521
+| $375,540,831
+|-
+| ''Captain Marvel''
+| rowspan="2" | Walt Disney Studios Motion Pictures
+| March 8, 2019
+| $152
+| $153,433,423
+| $426,829,839
+| $701,444,955
+| $1,128,274,794
+|-
+| ''Avengers: Endgame''
+| April 26, 2019
+| $356
+| $357,115,007
+| $898,471,864
+| $2,044,279,103
+| $2,942,750,967
+|-
+| ''Dark Phoenix''
+| 20th Century Fox
+| June 7, 2019
+| $200
+| $32,828,348
+| $65,845,974
+| $186,597,000
+| $252,442,974
+|-
+| ''Spider-Man: Far From Home''
+| Sony Pictures
+| July 2, 2019
+| $160
+| $92,579,212
+| $390,532,085
+| $741,395,911
+| $1,131,927,996
+|-
+| ''The New Mutants''
+| 20th Century Studios
+| August 28, 2020
+| $67
+| $7,037,017
+| $23,855,569
+| $25,316,935
+| $49,172,504
+|-
+| ''Black Widow''
+| rowspan="2" | Walt Disney Studios Motion Pictures
+| July 9, 2021
+| $200
+| $80,366,312
+| $183,651,665
+| $195,979,696
+| $379,631,351
+|-
+| ''Shang-Chi and the Legend of the Ten Rings''
+| September 3, 2021
+| $150
+| $75,388,688
+| $224,543,292
+| $207,700,000
+| $432,243,292
+|-
+| ''Venom: Let There Be Carnage''
+| Sony Pictures
+| October 1, 2021
+| $110
+| $90,033,210
+| $213,550,366
+| $288,500,000
+| $502,050,366
+|-
+| ''Eternals''
+| Walt Disney Studios Motion Pictures
+| November 5, 2021
+| $200
+| $85,021,497
+| $164,870,234
+| $237,194,665
+| $402,064,899
+|-
+| ''Spider-Man: No Way Home''
+| rowspan="2" | Sony Pictures
+| December 17, 2021
+| $200
+| $260,138,569
+| $814,115,070
+| $1,107,732,041
+| $1,921,847,111
+|-
+| ''Morbius''
+| April 1, 2022
+| $75–83
+| $39,005,895
+| $73,865,530
+| $93,595,431
+| $167,460,961
+|-
+| ''Doctor Strange in the Multiverse of Madness''
+| rowspan="5" | Walt Disney Studios Motion Pictures
+| May 6, 2022
+| $200
+| $187,420,998
+| $411,331,607
+| $544,444,197
+| $955,775,804
+|-
+| ''Thor: Love and Thunder''
+| July 8, 2022
+| $200
+| $144,165,107
+| $343,256,830
+| $417,671,251
+| $760,928,081
+|-
+| ''Black Panther: Wakanda Forever''
+| November 11, 2022
+| $250
+| $181,339,761
+| $453,829,060
+| $405,378,853
+| $859,207,913
+|-
+| ''Ant-Man and the Wasp: Quantumania''
+| February 17, 2023
+| $200
+| $106,109,650
+| $214,506,909
+| $261,566,271
+| $476,073,180
+|-
+| ''Guardians of the Galaxy Vol. 3''
+| May 5, 2023
+| $250
+| $118,414,021
+| $358,995,815
+| $486,559,962
+| $845,555,777
+|-
+| ''Spider-Man: Across the Spider-Verse''
+| Sony Pictures
+| June 2, 2023
+| $100
+| $120,663,589
+| $381,593,754
+| $309,304,156
+| $690,897,910
+|-
+| ''The Marvels''
+| Walt Disney Studios Motion Pictures
+| November 10, 2023
+| $375
+| $46,110,859
+| $84,500,223
+| $121,636,602
+| $206,136,825
+|-
+| ''Madame Web''
+| Sony Pictures
+| February 14, 2024
+| $80
+| $15,335,860
+| $43,817,106
+| $56,681,658
+| $100,498,764
+|-
+| ''Deadpool & Wolverine''
+| Walt Disney Studios Motion Pictures
+| July 26, 2024
+| $200
+| $211,435,291
+| $636,745,858
+| $701,327,524
+| $1,338,073,382
+|-
+| ''Venom: The Last Dance''
+| rowspan="2" | Sony Pictures
+| October 25, 2024
+| $120
+| $51,012,404
+| $139,728,533
+| $337,128,915
+| $476,857,448
+|-
+| ''Kraven the Hunter''
+| December 13, 2024
+| $110
+| $11,001,109
+| $25,024,746
+| $36,960,862
+| $61,985,608
+|-
+| ''Captain America: Brave New World''
+| rowspan="3" | Walt Disney Studios Motion Pictures
+| February 14, 2025
+| $180
+| $88,842,603
+| $200,500,001
+| $214,601,576
+| $415,101,577
+|-
+| ''Thunderbolts*''
+| May 2, 2025
+| $180
+| $74,300,608
+| $190,274,328
+| $192,162,589
+| $382,436,917
+|-
+| ''The Fantastic Four: First Steps''
+| July 25, 2025
+| $200
+| $117,644,828
+| $274,286,610
+| $247,572,118
+| $521,858,728
+|-
+| ''Spider-Man: Brand New Day''
+| Sony Pictures
+| July 31, 2026
+| $225
+| $360,091,572
+| $968,004,171
+| $1,572,664,157
+| $2,540,668,328
+|-
+| ''Avengers: Doomsday''
+| Walt Disney Studios Motion Pictures
+| December 18, 2026
+| $400
+| $365,317,242
+| $495,039,013
+| $758,000,000
+| $1,253,039,013
+|-
+! class="unsortable" colspan="3" | Total
+! $11,935
+! ${{val|fmt=commas|{{#expr:5070136<!--HTD-->+17073856<!--BLADE-->+54471475<!--XMEN-->+32528016<!--BLADE2-->+114844116<!--SM-->+40310419<!--DD-->+85558731<!--X2-->+62128420<!--HULK-->+13834527<!--TP-->+88156227<!--SM2-->+16061271<!--BLADE3-->+12804793<!--E-->+56061504<!--FF2005-->+102750665<!--X3-->+45388836<!--GR-->+151116516<!--SM3-->+58051684<!--FF:TROTSS-->+98618668<!--IM-->+55414050<!--TIH-->+4271451<!--P:WZ-->+85058003<!--XMENO:W-->+128122480<!--IM2-->+65723338<!--THOR-->+55101604<!--XMEN:FC-->+65058524<!--CAP:TFA-->+22115334<!--GR:SOV-->+207438708<!--AVENGERS-->+62004688<!--TASM-->+174144585<!--IM3-->+53113752<!--TW-->+85737841<!--THOR:TDW-->+95023721<!--CAP:TWS-->+91608337<!--TASM2-->+90823660<!--XMEN:DOFP-->+94320883<!--GOTG-->+56215889<!--BH6-->+191271109<!--AAoU-->+57225526<!--ANTMAN-->+25685737<!--FF2015-->+132434600<!--DP-->+179139142<!--CAP:CW-->+65769562<!--XMEN:A-->+85058311<!--DS-->+88411916<!--LOGAN-->+146510104<!--GOTGV2-->+117027503<!--SM:H-->+1500000<!--INHUMANS-->+122744989<!--THOR:R-->+202003951<!--BP-->+257698183<!--AIW-->+125507153<!--DP2-->+75812205<!--AM&W-->+80255756<!--VENOM-->+35363376<!--SM:ITSV-->+153433423<!--CM-->+357115007<!--AE-->+32828348<!--DARK-PHOENIX-->+92579212<!--SM:FFH-->+7037017<!--TNM-->+80366312<!--BW-->+75388688<!--SC&LOTTR-->+9033210<!--V:LTBC-->+85021497<!--ETERNALS-->+260138569<!--SMNWH-->+39005895<!--MORBIUS-->+187420998<!--DSITMOM-->+144165107<!--THOR:LAT-->+181339761<!--BP:WF-->+106109650<!--AM&W:Q-->+118414021<!--GOTGV3-->+120663589<!--SM:ATSV-->+46110859<!--TM-->+15335860<!--MW-->+211435291<!--D&W-->+51012404<!--V:TLD-->+11001109<!--KTH-->+88842603<!--CAP:BNW-->+74300608<!--THUNDERBOLTS-->+117644828<!--TFF:FS-->+360091572<!--SM:BND-->+365317242<!--AD-->}}}}
+! ${{val|fmt=commas|{{#expr:16295774<!--HTD-->+70087718<!--BLADE-->+157299717<!--XMEN-->+82348319<!--BLADE2-->+403706375<!--SM-->+102543518<!--DD-->+214949694<!--X2-->+132177234<!--HULK-->+33810189<!--TP-->+373585825<!--SM2-->+52411906<!--BLADE3-->+24409722<!--E-->+154696080<!--FF2005-->+234362462<!--X3-->+115802596<!--GR-->+336530303<!--SM3-->+131921738<!--FF:TROTSS-->+318412101<!--IM-->+134806913<!--TIH-->+8050977<!--P:WZ-->+179883157<!--XMENO:W-->+312433331<!--IM2-->+181030624<!--THOR-->+146408305<!--XMEN:FC-->+176654505<!--CAP:TFA-->+51774002<!--GR:SOV-->+623357910<!--AVENGERS-->+262030663<!--TASM-->+409013994<!--IM3-->+132550960<!--TW-->+206362140<!--THOR:TDW-->+259766572<!--CAP:TWS-->+202853933<!--TASM2-->+233921534<!--XMEN:DOFP-->+333176600<!--GOTG-->+222527828<!--BH6-->+459005868<!--AAoU-->+180202163<!--ANTMAN-->+56117548<!--FF2015-->+363070709<!--DP-->+408084349<!--CAP:CW-->+155442489<!--XMEN:A-->+232641920<!--DS-->+226277068<!--LOGAN-->+389813101<!--GOTGV2-->+334201140<!--SM:H-->+1521787<!--INHUMANS-->+315058289<!--THOR:R-->+700059566<!--BP-->+678815482<!--AIW-->+324591735<!--DP2-->+216648740<!--AM&W-->+213515506<!--VENOM-->+190241310<!--SM:ITSV-->+426829839<!--CM-->+898471864<!--AE-->+65845974<!--DARK-PHOENIX-->+390532085<!--SM:FFH-->+23855569<!--TNM-->+183651665<!--BW-->+224543292<!--SC&LOTTR-->+213550366<!--V:LTBC-->+164870234<!--ETERNALS-->+814115070<!--SMNWH-->+73865530<!--MORBIUS-->+411331607<!--DSITMOM-->+343256830<!--THOR:LAT-->+453829060<!--BP:WF-->+214506909<!--AM&W:Q-->+358995815<!--GOTGV3-->+381593754<!--SM:ATSV-->+84500223<!--TM-->+43817106<!--MW-->+636745858<!--D&W-->+139728533<!--V:TLD-->+25024746<!--KTH-->+200500001<!--CAP:BNW-->+190274328<!--THUNDERBOLTS-->+274286610<!--TFF:FS-->+968004171<!--SM:BND-->+495039013<!--AD-->}}}}
+! ${{val|fmt=commas|{{#expr:21667000<!--HTD-->+61095812<!--BLADE-->+139039810<!--XMEN-->+72661713<!--BLADE2-->+418002176<!--SM-->+76636200<!--DD-->+192761855<!--X2-->+113183246<!--HULK-->+20889916<!--TP-->+410180516<!--SM2-->+76493460<!--BLADE3-->+32271844<!--E-->+175883639<!--FF2005-->+224997093<!--X3-->+112935797<!--GR-->+554341323<!--SM3-->+157126025<!--FF:TROTSS-->+266762121<!--IM-->+128620638<!--TIH-->+2049059<!--P:WZ-->+193179707<!--XMENO:W-->+311500000<!--IM2-->+268295994<!--THOR-->+207215819<!--XMEN:FC-->+193915269<!--CAP:TFA-->+80789928<!--GR:SOV-->+895455078<!--AVENGERS-->+495900000<!--TASM-->+805797258<!--IM3-->+282271394<!--TW-->+438209262<!--THOR:TDW-->+454497695<!--CAP:TWS-->+506128390<!--TASM2-->+513941241<!--XMEN:DOFP-->+440152029<!--GOTG-->+435300000<!--BH6-->+946397826<!--AAoU-->+339109802<!--ANTMAN-->+111765333<!--FF2015-->+420042270<!--DP-->+745220146<!--CAP:CW-->+388491616<!--XMEN:A-->+445076475<!--DS-->+390518532<!--LOGAN-->+473942950<!--GOTGV2-->+545965784<!--SM:H-->+1330495<!--INHUMANS-->+538918837<!--THOR:R-->+646853595<!--BP-->+1369544272<!--AIW-->+460455185<!--DP2-->+406025399<!--AM&W-->+642569655<!--VENOM-->+185299521<!--SM:ITSV-->+701444955<!--CM-->+2044279103<!--AE-->+186597000<!--DARK-PHOENIX-->+741395911<!--SM:FFH-->+25316935<!--TNM-->+195979696<!--BW-->+207700000<!--SC&LOTTR-->+288500000<!--V:LTBC-->+237194665<!--ETERNALS-->+1107732041<!--SMNWH-->+93595431<!--MORBIUS-->+544444197<!--DSITMOM-->+417671251<!--THOR:LAT-->+405378853<!--BP:WF-->+261566271<!--AM&W:Q-->+486559962<!--GOTGV3-->+309304156<!--SM:ATSV-->+121636602<!--TM-->+56681658<!--MW-->+701327524<!--D&W-->+337128915<!--V:TLD-->+36960862<!--KTH-->+214601576<!--CAP:BNW-->+192162589<!--THUNDERBOLTS-->+247572118<!--TFF:FS-->+1572664157<!--SM:BND-->+758000000<!--AD-->}}}}
+! ${{val|fmt=commas|{{#expr:37962774<!--HTD-->+131183530<!--BLADE-->+296339527<!--XMEN-->+155010032<!--BLADE2-->+821708551<!--SM-->+179179718<!--DD-->+407711549<!--X2-->+245360480<!--HULK-->+54700105<!--TP-->+783766341<!--SM2-->+128905366<!--BLADE3-->+56681566<!--E-->+330579719<!--FF2005-->+459359555<!--X3-->+228738393<!--GR-->+890871626<!--SM3-->+289047763<!--FF:TROTSS-->+585174222<!--IM-->+263427551<!--TIH-->+10100036<!--P:WZ-->+373062864<!--XMENO:W-->+623933331<!--IM2-->+449326618<!--THOR-->+353624124<!--XMEN:FC-->+370569774<!--CAP:TFA-->+132563930<!--GR:SOV-->+1518812988<!--AVENGERS-->+757930663<!--TASM-->+1214811252<!--IM3-->+414828246<!--TW-->+644571402<!--THOR:TDW-->+714264267<!--CAP:TWS-->+708982323<!--TASM2-->+747862775<!--XMEN:DOFP-->+773328629<!--GOTG-->+657827828<!--BH6-->+1405403694<!--AAoU-->+519311965<!--ANTMAN-->+167882881<!--FF2015-->+783112979<!--DP-->+1153304495<!--CAP:CW-->+543934105<!--XMEN:A-->+677718395<!--DS-->+616795600<!--LOGAN-->+863756051<!--GOTGV2-->+880166924<!--SM:H-->+2852282<!--INHUMANS-->+853977126<!--THOR:R-->+1346913161<!--BP-->+2048359754<!--AIW-->+785046920<!--DP2-->+622674139<!--AM&W-->+856085161<!--VENOM-->+375540831<!--SM:ITSV-->+1128274794<!--CM-->+2942750967<!--AE-->+252442974<!--DARK-PHOENIX-->+1131927996<!--SM:FFH-->+49172504<!--TNM-->+379631351<!--BW-->+432243292<!--SC&LOTTR-->+502050366<!--V:LTBC-->+402064899<!--ETERNALS-->+1921847111<!--SMNWH-->+167460961<!--MORBIUS-->+955775804<!--DSITMOM-->+760928081<!--THOR:LAT-->+859207913<!--BP:WF-->+476073180<!--AM&W:Q-->+845555777<!--GOTGV3-->+690897910<!--SM:ATSV-->+206136825<!--TM-->+100498764<!--MW-->+1338073382<!--D&W-->+476857448<!--V:TLD-->+61985608<!--KTH-->+415101577<!--CAP:BNW-->+382436917<!--THUNDERBOLTS-->+521858728<!--TFF:FS-->+2540668328<!--SM:BND-->+1253039013<!--AD-->}}}}
+|-
+! class="unsortable" colspan="3" | Average
+! $150.128
+! $90,815,960
+! $248,489,816
+! $367,128,152
+! $615,618,043
+|}
+
+===Critical and public response===
+{{Hatnote|Each film is linked to the "Critical response" section of its article.}}
+{|class="wikitable plainrowheaders sortable" style="text-align: center;"
+|+ {{Screen reader-only|Critical and public response of films based on Marvel Comics publications}}
+! scope="col" rowspan="2" | Film
+! scope="col" colspan="2" | Critical
+! scope="col" | Public
+|-
+! scope="col" | [[Rotten Tomatoes]]
+! scope="col" | [[Metacritic]]
+! scope="col" | [[CinemaScore]]
+|-
+! scope="row" | ''[[Howard the Duck (film)#Critical response|Howard the Duck]]''
+| {{RT data|score|qid=Q1146570}} ({{RT data|count|qid=Q1146570}} reviews)<ref>{{Cite Rotten Tomatoes |id={{RT data|rtid|noprefix=y|qid=Q1146570}} |type=m |title=Howard the Duck |access-date={{RT data|access date|qid=Q1146570}}}}{{cbignore}}</ref>
+| 28 (21 reviews)<ref>{{cite web |url=https://www.metacritic.com/movie/howard-the-duck |title=Howard the Duck (1986) |work=[[Metacritic]] |access-date=February 24, 2019 |archive-url=https://web.archive.org/web/20190304054418/https://www.metacritic.com/movie/howard-the-duck |archive-date=March 4, 2019 |url-status=live}}</ref>
+| {{sort grade|B−}}<ref name="csps"/>
+|-
+{{#section:Punisher in film|TP1989Response}}
+|-
+! scope="row" | ''[[Captain America (1990 film)#Reception|Captain America]]''
+| {{RT data|score|qid=Q1035093}} ({{RT data|count|qid=Q1035093}} reviews)<ref>{{Cite Rotten Tomatoes |id={{RT data|rtid|noprefix=y|qid=Q1035093}} |type=m |title=Captain America |access-date={{RT data|access date|qid=Q1035093}}}}{{cbignore}}</ref>
+| {{NA}}
+| {{NA}}
+|-
+{{#section:Fantastic Four in film|TFFResponse}}
+|-
+{{#section:Blade (franchise)|BladeResponse}}
+|-
+{{#section:X-Men (film series)|XMResponse}}
+|-
+{{#section:Blade (franchise)|Blade2Response}}
+|-
+{{#section:Spider-Man in film|SM1Response}}
+|-
+! scope="row" | ''[[Daredevil (film)#Critical response|Daredevil]]''
+| {{RT data|score|qid=Q751805}} ({{RT data|count|qid=Q751805}} reviews)<ref>{{Cite Rotten Tomatoes |id={{RT data|rtid|noprefix=y|qid=Q751805}} |type=m |title=Daredevil |access-date={{RT data|access date|qid=Q751805}}}}{{cbignore}}</ref>
+| 42 (35 reviews)<ref>{{cite web |url=https://metacritic.com/movie/daredevil |title=Daredevil (2003): Reviews |publisher=[[CBS]] |work=[[Metacritic]] |access-date=April 19, 2014 |url-status=live |archive-url=https://web.archive.org/web/20141216044343/https://metacritic.com/movie/daredevil |archive-date=December 16, 2014 |df=mdy-all}}</ref>
+| {{sort grade|B}}<ref name="FFCinemaScore" />
+|-
+{{#section:X-Men (film series)|X2Response}}
+|-
+! scope="row" | ''[[Hulk (film)#Critical response|Hulk]]''
+| {{RT data|score|qid=Q696042}} ({{RT data|count|qid=Q696042}} reviews)<ref>{{Cite Rotten Tomatoes |id={{RT data|rtid|noprefix=y|qid=Q696042}} |type=m |title=Hulk |access-date={{RT data|access date|qid=Q696042}}}}{{cbignore}}</ref>
+| 54 (40 reviews)<ref>{{cite web |url=https://metacritic.com/movie/hulk |title=Hulk (2003): Reviews |publisher=Metacritic (CBS) |access-date=April 19, 2014 |url-status=live |archive-url=https://web.archive.org/web/20140323213129/https://metacritic.com/movie/hulk |archive-date=March 23, 2014}}</ref>
+| {{sort grade|B−}}<ref name="FFCinemaScore" />
+|-
+{{#section:Punisher in film|TP2004Response}}
+|-
+{{#section:Spider-Man in film|SM2Response}}
+|-
+{{#section:Blade (franchise)|BladeTrinityResponse}}
+|-
+! scope="row" | ''[[Elektra (2005 film)#Critical response|Elektra]]''
+| {{RT data|score|qid=Q610159}} ({{RT data|count|qid=Q610159}} reviews)<ref>{{Cite Rotten Tomatoes |id={{RT data|rtid|noprefix=y|qid=Q610159}} |type=m |title=Elektra |access-date={{RT data|access date|qid=Q610159}}}}{{cbignore}}</ref>
+| 34 (35 reviews)<ref>{{cite web |url=https://metacritic.com/movie/elektra |title=Elektra (2005): Reviews |publisher=[[CBS]] |work=[[Metacritic]] |access-date=April 19, 2014 |url-status=live |archive-url=https://web.archive.org/web/20150420032929/https://metacritic.com/movie/elektra |archive-date=April 20, 2015 |df=mdy-all}}</ref>
+| {{sort grade|B}}<ref name="FFCinemaScore" />
+|-
+! scope="row" | ''[[Man-Thing (film)#Critical response|Man-Thing]]''
+| {{RT data|score|qid=Q770701}} ({{RT data|count|qid=Q770701}} reviews)<ref>{{Cite Rotten Tomatoes |id={{RT data|rtid|noprefix=y|qid=Q770701}} |type=m |title=Man-Thing |access-date={{RT data|access date|qid=Q770701}}}}{{cbignore}}</ref>
+| {{NA}}
+| {{NA}}
+|-
+{{#section:Fantastic Four in film|FF2005Response}}
+|-
+{{#section:X-Men (film series)|LastStandResponse}}
+|-
+! scope="row" | ''[[Ghost Rider (2007 film)#Critical response|Ghost Rider]]''
+| {{RT data|score|qid=Q41754}} ({{RT data|count|qid=Q41754}} reviews)<ref>{{Cite Rotten Tomatoes |id={{RT data|rtid|noprefix=y|qid=Q41754}} |type=m |title=Ghost Rider |access-date={{RT data|access date|qid=Q41754}}}}{{cbignore}}</ref>
+| 35 (20 reviews)<ref>{{cite web |url=https://metacritic.com/movie/ghost-rider |title=Ghost Rider (2007): Reviews |publisher=Metacritic (CBS) |access-date=April 19, 2014 |url-status=live |archive-url=https://web.archive.org/web/20140417140402/https://metacritic.com/movie/ghost-rider |archive-date=April 17, 2014}}</ref>
+| {{sort grade|B}}<ref name="FFCinemaScore" />
+|-
+{{#section:Spider-Man in film|SM3Response}}
+|-
+{{#section:Fantastic Four in film|FF2Response}}
+|-
+{{#section:Marvel Cinematic Universe: Phase One|IM1Response}}
+|-
+{{#section:Marvel Cinematic Universe: Phase One|HulkResponse}}
+|-
+{{#section:Punisher in film|PWZResponse}}
+|-
+{{#section:X-Men (film series)|XMOWResponse}}
+|-
+{{#section:Marvel Cinematic Universe: Phase One|IM2Response}}
+|-
+{{#section:Marvel Cinematic Universe: Phase One|Thor1Response}}
+|-
+{{#section:X-Men (film series)|XMFCResponse}}
+|-
+{{#section:Marvel Cinematic Universe: Phase One|CA1Response}}
+|-
+! scope="row" | ''[[Ghost Rider: Spirit of Vengeance#Critical response|Ghost Rider: Spirit of Vengeance]]''
+| {{RT data|score|qid=Q41854}} ({{RT data|count|qid=Q41854}} reviews)<ref>{{Cite Rotten Tomatoes |id={{RT data|rtid|noprefix=y|qid=Q41854}} |type=m |title=Ghost Rider: Spirit of Vengeance |access-date={{RT data|access date|qid=Q41854}}}}{{cbignore}}</ref>
+| 34 (22 reviews)<ref>{{cite web |url=https://metacritic.com/movie/ghost-rider-spirit-of-vengeance |title=Ghost Rider: Spirit of Vengeance (2012): Reviews |publisher=Metacritic (CBS) |access-date=December 28, 2020 |url-status=live |archive-url=https://web.archive.org/web/20140911040249/https://metacritic.com/movie/ghost-rider-spirit-of-vengeance |archive-date=September 11, 2014}}</ref>
+| {{sort grade|C+}}<ref name="FFCinemaScore" />
+|-
+{{#section:Marvel Cinematic Universe: Phase One|Avengers1Response}}
+|-
+{{#section:Spider-Man in film|ASM1Response}}
+|-
+{{#section:Marvel Cinematic Universe: Phase Two|IM3Response}}
+|-
+{{#section:X-Men (film series)|TWResponse}}
+|-
+{{#section:Marvel Cinematic Universe: Phase Two|Thor2Response}}
+|-
+{{#section:Marvel Cinematic Universe: Phase Two|CA2Response}}
+|-
+{{#section:Spider-Man in film|ASM2Response}}
+|-
+{{#section:X-Men (film series)|XMDoFPResponse}}
+|-
+{{#section:Marvel Cinematic Universe: Phase Two|GotG1Response}}
+|-
+! scope="row" | ''[[Big Hero 6 (film)#Critical Response|Big Hero 6]]''
+| {{RT data|score|qid=Q13091172}} ({{RT data|count|qid=Q13091172}} reviews)<ref>{{Cite Rotten Tomatoes |id={{RT data|rtid|noprefix=y|qid=Q13091172}} |type=m |title=Big Hero 6 |access-date={{RT data|access date|qid=Q13091172}}}}{{cbignore}}</ref>
+| 74 (39 reviews)<ref>{{cite web |url=https://metacritic.com/movie/big-hero-6 |title=Big Hero 6 Reviews |publisher=[[Metacritic]] |access-date=October 25, 2021 |url-status=live |archive-url=https://web.archive.org/web/20141111010030/https://metacritic.com/movie/big-hero-6 |archive-date=November 11, 2014 |df=mdy-all}}</ref>
+| {{sort grade|A}}<ref>{{cite magazine|url=https://www.hollywoodreporter.com/movies/movie-news/box-office-big-hero-6-747690/|title=Box Office: 'Big Hero 6' Wins With $56.2M; 'Interstellar' No. 2 With $50M|first=Pamela|last=McClintock|magazine=The Hollywood Reporter|date=November 9, 2014|access-date=June 1, 2023|archive-date=November 10, 2014|archive-url=https://archive.today/20141110035927/https://www.hollywoodreporter.com/news/box-office-big-hero-6-747690?mobile_redirect=false}}</ref>
+|-
+{{#section:Marvel Cinematic Universe: Phase Two|Avengers2Response}}
+|-
+{{#section:Marvel Cinematic Universe: Phase Two|AntManResponse}}
+|-
+{{#section:Fantastic Four in film|FF2015Response}}
+|-
+{{#section:X-Men (film series)|DResponse}}
+|-
+{{#section:Marvel Cinematic Universe: Phase Three|CA3Response}}
+|-
+{{#section:X-Men (film series)|XMAResponse}}
+|-
+{{#section:Marvel Cinematic Universe: Phase Three|DS1Response}}
+|-
+{{#section:X-Men (film series)|LResponse}}
+|-
+{{#section:Marvel Cinematic Universe: Phase Three|GotG2Response}}
+|-
+{{#section:Marvel Cinematic Universe: Phase Three|SMHResponse}}
+|-
+{{#section:Marvel Cinematic Universe: Phase Three|Thor3Response}}
+|-
+{{#section:Marvel Cinematic Universe: Phase Three|BP1Response}}
+|-
+{{#section:Marvel Cinematic Universe: Phase Three|Avengers3Response}}
+|-
+{{#section:X-Men (film series)|D2Response}}
+|-
+{{#section:Marvel Cinematic Universe: Phase Three|AntMan2Response}}
+|-
+{{#section:Sony's Spider-Man Universe|VenomResponse}}
+|-
+! scope="row" | ''[[Spider-Man: Into the Spider-Verse#Critical response|Spider-Man: Into the Spider-Verse]]''
+| {{RT data|score|qid=Q29588607}} ({{RT data|count|qid=Q29588607}} reviews)<ref>{{Cite Rotten Tomatoes |id={{RT data|rtid|noprefix=y|qid=Q29588607}} |type=m |title=Spider-Man: Into the Spider-Verse |access-date={{RT data|access date|qid=Q29588607}}}}{{cbignore}}</ref>
+| 87 (50 reviews)<ref>{{Cite Metacritic |id=spider-man-into-the-spider-verse |type=movie |title=Spider-Man: Into the Spider-Verse |access-date=June 12, 2021 |archive-url=https://web.archive.org/web/20181220163232/https://www.metacritic.com/movie/spider-man-into-the-spider-verse |archive-date=December 20, 2018 |url-status=live}}</ref>
+| {{sort grade|A+}}<ref name="NWHPubRes" />
+|-
+{{#section:Marvel Cinematic Universe: Phase Three|CM1Response}}
+|-
+{{#section:Marvel Cinematic Universe: Phase Three|Avengers4Response}}
+|-
+{{#section:X-Men (film series)|DPResponse}}
+|-
+{{#section:Marvel Cinematic Universe: Phase Three|FFHResponse}}
+|-
+{{#section:X-Men (film series)|TNMResponse}}
+|-
+{{#section:Marvel Cinematic Universe: Phase Four|BWResponse}}
+|-
+{{#section:Marvel Cinematic Universe: Phase Four|ShangChiResponse}}
+|-
+{{#section:Sony's Spider-Man Universe|Venom2Response}}
+|-
+{{#section:Marvel Cinematic Universe: Phase Four|EternalsResponse}}
+|-
+{{#section:Marvel Cinematic Universe: Phase Four|NWHResponse}}
+|-
+{{#section:Sony's Spider-Man Universe|MorbiusResponse}}
+|-
+{{#section:Marvel Cinematic Universe: Phase Four|DS2Response}}
+|-
+{{#section:Marvel Cinematic Universe: Phase Four|Thor4Response}}
+|-
+{{#section:Marvel Cinematic Universe: Phase Four|BP2Response}}
+|-
+{{#section:Marvel Cinematic Universe: Phase Five|AMatWQResponse}}
+|-
+{{#section:Marvel Cinematic Universe: Phase Five|GotG3Response}}
+|-
+! scope="row" | ''[[Spider-Man: Across the Spider-Verse#Critical response|Spider-Man: Across the Spider-Verse]]''
+| {{RT data|score|qid=Q76448600}} ({{RT data|count|qid=Q76448600}} reviews)<ref>{{Cite Rotten Tomatoes |id={{RT data|rtid|noprefix=y|qid=Q76448600}} |type=m |title=Spider-Man: Across the Spider-Verse |access-date={{RT data|access date|qid=Q76448600}}}}{{cbignore}}</ref>
+| 86 (60 reviews)<ref>{{Cite Metacritic |id=spider-man-across-the-spider-verse |type=movie |title=Spider-Man: Across the Spider-Verse |access-date=June 30, 2024}}</ref>
+| {{sort grade|A}}<ref name="csps"/>
+|-
+{{#section:Marvel Cinematic Universe: Phase Five|TMResponse}}
+|-
+{{#section:Sony's Spider-Man Universe|MadameWebResponse}}
+|-
+{{#section:Marvel Cinematic Universe: Phase Five|D&WResponse}}
+|-
+{{#section:Sony's Spider-Man Universe|Venom3Response}}
+|-
+{{#section:Sony's Spider-Man Universe|KTHResponse}}
+|-
+{{#section:Marvel Cinematic Universe: Phase Five|CABNWResponse}}
+|-
+{{#section:Marvel Cinematic Universe: Phase Five|ThunderboltsResponse}}
+|-
+{{#section:Marvel Cinematic Universe: Phase Six|TFFFSResponse}}
+|-
+{{#section:Marvel Cinematic Universe: Phase Six|SMBNDResponse}}
+|-
+{{#section:Marvel Cinematic Universe: Phase Six|DoomsdayResponse}}
+|}
+
+===Marvel imprints===
+;Icon Comics
+{| class="wikitable sortable" width=99% border="1" style="text-align: center;"
+|- style="background:#b0c4de;"
+! Title
+! Distributor(s)
+! Release date<br />(United States)
+! Rotten<br />Tomatoes
+! Metacritic
+! CinemaScore
+! Budget<br />(in millions)
+! Worldwide<br />box office
+|-
+| ''Kick-Ass''
+| Lions Gate Entertainment
+| April 16, 2010
+| 76% (268 reviews)<ref>{{Cite web |url=https://www.rottentomatoes.com/m/1217700-kick_ass |title=Kick-Ass |website=[[Rotten Tomatoes]] |publisher=[[Fandango Media]] |access-date=October 25, 2021}}</ref>
+| 66 (38 reviews)<ref>{{Cite web |url=https://www.metacritic.com/movie/kick-ass |title=Kick-Ass Reviews |website=[[Metacritic]] |publisher=[[CBS Interactive]] |access-date=October 25, 2021}}</ref>
+| B<ref name="csps"/>
+| $30
+| $96,188,903
+|-
+| ''Kick-Ass 2''
+| Universal Pictures
+| August 16, 2013
+| 32% (211 reviews)<ref>{{Cite web |url=https://www.rottentomatoes.com/m/kick_ass_2_2013 |title=Kick-Ass 2 |website=[[Rotten Tomatoes]] |publisher=[[Fandango Media]] |access-date=October 25, 2021}}</ref>
+| 41 (35 reviews)<ref>{{Cite web |url=https://www.metacritic.com/movie/kick-ass-2 |title=Kick-Ass 2 Reviews |website=[[Metacritic]] |publisher=[[CBS Interactive]] |access-date=October 25, 2021}}</ref>
+| B+<ref name="csps"/>
+| $28
+| $60,795,985
+|-
+| ''Kingsman: The Secret Service''
+| rowspan="2" | 20th Century Fox
+| February 13, 2015
+| 75% (263 reviews)<ref>{{Cite web |url=https://www.rottentomatoes.com/m/kingsman_the_secret_service |title=Kingsman: The Secret Service |website=[[Rotten Tomatoes]] |publisher=[[Fandango Media]] |access-date=October 25, 2021}}</ref>
+| 60 (50 reviews)<ref>{{Cite web |url=https://www.metacritic.com/movie/kingsman-the-secret-service |title=Kingsman: The Secret Service Reviews |website=[[Metacritic]] |publisher=[[CBS Interactive]] |access-date=October 25, 2021}}</ref>
+| B+<ref name="csps"/>
+| $81
+| $414,351,546
+|-
+| ''Kingsman: The Golden Circle''
+| September 22, 2017
+| 51% (308 reviews)<ref>{{Cite web |url=https://www.rottentomatoes.com/m/kingsman_the_golden_circle |title=Kingsman: The Golden Circle |website=[[Rotten Tomatoes]] |publisher=[[Fandango Media]] |access-date=October 25, 2021}}</ref>
+| 44 (44 reviews)<ref>{{Cite web |url=https://www.metacritic.com/movie/kingsman-the-golden-circle |title=Kingsman: The Golden Circle Reviews |website=[[Metacritic]] |publisher=[[CBS Interactive]] |access-date=October 25, 2021}}</ref>
+| B+<ref name="csps"/>
+| $104
+| $410,902,662
+|-
+| ''The King's Man''
+| 20th Century Studios
+| December 22, 2021
+| 42% (159 reviews)<ref>{{Cite web |url=https://www.rottentomatoes.com/m/the_kings_man |title=The King's Man |website=[[Rotten Tomatoes]] |publisher=[[Fandango Media]] |access-date=January 14, 2022}}</ref>
+| 44 (37 reviews)<ref>{{Cite web |url=https://www.metacritic.com/movie/the-kings-man |title=The King's Man Reviews |website=[[Metacritic]] |publisher=[[CBS Interactive]] |access-date=December 25, 2021}}</ref>
+| B+<ref name="csps"/>
+| $100
+| $125,897,478
+|-
+| ''Argylle''
+| Universal Pictures<br />Apple Original Films
+| February 2, 2024
+| 32% (305 reviews)<ref>{{cite web |url=https://www.rottentomatoes.com/m/argylle |title=Argylle |website=[[Rotten Tomatoes]] |publisher=[[Fandango Media]] |access-date=August 16, 2026}}</ref>
+| 35 (56 reviews)<ref>{{cite web |url=https://www.metacritic.com/movie/argylle/|title=Argylle Reviews |website=[[Metacritic]] |publisher=[[CBS Interactive]] |access-date=July 7, 2024}}</ref>
+| C+<ref>{{cite web|url=https://deadline.com/2024/02/box-office-argylle-1235812281/|title=''Argylle'' Crashes With C+ CinemaScore & $18M Opening: Can Apple Sustain This Reign Of $200M Productions? – Sunday Update|website=[[Deadline Hollywood]]|date=February 4, 2024|first=Anthony|last=D'Alessandro|access-date=February 15, 2024|archive-date=February 4, 2024|archive-url=https://web.archive.org/web/20240204053755/https://deadline.com/2024/02/box-office-argylle-1235812281/|url-status=live}}</ref>
+| $200<ref>{{Cite web|date=February 5, 2024|title=After 'Argylle' Bombs, Can Apple Keep Spending $200 Million on Big-Screen Gambles?|url=https://variety.com/2024/film/news/argylle-flops-apple-spending-box-office-bombs-1235896848/|website=[[Variety (magazine)|Variety]]|first=Rebecca|last=Rubin|access-date=February 15, 2024|archive-date=February 5, 2024|archive-url=https://web.archive.org/web/20240205214330/https://variety.com/2024/film/news/argylle-flops-apple-spending-box-office-bombs-1235896848/|url-status=live}}</ref>
+| $96,221,061<ref>{{Cite web |title=Argylle - Box Office Mojo |url=https://www.boxofficemojo.com/release/rl4071392001/?ref_=bo_hm_rd |access-date=October 22, 2024 |website=[[Box Office Mojo]] |archive-date=February 5, 2024 |archive-url=https://web.archive.org/web/20240205062046/https://www.boxofficemojo.com/release/rl4071392001/?ref_=bo_hm_rd |url-status=live }}</ref>
+|-
+|}
+;Malibu Comics
+{| class="wikitable sortable" width=99% border="1" style="text-align: center;"
+|- style="background:#b0c4de;"
+! Title
+! Distributor(s)
+! Release date<br />(United States)
+! Rotten<br />Tomatoes
+! Metacritic
+! CinemaScore
+! Budget<br />(in millions)
+! Worldwide<br />box office
+|-
+| ''Men in Black''
+| rowspan="4" | Columbia Pictures
+| July 2, 1997
+| 92% (89 reviews)<ref>{{Cite web |url=https://www.rottentomatoes.com/m/men_in_black |title=Men in Black |website=[[Rotten Tomatoes]] |publisher=[[Fandango Media]] |access-date=October 25, 2021}}</ref>
+| 71 (22 reviews)<ref>{{Cite web |url=https://www.metacritic.com/movie/men-in-black |title=Men in Black Reviews |website=[[Metacritic]] |publisher=[[CBS Interactive]] |access-date=October 25, 2021}}</ref>
+| B+<ref name="csps"/>
+| $90
+| $589,390,539
+|-
+| ''Men in Black II''
+| July 3, 2002
+| 39% (197 reviews)<ref>{{Cite web |url=https://www.rottentomatoes.com/m/men_in_black_ii |title=Men in Black II |website=[[Rotten Tomatoes]] |publisher=[[Fandango Media]] |access-date=October 25, 2021}}</ref>
+| 49 (37 reviews)<ref>{{Cite web |url=https://www.metacritic.com/movie/men-in-black-ii |title=Men in Black II Reviews |website=[[Metacritic]] |publisher=[[CBS Interactive]] |access-date=October 25, 2021}}</ref>
+| B+<ref name="csps"/>
+| $140
+| $441,818,803
+|-
+| ''Men in Black 3''
+| May 25, 2012
+| 68% (251 reviews)<ref>{{Cite web |url=https://www.rottentomatoes.com/m/men_in_black_iii |title=Men in Black 3 |website=[[Rotten Tomatoes]] |publisher=[[Fandango Media]] |access-date=October 25, 2021}}</ref>
+| 58 (38 reviews)<ref>{{Cite web |url=https://www.metacritic.com/movie/men-in-black-iii |title=Men in Black 3 Reviews |website=[[Metacritic]] |publisher=[[CBS Interactive]] |access-date=October 25, 2021}}</ref>
+| B+<ref name="csps"/>
+| $215
+| $624,026,776
+|-
+| ''Men in Black: International''
+| June 14, 2019
+| 23% (318 reviews)<ref>{{Cite web |url=https://www.rottentomatoes.com/m/men_in_black_international |title=Men in Black: International |website=[[Rotten Tomatoes]] |publisher=[[Fandango Media]] |access-date=October 25, 2021}}</ref>
+| 38 (51 reviews)<ref>{{Cite web |url=https://www.metacritic.com/movie/men-in-black-international |title=Men in Black: International Reviews |website=[[Metacritic]] |publisher=[[CBS Interactive]] |access-date=October 25, 2021}}</ref>
+| B<ref name="csps"/>
+| $110
+| $253,890,701
+|}
+
+==See also==
+* [[List of television series based on Marvel Comics publications]]
+* [[List of films based on DC Comics publications]]
+* [[List of Marvel Cinematic Universe films]]
+** [[Marvel One-Shots]]
+* [[Sony's Spider-Man Universe]]
+* [[List of unproduced Marvel Comics adaptations]]
+* [[List of unproduced 20th Century Fox projects based on Marvel Comics]]
+* [[List of unproduced television projects based on Marvel Comics]]
+* [[List of Marvel Cinematic Universe television series (Marvel Television)]]
+* [[List of Marvel Cinematic Universe television series (Marvel Studios)]]
+* [[List of radio dramas based on Marvel Comics publications]]
+* [[List of unproduced film projects based on Marvel Comics]]
+** [[List of unproduced films based on Marvel Comics imprints publications]]
+** [[List of unproduced Marvel Cinematic Universe projects]]
+
+==References==
+{{reflist|refs=
+
+<ref name="csps">{{cite web |url=https://cinemascore.com/publicsearch/index/title/ |title=Cinemascore |url-status=dead |archive-url=https://web.archive.org/web/20181220122629/https://cinemascore.com/publicsearch/index/title/ |archive-date=December 20, 2018 |access-date=October 2, 2026}}</ref>
+
+}}
+
+==External links==
+* [https://www.marvel.com/movies Movies at Marvel.com]
+
+{{Marvel Comics}}
+{{Marvel Comics films}}
+{{Animated films based on Marvel Comics}}
+
+[[Category:Films based on Marvel Comics| ]]
+[[Category:Lists of films based on comics|Marvel Comics]]
+[[Category:Marvel Comics adapted into films|*]]
+[[Category:Marvel Comics-related lists|Films based on Marvel Comics publications]]
+[[Category:Sequential lists of films based on comics, arranged in chronological order|Marvel Comics]]
+[[Category:Lists of superhero films]]

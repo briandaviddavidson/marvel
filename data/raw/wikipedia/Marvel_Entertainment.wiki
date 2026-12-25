@@ -1,0 +1,1232 @@
+{{short description|American entertainment company (1998–2023)}}
+{{Use mdy dates|date=June 2023}}
+{{Use American English|date=July 2023}}
+{{Infobox company
+| name = Marvel Entertainment, LLC
+| image_caption = Headquarters in 1290 [[Avenue of the Americas]], New York
+| former_name = {{Indented plainlist|
+* Marvel Enterprises, Inc. (1998–2005)
+* Marvel Entertainment, Inc. (2005–2009)
+}}
+| logo = MarvelLogo.svg
+| logo_class = logo-nobg
+| logo_caption = Final logo, used from 2012 to 2023
+| image = 1290 Avenue of the Americas.jpg
+| type = [[Subsidiary]]
+| traded_as = {{NYSE was|MVL}} (1998–2009)
+| predecessor = {{Ubl|[[Toy Biz]]|[[#Marvel Entertainment Group|Marvel Entertainment Group]]}}
+| successor = * [[Disney Entertainment]] (Media Units)
+*[[Disney Publishing Worldwide]] (Book Units)
+*[[Disney Games Group]] (Game Units)
+| genre = [[Superhero fiction]]
+| founded = {{start date and age|1998|6|2}}
+| fate = Folded into [[the Walt Disney Company]]
+| headquarters_location = 1290 [[Avenue of the Americas]], New York City, United States
+| area_served = Worldwide
+| key_people = {{plainlist|
+* [[Kevin Feige]] ([[Chief creative officer|CCO]])
+* [[Dan Buckley]] ([[President (corporate title)|president]])
+}}<!--Up to 4 PEOPLE per Wikipedia guidelines.-->
+| industry = Entertainment
+| products = {{flatlist|
+* Books
+* Comics
+* [[Podcast]]s
+* [[Video games]]
+* Webcasts
+}}
+| services = [[Licensing]]
+| num_employees = 
+| num_employees_year = 
+| parent = [[The Walt Disney Company]] (2009–2023)
+| divisions = {{plainlist|
+* [[Marvel Comics]]
+* [[Marvel Games]]
+* [[#Marvel New Media|Marvel New Media]]
+}}
+| subsidiaries = {{plainlist|
+* Iron Works Productions
+* Marvel Characters
+* [[Marvel Unlimited]]
+}}
+| website = {{URL|marvel.com}}
+}}
+
+'''Marvel Entertainment, LLC''' (formerly '''Marvel Entertainment, Inc.''' and '''Marvel Enterprises, Inc.'''), doing business as simply '''Marvel''', was an American [[entertainment company]] and subsidiary of [[the Walt Disney Company]], headquartered in New York City. Founded on June 2, 1998, through the merger of [[#Marvel Entertainment Group|Marvel Entertainment Group]] and [[Toy Biz]], the company operated until March 29, 2023, when its remaining businesses were absorbed into Disney's other divisions.
+
+Marvel Entertainment oversaw a portfolio of businesses centered on [[Marvel Comics]], including comic book publishing, character licensing, merchandising, and consumer products. The company also expanded into film and television production, helping establish the foundations of the [[Marvel Cinematic Universe]] (MCU) through [[Marvel Studios]] and its early involvement in [[List of films based on Marvel Comics publications|films]] and [[List of television series based on Marvel Comics publications|television series]] based on Marvel characters.
+
+On December 31, 2009, Disney completed its acquisition of Marvel Entertainment for approximately {{USD|4 billion}}, after which Marvel operated as a [[limited liability company]] (LLC).<ref name=DMarvel>{{cite news |last=Fritz |first=Ben |title=Disney tells details of Marvel Entertainment acquisition in a regulatory filing |url=https://www.latimes.com/archives/la-xpm-2009-sep-23-fi-ct-marvel23-story.html |access-date=April 12, 2011 |newspaper=[[Los Angeles Times]] |date=September 23, 2009 |archive-url=https://web.archive.org/web/20111105233041/http://articles.latimes.com/2009/sep/23/business/fi-ct-marvel23 |archive-date=November 5, 2011 |url-status=live}}</ref> Following the transfer of Marvel Studios to [[Walt Disney Studios (division)|Walt Disney Studios]] in 2015, Marvel Entertainment's remaining operations, particularly comic book publishing, licensing, and consumer products, were primarily reported under Disney's consumer products business.<ref>Part I: Page 1: ITEM 1. Business. [http://cdn.media.ir.thewaltdisneycompany.com/2010/annual/WDC-10kwrap-2010.pdf Fiscal Year 2010 Annual Financial Report And Shareholder Letter] {{webarchive|url=https://web.archive.org/web/20140611060229/http://cdn.media.ir.thewaltdisneycompany.com/2010/annual/WDC-10kwrap-2010.pdf |date=June 11, 2014 }}. [[The Walt Disney Company]]. Retrieved December 27, 2013. "Marvel businesses are reported primarily in our Studio Entertainment and Consumer Products segments."</ref>
+
+Throughout its history, Marvel maintained licensing agreements and partnerships with third parties for the use of its characters and intellectual properties across film, television, consumer products, and theme parks. These included film rights held by [[Sony Pictures]] through [[Columbia Pictures]] for [[Spider-Man in film|Spider-Man]], as well as theme park agreements with [[Universal Destinations & Experiences]] for certain Marvel characters at [[Islands of Adventure]] and [[IMG Worlds of Adventure]].<ref>{{cite news |last1=Gaudette |first1=Emily |title=What a Disney/Fox deal could mean for Deadpool, the X-Men |url=https://www.newsweek.com/xmen-movies-deadpool-2-fox-disney-who-owns-what-marvel-703332 |access-date=December 5, 2017 |work=Newsweek |date=November 6, 2017 |quote=Fox has the rights to the X-Men, including Wolverine, Deadpool and the Fantastic Four. |url-status=live |archive-url=https://web.archive.org/web/20171204171250/http://www.newsweek.com/xmen-movies-deadpool-2-fox-disney-who-owns-what-marvel-703332 |archive-date=December 4, 2017 }}</ref> Marvel characters also became increasingly prominent at [[Disney Parks]] around the world, subject to existing licensing restrictions and agreements with third-party operators.<ref>{{cite magazine |last=Chu |first=Karen |title=Hong Kong Disneyland to Open 'Iron Man' Experience in 2016 |url=https://www.hollywoodreporter.com/news/hong-kong-disneyland-open-iron-644562 |access-date=January 19, 2014 |magazine=[[The Hollywood Reporter]] |date=October 8, 2013 |url-status=live |archive-url=https://web.archive.org/web/20140328135610/http://www.hollywoodreporter.com/iron-644562 |archive-date=March 28, 2014 }}</ref>
+
+On March 29, 2023, Disney dissolved Marvel Entertainment as a standalone business unit as part of a broader company restructuring, integrating its remaining operations into other divisions and dismissing its chairman, [[Ike Perlmutter]]. The company remains an in-name only copyright holder for Marvel Comics-related works.<ref name="NYTMarch2023">{{Cite news |last=Barnes |first=Brooks |date=March 29, 2023 |title=Disney Lays Off Ike Perlmutter, Chairman of Marvel Entertainment |work=The New York Times |url=https://www.nytimes.com/2023/03/29/business/media/disney-marvel-ike-perlmutter.html |access-date=March 29, 2023 |archive-date=March 29, 2023 |archive-url=https://web.archive.org/web/20230329181159/https://www.nytimes.com/2023/03/29/business/media/disney-marvel-ike-perlmutter.html |url-status=live }}</ref><ref name="VarietyMarch2023" />
+
+{{TOC limit|4}}
+
+==History==
+=== Marvel Entertainment Group ===
+{{Infobox company
+| name = Marvel Property, Inc.
+| logo = Marvel Entertainment Group.png
+| former_name = Marvel Entertainment Group, Inc.
+| type = [[Subsidiary]]
+| traded_as = {{NYSE was|MRV}}
+| fate = Business operations merged with [[Toy Biz]] and renamed as [[Marvel Enterprises]]
+| predecessor = Marvel Comics Group<br />[[Cadence Industries]]
+| founded = {{Start date and age|1986|12|02}}
+| defunct = {{End date and age|1998|6|2}}
+| products = {{ubl|Animated series|Books|Comics}}
+| parent = {{Plainlist|
+* Cadence Industries (1986)
+* [[New World Pictures]] (1986–89)
+* [[MacAndrews & Forbes#Andrews Group|Andrews Group]] (1989–93)
+* Marvel Holdings, Inc. (1994–97)
+* [[Icahn Enterprises]] (1997)
+}}
+| divisions = {{Plainlist|
+* [[Marvel Studios#Marvel Films|Marvel Films]] (1993–96)
+* Marvel Enterprises (1997–98)
+}}
+| subsidiaries = {{Plainlist|
+* [[Marvel Productions]] (1986–89)
+* [[Fleer]] (1992–98)
+* ToyBiz (1993–98)
+* [[Heroes World Distribution]] (1994–97)
+* [[Panini Comics|Panini]] (1994–98)
+* [[SkyBox International]] (1995–98)
+* [[Marvel Studios]] (1996–98)
+}}
+| website = 
+| footnotes = Financials {{as of|1997|12|31|df=US|lc=y}}.<ref name=cwt/><ref name=mrvp/><ref name=rdd1/>
+}}
+
+'''Marvel Entertainment Group, Inc.''' (a.k.a. '''Marvel'''), incorporated on {{dts|1986|12|2}},<ref name="mrvp" /> and included [[Marvel Comics]] and [[Marvel Productions]]. That year, it was sold to New World Entertainment Ltd as part of the liquidation of [[Cadence Industries]].<ref name="nyt1">{{Cite news|url=https://www.nytimes.com/1988/11/08/business/the-media-business-marvel-comic-book-unit-being-sold-for-82.5-million.html|title=THE MEDIA BUSINESS; Marvel Comic Book Unit Being Sold for $82.5 Million|last=Hicks|first=Jonathan P.|date=November 8, 1988|work=The New York Times|access-date=April 7, 2019|language=en-US|issn=0362-4331|archive-date=April 2, 2019|archive-url=https://web.archive.org/web/20190402234657/https://www.nytimes.com/1988/11/08/business/the-media-business-marvel-comic-book-unit-being-sold-for-82.5-million.html|url-status=live}}</ref> On January 6, 1989, [[Ronald Perelman]]'s [[MacAndrews & Forbes Holdings]] bought Marvel from New World for $82.5&nbsp;million.<ref name="nyt">{{Cite news|url=https://www.nytimes.com/1998/05/24/business/pow-the-punches-that-left-marvel-reeling.html|title=Pow! The Punches That Left Marvel Reeling|last=Bryant|first=Adam|date=May 24, 1998|work=[[The New York Times]]|access-date=April 7, 2019|archive-url=https://web.archive.org/web/20150402180929/http://www.nytimes.com/1998/05/24/business/pow-the-punches-that-left-marvel-reeling.html?pagewanted=4|archive-date=April 2, 2015|url-status=live|page=4|language=en-US|issn=0362-4331}}</ref> The deal did not include [[Marvel Productions]], which was folded into New World's television and movie business.<ref name="nyt1" />
+
+"It is a mini-Disney in terms of intellectual property," said Perelman. "Disney's got much more highly recognized characters and softer characters, whereas our characters are termed action heroes. But at Marvel we are now in the business of the creation and marketing of characters."<ref name=cwt>{{cite book |last=Raviv |first=Dan |title=Comic Wars |date=April 2002 |publisher=Broadway Books, Random House, Heroes Books |isbn=0-7679-0830-9 |url=http://www.randomhouse.com/features/comicwars/index.html |archive-url=https://web.archive.org/web/20061231205439/http://www.randomhouse.com/features/comicwars/index.html |archive-date=December 31, 2006 }}</ref>
+
+==== Public offering and acquisition ====
+Marvel made an [[initial public offering]] of 40% of the stock ([[ticker symbol]] NYSE:MRV) on July 15, 1991, giving $40 million from the proceeds to Andrews Group, Marvel's then direct parent corporation within MacAndrews & Forbes Holdings.<ref name="nyt" /><ref name="fu">{{cite book |url=https://www.fundinguniverse.com/company-histories/macandrews-forbes-holdings-inc-history |chapter=MacAndrews & Forbes Holdings Inc. |title=International Directory of Company Histories, Vol. 28 |publisher=[[Gale (publisher)|Gale]] / St. James Press, via FundingUniverse.com |year=1999 |location=[[Farmington Hills, Michigan|Farmington Hills]], Michigan |access-date=May 16, 2008 |archive-url=https://web.archive.org/web/20090303153701/http://www.fundinguniverse.com/company-histories/MacAndrews-amp%3B-Forbes-Holdings-Inc-Company-History.html |archive-date=March 3, 2009 |url-status=live }}</ref><ref>{{cite news|url=https://www.nytimes.com/1991/07/15/business/market-place-boom-in-comic-books-lifts-new-marvel-stock-offering.html|title=MARKET PLACE; Boom in Comic Books Lifts New Marvel Stock Offering|newspaper=The New York Times|date=July 15, 1991|access-date=October 2, 2020|archive-date=August 10, 2021|archive-url=https://web.archive.org/web/20210810111327/https://www.nytimes.com/1991/07/15/business/market-place-boom-in-comic-books-lifts-new-marvel-stock-offering.html|url-status=live}}</ref>
+
+In the early 1990s, Marvel began expanding through acquisitions and the formation of new divisions. It purchased the [[trading card]] company [[Fleer]] on July 24, 1992.<ref name="nyt" /><ref>{{cite news|url=https://www.nytimes.com/1992/07/25/business/company-news-a-deal-of-real-heroes-marvel-to-acquire-fleer.html|title=COMPANY NEWS; A Deal of Real Heroes: Marvel to Acquire Fleer|newspaper=The New York Times|date=July 25, 1992|access-date=October 2, 2020|archive-date=July 20, 2021|archive-url=https://web.archive.org/web/20210720235557/https://www.nytimes.com/1992/07/25/business/company-news-a-deal-of-real-heroes-marvel-to-acquire-fleer.html|url-status=live}}</ref><ref>{{cite news|url=https://www.washingtonpost.com/archive/business/1992/07/25/marvel-and-fleer-agree-a-merger-is-in-the-cards/c44112f1-b41a-404c-a98a-7b8963db72a0|title=Marvel and Fleer agree a merger is in the cards|newspaper=[[The Washington Post]]|date=July 25, 1992|access-date=October 2, 2020}}</ref><ref>{{cite news|url=https://www.upi.com/Archives/1992/07/24/Marvel-to-buy-Fleer-for-265-million/8428711950400/|title=Marvel to buy Fleer for $265 million|work=[[United Press International]]|date=July 24, 1992|access-date=October 2, 2020|archive-date=January 12, 2022|archive-url=https://web.archive.org/web/20220112021626/https://www.upi.com/Archives/1992/07/24/Marvel-to-buy-Fleer-for-265-million/8428711950400/|url-status=live}}</ref><ref>{{cite news|url=https://buffalonews.com/news/marvel-to-buy-fleer-corp/article_7dc2ca08-46f7-5afc-8963-6c3df40ffe8d.html|title=MARVEL TO BUY FLEER CORP.|newspaper=[[The Buffalo News]]|date=July 25, 1992|access-date=October 2, 2020|archive-date=August 10, 2021|archive-url=https://web.archive.org/web/20210810111328/https://buffalonews.com/news/marvel-to-buy-fleer-corp/article_7dc2ca08-46f7-5afc-8963-6c3df40ffe8d.html|url-status=live}}</ref> On April 30, 1993, Marvel acquired 46% of [[ToyBiz]], which gave the company the rights to make Marvel toys.<ref name="nyt" /> The Andrews Group named [[Avi Arad]] of ToyBiz as the president and CEO of the [[Marvel Films]] division.<ref>{{Cite news|url=https://www.bbc.com/news/entertainment-arts-32379661|title=Marvel Avenged: From financial ruin to the biggest film franchise in history|last=Savage|first=Mark|date=April 23, 2015|access-date=February 11, 2019|language=en-GB|archive-date=August 10, 2021|archive-url=https://web.archive.org/web/20210810111326/https://www.bbc.com/news/entertainment-arts-32379661|url-status=live}}</ref>
+
+In 1993 and 1994, Marvel's [[holding companies]], Marvel Holdings, Inc. and Marvel Parent Holdings, Inc., were formed between it and Andrews Group. The companies issued over half a billion dollars in bonds under the direction of Perelman, which was passed up in dividends to Perelman's group of companies.<ref name="bbn">{{Cite news|title=Perelman Agrees to Settle Marvel Lawsuit|date=August 7, 2008|work=The New York Times|url=https://www.nytimes.com/2008/08/08/business/media/08comic.html|access-date=April 7, 2019|agency=Bloomberg News|language=en-US|issn=0362-4331|archive-date=August 10, 2021|archive-url=https://web.archive.org/web/20210810111328/https://www.nytimes.com/2008/08/08/business/media/08comic.html|url-status=live}}</ref> Later on, Marvel and [[Acclaim Entertainment]] teamed up to provide a video game license in the early 1990s, which eventually formed into a joint label, '''Marvel Software''' in 1994.<ref>{{Cite news |last=Penenberg |first=Adam L. |date=1994-04-17 |title=Games Designer Faces Crucial Tests On Videos' Content |language=en-US |work=The New York Times |url=https://www.nytimes.com/1994/04/17/nyregion/games-designer-faces-crucial-tests-on-videos-content.html |access-date=2023-09-26 |issn=0362-4331 |archive-date=September 26, 2023 |archive-url=https://web.archive.org/web/20230926193133/https://www.nytimes.com/1994/04/17/nyregion/games-designer-faces-crucial-tests-on-videos-content.html |url-status=live }}</ref><ref>{{Cite web |title=Acclaim, Marvel expand alliance – UPI Archives |url=https://www.upi.com/Archives/1994/06/22/Acclaim-Marvel-expand-alliance/3447772257600/ |access-date=2023-09-26 |work=United Press International |language=en}}</ref> On July 5, 1994, Marvel acquired [[Panini Group]], an Italian sticker-maker,<ref>{{cite news|title=Marvel sets $150 million Panini buyout|url=https://www.upi.com/Archives/1994/07/06/Marvel-sets-150-million-Panini-buyout/6520773467200/|work=United Press International|date=July 6, 1994|access-date=October 2, 2020|archive-date=August 10, 2021|archive-url=https://web.archive.org/web/20210810111328/https://www.upi.com/Archives/1994/07/06/Marvel-sets-150-million-Panini-buyout/6520773467200/|url-status=live}}</ref> followed by [[Malibu Comics]] on November 3<ref>{{cite news|url=https://www.upi.com/Archives/1994/11/03/Marvel-buys-Malibu-Comics/1589783838800/|title=Marvel buys Malibu Comics|work=United Press International|date=November 3, 1994|access-date=October 2, 2020|archive-date=August 10, 2021|archive-url=https://web.archive.org/web/20210810111327/https://www.upi.com/Archives/1994/11/03/Marvel-buys-Malibu-Comics/1589783838800/|url-status=live}}</ref><ref>{{cite news|url=https://www.deseret.com/1994/11/16/19142815/marvel-entertainment-buys-up-malibu-comics|title=MARVEL ENTERTAINMENT BUYS UP MALIBU COMICS|newspaper=[[Deseret News]]|date=November 16, 1994|access-date=October 2, 2020|archive-date=August 10, 2021|archive-url=https://web.archive.org/web/20210810111327/https://www.deseret.com/1994/11/16/19142815/marvel-entertainment-buys-up-malibu-comics|url-status=live}}</ref> and [[Heroes World Distribution]], a regional distributor to comic-book shops, in December. On March 10, 1995, it acquired trading card company [[SkyBox International]] with the acquisition being fully completed later in May.<ref name="nyt" /><ref>{{cite news|url=https://www.spokesman.com/stories/1995/mar/10/marvel-entertainment-agrees-to-buy-skybox-deal/|title=Marvel Entertainment Agrees To Buy Skybox Deal May Strengthen Marvel's Spot In Trading Card Business|newspaper=[[The Spokesman-Review]]|agency=[[Associated Press]]|date=March 10, 1995|access-date=October 2, 2020|archive-date=August 10, 2021|archive-url=https://web.archive.org/web/20210810111326/https://www.spokesman.com/stories/1995/mar/10/marvel-entertainment-agrees-to-buy-skybox-deal/|url-status=live}}</ref><ref>{{cite news|url=https://www.nytimes.com/1995/03/10/business/company-news-marvel-to-buy-rival-card-maker.html|title=COMPANY NEWS: MARVEL TO BUY RIVAL TRADING-CARD MAKER|newspaper=The New York Times|agency=[[Reuters]]|date=March 10, 1995|access-date=October 2, 2020}}</ref><ref>{{cite news|url=https://www.latimes.com/archives/la-xpm-1995-03-10-fi-41125-story.html |archive-url=https://web.archive.org/web/20221009055108/https://www.latimes.com/archives/la-xpm-1995-03-10-fi-41125-story.html |url-status=dead |archive-date=October 9, 2022 |title=OTHER NEWS: Marvel to Buy Skybox for $150 million|newspaper=[[Los Angeles Times]] |date=March 10, 1995|access-date=October 2, 2020}}</ref><ref>{{cite news|url=https://www.chicagotribune.com/news/ct-xpm-1995-03-10-9503100103-story.html |title=ACQUISITION|newspaper=[[Chicago Tribune]]|date=March 10, 1995|access-date=October 2, 2020}}</ref><ref>{{cite news|url=https://www.chicagotribune.com/news/ct-xpm-1995-05-03-9505030136-story.html |title=MARVEL COMPLETES SKYBOX PURCHASE|newspaper=Chicago Tribune|date=May 3, 1995|access-date=October 2, 2020}}</ref>
+
+Marvel's attempt to distribute its products directly led to a decrease in sales and aggravated the losses which Marvel suffered when the [[Comic book collecting#The speculator boom|comic book bubble]] popped,{{Citation needed|date=February 2019}} the [[1994 Major League Baseball strike]] massacred the profits of the Fleer unit,<ref name="ReasonMag">{{Cite web |url=https://reason.com/news/show/28542.html |title=Smash! Pow! Bam! |access-date=January 27, 2007 |work=Reason (magazine) |year=2002 |author=Lott, Jeremy |archive-date=May 9, 2007 |archive-url=https://web.archive.org/web/20070509014717/http://www.reason.com/news/show/28542.html}}</ref> and Panini, whose revenue depended largely on Disney licensing, was hobbled by poor Disney showings at the box office.{{sfnp|Raviv|2002|pp=38–39}} A minority of dissidents maintain no bubble existed.<ref>{{Cite web |title=The Vicious Downward Spiral of the 1990s |work=Tales from the Database |publisher=Mile High comics |last=Rozanski |first=Chuck |url=https://www.milehighcomics.com/tales/cbg36.html |access-date=January 27, 2007 |url-status=live |archive-date=May 4, 2007 |archive-url=https://web.archive.org/web/20070504180218/http://www.milehighcomics.com/tales/cbg36.html}}</ref>
+
+==== Bankruptcy and Marvel Studios ====
+In late 1995, Marvel reported its first annual loss under Perelman, which was attributed mainly to the company's large size and a shrinking market.<ref name="nyt" /> On January 4, 1996, Marvel laid off 275 employees.<ref>{{cite news|url=https://1.bp.blogspot.com/-UttUVgW7v3Q/Tqg8KMydF1I/AAAAAAAAAnw/Gg57iYbNQ-M/s1600/Business-Wk-Jan1996.jpg|title=What Evil Lurks in the Heart of Ron?|last=Leonhardt|first=David|date=January 22, 1996 |newspaper=Business Week|access-date=October 27, 2011|archive-url=https://web.archive.org/web/20130512122607/http://1.bp.blogspot.com/-UttUVgW7v3Q/Tqg8KMydF1I/AAAAAAAAAnw/Gg57iYbNQ-M/s1600/Business-Wk-Jan1996.jpg|archive-date=May 12, 2013|url-status=live}}</ref>
+
+In late 1996, Perelman proposed a plan to save Marvel in which the company would merge with Toy Biz after Perelman spent $350&nbsp;million for the Toy Biz shares that he did not already own. He would then receive newly issued Marvel shares to maintain his 80% stake.<ref name="nyt" />
+
+Separately, in July 1996, Marvel filed with the [[U.S. Securities and Exchange Commission]] to raise money to create a private entity called [[Marvel Studios]].<ref name="NYTJuly1996">{{Cite news|url=https://www.nytimes.com/1996/07/28/business/investing-it-marvel-superheroes-take-aim-at-hollywood.html|title=INVESTING IT;Marvel Superheroes Take Aim at Hollywood|last=Hass|first=Nancy|date=July 28, 1996|work=The New York Times|access-date=March 4, 2019|archive-url=https://web.archive.org/web/20130521195724/http://www.nytimes.com/1988/11/08/business/the-media-business-marvel-comic-book-unit-being-sold-for-82.5-million.html|archive-date=May 21, 2013|url-status=live|language=en-US|issn=0362-4331}}</ref> Much of the money to create Marvel Studios came from the sale of [[Toy Biz]] stock.<ref name="NYTJuly1996" /><ref name="nyse">{{cite web|url=http://secfilings.nyse.com/filing.php?doc=1&attach=ON&ipage=174486&repo=tenk|title=Toy Biz, Inc. Prospectus|publisher=[[New York Stock Exchange]]|archive-url=https://web.archive.org/web/20131202233101/http://secfilings.nyse.com/filing.php?doc=1&attach=ON&ipage=174486&repo=tenk|archive-date=December 2, 2013|access-date=May 10, 2011}}</ref>
+
+On December 27, 1996, the Marvel group of companies filed for [[Chapter 11, Title 11, United States Code|Chapter 11 bankruptcy protection]].<ref name="cwt" /><ref name="nyt" /><ref>{{cite news|last=Errico|first=Marcus|url=https://www.eonline.com/news/33907/marvel-files-for-bankruptcy|title=Marvel Files for Bankruptcy|publisher=[[E!]]|date=December 28, 1996|access-date=October 1, 2020|archive-date=August 10, 2021|archive-url=https://web.archive.org/web/20210810111327/https://www.eonline.com/news/33907/marvel-files-for-bankruptcy|url-status=live}}</ref><ref>{{cite news|url=https://www.chicagotribune.com/news/ct-xpm-1996-12-27-9612280134-story.html|title=Marvel comics files for bankruptcy|newspaper=Chicago Tribune|date=December 27, 1996|access-date=October 1, 2020|archive-date=June 14, 2021|archive-url=https://web.archive.org/web/20210614171518/https://www.chicagotribune.com/news/ct-xpm-1996-12-27-9612280134-story.html|url-status=live}}</ref><ref>{{cite news|url=https://www.washingtonpost.com/archive/business/1996/12/28/marvel-entertainment-files-for-bankruptcy-protection/73bb4597-3076-48eb-a113-1b5f8e654a6a/|title=MARVEL ENTERTAINMENT FILES FOR BANKRUPTCY PROTECTION|newspaper=The Washington Post|date=December 28, 1996|access-date=October 1, 2020|archive-date=October 21, 2021|archive-url=https://web.archive.org/web/20211021160711/https://www.washingtonpost.com/archive/business/1996/12/28/marvel-entertainment-files-for-bankruptcy-protection/73bb4597-3076-48eb-a113-1b5f8e654a6a/|url-status=live}}</ref><ref>{{cite news|url=https://www.latimes.com/archives/la-xpm-1996-12-28-fi-13242-story.html|title=Marvel Falls Into Clutches of Chapter 11|newspaper=Los Angeles Times|date=December 28, 1996|access-date=October 1, 2020|archive-date=August 10, 2021|archive-url=https://web.archive.org/web/20210810111328/https://www.latimes.com/archives/la-xpm-1996-12-28-fi-13242-story.html|url-status=live}}</ref><ref>{{cite news|last1=Levin|first1=Gary|last2=Peers|first2=Martin|url=https://variety.com/1996/scene/vpage/perelman-takes-marvel-to-bankruptcy-court-1117436186/|title=Perelman takes Marvel to bankruptcy court|website=[[Variety (magazine)|Variety]]|date=December 29, 1996|access-date=October 2, 2020|archive-date=March 3, 2020|archive-url=https://web.archive.org/web/20200303134112/https://variety.com/1996/scene/vpage/perelman-takes-marvel-to-bankruptcy-court-1117436186/|url-status=live}}</ref> At this time, [[Carl Icahn]], an American businessman and investor, began buying Marvel's bonds at 20% of their value and moved to block Perelman's plan.<ref name="nyt" /> In February 1997, Icahn won the bankruptcy court's approval to take control of the company's stock.<ref name="nyt" /> Later, in June 1997, Icahn won the right to replace Marvel's board, including Perelman.<ref name="nyt" /><ref>{{cite news|last=Norris|first=Floyd|url=https://www.nytimes.com/1997/06/21/business/icahn-led-bondholders-take-control-of-marvel-from-perelman.html|title=Icahn-Led Bondholders Take Control of Marvel From Perelman|newspaper=The New York Times|date=June 21, 1997|access-date=October 5, 2020|archive-date=October 18, 2021|archive-url=https://web.archive.org/web/20211018183854/https://www.nytimes.com/1997/06/21/business/icahn-led-bondholders-take-control-of-marvel-from-perelman.html|url-status=live}}</ref>
+
+In December 1997, during the post-bankruptcy reorganization phase, Toy Biz came to an agreement to purchase Marvel from the banks.<ref name="cwt" /><ref name="nyt" /> In December 1997, the bankruptcy court appointed a trustee to oversee the company in place of Icahn.<ref name="nyt" /> In April 1998, while the legal battle continued, the NYSE delisted Marvel stock.<ref name="nyt" />
+
+In August 2008, former company head Ronald Perelman paid $80&nbsp;million to settle a lawsuit accusing him of helping divert $553.5&nbsp;million in notes when he controlled the company.<ref name="bbn" />
+
+=== Marvel Enterprises<span id="Marvel Enterprises"></span> ===
+[[File:Marvel logo (2000–2012).svg|thumb|left|Marvel logo used from 2000 to 2012]]
+ToyBiz and Marvel Entertainment Group were merged into Marvel Enterprises to bring it out of bankruptcy on June 2, 1998.<ref name=cwt/> In February 1999, Fleer/Skybox was sold to a corporation owned by [[Alex Grass|Alex]] and Roger Grass, a father and son, for US$30&nbsp;million.<ref>{{cite news |last1=Taylor |first1=Ted |title=Fleer/skybox Sale Finally Goes Through |url=http://articles.philly.com/1999-02-04/sports/25504307_1_skybox-alex-grass-rite-aid |access-date=March 16, 2015 |newspaper=[[The Philadelphia Inquirer]] |publisher=[[Knight Ridder]] |date=February 4, 1999 |archive-date=March 3, 2016 |archive-url=https://web.archive.org/web/20160303222913/http://articles.philly.com/1999-02-04/sports/25504307_1_skybox-alex-grass-rite-aid |url-status=dead }}</ref>
+
+Later, the rights to names like "Spider-Man" were being challenged. Toy Biz hired an attorney to review its license agreement. Los Angeles patent attorney [[Carole E. Handler]] found a legal loophole in the licensing of the Marvel name and was successful in reclaiming Marvel Enterprises' movie rights to its character Spider-Man.<ref>{{cite news |last1=Shprintz |first1=Janet |title=Spider-Man's legal web may finally be unraveled, Judge tying up Marvel's loose ends |url=https://variety.com/1998/film/news/spider-man-s-legal-web-may-finally-be-unraveled-1117479641/ |access-date=March 16, 2015 |work=[[Variety (magazine)|Variety]] |date=August 19, 1998 |url-status=live |archive-url=https://web.archive.org/web/20151104170847/http://variety.com/1998/film/news/spider-man-s-legal-web-may-finally-be-unraveled-1117479641/ |archive-date=November 4, 2015 }}</ref><ref>{{Cite web|url=https://www.theguardian.com/world/2003/apr/27/film.filmnews|archive-url=https://web.archive.org/web/20171018190705/https://www.theguardian.com/world/2003/apr/27/film.filmnews |title=Court web snares Spider-Man|date=April 27, 2003|archive-date=October 18, 2017|website=The Guardian}}</ref><ref>Bing, Jonathan. [https://variety.com/2002/film/news/inside-move-rights-snares-had-spidey-suitors-weaving-1117867146/ "Inside Move: Rights snares had Spidey suitors weaving"] {{webarchive|url=https://web.archive.org/web/20180114073913/https://variety.com/2002/film/news/inside-move-rights-snares-had-spidey-suitors-weaving-1117867146/ |date=January 14, 2018 }}, ''[[Variety (magazine)|Variety]]'', May 19, 2002: "Marvel lawyer Carole Handler found a legal loophole: The original sale to Cannon hadn't been registered with the U.S. Copyright Office, so rights reverted to Marvel."</ref>
+
+Marvel Enterprises organized itself into four major units, Marvel Studios, Toy Biz, Licensing and Publishing, while in November 1999 adding Marvel Characters Group to manage Marvel's IP and oversee marketing.<ref>{{cite news |title=Marvel Enterprises, Inc. Announces Organizational Changes |url=https://www.writerswrite.com/marvel-enterprises-announces-organizational-changes-11011999488 |access-date=May 27, 2014 |newspaper=Write News |date=November 1, 1999 |archive-date=May 28, 2014 |archive-url=https://web.archive.org/web/20140528022243/http://www.writenews.com/1999/110199.htm |url-status=live }}</ref> Marvel named its Marvel New Media president, Steve Milo, in November 2000 to oversee its website.<ref name=awn>{{cite news |last1=DeMott |first1=Rick |title=Marvel Names Milo President Of New Media |url=https://www.awn.com/news/marvel-names-milo-president-new-media |access-date=December 12, 2017 |work=Animation World Network |date=November 3, 2000 |language=en |url-status=live |archive-url=https://web.archive.org/web/20180331225144/https://www.awn.com/news/marvel-names-milo-president-new-media |archive-date=March 31, 2018 }}</ref>
+
+In 2003, Bill Stine purchased back [[Quest Aerospace]], a 1995 Toy Biz acquisition, from Marvel.<ref>{{cite web |title=NARCON 2011 Presentations |url=https://narcon2018.org/schedule/schedule/presentations.html |work=NARCON |publisher=Washington Aerospace Club |access-date=May 10, 2011 |url-status=usurped |archive-url=https://web.archive.org/web/20110514164614/http://www.narcon.org/schedule/schedule/presentations.html |archive-date=May 14, 2011 }}</ref> In summer 2003, Marvel placed an offer for [[Artisan Entertainment]], but it was eventually acquired by [[Lionsgate Studios|Lions Gate Entertainment]].<ref>{{cite news |last=Farrow |first=Boyd |title=New York-Based Marvel Enterprises Launches London-Based International Division |url=http://www.highbeam.com/doc/1G1-115479297.html?key=01-42160D517E19156C170D0B1D0F694B36254D35463B78700E730E0B60641A617F1371193F |access-date=September 1, 2011 |newspaper=Knight Ridder/Tribune Business News |date=April 16, 2004 |via=[[HighBeam Research]] |url-access=subscription |url-status=usurped |archive-url=https://web.archive.org/web/20121106110033/http://www.highbeam.com/doc/1G1-115479297.html?key=01-42160D517E19156C170D0B1D0F694B36254D35463B78700E730E0B60641A617F1371193F |archive-date=November 6, 2012 }}</ref> A new unit, Marvel International, was set up in London under a president, Bruno Maglione, to extend the company's operation and presence in major overseas markets in November 2003.<ref name=wn>{{cite news |title=Publishing Industry Soundbytes: People |url=https://www.writenews.com/publishing-industry-soundbytes-11-21-03-112120036 |access-date=September 1, 2011 |newspaper=The Write News |date=November 21, 2003 |archive-date=July 3, 2013 |archive-url=https://web.archive.org/web/20130703231601/http://www.writenews.com/2003/112103_soundbytes.htm }}</ref> In December 2003, Marvel Entertainment acquired Cover Concepts from [[Hearst Communications|Hearst Communications, Inc.]]<ref name=awn0>{{cite news |last1=DeMott |first1=Rick |title=Marvel Acquires Cover Concepts |url=https://www.awn.com/news/marvel-acquires-cover-concepts |access-date=July 2, 2014 |work=Animation World Network |date=December 18, 2003 |url-status=live |archive-url=https://web.archive.org/web/20140715084348/http://www.awn.com/news/marvel-acquires-cover-concepts |archive-date=July 15, 2014 }}</ref> In November 2004, Marvel consolidated its children's sleepwear-apparel licensing business with American Marketing Enterprises, Inc.<ref>{{cite news |title=Marvel Consolidates Sleepwear Licensing Business with Industry Leader American Marketing Enterprises |url=https://www.businesswire.com/news/home/20041115005275/en/Marvel-Consolidates-Sleepwear-Licensing-Business-Industry-Leader |access-date=July 2, 2014 |work=Business Wire |publisher=Marvel Enterprises, Inc. |date=November 15, 2004 |url-status=live |archive-url=https://web.archive.org/web/20140714160838/http://www.businesswire.com/news/home/20041115005275/en/Marvel-Consolidates-Sleepwear-Licensing-Business-Industry-Leader |archive-date=July 14, 2014 }}</ref>
+
+In November 2004, the corporation sued [[South Korea]]-based [[NCSoft|NCSoft Corp]]. and [[San Jose, California]]-based [[Cryptic Studios|Cryptic Studios Inc.]] over possible trademark infringement in their [[City of Heroes]] massive multiplayer online game.<ref>{{cite web |title=Marvel sues over online role-playing game |url=https://www.nbcnews.com/id/wbna6470845 |publisher=NBC News |access-date=March 18, 2011 |date=November 12, 2004 |archive-date=December 26, 2013 |archive-url=https://web.archive.org/web/20131226113314/http://www.nbcnews.com/id/6470845/ |url-status=live }}</ref> Marvel settled a film-royalties lawsuit in April 2005 with its former editor-in-chief, publisher and creator, [[Stan Lee]], paying him $10&nbsp;million and negotiating an end to his royalties.<ref>{{cite news |title=Marvel Settles Suit With Lee |url=https://www.latimes.com/archives/la-xpm-2005-apr-29-fi-marvel29-story.html |access-date=April 12, 2011 |newspaper=Los Angeles Times |date=April 29, 2005 |agency=Bloomberg News |archive-date=March 16, 2012 |archive-url=https://web.archive.org/web/20120316021910/http://articles.latimes.com/2005/apr/29/business/fi-marvel29 |url-status=live }}</ref>
+
+=== Marvel Entertainment ===
+In September 2005, Marvel Enterprises changed its name to Marvel Entertainment to reflect the corporation's expansion into financing [[Marvel Cinematic Universe|its own movie slate]].<ref>{{cite news |last=Vincent |first=Roger |title=Marvel to Make Movies Based on Comic Books |url=https://www.latimes.com/archives/la-xpm-2005-sep-06-fi-marvel6-story.html |access-date=April 12, 2011 |newspaper=Los Angeles Times |date=September 6, 2005 |url-status=live |archive-url=https://web.archive.org/web/20141221135554/http://articles.latimes.com/2005/sep/06/business/fi-marvel6 |archive-date=December 21, 2014 }}</ref><ref name="Bloomberg">{{Cite web |url=https://www.bloomberg.com/research/stocks/private/snapshot.asp?privcapId=31157 |title=Marvel Entertainment, LLC: Private Company Information – Bloomberg |website=bloomberg.com |access-date=January 25, 2018 |url-status=live |archive-url=https://web.archive.org/web/20180126021013/https://www.bloomberg.com/research/stocks/private/snapshot.asp?privcapId=31157 |archive-date=January 26, 2018 }}</ref>
+
+In 2007, several [[Stan Lee Media]] related groups filed lawsuits against Marvel Entertainment for $1&nbsp;billion and for Lee's Marvel creations in multiple states, most of which have been dismissed.<ref name=hr1>Gardner, Eriq. [https://www.hollywoodreporter.com/blogs/thr-esq/marvel-dodges-bullet-1-billion-97723 "Marvel Dodges Bullet as $1 Billion Lawsuit over Stan Lee Company Is Dismissed"] {{webarchive|url=https://web.archive.org/web/20110309161418/http://www.hollywoodreporter.com/blogs/thr-esq/marvel-dodges-bullet-1-billion-97723 |date=March 9, 2011 }}, ''[[The Hollywood Reporter]]'', February 9, 2011.</ref> Additionally, a lawsuit over ownership of the character [[Ghost Rider]] was filed on March 30, 2007, by [[Gary Friedrich]] and Gary Friedrich Enterprises, Inc.<ref>{{cite news |url=https://www.reuters.com/article/entertainmentNews/idUSN1037146020070410 |title='Ghost Rider' creator sues over copyright |work=Reuters |date=April 10, 2007 |access-date=July 1, 2017 |archive-date=September 5, 2009 |archive-url=https://web.archive.org/web/20090905012613/http://www.reuters.com/article/entertainmentNews/idUSN1037146020070410 |url-status=live }}</ref>
+
+==== Disney subsidiary (2009–2023) ====
+On August 31, 2009, [[the Walt Disney Company]] announced a deal to acquire Marvel Entertainment for $4&nbsp;billion, with Marvel [[shareholders]] to receive $30 and approximately 0.745 Disney shares for each share of Marvel they own.<ref name="Disney">{{cite web |title=Disney to acquire Marvel Entertainment for $4B |first=David B. |last=Wilkerson |url=https://www.marketwatch.com/story/disney-to-acquire-marvel-entertainment-for-4b-2009-08-31 |website=[[MarketWatch]] |date=August 31, 2009 |access-date=August 31, 2009 |url-status=live |archive-url=https://web.archive.org/web/20110608001308/http://www.marketwatch.com/story/disney-to-acquire-marvel-entertainment-for-4b-2009-08-31 |archive-date=June 8, 2011 }}</ref> Shareholders from both companies approved the deal on December 31, 2009; it was finalised on the same day.<ref>{{cite web |url=https://www.marketwatch.com/story/marvel-shareholders-ok-disney-acquisition-2009-12-31 |title=Marvel Shareholders OK Disney Acquisition |first=Michelle |last=Donley |website=[[MarketWatch]] |date=December 31, 2009 |url-status=live |archive-url=https://web.archive.org/web/20141102044940/http://www.marketwatch.com/story/marvel-shareholders-ok-disney-acquisition-2009-12-31 |archive-date=November 2, 2014 }}</ref><ref>{{Cite web |last=Hay |first=Hayli |date=2009-12-31 |title=Disney Completes Marvel Acquisition |url=https://thewaltdisneycompany.com/disney-completes-marvel-acquisition/ |access-date=2024-02-16 |website=The Walt Disney Company |language=en-US |archive-date=February 26, 2021 |archive-url=https://web.archive.org/web/20210226152226/https://thewaltdisneycompany.com/disney-completes-marvel-acquisition/ |url-status=live }}</ref> The company was [[delisted]] from the [[New York Stock Exchange]] under its ticker symbol (MVL), due to the closing of the deal.
+
+On June 2, 2010, Marvel announced that it promoted [[Joe Quesada]] to [[chief creative officer]] of Marvel Entertainment.<ref>[http://www.newsarama.com/comics/Marvel-Joe-Quesada-CCO-100602.html "Marvel's Joe Quesada Promoted to Chief Creative Officer"] {{webarchive|url=https://web.archive.org/web/20110501005351/http://www.newsarama.com/comics/Marvel-Joe-Quesada-CCO-100602.html |date=May 1, 2011 }}, ''[[Newsarama]]'', June 2, 2010</ref> In June 2010, Marvel set up a [[Marvel Television|television division]] headed by [[Jeph Loeb]] as executive vice president.<ref name="dl">{{cite web |url=https://deadline.com/2010/06/marvel-entertainment-launches-tv-division/ |title=Marvel Entertainment Launches TV Division |last=Andreeva |first=Nellie |date=June 28, 2010 |access-date=August 5, 2010 |website=[[Deadline Hollywood]] |archive-url=https://web.archive.org/web/20110918140233/http://www.deadline.com/2010/06/marvel-entertainment-launches-tv-division/ |archive-date=September 18, 2011 |url-status=dead}}</ref> Three months later, [[Smith & Tinker]] licensed from Marvel the character rights for a [[superhero]] digital collectible game for Facebook and Apple's mobile platform.<ref>{{cite news |title="Smith & Tinker to Unleash Marvel Collectible Game Online" |date=September 2010 |work=Market Wire }}</ref> On October 1, 2010, Marvel moved its offices to a {{convert|60000|sqft|m2|adj=on}} suite at 135 W. 50th Street, New York City, under a nine-year sublease contract.<ref>{{cite journal |url=https://www.findarticles.com/p/articles/mi_m3601/is_4_57/ai_n55442307 |title=Marvel Signs 60,000 S/F Sublease |date=September 22, 2010 |access-date=March 4, 2011 |archive-url=https://web.archive.org/web/20111106010410/http://findarticles.com/p/articles/mi_m3601/is_4_57/ai_n55442307/ |archive-date=November 6, 2011 |work=Real Estate Weekly |issue=4 |volume=57 |url-status=usurped}}</ref>
+
+[[Stan Lee Media]]'s lawsuit against Marvel was dismissed again in February 2011.<ref name=hr1/><ref>{{Cite news |url=https://variety.com/2013/biz/news/disney-wins-dismissal-of-stan-lee-medias-claim-for-marvels-superheroes-1200600641/ |title=Disney Wins Dismissal of Stan Lee Media's Claim for Marvel's Superheroes |last=Graser |first=Marc |date=September 6, 2013 |work=Variety |access-date=January 25, 2018 |language=en-US |url-status=live |archive-url=https://web.archive.org/web/20180228041528/https://variety.com/2013/biz/news/disney-wins-dismissal-of-stan-lee-medias-claim-for-marvels-superheroes-1200600641/ |archive-date=February 28, 2018 }}</ref>
+
+In March 2013, [[Feld Entertainment]] agreed with Marvel to produce a [[Marvel Universe Live!|Marvel Character-based live arena show]]. Marvel was also launching a new pop culture and lifestyle web show, "Earth's Mightiest Show".<ref name=lat>{{cite news |title=Marvel, circus company join forces for superhero arena show |url=http://herocomplex.latimes.com/comics/marvel-circus-company-join-forces-for-superhero-arena-show/#/2 |access-date=May 11, 2013 |newspaper=Los Angeles Times |date=March 13, 2013 |url-status=live |archive-url=https://web.archive.org/web/20130516093247/http://herocomplex.latimes.com/comics/marvel-circus-company-join-forces-for-superhero-arena-show/#/2 |archive-date=May 16, 2013 }}</ref> On August 22, 2013, Marvel Entertainment announced that it was working with [[Marvel Experience#Hero Ventures|Hero Ventures]] on The [[Marvel Experience]], a traveling production/attraction.<ref name=ut>{{cite news |last1=Truitt |first1=Brian |title=Heroes hit the road for 'The Marvel Experience' in 2014 |url=https://www.usatoday.com/story/life/2013/08/22/marvel-experience-superhero-touring-production/2683631/ |access-date=October 31, 2014 |newspaper=[[USA Today]] |date=August 22, 2013 |archive-date=October 14, 2014 |archive-url=https://web.archive.org/web/20141014220734/http://www.usatoday.com/story/life/2013/08/22/marvel-experience-superhero-touring-production/2683631/ |url-status=live }}</ref> In April 2014, [[Hong Kong Disneyland]] announced the construction of [[Iron Man Experience]], the first Marvel ride at any Disney theme park. It opened in 2017 and was built on a location in the park's [[Tomorrowland (Disney Parks)|Tomorrowland]].<ref>{{cite news |url=https://www.latimes.com/travel/deals/la-trb-iron-man-experience-hong-kong-disneyland-20140422-story.html |title=Hong Kong Disneyland set to debut first Iron Man ride |newspaper=[[Los Angeles Times]]  |first=Brady |last=MacDonald |date=April 24, 2014 |url-status=live |archive-url=https://web.archive.org/web/20151222081227/http://www.latimes.com/travel/deals/la-trb-iron-man-experience-hong-kong-disneyland-20140422-story.html |archive-date=December 22, 2015 }}</ref>
+
+On September 16, 2009,<ref name=courtdecision /> the [[Jack Kirby]] estate served notices of termination to [[Walt Disney Studios (division)|Walt Disney Studios]], [[20th Century Fox]], [[Universal Pictures]], [[Paramount Pictures]], and [[Sony Pictures]] to attempt to gain control of various [[Silver Age of Comic Books|Silver Age]] Marvel characters.<ref>{{cite news |last=Fritz |first=Ben |url=https://www.latimes.com/business/la-fi-ct-marvel21-2009sep21,0,2439744.story |title=Heirs File Claims to Marvel Heroes |newspaper=Los Angeles Times |date=September 21, 2009 |archive-url=https://web.archive.org/web/20100518174346/http://articles.latimes.com/2009/sep/21/business/fi-ct-marvel21 |url-status=live |archive-date=May 18, 2010}}</ref><ref>{{cite magazine |author=Kit, Borys and Matthew Belloni |url=https://www.hollywoodreporter.com/blogs/thr-esq/kirby-heirs-seeking-bigger-chunk-63343 |title=Kirby Heirs Seeking Bigger Chunk of Marvel Universe |magazine=[[The Hollywood Reporter]] |date=September 21, 2009 |access-date=March 15, 2010 |archive-url=https://web.archive.org/web/20121102202119/http://www.hollywoodreporter.com/blogs/thr-esq/kirby-heirs-seeking-bigger-chunk-63343 |url-status=live |archive-date=November 2, 2012}}</ref> Marvel sought to invalidate those claims.<ref>{{cite web |last=Melrose |first=Kevin |url=http://robot6.comicbookresources.com/2010/01/marvel-sues-to-invalidate-copyright-claims-by-jack-kirbys-heirs/ |title=Marvel Sues to Invalidate Copyright Claims by Jack Kirby's Heirs |work=Robot 6 |publisher=[[Comic Book Resources]] |date=January 8, 2010 |archive-url=https://web.archive.org/web/20100117102039/http://robot6.comicbookresources.com/2010/01/marvel-sues-to-invalidate-copyright-claims-by-jack-kirbys-heirs/ |archive-date=January 17, 2010}}</ref><ref>{{cite web |url=https://www.hollywoodreporter.com/news/marvel-sues-rights-superheroes-19297 |title=Marvel Sues for Rights to Superheroes |publisher=[[Associated Press]] via The Hollywood Reporter |date=January 8, 2010 |archive-url=https://web.archive.org/web/20110131075301/http://www.hollywoodreporter.com/news/marvel-sues-rights-superheroes-19297 |archive-date=January 31, 2011 |url-status=live}}</ref> In mid-March 2010 Kirby's estate "sued Marvel to terminate copyrights and gain profits from [Kirby's] comic creations."<ref>{{cite magazine |first=Eriq |last=Gardner |url=https://www.hollywoodreporter.com/blogs/thr-esq/kirby-estate-sues-marvel-copyrights-63725 |title=It's on! Kirby estate sues Marvel; copyrights to Iron Man, Spider-Man at stake |magazine=[[The Hollywood Reporter]] |date=December 21, 2010 |access-date=March 15, 2010 |archive-url=https://web.archive.org/web/20121102202301/http://www.hollywoodreporter.com/blogs/thr-esq/kirby-estate-sues-marvel-copyrights-63725 |url-status=live |archive-date=November 2, 2012}}</ref> In July 2011, the [[United States District Court for the Southern District of New York]] issued a [[summary judgment]] in favor of Marvel,<ref name=courtdecision>{{cite court |litigants=Marvel Worldwide, Inc., Marvel Characters, Inc. and MVL Rights, LLC, against Lisa R. Kirby, Barbara J. Kirby, Neal L. Kirby and Susan M. Kirby |vol=777 |reporter=F.Supp.2d |opinion=720 |pinpoint= |court=S.D.N.Y. |year=2011 |url=https://www.leagle.com/decision/infdco20110803a12.xml |archive-url=https://web.archive.org/web/20150428044623/http://www.leagle.com/decision/In%20FDCO%2020110803A12.xml/MARVEL%20WORLDWIDE,%20INC.%20v.%20KIRBY |url-status=live }}</ref><ref>{{cite web |author-link=Nikki Finke |last=Finke |first=Nikki |url=https://deadline.com/2011/07/breaking-marvel-wins-summary-judgments-in-jack-kirby-estate-rights-lawsuits-151187/#comment-962862 |title=Marvel Wins Summary Judgments In Jack Kirby Estate Rights Lawsuits |website=[[Deadline Hollywood]] |date=July 28, 2011 |archive-url=https://web.archive.org/web/20111009003625/http://www.deadline.com/2011/07/breaking-marvel-wins-summary-judgments-in-jack-kirby-estate-rights-lawsuits/ |archive-date=October 9, 2011 |url-status=live}}</ref> which was affirmed in August 2013 by the [[United States Court of Appeals for the Second Circuit]].<ref>{{cite court |litigants=Marvel Characters Inc. v. Kirby |vol=726 |reporter=F.3d |opinion=119 |pinpoint= |court=2d. Cir. |year=2013 |url=https://www.leagle.com/decision/infco20130808073.xml |archive-url=https://web.archive.org/web/20150428105514/http://www.leagle.com/decision/In%20FCO%2020130808073.xml/MARVEL%20CHARACTERS,%20INC.%20v.%20KIRBY |url-status=live }}</ref> The Kirby estate filed a petition on March 21, 2014, for a review of the case by the [[Supreme Court of the United States]],<ref>{{cite web |url=https://deadline.com/2014/04/jack-kirby-marvel-disney-lawsuit-supreme-court-captain-america-xmen-stan-lee-708839/ |title=Marvel & Disney Rights Case For Supreme Court To Decide Says Jack Kirby Estate |first=Dominic |last=Patten |date=April 2, 2014 |website=[[Deadline Hollywood]] |archive-url=https://web.archive.org/web/20140405054443/http://www.deadline.com/2014/04/jack-kirby-marvel-disney-lawsuit-supreme-court-captain-america-xmen-stan-lee/ |archive-date=April 5, 2014 |url-status=live}}</ref><ref>{{cite web |title=Kirby v. Marvel Characters, Inc. |url=https://www.scotusblog.com/case-files/cases/kirby-v-marvel-characters-incorporated/ |publisher=SCOTUSblog |url-status=live |archive-url=https://web.archive.org/web/20140727142823/http://www.scotusblog.com/case-files/cases/kirby-v-marvel-characters-incorporated/ |archive-date=July 27, 2014 }}</ref> but a settlement was reached on September 26, 2014, and the family requested that the petition be dismissed.<ref>{{cite web |url=https://deadline.com/2014/09/jack-kirby-marvel-settlement-lawsuit-supreme-court-hearing-841711/ |title=Marvel & Jack Kirby Heirs Settle Legal Battle Ahead Of Supreme Court Showdown |first=Dominic |last=Patten |date=September 26, 2014 |website=[[Deadline Hollywood]] |archive-url=https://web.archive.org/web/20140926190546/http://deadline.com/2014/09/jack-kirby-marvel-settlement-lawsuit-supreme-court-hearing-841711/ |archive-date=September 26, 2014 |url-status=live}}</ref>
+
+Marvel president of television, publishing and brand [[Dan Buckley]] was promoted to Marvel Entertainment president in January 2017 adding games, global brand management and the franchise groups to his current responsibilities.<ref name="thr0">{{cite news |last1=Kit |first1=Borys |title=Dan Buckley Named President of Marvel Entertainment |url=https://www.hollywoodreporter.com/heat-vision/dan-buckey-named-president-marvel-entertainment-965577 |access-date=January 30, 2017 |work=[[The Hollywood Reporter]] |date=January 18, 2017 |language=en |url-status=live |archive-url=https://web.archive.org/web/20170129230916/http://www.hollywoodreporter.com/heat-vision/dan-buckey-named-president-marvel-entertainment-965577 |archive-date=January 29, 2017 }}</ref> In October 2017, Ron Richards began working at Marvel Entertainment as vice president and Managing Editor of New Media.<ref name="nar">{{cite news |last1=Arrant |first1=Chris |title=Marvel Hires Ron Richards as VP/Managing Editor of New Media |url=https://www.newsarama.com/37332-marvel-hires-ron-richards-as-vp-managing-editor-of-new-media.html |access-date=December 12, 2017 |work=[[Newsarama]] |date=November 13, 2017 |language=en |url-status=dead |archive-url=https://web.archive.org/web/20171213084848/https://www.newsarama.com/37332-marvel-hires-ron-richards-as-vp-managing-editor-of-new-media.html |archive-date=December 13, 2017 }}</ref> Marvel New Media expanded into a new field with the development of a scripted podcast series, ''[[Wolverine: The Long Night]]'', announced on December 5, 2017.<ref name=vty>{{Cite web |url=https://variety.com/2017/digital/news/marvel-wolverine-podcast-the-long-night-1202631236/ |title=Marvel to Launch Wolverine Podcast 'The Long Night' |last=Rubin |first=Rebecca |date=December 5, 2017 |website=[[Variety (magazine)|Variety]] |access-date=December 5, 2017 |url-status=live |archive-url=https://web.archive.org/web/20171205204753/http://variety.com/2017/digital/news/marvel-wolverine-podcast-the-long-night-1202631236/ |archive-date=December 5, 2017 }}</ref> Marvel and [[SiriusXM]] announced on October 22, 2019, a multi-year deal for scripted and unscripted podcast series and themed live events.<ref name="npr">{{cite news |last1=Romo |first1=Vanessa |title=It's Superhero Time On Podcasts: Star-Lord And Black Widow To Step Up To The Mic |url=https://www.npr.org/2019/10/22/772355077/marvel-expands-its-universe-to-superhero-podcasts-on-siriusxm-and-pandora |access-date=December 11, 2019 |work=NPR.org |date=October 22, 2019 |language=en |archive-date=November 23, 2021 |archive-url=https://web.archive.org/web/20211123124633/https://www.npr.org/2019/10/22/772355077/marvel-expands-its-universe-to-superhero-podcasts-on-siriusxm-and-pandora |url-status=live }}</ref>
+
+Marvel Entertainment announced a new pre-school franchise, [[Marvel Super Hero Adventures]], in September 2017 consisting of a short-form [[Marvel Animation|animated series]] along with [[Marvel Press|publishing]] and merchandise during "Marvel Mania" October.<ref name="thr">{{cite news|last1=McMillan|first1=Graeme|title=Marvel Launches Multiplatform 'Super Hero Adventures' Preschooler Program (Exclusive)|url=https://www.hollywoodreporter.com/heat-vision/marvel-launches-super-hero-adventures-pre-schooler-program-1036197|access-date=February 17, 2018|work=[[The Hollywood Reporter]]|date=September 7, 2017|language=en|archive-date=July 3, 2018|archive-url=https://web.archive.org/web/20180703162244/https://www.hollywoodreporter.com/heat-vision/marvel-launches-super-hero-adventures-pre-schooler-program-1036197|url-status=live}}</ref><ref name="ksn">{{cite news|last1=Whyte|first1=Alexandra|title=Marvel swings into preschool content|url=https://kidscreen.com/2017/09/08/marvel-swings-into-preschool-content/|access-date=February 17, 2018|work=Kidscreen|publisher=Brunico Communications Ltd.|date=September 8, 2017|archive-date=October 24, 2020|archive-url=https://web.archive.org/web/20201024003307/https://kidscreen.com/2017/09/08/marvel-swings-into-preschool-content/|url-status=live}}</ref> On December 7, 2017, Marvel announced its ''[[Marvel Rising]]'' franchise focusing on new characters as youngsters starting with animation in 2018. Marvel Comics is expected to publish material for Marvel Rising, but delayed any announcement on their material.<ref>{{cite news |last1=McMillan |first1=Graeme |title=Marvel Launching Animated Property 'Marvel Rising' in 2018 |url=https://www.hollywoodreporter.com/heat-vision/marvel-launching-animated-property-marvel-rising-2018-1065463 |access-date=December 7, 2017 |work=[[The Hollywood Reporter]] |date=December 7, 2017 |language=en |url-status=live |archive-url=https://web.archive.org/web/20171207213351/https://www.hollywoodreporter.com/heat-vision/marvel-launching-animated-property-marvel-rising-2018-1065463 |archive-date=December 7, 2017 }}</ref>
+
+In October 2019, [[Marvel Studios]] head [[Kevin Feige]] was named Marvel's Chief Creative Officer, overseeing all the creative affairs within Marvel Entertainment in addition to Marvel Studios. Under the structure, Marvel Television and Marvel Family Entertainment (animation) moved to Marvel Studios, with Marvel Entertainment president Dan Buckley reporting to Feige.<ref name="VtyFeigeMarvelCCO">{{cite magazine | url = https://variety.com/2019/biz/news/kevin-feige-marvel-chief-creative-officer-1203371505/ | title = Kevin Feige Named Chief Creative Officer of Marvel | magazine = [[Variety (magazine)|Variety]] | date = October 15, 2019 | access-date = October 15, 2019 | first = Joe | last = Otterson | archive-date = November 23, 2021 | archive-url = https://web.archive.org/web/20211123060005/https://variety.com/2019/biz/news/kevin-feige-marvel-chief-creative-officer-1203371505/ | url-status = live }}</ref> With the December 2019 announcement of folding of Marvel Television into Marvel Studios came the dismissal of executives of vice president level and above in television and animation under Feige, plus the removal of Brian Crosby as creative director of Themed Entertainment for Marvel Entertainment.<ref>{{cite news |last1=Otterson |first1=Joe |title=Marvel to Shutter Television Division |url=https://variety.com/2019/tv/news/marvel-television-jeph-loeb-1203432211/ |access-date=December 11, 2019 |work=Variety |date=December 11, 2019 |language=en |archive-date=March 30, 2023 |archive-url=https://web.archive.org/web/20230330040229/https://variety.com/2019/tv/news/marvel-television-jeph-loeb-1203432211/ |url-status=live }}</ref>
+
+On March 29, 2023, Disney laid off Marvel Entertainment's chairman [[Isaac Perlmutter]] and the subsidiary's units were folded into Disney's other divisions.<ref name="NYTMarch2023" /><ref name="VarietyMarch2023" /> In April 2024, Marvel Entertainment experienced layoffs due to efficiencies from integrating the company into Marvel Studios and other Disney departments following the exit of Isaac Perlmutter in March 2023.<ref>{{cite web |last1=D'Alessandro |first1=Anthony |title=Marvel Makes Small Round Of Layoffs |url=https://deadline.com/2024/04/marvel-layoffs-1235886002/ |website=[[Deadline Hollywood]] |access-date=April 15, 2026 |archive-url=https://web.archive.org/web/20240415215410/https://deadline.com/2024/04/marvel-layoffs-1235886002/ |archive-date=April 15, 2024 |date=April 15, 2024 |url-status=live}}</ref> 
+
+== Units ==
+=== Final ===
+* Marvel Custom Solutions, customized comic books<ref>{{cite news |last=Kim |first=Susanna |title=Captain America Comic Pitches Skin Care Products |url=https://abcnews.com/blogs/business/2013/06/captain-america-comic-pitches-skin-care-products/ |access-date=June 8, 2013 |publisher=[[ABC News (United States)|ABC News]] |date=June 8, 2013 |archive-date=June 8, 2013 |archive-url=https://web.archive.org/web/20130608173032/http://abcnews.go.com/blogs/business/2013/06/captain-america-comic-pitches-skin-care-products/ |url-status=live }}</ref>
+* Marvel Brands, LLC
+* [[Marvel Unlimited]], digital reading service
+* [[Marvel Games]], the division used for video game promotion and licensing of Marvel intellectual properties to video game publishers, transferred to [[Disney Interactive]]
+* Cover Concepts, Inc.<ref name=awn0/>
+* Marvel Worldwide, Inc., publisher of [[Marvel Comics]]
+** [[Marvel Comics]], transferred to [[Disney Publishing Worldwide]]
+*** [[Marvel Knights]], standalone imprint
+*** [[Icon Comics]], defunct since 2017
+*** [[Infinite Comics]], defunct since 2017
+*** [[Timely Comics]], imprint
+*** [[Max (comics)|Marvel MAX]], adult-only imprint
+** [[Marvel Press]], imprint of Marvel Comics jointly published with [[Disney Books]]
+
+==== Intellectual property holding companies ====
+* Iron Works Productions LLC, movie rights subsidiary
+* Incredible Productions LLC (Delaware), movie rights subsidiary<ref name="rdd1" />
+* {{visible anchor|Marvel Characters, Inc.}}: subsidiary holding general rights of [[Lists of Marvel Comics characters|all Marvel Comics characters]]
+** MVL Rights, LLC: subsidiary holding Marvel Comics characters' movie rights (film slate contracted with MVL Film Finance LLC)<ref name="si8">{{cite web |url=http://www.secinfo.com/d122g8.v29k.htm |title=Form 8-K SEC File 1-13638 |access-date=May 7, 2008 |publisher=SEC Info, Fran Finnegan & Company |url-status=live |archive-url=https://web.archive.org/web/20120427064011/http://www.secinfo.com/d122g8.v29k.htm |archive-date=April 27, 2012 }}</ref><ref name="rdd">{{cite web |title=EXCLUSIVE LICENSE AGREEMENT BETWEEN MVL RIGHTS LLC AND MARVEL CHARACTERS, INC. |url=https://realdealdocs.com/agreements/license-agreement/EXCLUSIVE-LICENSE-AGREEMENT-BETWEEN-MVL-RIGHTS-LLC-AND-MARVEL-CHARACTERS-INC-232024/ |publisher=RealDealDocs |access-date=June 25, 2012 |url-status=live |archive-url=https://archive.today/20130606162140/http://agreements.realdealdocs.com/License-Agreement/EXCLUSIVE-LICENSE-AGREEMENT-BETWEEN-MVL-RIGHTS-LLC-AND-MARVEL-CHARACTERS-INC-232024/ |archive-date=June 6, 2013 }}</ref><!-- Not all movie rights for all characters: e.g. MVL Film Finance holds theatrical film rights to the twelve characters and supporting characters as collateral (as above) -->
+** MVL Film Finance LLC: holder of Marvel's Movie debt and theatrical film rights to the ten characters as collateral.
+* Marvel Characters B.V. (The Netherlands)
+* Marvel International Character Holdings LLC (Delaware)
+* Marvel Property, Inc. (Delaware) incorporated February 12, 1986<ref name="mrvp">{{cite web |url=http://edgar.secdatabase.com/1964/95013698000700/filing-main.htm |title=Marvel Entertainment Group, Form 10-K, Annual Report, Filing Date Apr 15, 1998 |publisher=secdatabase.com |access-date=May 13, 2018 |archive-date=July 22, 2021 |archive-url=https://web.archive.org/web/20210722054850/http://edgar.secdatabase.com/1964/95013698000700/filing-main.htm |url-status=live }}</ref> (formerly Marvel Entertainment Group, Inc.<ref name="rdd1">{{cite web |title=Marvel Entertainment FORM 8-K |url=https://realdealdocs.com/viewdocument.aspx?DocumentID=1200468&From=0 |publisher=RealDealDocs |access-date=June 25, 2012 |page=6 |date=September 29, 2006 |quote=Sec.3 (d) a {{Sic |hide=y|fully|-}}executed assignment agreement, in substantially the form of the Assignment Agreement dated as of August 30, 2005, by and among MEI, Marvel Entertainment Group, Inc. and MCI, assigning MEI's, Marvel Property, Inc.'s (formerly known as Marvel Entertainment Group, Inc.) and MVL Development LLC's rights in the Unencumbered Characters to MCI; |archive-date=February 5, 2023 |archive-url=https://web.archive.org/web/20230205210615/https://www.realdealdocs.com/viewdocument.aspx?DocumentID=1200468&From=0 }}</ref>)
+* Marvel Entertainment International Limited (United Kingdom)
+* Marvel Property, Inc. (Delaware)
+* Marvel Internet Productions LLC (Delaware)
+* Marvel Toys Limited (Hong Kong)
+* MRV, Inc. (Delaware)
+** Iron Works Productions LLC: subsidiary holding debt to finance the Iron Man films
+** Incredible Productions LLC (Delaware): subsidiary holding debt to finance the Incredible Hulk films
+** MVL Iron Works Productions Canada, Inc. (Province of Ontario)
+** MVL Incredible Productions Canada, Inc. (Province of Ontario)
+** Asgard Productions LLC (Delaware): subsidiary holding debt to finance the Thor films.
+** Green Guy Toons LLC (Delaware): subsidiary holding debt to finance the Hulk animated shows and animated films.
+** Squad Productions LLC (Delaware)
+
+==== Marvel New Media ====
+{{Infobox company
+| name                = Marvel New Media
+| logo                = 
+| type                = [[Division (business)|Division]]
+| industry            = 
+| fate                = 
+| predecessor         = 
+| successor           = 
+| founded             = <!-- if known: {{Start date and age|YYYY|MM|DD}} in city, state, country -->
+| founder             = 
+| defunct             = <!-- {{End date|YYYY|MM|DD}} -->
+| headquarters_location = New York City, United States
+| area_served         = 
+| key_people          = {{ubl|Ryan Penagos (Vice President and Creative Executive)|Lorraine Cink (Senior Creative Producer)}}
+| products            = {{flatlist|
+* [[Podcast]]s
+* Websites
+* [[Webcast]]}}
+| num_employees       = 
+| num_employees_year  = <!-- Year of num_employees data (if known) -->
+| parent              = [[Disney Interactive]]
+| website             = <!-- {{URL|example.com}} -->
+}}
+
+'''Marvel New Media''' (also called '''Marvel Digital''')<ref name="nar0"/> is a unit of the Walt Disney Company consisting of the company's website, web series,<ref name="nar"/> and podcast.<ref name=vty/> Digital shows under New Media are ''THWIP! The Big Marvel Show'', ''The Marvel Minute'', ''Marvel LIVE!'' and ''Marvel Top 10''.<ref name="nar0"/>
+
+In October 2017, Ron Richards began working at Marvel Entertainment as vice president and Managing Editor of New Media,<ref name="nar"/> while Marvel Digital freelance on-air host Lorraine Cink was hired as Senior Creative Producer.<ref name="nar0">{{cite news |last1=Arrant |first1=Chris |title=Hirings & Promotions At Marvel, Archie, Dynamite, Boom!, Avery Hill |url=https://www.newsarama.com/37175-hirings-promotions-at-marvel-archie-dynamite-boom-avery-hill.html |access-date=December 12, 2017 |work=[[Newsarama]] |publisher=Purch |date=October 31, 2017 |language=en |url-status=dead |archive-url=https://web.archive.org/web/20171213083800/https://www.newsarama.com/37175-hirings-promotions-at-marvel-archie-dynamite-boom-avery-hill.html |archive-date=December 13, 2017 }}</ref> Marvel New Media expanded into a new field with the development of a scripted podcast series, ''[[Wolverine: The Long Night]]'', announced on December 5, 2017.<ref name=vty/>
+
+On April 7, 2018, at the Chicago Comic and Entertainment Expo, Marvel New Media announced its new slate.<ref name="bi">{{cite news |last1=Clark |first1=Travis |title=An exec who helped start ESPN Films wants to use Marvel's digital content to tell real-world stories |url=https://www.businessinsider.com/marvel-new-media-announces-new-line-up-dan-silver-interview-2018-4 |access-date=May 2, 2019 |work=Business Insider |publisher=Insider Inc. |date=April 7, 2018 |archive-date=May 2, 2019 |archive-url=https://web.archive.org/web/20190502223545/https://www.businessinsider.com/marvel-new-media-announces-new-line-up-dan-silver-interview-2018-4 |url-status=live }}</ref> Marvel named Shane Rahmani as senior vice president and general manager of new media in March 2019.<ref>{{cite news |last1=Low |first1=Elaine |title=Marvel Entertainment Taps Shane Rahmani as New Media Senior VP |url=https://variety.com/2019/tv/news/marvel-entertainment-shane-rahmani-new-media-svp-1203155691/ |access-date=May 2, 2019 |work=Variety |date=March 5, 2019 |language=en |archive-date=June 9, 2019 |archive-url=https://web.archive.org/web/20190609000645/https://variety.com/2019/tv/news/marvel-entertainment-shane-rahmani-new-media-svp-1203155691/ |url-status=live }}</ref> On April 10, 2019, a slate of 10 unscripted series including two from Marvel New Media was revealed for [[Disney+]].<ref name="hwr">{{cite news |last1=Goldberg |first1=Lesley |title=Disney+ Unveils Robust Unscripted Slate Featuring Pair of Marvel Docuseries |url=https://www.hollywoodreporter.com/live-feed/disney-unveils-robust-unscripted-slate-featuring-pair-marvel-docuseries-1200876 |access-date=August 2, 2019 |work=[[The Hollywood Reporter]] |date=April 10, 2019 |language=en |archive-date=May 13, 2019 |archive-url=https://web.archive.org/web/20190513180147/https://www.hollywoodreporter.com/live-feed/disney-unveils-robust-unscripted-slate-featuring-pair-marvel-docuseries-1200876 |url-status=live }}</ref> After Rahmani left for [[Google]], podcast host Ryan Penagos became vice president and creative executive for the organization.<ref name="Penagos">{{Cite AV media |publisher=4GQTV |title=Interview with Marvel's Ryan Penagos |url=https://www.youtube.com/watch?v=8ab20ICPlxc |date=April 24, 2021 |via=YouTube |access-date=July 2, 2022 |archive-date=July 2, 2022 |archive-url=https://web.archive.org/web/20220702112513/https://www.youtube.com/watch?v=8ab20ICPlxc&gl=US&hl=en |url-status=live }}</ref>
+
+Marvel and [[SiriusXM]] announced on October 22, 2019, a multi-year deal for multiple scripted and unscripted podcast series for 2020 debuts. The first four scripted series feature Black Widow, Hawkeye, Star-Lord, and Wolverine, which is planned to lead to a fifth series featuring all four characters.<ref name="npr"/> The slate's unscripted podcasts would consist of talk shows, Marvel's history via a modern-day pop cultural view, and popular Marvel franchises-focused podcasts.<ref>{{cite news |last1=Spangler |first1=Todd |title=Marvel Creating 'Substantial' Number of Exclusive Podcasts for SiriusXM |url=https://variety.com/2019/digital/news/marvel-podcasts-siriusxm-pandora-exclusive-1203378901/ |access-date=December 11, 2019 |work=Variety |date=October 22, 2019 |language=en |archive-date=October 23, 2019 |archive-url=https://web.archive.org/web/20191023124654/https://variety.com/2019/digital/news/marvel-podcasts-siriusxm-pandora-exclusive-1203378901/ |url-status=live }}</ref>
+
+In early 2023, as part of cost-cutting moves by its parent company Disney, the in-house audio production unit responsible for Marvel podcasts was cut from six to three people. The move also marked the end of the co-production agreement with SiriusXM, making ''Wastelanders'' the final series produced under the partnership.<ref>{{Cite web |last=Khalid |first=Amrita |date=2023-08-01 |title=Marvel cuts in-house podcast team in half amidst Disney layoffs |url=https://www.theverge.com/2023/8/1/23815914/marvel-podcast-layoffs-disney-abc-espn-national-geographic |access-date=2023-12-31 |website=The Verge |archive-date=January 1, 2024 |archive-url=https://web.archive.org/web/20240101013131/https://www.theverge.com/2023/8/1/23815914/marvel-podcast-layoffs-disney-abc-espn-national-geographic |url-status=live }}</ref>
+
+===== Webcasts =====
+*''Earth's Mightiest Show'' (March 2018–) A weekly variety web series focusing on fandom and Marvel culture<ref name="bi" />
+*''Eat the Universe''<ref name="bi" />
+*''Marvel LIVE!''<ref name="nar0"/>
+*''The Marvel Minute''<ref name="nar0"/>
+*''Marvel Top 10'' (2017–)<ref name="nar0"/>
+*''[[Hero Project|Marvel's Hero Project]] '' (November 12, 2019 – March 20, 2020) produced with Maggievision Productions for Disney+; documents youngsters affecting their local communities<ref name="hwr"/>
+*''[[Marvel's 616]]'' (November 20, 2020) produced with Supper Club for Disney+; anthology documentary series features the intersection between Marvel's stories, characters, and creators and the real world<ref name="hwr"/>
+*''[[Marvel's Storyboards]]'' (July 23, 2020 – December 15, 2020) produced with BFD Productions; hosted by [[Joe Quesada]], Marvel Entertainment's then-creative director, where he interviews guests from various backgrounds to get to know their story with an expected around a dozen 10 to 15 minutes long episodes.<ref>{{cite news |last1=McLauchlin |first1=Jim |title=Storyboards, Marvel's Parts Unknown, Is Coming to Disney+ |url=https://www.wired.com/story/marvel-storyboards-disney-plus/ |access-date=August 28, 2019 |magazine=Wired |date=July 15, 2019 |language=en |archive-date=July 15, 2019 |archive-url=https://web.archive.org/web/20190715204527/https://www.wired.com/story/marvel-storyboards-disney-plus/ |url-status=live }}</ref>
+*''This Week in Marvel'' (relaunch)<ref name="bi"/>
+*''THWIP! The Big Marvel Show''<ref name="nar0"/>
+*''Women of Marvel''  (June 2014–?; relaunched February 2018–) a female point of view of the comic industry<ref name="bi" />
+
+===== Documentary =====
+* ''[[Marvel's Behind the Mask]]'' (February 12, 2021), documentary special produced with Tarmac Creative for Disney+.<ref name="BehindtheMask">{{Cite web |last=<!--Marvel--> |date=January 19, 2021 |title='Marvel's Behind the Mask' Documentary Coming to Disney+ |url=https://www.marvel.com/articles/tv-shows/marvel-s-behind-the-mask-documentary-coming-to-disney |url-status=live |archive-url=https://web.archive.org/web/20210119201755/https://www.marvel.com/articles/tv-shows/marvel-s-behind-the-mask-documentary-coming-to-disney |archive-date=January 19, 2021 |access-date=May 31, 2022 |website=[[Marvel.com]]}}</ref>
+
+===== Podcasts =====
+====== Interview or unscripted ======
+{| class="wikitable sortable plainrowheaders" style="text-align: left"
+|-
+! Title 
+! Seasons
+! Episodes
+! Original airing
+! Production company
+! Ref.
+|-
+| ''Women of Marvel'' 
+| align="center"| 1
+| align="center"| 286
+| align="center"| 2014
+| rowspan=2 | [[#Marvel New Media|Marvel New Media]]
+| align="center"|<ref name="variety2021119">{{cite news|title=SiriusXM Punches Up Podcast Push With Lineup Including Exclusive Marvel Shows|last=Spangler|first=Todd|date=November 19, 2020|work=Variety|url=https://variety.com/2020/digital/news/siriusxm-podcasts-marvel-exclusive-shows-1234835565/|access-date=June 8, 2021|archive-date=June 8, 2021|archive-url=https://web.archive.org/web/20210608193133/https://variety.com/2020/digital/news/siriusxm-podcasts-marvel-exclusive-shows-1234835565/|url-status=live}}</ref>
+|-
+| ''[[Marvel's Voices]]'' 
+| align="center"| 5
+| align="center"| 89
+| align="center"| 2018
+| align="center"|<ref name="bi" />
+|-
+| ''Marvel's Declassified''
+| align="center"| 1
+| align="center"| 12
+| align="center"| 2020
+| rowspan=3 | Marvel New Media / [[SiriusXM]]
+| align="center"|<ref name="engadget20201120">{{cite news|title=SiriusXM's podcast push brings original shows to its app|last=Rawler|first=R.|date=November 20, 2020|work=Engadget|url=https://www.engadget.com/sirius-xm-marvel-wastelanders-034501057.html|access-date=June 8, 2021|archive-date=June 8, 2021|archive-url=https://web.archive.org/web/20210608193133/https://www.engadget.com/sirius-xm-marvel-wastelanders-034501057.html|url-status=live}}</ref>
+|-
+| ''Marvel/Method''
+| align="center"| 1
+| align="center"| 8
+| align="center"| 2021
+| align="center"|<ref name="engadget20201120" />
+|-
+| ''The History of Marvel Comics: Black Panther''
+| align="center"| 1
+| align="center"| 6
+| align="center"| 2022
+| align="center"|<ref>{{Cite news |last=Seoul-Oh |first=Ron |date=January 31, 2022 |title=Marvel and SiriusXM Releasing Documentary Podcast Exploring the History of Black Panther |work=POC Culture |url=https://pocculture.com/marvel-and-siriusxm-releasing-documentary-podcast-exploring-the-history-of-black-panther/ |access-date=September 27, 2022 |archive-date=September 27, 2022 |archive-url=https://web.archive.org/web/20220927133246/https://pocculture.com/marvel-and-siriusxm-releasing-documentary-podcast-exploring-the-history-of-black-panther/ |url-status=live }}</ref><ref>{{Cite web |title=The History of Marvel Comics: Black Panther |url=https://podcasts.apple.com/us/podcast/the-history-of-marvel-comics-black-panther/id1606964772 |access-date=September 27, 2022 |website=Apple Podcasts |date=March 28, 2022 |archive-date=September 27, 2022 |archive-url=https://web.archive.org/web/20220927133247/https://podcasts.apple.com/us/podcast/the-history-of-marvel-comics-black-panther/id1606964772 |url-status=live }}</ref>
+|-
+| ''{{visible anchor|The Official Marvel Podcast}}''
+| align="center" | 1
+| align="center" | 21
+| align="center" | 2024
+| {{N/A}}
+| align="center" | <ref>{{Cite web |website=[[Apple Podcasts]] |title=The Official Marvel Podcast |url=https://podcasts.apple.com/us/podcast/the-official-marvel-podcast/id1751987465 |url-status=live |archive-url=https://web.archive.org/web/20241113063425/https://podcasts.apple.com/us/podcast/the-official-marvel-podcast/id1751987465 |archive-date=November 13, 2024 |access-date=November 13, 2024}}</ref><ref>{{Cite web |last=Coggan |first=Devan |date=June 26, 2024 |title=Kevin Feige Teases 'The Fantastic Four' on the First Episode of 'The Official Marvel Podcast' |url=https://www.marvel.com/articles/podcasts/the-official-marvel-podcast-kevin-feige-teases-fantastic-four |url-status=live |archive-url=https://web.archive.org/web/20240627010701/https://www.marvel.com/articles/podcasts/the-official-marvel-podcast-kevin-feige-teases-fantastic-four |archive-date=June 27, 2024 |access-date=November 13, 2024 |website=Marvel.com}}</ref>
+|}
+
+====== Drama ======
+{| class="wikitable sortable plainrowheaders" style="text-align: left"
+|-
+! Title 
+! Seasons
+! Episodes
+! Original airing
+! Production company
+! Ref.
+|-
+| ''[[Wolverine (podcast)|Wolverine: The Long Night]]'' 
+| align="center"| 1
+| align="center"| 10
+| align="center"| 2018
+| rowspan=3| [[#Marvel New Media|Marvel New Media]] / [[Stitcher Radio|Stitcher]]
+| rowspan=2 align="center"|<ref name=vty/><ref name="thr2">{{cite news |last1=McMillan |first1=Graeme |title=Marvel and Stitcher Partner for 'Marvels' Podcast |url=https://www.hollywoodreporter.com/heat-vision/marvel-stitcher-partner-marvels-podcast-1231661 |access-date=August 16, 2019 |work=[[The Hollywood Reporter]] |date=August 14, 2019 |language=en |archive-date=August 15, 2019 |archive-url=https://web.archive.org/web/20190815030602/https://www.hollywoodreporter.com/heat-vision/marvel-stitcher-partner-marvels-podcast-1231661 |url-status=live }}</ref>
+|-
+| ''[[Wolverine (podcast)|Wolverine: The Lost Trail]]'' 
+| align="center"| 1
+| align="center"| 10
+| rowspan=2 align="center"| 2019
+|-
+| ''[[Marvels#Podcast|Marvels]]'' 
+| align="center"| 1
+| align="center"| 10
+| align="center"|<ref name="thr"/>
+|-
+| ''[[Wolverine (podcast)#Wolverine: La Larga Noche|Wolverine: La Larga Noche]]''
+| align="center"| 1
+| align="center"| 10
+| rowspan=3 align="center"| 2021
+| rowspan=8| Marvel New Media / [[SiriusXM]]
+| align="center"|<ref>{{Cite news|title=Marvel launches Spanish language podcast 'Marvel's Wolverine: La Larga Noche'|last=Brooke|work=AIPT|first=David|date=September 21, 2021|url=https://aiptcomics.com/2021/09/21/marvel-spanish-podcast-wolverine-la-larga-noche/|access-date=September 21, 2021|archive-date=September 21, 2021|archive-url=https://web.archive.org/web/20210921205716/https://aiptcomics.com/2021/09/21/marvel-spanish-podcast-wolverine-la-larga-noche/|url-status=live}}</ref>
+|-
+| ''[[Marvel's Wastelanders|Marvel's Wastelanders: Star-Lord]]'' 
+| align="center"| 1
+| align="center"| 10
+| rowspan=3 align="center"|<ref name="npr"/><ref name="Valnet Inc">{{cite web |last1=Schorin |first1=PJ |title=Marvel's Wastelanders Trailer Introduces Old Man Star-Lord & Older Rocket |url=https://screenrant.com/marvel-wastelanders-trailer-old-man-star-lord-rocket/ |website=[[Screen Rant]] |publisher=Valnet Inc. |access-date=May 19, 2021 |date=May 18, 2021 |archive-date=May 18, 2021 |archive-url=https://web.archive.org/web/20210518234239/https://screenrant.com/marvel-wastelanders-trailer-old-man-star-lord-rocket/ |url-status=live }}</ref><ref name="cbr.com">{{cite web |last1=Adams |first1=Tim |title=Marvel's Avengers of the Wastelands Return in SiriusXM Audio Series |url=https://www.cbr.com/marvel-avengers-wastelanders-siriusxm-series/ |website=[[Comic Book Resources]] |publisher=Valnet Inc. |access-date=May 19, 2021 |date=November 19, 2020 |archive-date=May 19, 2021 |archive-url=https://web.archive.org/web/20210519194758/https://www.cbr.com/marvel-avengers-wastelanders-siriusxm-series/ |url-status=live }}</ref><ref name="Spangler">{{Cite web |last=Spangler |first=Todd |date=September 21, 2021 |title=Marvel Podcast Subscriptions Launch Exclusively on Apple Podcasts |url=https://variety.com/2021/digital/news/marvel-podcasts-unlimited-pricing-apple-podcasts-siriusxm-1235070242/ |access-date=September 22, 2021 |website=Variety |language=en-US |archive-date=September 22, 2021 |archive-url=https://web.archive.org/web/20210922075227/https://variety.com/2021/digital/news/marvel-podcasts-unlimited-pricing-apple-podcasts-siriusxm-1235070242/ |url-status=live }}</ref>
+|-
+| ''[[Marvel's Wastelanders|Marvel's Wastelanders: Hawkeye]]'' 
+| align="center"| 1
+| align="center"| 10
+|-! colspan=7| Ordered
+|-
+| ''[[Marvel's Wastelanders|Marvel's Wastelanders: Black Widow]]'' 
+| align="center"| 1
+| align="center"| 10
+| rowspan = 5 align="center"| 2022
+|-
+| [[The Unbeatable Squirrel Girl|''Marvel's Squirrel Girl: The Unbeatable Radio Show!'']]
+| align="center"| 1
+| align="center"| 6
+| align="center"|<ref>{{cite web |last1=Maas |first1=Jennifer |title=Marvel Launches 'Squirrel Girl' Scripted Podcast From Writer Ryan North (EXCLUSIVE) |url=https://variety.com/2022/digital/news/squirrel-girl-podcast-marvel-siriusxm-1235228417/ |website=[[Variety (magazine)|Variety]] |access-date=April 18, 2022 |date=April 18, 2022 |archive-date=April 18, 2022 |archive-url=https://web.archive.org/web/20220418130113/https://variety.com/2022/digital/news/squirrel-girl-podcast-marvel-siriusxm-1235228417/ |url-status=live }}</ref>
+|-
+| ''[[Marvel's Wastelanders|Marvel's Wastelanders: Wolverine]]'' 
+| align="center"| 1
+| align="center"| 10
+| rowspan=2 align="center"|<ref name="npr"/><ref name="Valnet Inc"/><ref name="cbr.com"/><ref name="Spangler"/>
+|-
+| ''[[Marvel's Wastelanders|Marvel's Wastelanders: Doom]]'' 
+| align="center"| 1
+| align="center"| 10
+|-
+| ''[[Marvel's Wastelanders]]'' 
+| align="center"| 1
+| align="center"| 10
+| align="center"|<ref name="CBR20221205">{{Cite news |last=Schreur |first=Brandon |date=December 5, 2022 |title=Doctor Doom's Goddaughter Finally Goes Full-Villain in Marvel's Wastelanders |language=en-US |work=[[Comic Book Resources]] |url=https://www.cbr.com/doctor-doom-goddaughter-valeria-richards-fantastic-four-villain-wastelanders/ |access-date=December 6, 2022 |archive-date=December 6, 2022 |archive-url=https://web.archive.org/web/20221206011325/https://www.cbr.com/doctor-doom-goddaughter-valeria-richards-fantastic-four-villain-wastelanders/ |url-status=live }}</ref>
+|}
+
+=== Former ===
+{{div col|colwidth=22em}}
+* [[Marvel Toys]], formerly "Toy Biz" (1984–2007)
+* Marvel Merchandising department/[[Heroes World Distribution]] Co. (early 1970s–1975/1994–1996)
+* [[Malibu Comics]] (1994–1997)
+* [[Marvel Books]] division (c.1985)<ref>{{cite news |last=Schmuckler |first=Eric |title=Clash of the Comic Book Giants |url=http://jimshooter.com/2011/09/hijack.html/ |access-date=September 28, 2011 |newspaper=New York City Business |date=February 11–22, 1985 |location=New York, NY |page=28 |url-status=live |archive-url=https://web.archive.org/web/20110930042101/http://www.jimshooter.com/2011/09/hijack.html |archive-date=September 30, 2011 }}</ref>
+* [[Marvel UK|Marvel Comics Ltd.]] (1972–1995; UK subsidiary)<ref>{{cite news |url=https://www.latimes.com/archives/la-xpm-1986-11-21-fi-14794-story.html |title=Cadence Selling Comic-Book, Animation Unit: New World Pictures to Acquire Marvel |work=[[Los Angeles Times]] |date=November 21, 1986 |first=Bruce |last=Keppel |access-date=November 5, 2011 |archive-url=https://web.archive.org/web/20111106004236/http://articles.latimes.com/1986-11-21/business/fi-14794_1_marvel-comics-group |archive-date=November 6, 2011 |url-status=live}}</ref>
+* [[Marvel Studios]], LLC (1996–2015), formerly [[Marvel Studios#Marvel Films (1993-1996)|Marvel Films]] (1993–1996), a film and television production company; now a subsidiary of [[Walt Disney Studios (division)|The Walt Disney Studios]]<ref>{{cite news |url=https://www.hollywoodreporter.com/news/marvel-shake-up-film-chief-819205 |title=Marvel Shake-Up: Film Chief Kevin Feige Breaks Free of CEO Ike Perlmutter (Exclusive) |last1=Masters |first1=Kim |last2=Belloni |first2=Matthew |work=[[The Hollywood Reporter]]  |date=August 31, 2015 |access-date=August 31, 2015 |url-status=live |archive-url=https://web.archive.org/web/20150903181746/http://www.hollywoodreporter.com/news/marvel-shake-up-film-chief-819205 |archive-date=September 3, 2015 }}</ref>
+** Marvel Films Animation – animation subdivision (1994–1997)
+** Marvel Film Productions LLC (Delaware)
+** MVL Development LLC (Delaware) rights subsidiary
+* [[Marvel Television]], Inc. (2010–2019) now a division of Marvel Studios.
+** [[Marvel Animation]], LLC. (2008–2020) Subsidiary charged with oversight of Marvel's animation productions.<ref>{{cite web|url=http://news.awn.com/index.php?ltype=search&range=all&search=Eric+Rollman&newsitem_no=23001|title=Marvel Promotes Eric Rollman To President, Marvel Animation|last=Moody|first=Annemarie|date=April 21, 2008|publisher=Animation World Network|archive-url=https://web.archive.org/web/20111106001408/http://www.awn.com/news/people/marvel-promotes-eric-rollman-president-marvel-animation|archive-date=November 6, 2011|access-date=May 6, 2008}}</ref><ref>[https://appext20.dos.ny.gov/corp_public/CORPSEARCH.ENTITY_INFORMATION?p_nameid=4049337&p_corpid=4045126&p_entity_name=%4D%61%72%76%65%6C%20%41%6E%69%6D%61%74%69%6F%6E&p_name_type=%41&p_search_type=%42%45%47%49%4E%53&p_srch_results_page=0 Marvel Animation] {{webarchive|url=https://web.archive.org/web/20150402215405/http://appext20.dos.ny.gov/corp_public/CORPSEARCH.ENTITY_INFORMATION?p_nameid=4049337&p_corpid=4045126&p_entity_name=Marvel%20Animation&p_name_type=A&p_search_type=BEGINS&p_srch_results_page=0|date=April 2, 2015}} Entity Information. Corporation & Business Entity Database. Division of Corporations, State Records and Uniform Commercial Code. New York State Department of State. Retrieved November 11, 2013.</ref>
+*** MLG Productions (2006–2011), Marvel & Lionsgate's subsidiary group for [[Marvel Animated Features]]<ref>{{cite news|url=https://www.awn.com/news/ratatouille-cooks-most-annie-nominations|title=Ratatouille Cooks Up Most Annie Nominations|last=DeMott|first=Rick|date=December 3, 2007|access-date=March 29, 2011|url-status=live|archive-url=https://web.archive.org/web/20111105234554/http://www.awn.com/news/awards/ratatouille-cooks-most-annie-nominations|archive-date=November 5, 2011|publisher=Animation World Network}}</ref><ref>{{cite web|url=http://www.comicscontinuum.com/stories/0701/23/marvelanimation.htm|title=Marvel Animation: The Future|date=January 23, 2007|publisher=ComicsContinuum.com|url-status=live|archive-url=https://web.archive.org/web/20110929115102/http://www.comicscontinuum.com/stories/0701/23/marvelanimation.htm|archive-date=September 29, 2011|access-date=May 18, 2011}}</ref>
+*** Marvel Animation Studios (2012–2020)
+* Marvel Mania Restaurant (Marvel Restaurant Venture Corp.)
+* Marvel Enterprise division
+** Marvel Interactive
+*** Online Entertainment (Marvel Zone)
+*** Software Publishing
+** [[Fleer Corporation]]
+*** [[Panini (stickers)|Panini Group]]: Italian sticker manufacturer
+** [[SkyBox International]]
+* [[Marvel Music#Mighty Group|Marvel Music Groups]]<!--plural per SEC Info here--> (1981–1989) music publishing subsidiary<ref name="hbeam">{{cite news |title=New World Entertainment Inc. Completes Sale of Marvel for $82.5 Million; Company Begins 1989 With Busy Schedule and Further Debt Reduction |url=http://www.highbeam.com/doc/1G1-7273481.html?key=01-42160D517E1F166E100E0A1E4A275E3F3C44390F7678700E720E0A60651A617F133D |access-date=October 4, 2011 |agency=PR Newswire |date=January 25, 1989 }}{{dead link|date=February 2019|bot=medic}}{{cbignore|bot=medic}}</ref><ref name="nwcg-sec">{{cite web |url=http://www.secinfo.com/dsvrt.81Cc.d.htm |title=NWCG [New World Communications Group] Holdings Corp. Form 10-K405 |access-date=November 5, 2011 |publisher=SEC Info, Fran Finnegan & Company |url-status=live |archive-url=https://web.archive.org/web/20120516091719/http://www.secinfo.com/dsvrt.81Cc.d.htm |archive-date=May 16, 2012 }}</ref>
+* [[Marvel Productions]] (1981–1989)<ref name="nyt1" />
+* [[Marvel Music#Mighty Group|Mighty Marvel Music Corporation]]<!--Corporation per SEC Info here--> (1981–1989) music publishing subsidiary<ref name="hbeam" /><ref name="nwcg-sec" />
+* Spider-Man Merchandising, L.P. (2001–2013) A joint venture of Marvel and [[Sony Pictures|Sony Pictures Consumer Products Inc.]] that owned the rights to Spider-Man movie related licensed products.
+* Welsh Publishing Group: children's magazine publisher
+{{div col end}}
+
+== Executives ==
+=== Chairmen ===
+* [[Ronald Perelman|Ronald O. Perelman]] (January 6, 1989 – October 23, 1996)<ref name="U.S. Securities and Exchange Commission">{{cite web | title=MARVEL ENTERTAINMENT GROUP, INC. ANNUAL REPORT (1996) –  DIRECTORS AND EXECUTIVE OFFICERS OF THE REGISTRANT  | website=[[U.S. Securities and Exchange Commission]] | date=1996-12-31 | url=https://www.sec.gov/Archives/edgar/data/874808/0000950136-97-000653.txt | access-date=2025-07-27}}</ref>
+* [[Scott Sassa|Scott M. Sassa]] (October 23, 1996 – June 20, 1997)<ref name="U.S. Securities and Exchange Commission"/>
+* [[Morton E. Handel]] (October 1, 1998 – December 31, 2009)
+* [[Isaac Perlmutter]] (April 1993 – March 1995; January 1, 2017 – March 29, 2023)<ref name="VarietyMarch2023">{{cite web |last=Vary |first=Adam B. |title=Disney Absorbs Marvel Entertainment Amid Layoffs, Dismisses Chairman Ike Perlmutter |url=https://variety.com/2023/film/news/disney-marvel-entertainment-ike-perlmutter-layoffs-1235567927/ |website=[[Variety (magazine)|Variety]] |date=March 29, 2023 |access-date=March 29, 2023 |archive-date=March 29, 2023 |archive-url=https://web.archive.org/web/20230329174551/https://variety.com/2023/film/news/disney-marvel-entertainment-ike-perlmutter-layoffs-1235567927/ |url-status=live }}</ref>
+
+=== Vice Chairmen ===
+* [[Terry Stewart]] (March 1995 – December 1995)
+* [[Isaac Perlmutter]] (November 30, 2001 – December 31, 2009)
+* [[Peter Cuneo]] (June 17, 2003 – December 31, 2009)
+
+=== CEOs ===
+* [[William C. Bevins Jr.]] (1991 – October 23, 1996)<ref name="U.S. Securities and Exchange Commission"/>
+* [[Scott Sassa|Scott M. Sassa]] (October 23, 1996 – June 20, 1997)<ref name="U.S. Securities and Exchange Commission"/><ref name=chacb>{{cite book |title=A Complete History of American Comic Books |last=Rhoades |first=Shirrel |year=2008 |publisher=Peter Lang Publishing |location=New York City |isbn=978-1-4331-0107-6 |pages=X–XI |url=https://books.google.com/books?id=O16BXbITZwEC&q=A%20complete%20history%20of%20American%20comic%20books&pg=PP1 |access-date=March 18, 2011 |url-status=live |archive-url=https://web.archive.org/web/20130527212448/http://books.google.com/books?id=O16BXbITZwEC&lpg=PP1&dq=A%20complete%20history%20of%20American%20comic%20books&pg=PP1 |archive-date=May 27, 2013 }}</ref><ref>{{cite web |url=https://sassa.com/ |title=Scott Sassa &#124; Official Website |access-date=July 27, 2017 |url-status=live |archive-url=https://web.archive.org/web/20160820211212/https://sassa.com/ |archive-date=August 20, 2016 }}</ref>
+* Joseph Calamari (June 23, 1997 – October 1, 1998)<ref>{{Cite web|url=http://edgar.secdatabase.com/1964/95013698000700/filing-main.htm|title=MARVEL ENTERTAINMENT GROUP INC (Form Type: 10-K, Filing Date: 04/16/1998)|website=edgar.secdatabase.com|access-date=May 13, 2018|archive-date=July 22, 2021|archive-url=https://web.archive.org/web/20210722054850/http://edgar.secdatabase.com/1964/95013698000700/filing-main.htm|url-status=live}}</ref>
+* Joseph Ahearn (October 1, 1998 – November 25, 1998)<ref>{{cite press release |title=Marvel Enterprises Announces New Board of Directors and Search for New CEO. |url=https://www.thefreelibrary.com/Marvel+Enterprises+Announces+New+Board+of+Directors+and+Search+for...-a053084801 |publisher=Marvel Entertainment Group |access-date=April 13, 2011 |archive-date=October 23, 2012 |archive-url=https://web.archive.org/web/20121023170936/http://www.thefreelibrary.com/Marvel+Enterprises+Announces+New+Board+of+Directors+and+Search+for...-a053084801 }}</ref>
+* [[Eric Ellenbogen]] (November 25, 1998 – July 20, 1999)<ref>{{cite news |url=https://money.cnn.com/1998/11/24/companies/marvel/ |title=Marvel gets new CEO |access-date=April 13, 2011 |newspaper=Money |date=November 24, 1998 |url-status=dead |archive-url=https://web.archive.org/web/20121022045245/http://money.cnn.com/1998/11/24/companies/marvel/ |archive-date=October 22, 2012 }}</ref>
+* [[Peter Cuneo|F. Peter Cuneo]] (July 20, 1999 – December 31, 2002)
+* Allen S. Lipson (January 1, 2003 – December 31, 2004)<ref>{{cite news |title=Marvel Enterprises Names New CEO |url=https://www.latimes.com/archives/la-xpm-2002-sep-17-fi-entbriefs17.1-story.html |access-date=April 12, 2011 |date=September 17, 2002 |agency=Bloomberg News |archive-date=April 13, 2012 |archive-url=https://web.archive.org/web/20120413155506/http://articles.latimes.com/2002/sep/17/business/fi-entbriefs17.1 |url-status=live }}</ref><ref name=cbr2>{{cite news |url=https://www.comicbookresources.com/news/newsitem.cgi?id=4310 |title=Isaac Perlmutter New CEO Marvel Enterprises |website=[[Comic Book Resources]] |first=Jonah |last=Weiland |date=October 15, 2004 |access-date=March 18, 2008 |archive-url=https://web.archive.org/web/20060322223335/http://www.comicbookresources.com/news/newsitem.cgi?id=4310 |archive-date=March 22, 2006}}</ref>
+; Office of the Chief Executive
+* [[Isaac Perlmutter]] (January 1, 2005 – December 31, 2016)<ref name=cbr2/><ref name="Hollywood Reporter">{{cite news |first1=Eriq |last1=Gardner |url=https://www.hollywoodreporter.com/thr-esq/marvels-ike-perlmutter-a-trump-friend-hopes-homeland-security-helped-solve-bizarre-mystery-1008074 |title=Marvel's Ike Perlmutter, a Trump Friend, Hopes Homeland Security Helped Solve Bizarre Mystery |date=May 30, 2017 |work=[[The Hollywood Reporter]] |access-date=May 30, 2017 |url-status=live |archive-url=https://web.archive.org/web/20170530164704/http://www.hollywoodreporter.com/thr-esq/marvels-ike-perlmutter-a-trump-friend-hopes-homeland-security-helped-solve-bizarre-mystery-1008074 |archive-date=May 30, 2017 }}</ref><ref>{{Cite news |url=https://www.newsarama.com/35436-marvel-s-ike-perlmutter-transitions-from-ceo-to-new-position.html |title=Marvel Entertainment CEO IKE PERLMUTTER Gets New Title |work=[[Newsarama]] |access-date=February 9, 2018 |language=en |url-status=dead |archive-url=https://web.archive.org/web/20180210002906/https://www.newsarama.com/35436-marvel-s-ike-perlmutter-transitions-from-ceo-to-new-position.html |archive-date=February 10, 2018 }}</ref>
+* Executive Vice Presidents:
+** Alan Fine (April 2009 – ?<ref name=icv/>)
+** [[John Turitzin]] (September 2006<ref name=ab>{{cite web |last=Szalai |first=Georg |title=Marvel GC Upped to Shared Executive Post |url=https://www.allbusiness.com/services/legal-services/4465864-1.html |publisher=AllBusiness.com |access-date=May 3, 2011}}</ref> – March 29, 2023<ref name="VarietyMarch2023" />)
+** [[David Maisel]] (September 2006<ref name=ab/> – December 31, 2009<ref>{{cite web |title=Marvel Studios' David Maisel to step down after Disney deal |url=https://www.latimes.com/archives/blogs/company-town-blog/story/2009-12-07/marvel-studios-david-maisel-to-step-down-after-disney-deal |work=Los Angeles Times |access-date=May 10, 2011 |date=December 7, 2009 |url-status=live |archive-url=https://web.archive.org/web/20110201073856/http://latimesblogs.latimes.com/entertainmentnewsbuzz/2009/12/marvel-studios-david-maisel-to-step-down-afer-disney-deal-walks-away-with-huge-payday.html |archive-date=February 1, 2011 }}</ref>)
+
+=== Presidents ===
+* [[Stan Lee]] (1972–1973)<ref name=Ronin>{{cite book |last=Ro |first=Ronin |title=Tales to Astonish: Jack Kirby, Stan Lee and the American Comic Book Revolution |year=2004 |publisher=Bloomsbury |url=https://books.google.com/books?id=CFhbqswztWkC&q=Sheldon+Feinberg+Cadence+Industries&pg=PA179 |isbn=978-1-58234-566-6 |url-status=live |archive-url=https://web.archive.org/web/20170207220957/https://books.google.com/books?id=CFhbqswztWkC&lpg=PA179&dq=Sheldon%20Feinberg%20Cadence%20Industries&pg=PA179#v=onepage&q=Sheldon%20Feinberg%20Cadence%20Industries&f=false |archive-date=February 7, 2017 }}</ref><ref name="autobio">Lee, Stan, and Mair, George. ''Excelsior!: The Amazing Life of Stan Lee'' (Fireside, 2002), p.5. {{ISBN|0-684-87305-2}}</ref>
+* Al Landau (1973–1975)
+* [[Jim Galton]] (1975–1991)<ref>{{cite news |last=Foerster |first=Jonathan |title=Business Monday: Marvel Comics' miracle man set up business' success |url=https://www.naplesnews.com/news/2010/may/30/business-monday-marvel-comics-miracle-man-set-busi/ |access-date=August 31, 2011 |newspaper=[[Naples Daily News]] |location=Naples, Florida |date=May 30, 2010 |url-status=live |archive-url=https://web.archive.org/web/20110606161117/http://www.naplesnews.com/news/2010/may/30/business-monday-marvel-comics-miracle-man-set-busi/ |archive-date=June 6, 2011 }}</ref>
+* Terry Stewart (1992<ref>Credited as President in 1992 Marvel Comics issues' indicia)</ref>–1993)<ref>{{cite web |title=Marvel, Toy Biz & Avi Arad Form New Toy Company |url=https://www.thefreelibrary.com/MARVEL,+TOY+BIZ+%26+AVI+ARAD+FORM+NEW+TOY+COMPANY-a013130675 |publisher=Marvel Entertainment Group [[press release]] |access-date=April 12, 2011 |archive-date=January 14, 2018 |archive-url=https://web.archive.org/web/20180114184021/https://www.thefreelibrary.com/MARVEL,+TOY+BIZ+%26+AVI+ARAD+FORM+NEW+TOY+COMPANY-a013130675 }}</ref>
+* [[Rick Ungar]] (? – November 1993)
+* [[Avi Arad]] (November 1993 – ?)<ref name=bc>{{cite news |last=Freeman |first=Mike |title=New world of animation: former Marvel Entertainment chief Rick Ungar will head new division concentrating on original animated series, including upcoming 'Stealth Warriors.' |date=November 1, 1993 |work=Broadcasting & Cable |url=http://www.highbeam.com/doc/1G1-14701883.html |archive-url=https://web.archive.org/web/20140629120645/http://www.highbeam.com/doc/1G1-14701883.html |archive-date=June 29, 2014 |via=HighBeam Research |url-access=subscription |url-status=usurped}}</ref>
+* Bruce Stein (? – November 1994)
+* William C. Bevins Jr. (November 1994 – ?)<ref name=cta>{{cite news |title=Company Town Annex: Marvel Entertainment President Quits |date=October 20, 1994 |url=https://www.latimes.com/archives/la-xpm-1994-10-20-fi-52641-story.html |access-date=November 5, 2011 |newspaper=[[Los Angeles Times]] |archive-url=https://web.archive.org/web/20111105235618/http://articles.latimes.com/1994-10-20/business/fi-52641_1_bruce-stein |archive-date=November 5, 2011 |url-status=live}}</ref>
+* Terry Stewart (May 1995)<ref name=chacb/>
+* {{visible anchor|Jerry Calabrese}} (May 1995 – mid 1996; October 1998 – November 1998)<ref name=chacb/>
+* Scott C. Marden (interim) (Mid 1996 – September 1996)<ref name=chacb/>
+* David Schreff (September 1996 – ?)<ref name=chacb/>
+* Joseph Calamari (? – October 1998)<ref name=chacb/>
+* Eric Ellenbogen (November 1998 – July 1999)<ref name=chacb/>
+* F. Peter Cuneo (July 1999<ref name=chacb/> – January 1, 2003)
+* Allen Lipson (January 1, 2003 – January 1, 2005)<ref name=cbr2/>
+* [[Alan Fine (executive)|Alan Fine]] (2009–2015)<ref>{{cite news |last=Blake |first=Meredith |title=Netflix, Disney, Marvel to bring superheroes series to New York |url=https://www.latimes.com/archives/la-xpm-2014-feb-26-la-et-st-netflix-disney-to-film-marvel-series-in-new-york-20140226-story.html |access-date=May 14, 2014 |newspaper=Los Angeles Times |date=February 26, 2014 |archive-date=May 14, 2014 |archive-url=https://web.archive.org/web/20140514092057/http://articles.latimes.com/2014/feb/26/entertainment/la-et-st-netflix-disney-to-film-marvel-series-in-new-york-20140226 |url-status=dead }}</ref> also, chair of Marvel's Creative Committee<ref name=icv>{{cite news |title=Marvel Promotes Alan Fine |url=https://icv2.com/articles/comics/view/14828/marvel-promotes-alan-fine |access-date=May 10, 2011 |newspaper=ICV2 |date=April 28, 2009 |url-status=live |archive-url=https://web.archive.org/web/20121005070405/http://www.icv2.com/articles/news/14828.html |archive-date=October 5, 2012 }}</ref><ref>{{cite news |title=Does Kevin Feige's Marvel Promotion Mean Ike Perlmutter's Endgame? |url=https://variety.com/2019/biz/news/kevin-feige-ike-perlmutter-marvel-disney-1203377802/ |access-date=May 12, 2019 |newspaper=Variety |date=October 22, 2019 |quote=One person who works at Disney traces Perlmutter's most recent loss of territory back to a period leading up to the 2015 Marvel Studios split when he began to side with executive Alan Fine, a longtime lieutenant of his, over Feige. Fine was a member of Perlmutter's "creative committee," which provided input on Marvel films and was considered responsible for several projects being delayed. [...] The creative committee was eventually disbanded, and Fine is no longer with Marvel. |archive-date=October 22, 2019 |archive-url=https://web.archive.org/web/20191022151526/https://variety.com/2019/biz/news/kevin-feige-ike-perlmutter-marvel-disney-1203377802/ |url-status=live }}</ref>
+* [[Dan Buckley]] (January 2017<ref name="thr0"/> – present)<ref name="thr0"/><ref name="Bloomberg"/>
+
+=== Others ===
+{{Hatnote|See subsidiaries' articles for their executives}}
+* [[Bill Jemas]], president of publishing and consumer products (February 2000 – October 2010)<ref name="cbr3">{{cite web |last=Weiland |first=Jonah |title=Marvel confirms Buckley as new Publisher |url=https://www.cbr.com/?page=article&id=2746 |access-date=August 31, 2011 |website=[[Comic Book Resources]] |date=October 15, 2003 |url-status=live |archive-url=https://web.archive.org/web/20140819082258/http://www.comicbookresources.com/?page=article&id=2746 |archive-date=August 19, 2014 }}</ref>
+* Bruno Maglione, president of Marvel International, November 2003<ref name=wn/>
+* [[Joe Quesada]], [[chief creative officer]] (2010–2019), Creative Director (2019–2022)<ref>{{cite web |last=Burlingame |first=Russ |title=Joe Quesada, Executive and Former Editor In Chief, Leaves Marvel Comics |url=https://comicbook.com/comics/news/joe-quesada-executive-and-former-editor-in-chief-leaves-marvel-comics/ |access-date=June 1, 2022 |website=[[ComicBook.com]] |date=May 31, 2022 |archive-date=May 31, 2022 |archive-url=https://web.archive.org/web/20220531185350/https://comicbook.com/comics/news/joe-quesada-executive-and-former-editor-in-chief-leaves-marvel-comics/ |url-status=live }}</ref>
+* [[Kevin Feige]], chief creative officer, Marvel (2019–present)<ref name="VtyFeigeMarvelCCO"/>
+* [[Bill Jemas]], chief operating officer (January 2002 – October 2010), chief marketing officer (October 2010<ref name="cbr3"/> – late 2013)<ref>{{cite news |last=Langshaw |first=Mark |title=Wizard Comics joins forces with ex-Marvel president Bill Jemas |url=https://www.digitalspy.com/comics/a347467/wizard-comics-joins-forces-with-ex-marvel-president-bill-jemas/ |access-date=July 9, 2012 |newspaper=Digital Spy |date=October 25, 2011 |url-status=live |archive-url=https://web.archive.org/web/20130801040941/http://www.digitalspy.co.uk/comics/news/a347467/wizard-comics-joins-forces-with-ex-marvel-president-bill-jemas.html |archive-date=August 1, 2013 }}</ref>
+* Guy Karyo, executive vice president of operations and chief information officer (October 2010)<ref name="cbr3"/>
+* [[Jeph Loeb]], EVP and head of [[Marvel Television]] (2010–2019)
+
+== Productions ==
+=== Television ===
+{{see also|List of television series based on Marvel Comics publications}}
+
+==== Live-action ====
+{| class="wikitable plainrowheaders" style="width: 99%;"
+! scope="col" | Series
+! scope="col" | Aired
+! scope="col" | Production
+! scope="col" | Network(s)
+! scope="col" | Notes
+|-
+| ''[[Blade: The Series]]''
+| 2006
+| [[Phantom Four]] and [[New Line Television]]
+| [[Spike (TV channel)|Spike]]
+|
+|-
+| scope="row" | ''[[Agents of S.H.I.E.L.D.]]''
+| {{nowrap|2013–2020}}
+| [[ABC Studios]], [[Marvel Television]], and [[Mutant Enemy Productions]]<ref name="vty2">{{Cite web |last=Lowry |first=Brian |date=August 4, 2013 |title=Review: "Marvel's Agents of SHIELD" |url=https://variety.com/2013/tv/reviews/marvels-agents-of-shield-review-1200572901/ |url-status=live |archive-url=https://web.archive.org/web/20140815101816/http://variety.com/2013/tv/reviews/marvels-agents-of-shield-review-1200572901/ |archive-date=August 15, 2014 |access-date=August 5, 2013 |website=[[Variety (magazine)|Variety]]}}</ref>
+| rowspan="2" | [[American Broadcasting Company|ABC]]
+|
+|-
+| scope="row" | ''[[Agent Carter (TV series)|Agent Carter]]''
+| 2015–16
+| ABC Studios, Marvel Television, and [[Fazekas & Butters]]
+|
+|-
+| scope="row" | ''[[Daredevil (TV series)|Daredevil]]''
+| 2015–2018
+| ABC Studios, Marvel Television, [[DeKnight Productions]] (season 1), and [[Goddard Textiles]]
+| rowspan="3" | [[Netflix]]
+|
+|-
+| scope="row" |''[[Jessica Jones (TV series)|Jessica Jones]]''
+| 2015–2019
+| ABC Studios, Marvel Television, and [[Tall Girls Productions]]
+|
+|-
+| scope="row" |''[[Luke Cage (TV series)|Luke Cage]]''
+| 2016–2018
+| ABC Studios and Marvel Television
+|
+|-
+| scope="row" | ''[[Legion (TV series)|Legion]]''
+| 2017–2019
+| FX Productions, Marvel Television, [[The Donners' Company]], [[Bad Hat Harry Productions]] (season 1), [[Genre Films|Kinberg Genre]], and [[26 Keys Productions]]
+| [[FX (TV channel)|FX]]
+| Part of the ''X-Men'' franchise, not the Marvel Cinematic Universe<ref name="XMenSeriesUniverse">{{Cite web |last=Schwartz |first=Terri |date=January 16, 2017 |title=LEGION: X-MEN PRODUCER ON HOW PROFESSOR X FITS IN AND FUTURE TV PLANS |url=https://www.ign.com/articles/2017/01/16/legion-x-men-producer-on-how-xavier-fits-in-and-future-tv-plans |url-status=live |archive-url=https://web.archive.org/web/20170116232827/http://www.ign.com/articles/2017/01/16/legion-x-men-producer-on-how-xavier-fits-in-and-future-tv-plans |archive-date=January 16, 2017 |access-date=January 16, 2017 |website=[[IGN]]}}</ref><ref>{{Cite web |date=February 4, 2019 |title='Legion' Will End with Season 3 on FX |url=https://www.hollywoodreporter.com/live-feed/legion-will-end-season-3-fx-1182354 |url-status=live |archive-url=https://web.archive.org/web/20190425185159/https://www.hollywoodreporter.com/live-feed/legion-will-end-season-3-fx-1182354 |archive-date=April 25, 2019 |access-date=April 20, 2019 |website=[[The Hollywood Reporter]] |language=en}}</ref>
+|-
+| scope="row" | ''[[Iron Fist (TV series)|Iron Fist]]''
+| 2017–18
+| ABC Studios, [[Devilina Productions]] (season 1), and Marvel Television
+| rowspan="2" | Netflix
+|
+|-
+| scope="row" | ''[[The Defenders (miniseries)|The Defenders]]''
+| rowspan="2" | 2017
+| ABC Studios, Marvel Television, [[Nine and a Half Fingers, Inc.]], and [[Goddard Textiles]]
+| Miniseries
+|-
+| scope="row" |''[[Inhumans (TV series)|Inhumans]]''
+| ABC Studios, Marvel Television, [[Devilina Productions]], and [[IMAX Corporation|IMAX Entertainment]] (financer)
+| ABC
+| Versions of [[Inhumans premiere|the first two episodes]] were screened in [[IMAX]] theaters<ref name="InhumansAnnouncement">{{Cite web |last=Goldberg |first=Lesley |date=November 14, 2016 |title=Marvel, ABC Set 'The Inhumans' TV Series |url=https://www.hollywoodreporter.com/live-feed/marvel-abc-set-inhumans-tv-series-947296 |url-status=live |archive-url=https://web.archive.org/web/20161115135720/http://www.hollywoodreporter.com/live-feed/marvel-abc-set-inhumans-tv-series-947296 |archive-date=November 15, 2016 |access-date=November 14, 2016 |website=[[The Hollywood Reporter]]}}</ref>
+|-
+| scope="row" |''[[The Gifted (American TV series)|The Gifted]]''
+| rowspan="3" |2017–2019
+| [[20th Century Fox Television]], Marvel Television, The Donners' Company, Bad Hat Harry Productions, Kinberg Genre, and Flying Glass of Milk Productions
+| [[Fox Broadcasting Company|Fox]]
+| Part of the ''X-Men'' franchise, not the Marvel Cinematic Universe<ref name="Gifted">{{Cite magazine |last=Abrams |first=Natalie |date=May 9, 2017 |title=Fox orders Marvel drama The Gifted to series |url=https://ew.com/tv/2017/05/09/fox-marvel-gifted-series/ |url-status=live |archive-url=https://web.archive.org/web/20230425015912/http://ew.com/tv/2017/05/09/fox-marvel-gifted-series/ |archive-date=April 25, 2023 |access-date=May 9, 2017 |magazine=[[Entertainment Weekly]]}}</ref>
+|-
+| scope="row" | ''[[The Punisher (TV series)|The Punisher]]''
+| ABC Studios, Marvel Television, and [[Bohemian Risk Productions]]
+| Netflix
+|
+|-
+| scope="row" | ''[[Runaways (TV series)|Runaways]]''
+| [[ABC Signature Studios]], Marvel Television, and [[Fake Empire (company)|Fake Empire]]
+| [[Hulu]]
+|
+|-
+| scope="row" | ''[[Cloak & Dagger (TV series)|Cloak & Dagger]]''
+| 2018–19
+| ABC Signature Studios, Marvel Television, and [[Wandering Rocks Productions]]
+| [[Freeform (TV channel)|Freeform]]
+|
+|-
+| scope="row" | ''[[Helstrom (TV series)|Helstrom]]''
+| 2020
+| ABC Signature Studios, Marvel Television, and [[Lone Lemon Entertainment]]
+| Hulu
+| Initially meant to share continuity with the Marvel Cinematic Universe but was clarified as a standalone series by showrunner [[Paul Zbyszewski]]<ref>{{Cite magazine |last=Agard |first=Chancellor |date=October 13, 2020 |title='Helstrom' boss, stars preview the thrills and chills in Marvel's new drama |url=https://ew.com/tv/helstrom-hulu-preview/ |url-status=live |archive-url=https://web.archive.org/web/20201015103808/https://ew.com/tv/helstrom-hulu-preview/ |archive-date=October 15, 2020 |access-date=October 7, 2021 |magazine=Entertainment Weekly |language=en}}</ref>
+|}
+
+==== Animated ====
+{| class="wikitable"
+|- style="background:#b0c4de; text-align:center;"
+! Series
+! Aired
+! Production
+! Network(s)
+! Notes
+|-
+| ''[[Spider-Man: The New Animated Series]]''
+| 2003
+| [[Mainframe Entertainment]] / [[Adelaide Productions]] / [[Sony Pictures Television]]
+| [[MTV]]
+| 13 episodes
+|-
+| ''[[The Spectacular Spider-Man (TV series)|The Spectacular Spider-Man]]''
+| 2008–09
+| [[Culver Entertainment]] / Adelaide Productions / Sony Pictures Television
+| [[The CW]]<br />[[Disney XD]]
+| 26 episodes
+|-
+| ''[[Wolverine and the X-Men (TV series)|Wolverine and the X-Men]]''
+| 2009
+| [[Marvel Studios]] / [[Marvel Animation]] / Toonz Entertainment / First Serve International / Liberation Entertainment / EVA Finance GmbH
+| [[CBBC (TV channel)|CBBC]]<br />[[Nicktoons (American TV channel)|Nicktoons]]
+| 26 episodes<br />Animation by Toonz First Serve and Noxxon Entertainment Inc.
+|-
+| ''[[Iron Man: Armored Adventures]]''
+| 2009–12
+| [[Marvel Animation]] / [[Method Animation]]<ref name="mvl2">{{cite web |date=November 14, 2008 |title=Thor Animated Series Storms TV in 2010 |url=https://www.marvel.com/news/story/5970/thor_animated_series_storms_tv_in_2010 |access-date=June 2, 2013 |publisher=Marvel.com |archive-date=April 24, 2012 |archive-url=https://web.archive.org/web/20120424043811/http://marvel.com/news/story/5970/thor_animated_series_storms_tv_in_2010 |url-status=dead }}</ref> / DQ Entertainment / LuxAnimation <small>(season 1)</small> / Fabrique D'Images <small>(season 2)</small> / Onyx Lux <small>(season 2)</small>
+| Nicktoons<br />[[France 2]] <small>(season 1)</small><br />[[France 4]] <small>(season 2)</small>
+| 2 seasons, 52 episodes
+|-
+| ''[[The Super Hero Squad Show]]''
+| 2009–11
+| [[Marvel Animation]] / [[Film Roman]] 
+| [[Cartoon Network]]
+| 
+|-
+| ''[[Astonishing X-Men#Motion Comics|Astonishing X-Men: Gifted]]''
+| 2009–10
+| [[Marvel Knights Animation]]
+| iTunes<br />DVD
+|
+|-
+| ''[[The Avengers: Earth's Mightiest Heroes]]''
+| 2010–12
+| [[Marvel Animation]] / [[Film Roman]] 
+| [[Disney XD]]
+| 
+|-
+| ''[[Marvel Anime#Iron Man|Marvel Anime: Iron Man]]'' 
+| rowspan="4"| 2010–11 <small>(Japan)</small><br />2011–12 <small>(U.S.)</small> 
+| rowspan="4"| Madhouse / [[Sony Pictures Home Entertainment]]
+| rowspan="4"| [[G4 (U.S. TV channel)|G4]] <small>(U.S.)</small><br />[[SF (Australian TV channel)|SF]] <small>(Australia)</small>
+| rowspan="4"| Each [[anime]] series consisted of 12 episodes
+|-
+| ''[[Marvel Anime#Wolverine|Marvel Anime: Wolverine]]''
+|-
+| ''[[Marvel Anime#X-Men|Marvel Anime: X-Men]]''
+|-
+| ''[[Marvel Anime#Blade|Marvel Anime: Blade]]''
+|-
+| ''[[Black Panther (TV series)|Black Panther]]''
+| 2010–11 (Australia, US)
+| rowspan="7" | Marvel Knights Animation
+| iTunes<br />[[Black Entertainment Television|BET]]
+|
+|-
+| ''[[Extremis#In other media|Iron Man: Extremis]]''
+| 2010
+| iTunes
+|
+|-
+| ''[[Spider-Woman (Jessica Drew)#Miscellaneous|Spider-Woman: Agent of S.W.O.R.D.]]''
+| 2011
+| DVD
+| 5 episodes
+|-
+| ''[[Thor & Loki: Blood Brothers|Thor / Loki: Blood Brothers]]''
+| 2011
+| iTunes
+|
+|-
+| ''[[Astonishing X-Men#Motion Comics|Astonishing X-Men: Dangerous]]''
+| rowspan="3"| 2012 
+| rowspan="3"| DVD
+|
+|-
+| ''[[Astonishing X-Men#Motion Comics|Astonishing X-Men: Torn]]''
+|
+|-
+| ''[[Astonishing X-Men#Motion Comics|Astonishing X-Men: Unstoppable]]''
+|
+|-
+| ''[[Ultimate Spider-Man (TV series)|Ultimate Spider-Man]]''
+| 2012–17
+| Marvel Animation / Film Roman 
+| rowspan="3"| Disney XD
+| 4 seasons, 104 episodes
+|-
+| ''[[Avengers Assemble (TV series)|Avengers Assemble]]''
+| 2013–19
+| Marvel Animation / [[Man of Action Studios]]<ref name="mau">{{Cite news |date=May 23, 2013 |title=Marvel Calls 'Avengers Assemble' On DisneyXD |url=http://www.comicbookresources.com:8080/?page=article&id=45663 |access-date=June 9, 2013 |archive-url=https://web.archive.org/web/20130927114011/http://www.comicbookresources.com:8080/?page=article&id=45663 |archive-date=September 27, 2013}}</ref>
+| 5 seasons, 126 episodes
+|-
+| ''[[Hulk and the Agents of S.M.A.S.H.]]''
+| 2013–15
+| Marvel Animation / Film Roman
+| 2 seasons, 52 episodes
+|-
+| ''[[Inhumans]]''
+| rowspan="3"| 2013
+| rowspan="7"| Marvel Knights Animation
+| rowspan="7"| DVD
+|
+|-
+| ''[[Origin (comics)|Wolverine: Origin]]''
+|
+|-
+| ''[[Ultimate Wolverine vs. Hulk]]''
+|
+|-
+| ''Wolverine Versus Sabretooth''
+| rowspan="3"| 2014 
+|
+|-
+| ''[[Wolverine: Weapon X|Wolverine: Weapon X: Tomorrow Dies Today]]''
+|
+|-
+| ''[[Eternals (comics)|Eternals]]''
+|
+|-
+| ''Wolverine Versus Sabretooth: Reborn''
+| 2015
+|
+|-
+| ''[[Marvel Disk Wars: The Avengers]]''
+| 2014–15 <small>(Japan)</small><br />2015–16 <small>(Southeast Asia)</small>
+| Toei Animation / The Walt Disney Company Japan
+| [[TX Network]] <small>(Japan)</small><br />[[Disney XD (Southeast Asia)|Disney XD]] <small>(Southeast Asia)</small>
+| 51 episodes
+|-
+| ''[[Guardians of the Galaxy (TV series)|Guardians of the Galaxy]]''
+| 2015–19
+| Marvel Animation
+| Disney XD
+| 3 seasons, 79 episodes
+|-
+| ''[[Marvel Future Avengers]]''
+| 2017–18 
+| Madhouse / The Walt Disney Company Japan
+| [[Disney Channels Worldwide#Japan|Dlife]] <small>(Japan)</small><br />[[Disney XD (Southeast Asia)|Disney XD]] <small>(Southeast Asia)</small>
+| 2 seasons, 39 episodes
+|-
+| ''[[Spider-Man (2017 TV series)|Spider-Man]]''
+| 2017–20
+| Marvel Animation
+| Disney XD
+| 3 seasons, 58 episodes
+|-
+| ''[[M.O.D.O.K. (TV series)|M.O.D.O.K.]]''
+| rowspan="2" | 2021
+| Marvel Television{{efn|Oversight of the series' production was transferred to [[Marvel Studios]] after closing.|name=MarvelTelevisionDefunct}} / Multiverse Cowboy / [[Stoopid Buddy Stoodios]]
+| rowspan="2" | [[Hulu]] <small>(United States)</small><br />[[Disney+]] ([[Star (Disney+)|Star Hub]]) <small>(Worldwide)</small>
+| 10 episodes<br />Not part of the Marvel Cinematic Universe<ref>{{cite web |last=Barnhardt |first=Adam |date=May 7, 2021 |title=Marvel's MODOK Isn't in the MCU |url=https://comicbook.com/marvel/news/is-new-modok-show-in-mcu-marvel-studios/ |url-status=live |archive-url=https://web.archive.org/web/20210508020922/https://comicbook.com/marvel/news/is-new-modok-show-in-mcu-marvel-studios/ |archive-date=May 8, 2021 |access-date=May 9, 2021 |website=comic book}}</ref>
+|-
+| ''[[Hit-Monkey (TV series)|Hit-Monkey]]''
+| Marvel Television{{efn|name=MarvelTelevisionDefunct}} / Speck Gordon Inc. / [[Floyd County Productions]]
+| 10 episodes<br />Not part of the Marvel Cinematic Universe<ref>{{Cite web |last=Coggan |first=Devan |date=June 27, 2024 |title='Marvel's Hit-Monkey' Hits New York in the Action-Packed Season 2 Trailer |url=https://www.marvel.com/articles/tv-shows/marvels-hit-monkey-season-2-trailer |url-status=live |archive-url=https://web.archive.org/web/20240627191059/https://www.marvel.com/articles/tv-shows/marvels-hit-monkey-season-2-trailer |archive-date=June 27, 2024 |access-date=October 25, 2024 |website=[[Marvel.com]]}}</ref> Production of the series moved to [[20th Television Animation]] following its first season.<ref name="HitMonkeyS2">{{Cite web |last=Porter |first=Rick |date=February 2, 2023 |title='Hit-Monkey' Renewed at Hulu, Loses 'Marvel' From Title |url=https://www.hollywoodreporter.com/tv/tv-news/hit-monkey-renewed-season-2-hulu-1235315721/ |url-status=live |archive-url=https://web.archive.org/web/20230202213130/https://www.hollywoodreporter.com/tv/tv-news/hit-monkey-renewed-season-2-hulu-1235315721/ |archive-date=February 2, 2023 |access-date=February 2, 2023 |website=[[The Hollywood Reporter]]}}</ref>
+|}
+
+==== Short series ====
+{| class="wikitable plainrowheaders" style="width: 99%;"
+! scope="col" | Series
+! scope="col" | Aired
+! scope="col" | Production
+! scope="col" | Network(s)
+! scope="col" | Notes
+|-
+| scope="row" | ''[[Agents of S.H.I.E.L.D.: Slingshot]]''
+| 2016
+| ABC Studios and Marvel Television
+| [[ABC.com]]
+| Part of the Marvel Cinematic Universe
+|-
+| ''[[Rocket & Groot]]'' shorts
+| rowspan="2" | 2017
+| rowspan="2" | Marvel Animation and [[Passion Pictures]]
+| rowspan="2" | [[Disney XD]]
+| 12 episodes
+|-
+| ''[[Ant-Man (TV series)|Ant-Man]]'' shorts
+| 6 episodes
+|-
+| ''[[Marvel Super Hero Adventures]]'' shorts
+| 2017–2020
+| Marvel Animation and [[Atomic Cartoons]]
+| [[Disney Channel]] [[Disney Junior]] YouTube (Marvel HQ)
+| 40 episodes
+|-
+| ''[[Marvel Rising#Initiation|Marvel Rising: Initiation]]'' shorts
+| 2018
+| rowspan="3" | Marvel Animation
+| [[Disney XD]]
+| 6 episodes
+|-
+| ''[[Marvel Rising#Young Storytellers event|Marvel Rising]]'' shorts
+| rowspan="2" | 2019
+| rowspan="2" | YouTube (Marvel HQ)
+| 7 episodes
+|-
+| ''[[Marvel Rising#Ultimate Comics|Marvel Rising: Ultimate Comics]]'' shorts
+| 6 episodes
+|}
+
+=== Film ===
+{{see also|List of films based on Marvel Comics publications}}
+
+==== Feature films ====
+{|class="wikitable sortable"
+|- style="background:#b0c4de; text-align:center;"
+!Year
+!Film
+!Directed by
+!Written by
+!Produced / Distributed by
+!Budget
+!Gross
+|-
+|1998
+|''[[Blade (1998 film)|Blade]]''
+|[[Stephen Norrington]]
+|[[David S. Goyer]]
+|[[New Line Cinema]]
+|$40&nbsp;million
+|$131.2&nbsp;million
+|-
+|2000
+|''[[X-Men (film)|X-Men]]''
+|[[Bryan Singer]]
+|Story by [[Tom DeSanto]] & Bryan Singer<br />Screenplay by [[David Hayter]]
+|[[20th Century Fox]]
+|$75&nbsp;million
+|$296.3&nbsp;million
+|-
+|rowspan="2"|2002
+|''[[Blade II]]''
+|[[Guillermo del Toro]]
+|David S. Goyer
+|New Line Cinema
+|$54&nbsp;million
+|$155&nbsp;million
+|-
+|''[[Spider-Man (2002 film)|Spider-Man]]''
+|[[Sam Raimi]]
+|[[David Koepp]]
+|[[Columbia Pictures]]
+|$139&nbsp;million
+|$821.7&nbsp;million
+|-
+|rowspan="3"|2003
+|''[[Daredevil (film)|Daredevil]]''
+|colspan="2"|[[Mark Steven Johnson]]
+|rowspan="2"|20th Century Fox
+|$78&nbsp;million
+|$179.2&nbsp;million
+|-
+|''[[X2 (film)|X2]]''
+|Bryan Singer
+|Story by [[Zak Penn]] and David Hayter & Bryan Singer<br />Screenplay by [[Michael Dougherty]] & [[Dan Harris (screenwriter)|Dan Harris]] and David Hayter
+|$110&nbsp;million
+|$407.7&nbsp;million
+|-
+|''[[Hulk (film)|Hulk]]''
+|[[Ang Lee]]
+|Story by [[James Schamus]]<br />Screenplay by John Turman and [[Michael France]] and James Schamus
+|[[Universal Pictures]]
+|$137&nbsp;million
+|$245.4&nbsp;million
+|-
+|rowspan="3"|2004
+|''[[The Punisher (2004 film)|The Punisher]]''
+|[[Jonathan Hensleigh]]
+|Jonathan Hensleigh and Michael France
+|[[Lionsgate Films]] / [[Artisan Entertainment]] / Columbia Pictures
+|$33&nbsp;million
+|$54.7&nbsp;million
+|-
+|''[[Spider-Man 2]]''
+|Sam Raimi
+|Story by [[Alfred Gough]] & [[Miles Millar]] and [[Michael Chabon]]<br />Screenplay by [[Alvin Sargent]]
+|Columbia Pictures
+|$200&nbsp;million
+|$783.8&nbsp;million
+|-
+|''[[Blade: Trinity]]''
+|colspan="2"|David S. Goyer
+|New Line Cinema
+|$65&nbsp;million
+|$128.9&nbsp;million
+|-
+|rowspan="3"|2005
+|''[[Elektra (2005 film)|Elektra]]''
+|[[Rob Bowman (filmmaker)|Rob Bowman]]
+|Zak Penn and Stuart Zicherman & Raven Metzner
+|20th Century Fox
+|$43&nbsp;million
+|$56.7&nbsp;million
+|-
+|''[[Man-Thing (film)|Man-Thing]]''
+|[[Brett Leonard]]
+|Han Rodionoff
+|Lionsgate Films / Artisan Entertainment
+|$30&nbsp;million
+|$1.1&nbsp;million
+|-
+|''[[Fantastic Four (2005 film)|Fantastic Four]]''
+|[[Tim Story]]
+|[[Mark Frost]] and Michael France
+|rowspan="2"|20th Century Fox
+|$100&nbsp;million
+|$330.6&nbsp;million
+|-
+|2006
+|''[[X-Men: The Last Stand]]''
+|[[Brett Ratner]]
+|[[Simon Kinberg]] & Zak Penn
+|$210&nbsp;million
+|$459.4&nbsp;million
+|-
+|rowspan="3"|2007
+|''[[Ghost Rider (2007 film)|Ghost Rider]]''
+|colspan="2"|Mark Steven Johnson
+|rowspan="2"|Columbia Pictures
+|$110&nbsp;million
+|$228.7&nbsp;million
+|-
+|''[[Spider-Man 3]]''
+|Sam Raimi
+|Screenplay by Sam Raimi & [[Ivan Raimi]] and Alvin Sargent<br />Story by Sam Raimi & Ivan Raimi
+|$258&nbsp;million
+|$890.9&nbsp;million
+|-
+|''[[Fantastic Four: Rise of the Silver Surfer]]''
+|Tim Story
+|Screenplay by [[Don Payne (writer)|Don Payne]] and Mark Frost<br />Story by John Turman and Mark Frost
+|20th Century Fox
+|$130&nbsp;million
+|$289&nbsp;million
+|-
+|2008
+|''[[Punisher: War Zone]]''
+|[[Lexi Alexander]]
+|[[Nick Santora]] and [[Art Marcum and Matt Holloway|Art Marcum & Matt Holloway]]
+|Lionsgate Films
+|$35&nbsp;million
+|$10.1&nbsp;million
+|-
+|2009
+|''[[X-Men Origins: Wolverine]]''
+|[[Gavin Hood]]
+|[[David Benioff]] and [[Skip Woods]]
+|rowspan="2"|20th Century Fox
+|$150&nbsp;million
+|$373.1&nbsp;million
+|-
+|2011
+|''[[X-Men: First Class]]''
+|[[Matthew Vaughn]]
+|Screenplay by [[Ashley Edward Miller]], [[Zack Stentz]] and [[Jane Goldman]] & Matthew Vaughn<br />Story by [[Sheldon Turner]] and Bryan Singer
+|$140–$160&nbsp;million
+|$353.6&nbsp;million
+|-
+|rowspan="2"|2012
+|''[[Ghost Rider: Spirit of Vengeance]]''
+|[[Mark Neveldine]] and [[Brian Taylor (filmmaker)|Brian Taylor]]
+|Screenplay by [[Scott M. Gimple]] and Seth Hoffman & David S. Goyer<br />Story by David S. Goyer
+|rowspan="2"|Columbia Pictures
+|$57&nbsp;million
+|$132.6&nbsp;million
+|-
+|''[[The Amazing Spider-Man (film)|The Amazing Spider-Man]]''
+|[[Marc Webb]]
+|Screenplay by [[James Vanderbilt]], Alvin Sargent and [[Steve Kloves]]<br />Story by James Vanderbilt
+|$230&nbsp;million
+|$757.9&nbsp;million
+|-
+|2013
+|''[[The Wolverine (film)|The Wolverine]]''
+|[[James Mangold]]
+|[[Scott Frank]] and [[Mark Bomback]]
+|20th Century Fox
+|$120&nbsp;million
+|$414.8&nbsp;million
+|-
+|rowspan="2"|2014
+|''[[The Amazing Spider-Man 2]]''
+| Marc Webb
+|Screenplay by [[Alex Kurtzman]], [[Roberto Orci]] and [[Jeff Pinkner]]<br />Story by Alex Kurtzman, Roberto Orci, Jeff Pinkner and [[James Vanderbilt]]
+|Columbia Pictures
+|$200–293&nbsp;million
+|$709&nbsp;million
+|-
+||''[[X-Men: Days of Future Past]]''
+| Bryan Singer
+|Screenplay by Simon Kinberg<br />Story by Matthew Vaughn, Jane Goldman & Simon Kinberg
+| rowspan="6" |20th Century Fox
+|$200&nbsp;million
+|$747.9&nbsp;million
+|-
+|2015
+|''[[Fantastic Four (2015 film)|Fantastic Four]]''
+|[[Josh Trank]]
+|Jeremy Slater, [[Seth Grahame-Smith]] & [[Simon Kinberg]]
+|$120&nbsp;million
+|$168&nbsp;million
+|-
+|rowspan="2"|2016
+|''[[Deadpool (film)|Deadpool]]''
+|[[Tim Miller (director)|Tim Miller]]
+|[[Rhett Reese]] and [[Paul Wernick]]
+|$58&nbsp;million
+|$783.1&nbsp;million
+|-
+|''[[X-Men: Apocalypse]]''
+|Bryan Singer
+|Simon Kinberg, [[Dan Harris (screenwriter)|Dan Harris]] and [[Michael Dougherty]]
+|$178&nbsp;million
+|$534.5&nbsp;million
+|-
+|2017
+|''[[Logan (film)|Logan]]''
+|James Mangold
+|Screenplay by [[Michael Green (writer)|Michael Green]], Scott Frank and James Mangold<br />Story by James Mangold
+|$97&nbsp;million
+|$619&nbsp;million
+|-
+| rowspan="3" |2018
+|''[[Deadpool 2]]''
+|[[David Leitch (director)|David Leitch]]
+|Rhett Reese, Paul Wernick and [[Ryan Reynolds]]
+|$110&nbsp;million
+|$785&nbsp;million
+|-
+|''[[Venom (2018 film)|Venom]]''
+| [[Ruben Fleischer]]
+| Screenplay by [[Jeff Pinkner]], [[Scott Rosenberg]] and [[Kelly Marcel]]<br />Story by Jeff Pinkner and Scott Rosenberg
+|Columbia Pictures
+|$100&nbsp;million
+|$855&nbsp;million
+|-
+|''[[Spider-Man: Into the Spider-Verse]]''
+|[[Bob Persichetti]], [[Peter Ramsey]] and [[Rodney Rothman]]
+|Screenplay by [[Phil Lord and Christopher Miller|Phil Lord]] and Rodney Rothman<br />Story by Phil Lord
+|Columbia Pictures / [[Sony Pictures Animation]]
+|$90&nbsp;million
+|$384.3&nbsp;million
+|-
+|2019
+|''[[Dark Phoenix (film)|Dark Phoenix]]''
+|colspan="2" |Simon Kinberg
+|20th Century Fox
+|$200&nbsp;million
+|$252.4&nbsp;million
+|-
+|2020
+|''[[The New Mutants (film)|The New Mutants]]''
+|[[Josh Boone (director)|Josh Boone]]
+|Josh Boone and Knate Lee
+|[[20th Century Studios]]
+|$80&nbsp;million
+|$49.2&nbsp;million
+|-
+|2021
+|''[[Venom: Let There Be Carnage]]''
+|[[Andy Serkis]]
+|Screenplay by [[Kelly Marcel]]<br />Story by Kelly Marcel and [[Tom Hardy]]
+|rowspan="2"|Columbia Pictures
+|$110&nbsp;million
+|$506.8&nbsp;million
+|-
+|2022
+|''[[Morbius (film)|Morbius]]''
+|[[Daniel Espinosa]]
+|[[Matt Sazama and Burk Sharpless]]
+|$75–83&nbsp;million
+|$167.5&nbsp;million
+|-
+|2023
+|''[[Spider-Man: Across the Spider-Verse]]'' 
+|[[Joaquim Dos Santos]], [[Kemp Powers]], [[Justin K. Thompson]]
+|[[David Callaham]], [[Phil Lord and Christopher Miller]]
+|Columbia Pictures / Sony Pictures Animation
+|$100&nbsp;million
+|$690.8&nbsp;million
+|-
+|rowspan="3"|2024
+|''[[Madame Web (film)|Madame Web]]''
+|[[S. J. Clarkson]]
+|Screenplay by [[Matt Sazama and Burk Sharpless|Matt Sazama & Burk Sharpless]] and Claire Parker & S. J. Clarkson<br />Story by Kerem Sanga and Matt Sazama & Burk Sharpless
+| rowspan="3" |Columbia Pictures
+|$80&nbsp;million
+|$100.5&nbsp;million
+|-
+|''[[Venom: The Last Dance]]''
+|[[Kelly Marcel]]
+|Screenplay by Kelly Marcel<br />Story by Kelly Marcel and [[Tom Hardy]]
+|$110&nbsp;million
+|$475.6&nbsp;million
+|-
+|''[[Kraven the Hunter (film)|Kraven the Hunter]]''
+|[[J. C. Chandor]]
+|[[Art Marcum and Matt Holloway]] and [[Richard Wenk]]
+|$110&nbsp;million
+|$53.9&nbsp;million
+|-
+|2027
+|''[[Spider-Man: Beyond the Spider-Verse]]''
+|Bob Persichetti and Justin K. Thompson
+|David Callaham, Phil Lord and Christopher Miller
+|Columbia Pictures / Sony Pictures Animation
+|
+|
+|-
+|}
+<!--PLEASE ONLY INCLUDE FILMS THAT ARE IN A PRODUCTION PHASE HERE. THAT INCLUDES FILMING, OR POST-PRODUCTION. PLEASE SEE List of films based on Marvel Comics FOR THE FULL LIST. THANK YOU. -->
+
+==== Animated ====
+All the films are made for [[Direct-to-video]]/television and produced by Marvel Animation, except as indicated.
+{| class="wikitable sortable"
+!Year
+!Directed by
+!Film
+!Notes
+|-
+|{{Sort|01|2006}}
+| rowspan="8" |[[Jamie Simone]]
+|''[[Marvel Animated Features#Ultimate Avengers: The Movie|Ultimate Avengers: The Movie]]''
+|1st [[Marvel Animated Features]] film
+|-
+|{{Sort|02|2006}}
+|''[[Marvel Animated Features#Ultimate Avengers 2: Rise of the Panther|Ultimate Avengers 2: Rise of the Panther]]''
+|2nd Marvel Animated Features film
+|-
+|{{Sort|03|2007}}
+|''[[The Invincible Iron Man (film)|The Invincible Iron Man]]''
+|3rd Marvel Animated Features film
+|-
+|{{Sort|04|2007}}
+|''[[Doctor Strange: The Sorcerer Supreme]]''
+|4th Marvel Animated Features film
+|-
+|{{Sort|05|2008}}
+|''[[Next Avengers: Heroes of Tomorrow]]''
+|5th Marvel Animated Features film
+|-
+|{{Sort|06|2009}}
+|''[[Hulk Vs]]''
+|6th Marvel Animated Features film
+|-
+|{{Sort|07|2010}}
+|''[[Planet Hulk (film)|Planet Hulk]]''
+|7th Marvel Animated Features film
+|-
+|{{Sort|08|2011}}
+|''[[Thor: Tales of Asgard]]''
+|8th Marvel Animated Features film
+|-
+|{{Sort|01|2013}}
+| rowspan="5" |Hiroshi Hamasaki
+|''[[Iron Man: Rise of Technovore]]''
+|([[Marvel Anime]])
+|-
+|{{Sort|12|2013}}
+|''[[Iron Man & Hulk: Heroes United]]''
+|digital
+|-
+|{{Sort|03|2014}}
+|''[[Avengers Confidential: Black Widow & Punisher]]''
+|(Marvel Anime)
+|-
+|{{Sort|07|2014}}
+|''[[Iron Man & Captain America: Heroes United]]''
+| rowspan="3" |digital
+|-
+|{{Sort|12|2015}}
+|''Marvel Super Hero Adventures: Frost Fight!''
+|-
+|{{Sort|10|2016}}
+|[[Mitch Schauer]]
+|''[[Hulk: Where Monsters Dwell]]''
+|-
+|2018
+| rowspan="6" |Alfred Gimeno
+|''[[Marvel Rising: Secret Warriors]]''
+|Aired on [[Disney Channel]] and [[Disney XD]]
+|-
+| rowspan="5" |2019
+|''[[Marvel Rising#Specials|Marvel Rising: Chasing Ghosts]]''
+| rowspan="5" |Aired on YouTube (Marvel HQ)
+|-
+|''[[Marvel Rising#Specials|Marvel Rising: Heart of Iron]]''
+|-
+|''[[Marvel Rising#Specials|Marvel Rising: Battle of the Bands]]''
+|-
+|''[[Marvel Rising#Specials|Marvel Rising: Operation Shuri]]''
+|-
+|''[[Marvel Rising#Specials|Marvel Rising: Playing with Fire]]''
+|}
+
+==== Short films ====
+{| class="wikitable"
+!Year
+!Title
+!Collection
+!Notes
+|-
+|2017
+|''[[No Good Deed (2017 film)|No Good Deed]]''
+|''Deadpool''
+|Released theatrically before ''[[Logan (film)|Logan]]'' and free online
+|-
+|2019
+|''[[Spider-Ham: Caught in a Ham]]''
+|Spider-Verse
+| rowspan="3" |Released on YouTube
+|-
+|2021
+|''[[Deadpool and Korg React]]''
+|''Deadpool''
+|-
+|2024
+|''[[The Spider Within: A Spider-Verse Story]]''
+|Spider-Verse
+|}
+
+== See also ==
+* [[Marvel Studios]]
+* [[Marvel Cinematic Universe]]
+* [[Sony's Spider-Man Universe]]
+* [[Marvel Games]]
+* [[Lists of Marvel Comics characters]]
+* [[Marvel Comics#Marvel characters in other media|Marvel characters in other media]]
+* [[List of unproduced Marvel Comics adaptations]]
+
+== Notes ==
+{{Notelist}}
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* {{Official website}}
+*{{YouTube|user=MARVEL}}
+
+{{Marvel Entertainment}}
+{{Marvel Comics}}
+{{Disney}}
+{{Fleer}}
+{{Authority control}}
+{{Portal bar|1990s|2000s|2010s|2020s|Companies|United States|Disney|New York City|Comics}}
+
+[[Category:Marvel Entertainment| ]]
+[[Category:2009 mergers and acquisitions]]
+[[Category:American companies established in 1998]]
+[[Category:American companies disestablished in 2023]]
+[[Category:Companies formerly listed on the New York Stock Exchange]]
+[[Category:Disney acquisitions]]
+[[Category:Entertainment companies based in New York City]]
+[[Category:Entertainment companies disestablished in 2023]]
+[[Category:Entertainment companies established in 1998]]
+[[Category:Mass media companies based in New York City]]
+[[Category:Mass media companies disestablished in 2023]]
+[[Category:Mass media companies established in 1998]]

@@ -1,0 +1,246 @@
+{
+ "asOf": "2026-12-25",
+ "asOfText": "December 25, 2026",
+ "stats": {
+  "owners": {
+   "count": 6,
+   "perelman": 82.5,
+   "disney": 4000,
+   "multiple": 48.484848484848484,
+   "realMultiple": 28.02370319395355,
+   "perelmanAdj": 221.59681451612903,
+   "disneyAdj": 6209.963358725578
+  },
+  "characters": {
+   "count": 16376,
+   "dated": 15561,
+   "peakYear": 1993,
+   "peak": 554,
+   "lowYear": 1958,
+   "low": 2,
+   "y1994": 485,
+   "y1995": 301,
+   "drop": 0.37938144329896906
+  },
+  "women": {
+   "d1940": 0.10285714285714286,
+   "d1960": 0.12867956265769553,
+   "last": 0.31995987963891676,
+   "lastYear": 2013
+  },
+  "share": {
+   "y1992": 45.76,
+   "y1993": 33.43,
+   "closest": {
+    "year": 2012,
+    "marvel": 34.06,
+    "dc": 31.94,
+    "dist": "Diamond",
+    "src": "https://www.diamondcomics.com/Article/129876-Publisher-Market-Shares-2012"
+   },
+   "last": {
+    "year": 2019,
+    "marvel": 40.3,
+    "dc": 29.23,
+    "dist": "Diamond",
+    "src": "https://www.diamondcomics.com/Article/238965-Publisher-Market-Shares-Year-2019"
+   }
+  },
+  "segments": {
+   "toys1999": 0.7688998732969389,
+   "pub2008": 0.18545440025318816,
+   "lic1999": 30.863,
+   "lic2008": 292.8,
+   "film2008": 254.6,
+   "filmShare2008": 0.37652863081707894,
+   "total2008": 676.177,
+   "low": 2001
+  },
+  "makers": {
+   "earlyCount": 17,
+   "earlyGrossAdj": 9689075054,
+   "studioShareLate": 0.7655733964161247,
+   "totals": {
+    "Marvel Studios": 46382768342,
+    "Sony": 10875582009,
+    "Fox": 10636977221,
+    "Others": 2379405969
+   },
+   "total": 70274733541,
+   "first2SpiderMan": 1610685004
+  },
+  "mcu": {
+   "films": 39,
+   "total": 36478185152,
+   "totalAdj": 46382768342,
+   "top": [
+    [
+     "Avengers: Endgame",
+     3789812749
+    ],
+    [
+     "Avengers: Infinity War",
+     2722310250
+    ],
+    [
+     "Spider-Man: Brand New Day",
+     2540668328
+    ],
+    [
+     "Spider-Man: No Way Home",
+     2369879597
+    ],
+    [
+     "The Avengers",
+     2205810230
+    ]
+   ],
+   "doomRank": 13,
+   "doom": 1253039013,
+   "lowest": [
+    "The Marvels",
+    225326114
+   ],
+   "phaseAvg": [
+    948107939,
+    1242856505.1666667,
+    1653982186.090909,
+    970538664.7142857,
+    652634953.6666666,
+    1444532418.3333333
+   ],
+   "over1bnAdj": 19
+  },
+  "reviews": {
+   "n": 39,
+   "rho": 0.4008107427001093,
+   "rhoWithoutDoomsday": 0.45328102559361483,
+   "worst": 38,
+   "best": "Black Panther"
+  },
+  "openings": {
+   "rows": [
+    {
+     "title": "The Avengers",
+     "year": 2012,
+     "opening": 207438708,
+     "openingAdj": 300926555
+    },
+    {
+     "title": "Avengers: Age of Ultron",
+     "year": 2015,
+     "opening": 191271109,
+     "openingAdj": 268782586
+    },
+    {
+     "title": "Avengers: Infinity War",
+     "year": 2018,
+     "opening": 257698183,
+     "openingAdj": 341809230
+    },
+    {
+     "title": "Avengers: Endgame",
+     "year": 2019,
+     "opening": 357115007,
+     "openingAdj": 465244944
+    },
+    {
+     "title": "Avengers: Doomsday",
+     "year": 2026,
+     "opening": 365317242,
+     "openingAdj": 365317242
+    }
+   ],
+   "doomAdjRank": 2,
+   "top3Adj": [
+    [
+     "Avengers: Endgame",
+     465244944
+    ],
+    [
+     "Avengers: Doomsday",
+     365317242
+    ],
+    [
+     "Spider-Man: Brand New Day",
+     360091572
+    ],
+    [
+     "Avengers: Infinity War",
+     341809230
+    ]
+   ]
+  },
+  "wait": {
+   "n": 42,
+   "median": 47,
+   "longest": {
+    "hero": "Namor",
+    "comic": 1939,
+    "film": "Black Panther: Wakanda Forever",
+    "filmYear": 2022,
+    "wait": 83,
+    "note": null
+   },
+   "shortest": {
+    "hero": "Ms. Marvel",
+    "comic": 2013,
+    "film": "The Marvels",
+    "filmYear": 2023,
+    "wait": 10,
+    "note": "Her Disney+ series came first, in 2022."
+   }
+  },
+  "game": {
+   "spiderFirst2": "$1.6 billion",
+   "ironMan": "$586 million",
+   "toySales06": 116.1,
+   "toySales07": 87.4,
+   "toyOp06": 21.1,
+   "toyOp07": 54.7,
+   "mcuSinceDisney": "$35.6 billion"
+  }
+ },
+ "copy": {
+  "owners": {
+   "title": "Marvel sold for $82.5 million in 1989 and $4 billion in 2009",
+   "caption": "That is 48 times the price in 21 years, or about 28 times after inflation. A bankruptcy sits in between."
+  },
+  "characters": {
+   "title": "Marvel invented the most characters in 1993, three years before it went bankrupt",
+   "caption": "It added 554 that year. In 1958 it added 2. After the comics boom ended, new characters fell 38% in a single year, from 485 in 1994 to 301 in 1995."
+  },
+  "women": {
+   "title": "Even at the peak, fewer than one in three new characters was a woman",
+   "caption": "Women were 10% of new characters in the 1940s, 13% in the 1960s and 32% in 2010–13, where this dataset ends."
+  },
+  "share": {
+   "title": "Marvel lost 12 points of market share in one year",
+   "caption": "Its share of comics shop sales fell from 46% in 1992 to 33% in 1993, just after star artists left to found Image Comics. By 2019 it was back to 40%. The closest DC came in the years we have was 2012, 2.1 points behind."
+  },
+  "segments": {
+   "title": "Marvel was a toy company, then a licensing company, then a film company",
+   "caption": "Toys were 77% of sales in 1999. By 2008 licensing had grown from $31 million to $293 million, and Marvel's first two films brought in 38% of all sales in their first year. Comics were 19%."
+  },
+  "makers": {
+   "title": "Other studios got rich on Marvel first",
+   "caption": "Before Iron Man, 17 films with Marvel characters took $9.7 billion in today's money. Every one was another studio's film. Since then, Marvel Studios films have taken 77% of the total."
+  },
+  "mcu": {
+   "title": "After a slump, 2026 brought Marvel two billion-dollar films",
+   "caption": "After inflation, the average Phase Three film took $1.7 billion and the average Phase Five film took $653 million. Then Spider-Man: Brand New Day took $2.5 billion. Avengers: Doomsday already ranks 13th of 39 with $1.25 billion as of December 25, 2026."
+  },
+  "reviews": {
+   "title": "Doomsday has the MCU's worst reviews. It set an opening record anyway.",
+   "caption": "Better-reviewed films do tend to earn more (rank correlation 0.40 across 39 films). Doomsday scored 38 on Metacritic, the lowest of them all, and passed $1 billion in about a week."
+  },
+  "openings": {
+   "title": "Doomsday broke the opening record. Adjust for inflation and Endgame keeps it.",
+   "caption": "Doomsday took $365 million in its first weekend in the US and Canada, ahead of Endgame's $357 million in 2019. In today's money, Endgame's was $465 million."
+  },
+  "wait": {
+   "title": "The typical Marvel hero waited 47 years for the MCU",
+   "caption": "Namor waited longest: 83 years, from 1939 to 2022. Ms. Marvel waited 10. Pick one to see its wait."
+  }
+ }
+}

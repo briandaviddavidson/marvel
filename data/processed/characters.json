@@ -1,0 +1,699 @@
+{
+ "count": 16376,
+ "noYear": 815,
+ "noSex": 795,
+ "byYear": [
+  {
+   "year": 1939,
+   "total": 69,
+   "female": 10,
+   "male": 56,
+   "other": 0,
+   "unknown": 3
+  },
+  {
+   "year": 1940,
+   "total": 221,
+   "female": 33,
+   "male": 183,
+   "other": 0,
+   "unknown": 5
+  },
+  {
+   "year": 1941,
+   "total": 207,
+   "female": 15,
+   "male": 180,
+   "other": 0,
+   "unknown": 12
+  },
+  {
+   "year": 1942,
+   "total": 244,
+   "female": 14,
+   "male": 220,
+   "other": 0,
+   "unknown": 10
+  },
+  {
+   "year": 1943,
+   "total": 198,
+   "female": 13,
+   "male": 178,
+   "other": 0,
+   "unknown": 7
+  },
+  {
+   "year": 1944,
+   "total": 134,
+   "female": 12,
+   "male": 121,
+   "other": 0,
+   "unknown": 1
+  },
+  {
+   "year": 1945,
+   "total": 97,
+   "female": 12,
+   "male": 85,
+   "other": 0,
+   "unknown": 0
+  },
+  {
+   "year": 1946,
+   "total": 90,
+   "female": 12,
+   "male": 78,
+   "other": 0,
+   "unknown": 0
+  },
+  {
+   "year": 1947,
+   "total": 72,
+   "female": 13,
+   "male": 58,
+   "other": 0,
+   "unknown": 1
+  },
+  {
+   "year": 1948,
+   "total": 116,
+   "female": 14,
+   "male": 99,
+   "other": 0,
+   "unknown": 3
+  },
+  {
+   "year": 1949,
+   "total": 62,
+   "female": 6,
+   "male": 53,
+   "other": 1,
+   "unknown": 2
+  },
+  {
+   "year": 1950,
+   "total": 29,
+   "female": 3,
+   "male": 26,
+   "other": 0,
+   "unknown": 0
+  },
+  {
+   "year": 1951,
+   "total": 54,
+   "female": 9,
+   "male": 43,
+   "other": 0,
+   "unknown": 2
+  },
+  {
+   "year": 1952,
+   "total": 26,
+   "female": 5,
+   "male": 20,
+   "other": 0,
+   "unknown": 1
+  },
+  {
+   "year": 1953,
+   "total": 39,
+   "female": 10,
+   "male": 26,
+   "other": 0,
+   "unknown": 3
+  },
+  {
+   "year": 1954,
+   "total": 82,
+   "female": 19,
+   "male": 57,
+   "other": 0,
+   "unknown": 6
+  },
+  {
+   "year": 1955,
+   "total": 43,
+   "female": 4,
+   "male": 38,
+   "other": 0,
+   "unknown": 1
+  },
+  {
+   "year": 1956,
+   "total": 16,
+   "female": 1,
+   "male": 13,
+   "other": 0,
+   "unknown": 2
+  },
+  {
+   "year": 1957,
+   "total": 7,
+   "female": 0,
+   "male": 7,
+   "other": 0,
+   "unknown": 0
+  },
+  {
+   "year": 1958,
+   "total": 2,
+   "female": 1,
+   "male": 1,
+   "other": 0,
+   "unknown": 0
+  },
+  {
+   "year": 1959,
+   "total": 4,
+   "female": 0,
+   "male": 4,
+   "other": 0,
+   "unknown": 0
+  },
+  {
+   "year": 1960,
+   "total": 40,
+   "female": 2,
+   "male": 36,
+   "other": 0,
+   "unknown": 2
+  },
+  {
+   "year": 1961,
+   "total": 84,
+   "female": 5,
+   "male": 71,
+   "other": 0,
+   "unknown": 8
+  },
+  {
+   "year": 1962,
+   "total": 105,
+   "female": 13,
+   "male": 86,
+   "other": 0,
+   "unknown": 6
+  },
+  {
+   "year": 1963,
+   "total": 183,
+   "female": 25,
+   "male": 149,
+   "other": 0,
+   "unknown": 9
+  },
+  {
+   "year": 1964,
+   "total": 174,
+   "female": 23,
+   "male": 144,
+   "other": 1,
+   "unknown": 6
+  },
+  {
+   "year": 1965,
+   "total": 180,
+   "female": 21,
+   "male": 132,
+   "other": 0,
+   "unknown": 27
+  },
+  {
+   "year": 1966,
+   "total": 140,
+   "female": 19,
+   "male": 107,
+   "other": 1,
+   "unknown": 13
+  },
+  {
+   "year": 1967,
+   "total": 124,
+   "female": 10,
+   "male": 102,
+   "other": 2,
+   "unknown": 10
+  },
+  {
+   "year": 1968,
+   "total": 142,
+   "female": 18,
+   "male": 111,
+   "other": 0,
+   "unknown": 13
+  },
+  {
+   "year": 1969,
+   "total": 134,
+   "female": 17,
+   "male": 92,
+   "other": 2,
+   "unknown": 23
+  },
+  {
+   "year": 1970,
+   "total": 132,
+   "female": 17,
+   "male": 108,
+   "other": 0,
+   "unknown": 7
+  },
+  {
+   "year": 1971,
+   "total": 113,
+   "female": 16,
+   "male": 93,
+   "other": 1,
+   "unknown": 3
+  },
+  {
+   "year": 1972,
+   "total": 182,
+   "female": 34,
+   "male": 140,
+   "other": 0,
+   "unknown": 8
+  },
+  {
+   "year": 1973,
+   "total": 245,
+   "female": 50,
+   "male": 181,
+   "other": 0,
+   "unknown": 14
+  },
+  {
+   "year": 1974,
+   "total": 240,
+   "female": 50,
+   "male": 180,
+   "other": 0,
+   "unknown": 10
+  },
+  {
+   "year": 1975,
+   "total": 287,
+   "female": 66,
+   "male": 209,
+   "other": 0,
+   "unknown": 12
+  },
+  {
+   "year": 1976,
+   "total": 308,
+   "female": 57,
+   "male": 238,
+   "other": 0,
+   "unknown": 13
+  },
+  {
+   "year": 1977,
+   "total": 292,
+   "female": 54,
+   "male": 214,
+   "other": 1,
+   "unknown": 23
+  },
+  {
+   "year": 1978,
+   "total": 199,
+   "female": 32,
+   "male": 146,
+   "other": 1,
+   "unknown": 20
+  },
+  {
+   "year": 1979,
+   "total": 236,
+   "female": 61,
+   "male": 149,
+   "other": 1,
+   "unknown": 25
+  },
+  {
+   "year": 1980,
+   "total": 257,
+   "female": 60,
+   "male": 187,
+   "other": 0,
+   "unknown": 10
+  },
+  {
+   "year": 1981,
+   "total": 227,
+   "female": 58,
+   "male": 156,
+   "other": 0,
+   "unknown": 13
+  },
+  {
+   "year": 1982,
+   "total": 216,
+   "female": 52,
+   "male": 152,
+   "other": 0,
+   "unknown": 12
+  },
+  {
+   "year": 1983,
+   "total": 193,
+   "female": 65,
+   "male": 122,
+   "other": 0,
+   "unknown": 6
+  },
+  {
+   "year": 1984,
+   "total": 224,
+   "female": 61,
+   "male": 143,
+   "other": 1,
+   "unknown": 19
+  },
+  {
+   "year": 1985,
+   "total": 254,
+   "female": 69,
+   "male": 171,
+   "other": 0,
+   "unknown": 14
+  },
+  {
+   "year": 1986,
+   "total": 247,
+   "female": 66,
+   "male": 168,
+   "other": 0,
+   "unknown": 13
+  },
+  {
+   "year": 1987,
+   "total": 182,
+   "female": 45,
+   "male": 129,
+   "other": 0,
+   "unknown": 8
+  },
+  {
+   "year": 1988,
+   "total": 304,
+   "female": 81,
+   "male": 215,
+   "other": 0,
+   "unknown": 8
+  },
+  {
+   "year": 1989,
+   "total": 321,
+   "female": 71,
+   "male": 237,
+   "other": 0,
+   "unknown": 13
+  },
+  {
+   "year": 1990,
+   "total": 357,
+   "female": 92,
+   "male": 243,
+   "other": 0,
+   "unknown": 22
+  },
+  {
+   "year": 1991,
+   "total": 360,
+   "female": 92,
+   "male": 232,
+   "other": 0,
+   "unknown": 36
+  },
+  {
+   "year": 1992,
+   "total": 455,
+   "female": 118,
+   "male": 318,
+   "other": 1,
+   "unknown": 18
+  },
+  {
+   "year": 1993,
+   "total": 554,
+   "female": 125,
+   "male": 401,
+   "other": 4,
+   "unknown": 24
+  },
+  {
+   "year": 1994,
+   "total": 485,
+   "female": 117,
+   "male": 344,
+   "other": 2,
+   "unknown": 22
+  },
+  {
+   "year": 1995,
+   "total": 301,
+   "female": 79,
+   "male": 210,
+   "other": 1,
+   "unknown": 11
+  },
+  {
+   "year": 1996,
+   "total": 306,
+   "female": 101,
+   "male": 192,
+   "other": 1,
+   "unknown": 12
+  },
+  {
+   "year": 1997,
+   "total": 334,
+   "female": 91,
+   "male": 194,
+   "other": 0,
+   "unknown": 49
+  },
+  {
+   "year": 1998,
+   "total": 274,
+   "female": 76,
+   "male": 190,
+   "other": 2,
+   "unknown": 6
+  },
+  {
+   "year": 1999,
+   "total": 231,
+   "female": 72,
+   "male": 147,
+   "other": 0,
+   "unknown": 12
+  },
+  {
+   "year": 2000,
+   "total": 322,
+   "female": 87,
+   "male": 221,
+   "other": 1,
+   "unknown": 13
+  },
+  {
+   "year": 2001,
+   "total": 228,
+   "female": 73,
+   "male": 148,
+   "other": 1,
+   "unknown": 6
+  },
+  {
+   "year": 2002,
+   "total": 311,
+   "female": 85,
+   "male": 214,
+   "other": 0,
+   "unknown": 12
+  },
+  {
+   "year": 2003,
+   "total": 257,
+   "female": 84,
+   "male": 170,
+   "other": 1,
+   "unknown": 2
+  },
+  {
+   "year": 2004,
+   "total": 282,
+   "female": 108,
+   "male": 168,
+   "other": 1,
+   "unknown": 5
+  },
+  {
+   "year": 2005,
+   "total": 336,
+   "female": 112,
+   "male": 211,
+   "other": 1,
+   "unknown": 12
+  },
+  {
+   "year": 2006,
+   "total": 381,
+   "female": 105,
+   "male": 259,
+   "other": 1,
+   "unknown": 16
+  },
+  {
+   "year": 2007,
+   "total": 307,
+   "female": 82,
+   "male": 209,
+   "other": 1,
+   "unknown": 15
+  },
+  {
+   "year": 2008,
+   "total": 360,
+   "female": 101,
+   "male": 244,
+   "other": 1,
+   "unknown": 14
+  },
+  {
+   "year": 2009,
+   "total": 302,
+   "female": 85,
+   "male": 199,
+   "other": 1,
+   "unknown": 17
+  },
+  {
+   "year": 2010,
+   "total": 324,
+   "female": 110,
+   "male": 200,
+   "other": 0,
+   "unknown": 14
+  },
+  {
+   "year": 2011,
+   "total": 349,
+   "female": 99,
+   "male": 235,
+   "other": 1,
+   "unknown": 14
+  },
+  {
+   "year": 2012,
+   "total": 201,
+   "female": 56,
+   "male": 140,
+   "other": 0,
+   "unknown": 5
+  },
+  {
+   "year": 2013,
+   "total": 167,
+   "female": 54,
+   "male": 97,
+   "other": 5,
+   "unknown": 11
+  }
+ ],
+ "byDecade": [
+  {
+   "decade": 1930,
+   "total": 69,
+   "female": 10,
+   "male": 56,
+   "other": 0,
+   "unknown": 3,
+   "known": 66,
+   "femaleShare": 0.15151515151515152
+  },
+  {
+   "decade": 1940,
+   "total": 1441,
+   "female": 144,
+   "male": 1255,
+   "other": 1,
+   "unknown": 41,
+   "known": 1400,
+   "femaleShare": 0.10285714285714286
+  },
+  {
+   "decade": 1950,
+   "total": 302,
+   "female": 52,
+   "male": 235,
+   "other": 0,
+   "unknown": 15,
+   "known": 287,
+   "femaleShare": 0.18118466898954705
+  },
+  {
+   "decade": 1960,
+   "total": 1306,
+   "female": 153,
+   "male": 1030,
+   "other": 6,
+   "unknown": 117,
+   "known": 1189,
+   "femaleShare": 0.12867956265769553
+  },
+  {
+   "decade": 1970,
+   "total": 2234,
+   "female": 437,
+   "male": 1658,
+   "other": 4,
+   "unknown": 135,
+   "known": 2099,
+   "femaleShare": 0.2081943782753692
+  },
+  {
+   "decade": 1980,
+   "total": 2425,
+   "female": 628,
+   "male": 1680,
+   "other": 1,
+   "unknown": 116,
+   "known": 2309,
+   "femaleShare": 0.27197921177999135
+  },
+  {
+   "decade": 1990,
+   "total": 3657,
+   "female": 963,
+   "male": 2471,
+   "other": 11,
+   "unknown": 212,
+   "known": 3445,
+   "femaleShare": 0.2795355587808418
+  },
+  {
+   "decade": 2000,
+   "total": 3086,
+   "female": 922,
+   "male": 2043,
+   "other": 9,
+   "unknown": 112,
+   "known": 2974,
+   "femaleShare": 0.31002017484868866
+  },
+  {
+   "decade": 2010,
+   "total": 1041,
+   "female": 319,
+   "male": 672,
+   "other": 6,
+   "unknown": 44,
+   "known": 997,
+   "femaleShare": 0.31995987963891676
+  }
+ ]
+}

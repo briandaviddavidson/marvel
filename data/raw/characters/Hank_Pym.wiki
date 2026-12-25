@@ -1,0 +1,395 @@
+{{Short description|Comic book superhero}}
+{{Use dmy dates|date=November 2020}}
+{{Infobox comics character
+| character_name = Hank Pym
+| image          = Hank pym 1.jpg
+| converted      = y<!-- needed by above image tag -->
+| caption        = The character's [[alter ego]]s (front to back) as depicted in ''[[Age of Ultron]]'' #10 (June 2013): [[Ant-Man]], Hank Pym, [[Goliath (Marvel Comics)|Goliath]], [[Yellowjacket (Marvel Comics)|Yellowjacket]],<!-- N.B. links back to this page, so do not link --> and [[Giant-Man]] (not all to scale), with [[Ultron]] in the background.<br />Art by [[Paolo Rivera]].
+| full_name      = Dr. Henry Jonathan "Hank" Pym
+| homeworld      = [[Nebraska]]
+| species        = Human mutate
+| publisher      = [[Marvel Comics]]
+| debut          = '''As Hank Pym:'''<br />''[[Tales to Astonish]]'' #27<br />(January 1962)<br />'''As Ant-Man:'''<br />''Tales to Astonish'' #35<br />(September 1962)<br />'''As Giant-Man:'''<br />''Tales to Astonish'' #49<br />(November 1963)<br />'''As Goliath:'''<br />''[[The Avengers (comic book)|The Avengers]]'' #28<br />(May 1966)<br />'''As Yellowjacket:'''<br />''The Avengers'' #59<br />(December 1968)<br />'''As Wasp:'''<br />''[[Secret Invasion: Requiem]]'' #1<br />(February 2009)<br />'''As Ultron:'''<br />''Avengers: Rage of Ultron'' #1<br />(April 2015)
+| creators       = [[Stan Lee]] (co-writer/editor)<br />[[Larry Lieber]] (co-writer)<br />[[Jack Kirby]] (artist)
+| alliances      = {{Plain list |
+* [[Avengers (comics)|Avengers]]
+* [[West Coast Avengers]]
+* [[The Mighty Avengers|Mighty Avengers]]
+* [[Secret Defenders]]
+* [[Defenders (comics)|Defenders]]
+* [[Avengers Academy]]
+* [[Secret Avengers]]
+* [[Avengers A.I.]]
+* [[Illuminati (comics)|Illuminati]]
+}}
+| aliases        = [[Ant-Man]]<br />[[Giant-Man]]<br />[[Goliath (Marvel Comics)|Goliath]]<br />[[Yellowjacket (Marvel Comics)|Yellowjacket]]<br />[[Wasp (character)|Wasp]]<br />[[Scientist Supreme]]<br />[[Ultron]]
+| partners       = [[Wasp (character)|Wasp]]
+| powers         =
+*Genius-level intellect
+*Expert biochemist and myrmecologist
+*Superhuman strength, stamina, durability and mass in giant form (as [[Giant-Man]], [[Goliath (Marvel Comics)|Goliath]] and [[Yellowjacket (Marvel Comics)|Yellowjacket]])
+*Bio-Energy Projection, also known as a Bio-Sting (particularly during his periods as [[Ant-Man]] and [[Yellowjacket (Marvel Comics)|Yellowjacket]])
+*Telepathic communication with ants via cybernetic helmet (as [[Ant-Man]])
+*Size-shifting from nearly microscopic to ~100 feet gigantic (both at extremes)
+*Flight using grafted wings (as [[Yellowjacket (Marvel Comics)|Yellowjacket]])
+*Ability to transfer his size-shifting ability to other beings and objects
+*Maintains strength of normal size in shrunken state
+| cat            = super
+| subcat         = Marvel Comics
+| hero           = y
+| sortkey        = Pym, Henry
+}}
+
+'''Dr. Henry Jonathan "Hank" Pym''' is a [[character (arts)|character]] appearing in [[American comic book]]s published by [[Marvel Comics]]. Created by [[penciller]] [[Jack Kirby]], editor-plotter [[Stan Lee]] and writer [[Larry Lieber]],<!--no confirmation of "Marvel Method" being used on pre-superhero Marvel monster stories, historical accounts of which refer to as having full scripts--> Pym debuted in ''[[Tales to Astonish]]'' #27 (January 1962). He returned several issues later as the original iteration of [[Ant-Man]], a [[superhero]] with the power to shrink to the size of an [[ant]]. He later assumed other superhero identities, including the size-changing [[Giant-Man]] and [[Goliath (Marvel Comics)|Goliath]]; the insect-themed [[Yellowjacket (Marvel Comics)|Yellowjacket]]; and briefly, the [[Wasp (character)|Wasp]]. He is a founding member of the [[Avengers (comics)|Avengers]] superhero team, and the creator of the robotic villain [[Ultron]]. He is also the ex-husband of Janet van Dyne, the first Wasp, and the father of [[Nadia van Dyne]], his daughter by his first wife, [[Maria Pym]].
+
+Since his earliest appearances in the [[Silver Age of Comic Books]], Pym has been featured in various Marvel-endorsed products including [[animated films]], [[video game]]s, [[television series]], and [[feature film]]s. [[Michael Douglas]] plays Pym in the [[Marvel Cinematic Universe]] films ''[[Ant-Man (film)|Ant-Man]]'' (2015), ''[[Ant-Man and the Wasp]]'' (2018), ''[[Avengers: Endgame]]'' (2019), and ''[[Ant-Man and the Wasp: Quantumania]]'' (2023). Douglas also voiced alternate-timeline versions of Pym in the [[Disney+]] animated series ''[[What If...? (TV series)|What If...?]]'' (2021–2023).
+
+==Publication history==
+
+Hank Pym debuted in a seven-page solo cover story, "The Man in the Ant Hill", about a character who tests [[wikt:shrink|shrink]]ing technology on himself, in the [[science fiction]]/[[fantasy]] [[anthology]] ''[[Tales to Astonish]]'' #27 ([[cover date]] January 1962). The story was created by editor-plotter [[Stan Lee]], writer [[Larry Lieber]], [[penciller]] [[Jack Kirby]], and [[inker]] [[Dick Ayers]]. In a 2008 interview, Lee said: "I did one comic book called 'The Man in the Ant Hill' about a guy who shrunk down and there were ants or bees chasing him. That sold so well that I thought making him into a superhero might be fun."<ref>{{cite news | first=William | last=Keck | url=https://www.usatoday.com/life/movies/news/2008-06-22-marvel-magic_N.htm | title=Here come Marvel's 'Avengers,' and Stan Lee, Joe Simon weigh in | work=[[USA Today]] | date=22 June 2008 | access-date=6 July 2008 | archive-url=https://web.archive.org/web/20080706080444/http://www.usatoday.com/life/movies/news/2008-06-22-marvel-magic_N.htm | archive-date=6 July 2008 | url-status=live }}</ref>
+
+As a result, Pym was revived eight issues later as the costumed [[superhero]] '''Ant-Man''' who starred in a 13-page, three-chapter story "Return of the Ant-Man/An Army of Ants/The Ant-Man's Revenge" in ''Tales to Astonish'' #35 (September 1962). His adventures became an ongoing feature in the title. Issue #44 (June 1963) featured the debut of his [[socialite]] girlfriend and lab assistant [[Wasp (character)|Janet van Dyne]], who adopted the costumed identity of the Wasp. She co-starred in Pym's subsequent appearances, and was a framing-sequence host for backup stories in the series. In September 1963, Lee and Kirby created the superhero title ''[[The Avengers (comic book)|The Avengers]]'', and Ant-Man and Wasp were established in issue #1 as founding members of the eponymous team.
+
+Decades later, Lee theorized as to why "Ant-Man never became one of our top sellers or had his own book":
+
+{{blockquote|I loved Ant-Man, but the stories were never really successful. In order for Ant-Man to be successful, he had to be drawn this small next to big things and you would be getting pictures that were visually interesting. The artists who drew him, no matter how much I kept reminding them, they kept forgetting that fact. They would draw him standing on a tabletop and they would draw a heroic-looking guy. I would say, 'Draw a matchbook cover next to him, so we see the difference in size.' But they kept forgetting. So when you would look at the panels, you thought you were looking at a normal guy wearing an underwear costume like all of them. It didn't have the interest.<ref>{{cite book | title = Stan Lee: Conversations |  editor-first = Jeff | editor-last = McLaughlin | publisher = [[University Press of Mississippi]] | year = 2007 | isbn = 978-1578069859 | page = [https://books.google.com/books?id=zLmB3GprtboC&dq=%22ant-Man+certainly+wasn%27t%22&pg=PA186 186] }}</ref>}}
+
+Pym began a continuous shift of superhero identities in ''Tales to Astonish'', first becoming the {{convert|12|ft|m|abbr=on|adj=mid|-tall}} '''Giant-Man''' in issue #49 (November 1963). Pym and van Dyne continued to costar in the title until issue #69 (July 1965), while simultaneously appearing in ''The Avengers'' until issue #15 (April 1965), after which they temporarily left the team.
+
+Next Pym rejoined the Avengers and adopted the new identity '''Goliath''' in ''Avengers'' #28 (May 1966). Gradually falling to mental strain, he adopted the fourth superhero identity '''Yellowjacket''' in issue #59 (December 1968).<ref>{{cite book |last1=Wells |first1=John |title=American Comic Book Chronicles: 1965-1969 |date=2014 |publisher=TwoMorrows Publishing |isbn=978-1605490557 |page=200}}</ref> He reappeared as Ant-Man in ''Avengers'' #93 (November 1971); and for issues #4–10 starred in the lead story of the first volume of ''[[Marvel Feature]]'' (July 1972{{spnd}}July 1973). During this run, he appeared in a redesigned costume with a [[Nail (fastener)|nail]] as a weapon.<ref>{{cite journal|last=Cassell|first=Dewey |title=Marvel Feature|journal=[[Back Issue!]]|issue=71|pages=15–17|publisher=[[TwoMorrows Publishing]]|date=April 2014|location=Raleigh, North Carolina}}</ref> After appearing occasionally as Yellowjacket in the 1980s and battling mental and emotional issues, he temporarily abandoned costumed personas altogether, joining the [[West Coast Avengers]] as a scientist and inventor in ''[[West Coast Avengers (comic book)|West Coast Avengers]]'' vol. 2, #21 (June 1987).<!--Vol. 1 was 1984 miniseries--> Writer [[Steve Englehart]] explained, "I've been using him as he asked to be used. In the [[Egghead (Marvel Comics)|Egghead]] story, where he bombed out as Yellowjacket, he said that he would never be a superhero again, so I took him at his word."<ref>{{cite magazine|title=Update: The Avengers |magazine=[[Comics Feature]] |issue=51 |date=January 1987 |publisher=Movieland Publishing |page=4}}</ref>
+
+Pym returned to the Avengers as Giant-Man in ''The Avengers'' vol. 3, #1 (February 1998). When the team disbanded after a series of tragedies, Pym, as Yellowjacket, took a leave of absence beginning with vol. 3, #85 (September 2004).<ref>The issue was alternately numbered #500 (of the first volume) in an anniversary return to the original series numbering.</ref>
+
+Following van Dyne's death, a grieving Pym took on the Wasp identity as a tribute to her in the [[one-shot (comics)|one-shot]] publication ''[[Secret Invasion|Secret Invasion: Requiem]]'' (January 2009). Giant-Man appeared as a supporting character in ''[[Avengers Academy]]'' from issue #1 (August 2010) through its final issue #39 (January 2013). Pym returned as the Wasp in the mini-series ''Ant-Man & The Wasp'' (January 2011) and as a regular character in the 2010-2013 ''Secret Avengers'' series from issue #22 (April 2012) through its final issue #37 (March 2013).
+
+After ''Secret Avengers'', Pym joined the ''Avengers A.I.'' after beating his creation [[Ultron]]. He then appeared in many comics including ''[[Daredevil (Marvel Comics series)|Daredevil]]'' (Vol. 3 and 4) and the graphic novel ''Rage of Ultron''.
+
+==Fictional character biography==
+=== 1960s ===
+[[Biochemist]] Dr. Henry "Hank" Pym discovers an unusual set of [[subatomic particles]] he labels "Pym particles". Entrapping them within two separate serums, he creates a size-altering formula and a reversal formula, testing them on himself. Reduced to the size of an insect, he becomes trapped in an anthill before he eventually escapes and uses the reversal formula to return to normal size. Deciding the serums are too dangerous, he destroys them.<ref name="Origin">''Tales to Astonish'' #27 (January 1962)</ref> He later reconsiders his decision and recreates his serums. Pym's experience in the anthill inspires him to study ants, and he builds a cybernetic helmet that lets him communicate with and control them. He designs a costume made of [[unstable molecules]] to prevent bites or scratches from the ants and reinvents himself as the superhero Ant-Man.<ref>''Tales to Astonish'' #35 (September 1962)</ref>
+
+After several adventures, Pym is contacted by Vernon van Dyne, who asks for his help contacting alien life. Pym refuses, but is attracted to Vernon's socialite daughter Janet van Dyne. When Vernon is killed by an alien criminal who teleports to Earth, Janet asks for Pym's help avenging his death. Pym reveals his secret identity to Janet and uses Pym particles to graft [[wasp]] wings beneath her shoulders, which appear when Janet shrinks. She assumes the alias of the [[Wasp (character)|Wasp]], and together they find and defeat Vernon's killer.<ref name="Tales to Astonish #44">''Tales To Astonish'' #44 (June 1963)</ref> They become founding members of the superhero team the Avengers.<ref>''The Avengers'' #1 (September 1963)</ref>
+
+Pym eventually adopts his first alternate identity as the 12-foot-tall [[Giant-Man]].<ref name="Tales to Astonish #49">''Tales to Astonish'' #49 (November 1963)</ref> (Three decades later, a [[Flashback (narrative)|flashback]] shows him adopting the identity out of feelings of inadequacy when compared to powerful teammates [[Iron Man]] and [[Thor (Marvel Comics)|Thor]].<ref>''Avengers Forever'' #1-12 (December 1998{{spnd}}February 2000)</ref>) Pym and the Wasp begin a romantic relationship,<ref>''Tales to Astonish'' #63 (January 1965)</ref> and soon take a leave of absence from the Avengers.<ref>''The Avengers'' #15 (April 1965)</ref>
+
+Returning to the Avengers, Pym adopts a new superhero identity, [[Goliath (Marvel Comics)|Goliath]].<ref>''Avengers'' #28 (May 1966)</ref> A mishap traps him in giant form for several issues and affects his self-esteem.<ref>''Avengers'' #28-35 (May–December 1966)</ref> After recovering his size-shifting powers, he creates the robot [[Ultron]] that unexpectedly achieves sentience and becomes one of the Avengers's greatest foes.<ref name="Ultron">First appearance: ''The Avengers'' #54 (July 1968); origin: ''The Avengers'' (November 1968)</ref> During a botched experiment, Pym inhales chemicals that affect his mind, and he reappears at Avengers Mansion in the cocky new persona of Yellowjacket, claiming to have disposed of Pym. The Wasp secretly realizes he is Pym, however, and accepts his offer of marriage. At their wedding, a battle with the [[Circus of Crime]] erupts; in the ensuing conflict, the chemicals lose their effect on him and his identity is restored.<ref>''The Avengers'' #59-60 (December 1968{{spnd}}January 1969)</ref>
+
+=== 1970s ===
+{{multiple image
+ | align     = right
+ | direction = vertical
+ | header    =
+ | header_align = left/right/center
+ | header_background =
+ | footer    =
+ | footer_background =
+ | width     =
+ | image1    =
+ | width1    = 200
+ | caption1  = Hank Pym debuts in his first Goliath costume in ''The Avengers'' #28 (May 1966). Cover art by Jack Kirby and [[Frank Giacoia]].
+ | alt1      = 
+ | image2    =
+ | width2    = 200
+ | caption2  = Hank Pym debuts as Yellowjacket with an allegorical scene standing over himself in the second Goliath uniform on the cover of ''[[Avengers (comics)|The Avengers]]'' #59 (December 1968). Art by [[John Buscema]] and [[George Klein (comics)|George Klein]].
+ | alt2      = 
+}}
+After several adventures with the Avengers, including another encounter with Ultron,<ref>''Avengers'' #66-68 (July–August 1968)</ref> the pair take another leave of absence.<ref>''The Avengers'' #74 (March 1970)</ref> The heroes re-encounter Hank Pym at the beginning of the [[Kree-Skrull War]],<ref>''Avengers'' #90 (July 1971)</ref> and once again as the Ant-Man persona and has a series of solo adventures.<ref>''Marvel Feature'' #4-10 (July 1972{{spnd}}July 1973)</ref>
+
+After aiding fellow superhero team known as the [[Defenders (comics)|Defenders]]<ref>''Defenders'' #23-25 (May–July 1975)</ref><ref>''Giant-Size Avengers'' #4 (May 1975)</ref> as Yellowjacket, Pym returns to the Avengers.<ref>''The Avengers'' #137 (July 1975)</ref> He is eventually captured by an upgraded Ultron that [[Brainwashing|brainwashes]] his creator, causing the character to regress to his original Ant-Man costume and personality &mdash; arriving at Avengers Mansion, thinking it to be the very first meeting of the team. Seeing several unfamiliar members, Pym attacks the team until stopped by the Wasp.<ref>''The Avengers'' #161{{spnd}}162 (July–August 1977)</ref> After Ultron's brainwashing is reversed, Pym rejoins the Avengers as Yellowjacket.<ref>''The Avengers'' #170 (April 1978)</ref> Pym is forced to briefly leave the team when the roster is restructured by government liaison [[Henry Peter Gyrich]].<ref>''The Avengers'' #181 (March 1979)</ref>
+
+Also at this time, he noticed [[Scott Lang]]'s theft of the Ant-Man suit. After [[Darren Cross]]'s defeat and aware of Lang's use of the stolen goods, Pym let Lang keep the equipment, albeit only to uphold the law.<ref>''Marvel Premiere'' #47-48</ref>
+
+=== 1980s ===
+[[File:Hankjan.png|thumb|left|Hank Pym strikes his wife Janet van Dyne in ''Avengers'' #213 (November 1981). Art by Bob Hall.]]
+Returning 14 issues later,<ref>''Avengers'' #195 (May 1980)</ref> Hank Pym participates in several missions until, after demonstrating hostile behavior toward Janet van Dyne, he attacks a foe from behind once the opponent had ceased fighting. [[Captain America]] suspends Yellowjacket from Avengers duty pending the verdict of a [[court-martial]].
+
+Pym suffers a [[mental breakdown]] and concocts a plan to salvage his credibility. He plans to build the robot Salvation to launch an attack on the Avengers; Pym will then counter the [[false flag]] attack at a critical moment using his knowledge of the robot's weaknesses, thereby presenting himself as the other Avengers' savior. The Wasp discovers the plan and begs Pym to stop, whereupon he strikes her.<ref name="av212213">''The Avengers'' #212-213 (October–November 1981)</ref>{{NoteTag|[[Jim Shooter]], the writer of this story, stated in 2011 on his personal web site that he intended only that Pym accidentally strike his wife while gesturing at her dismissively, and that artist Bob Hall misinterpreted the instruction.<ref>{{cite web | url = http://www.jimshooter.com/2011/03/hank-pym-was-not-wife-beater.html | date=29 March 2011| access-date= 6 March 2015| title=Hank Pym was Not a Wife-Beater| author-link=Jim Shooter| first= Jim | last=Shooter| publisher= Jim Shooter official site | archive-url = https://web.archive.org/web/20141202175326/http://www.jimshooter.com/2011/03/hank-pym-was-not-wife-beater.html | archive-date= 2 December 2014| url-status=live}}</ref>}}
+
+Pym is subsequently expelled from the Avengers,<ref name="av212213" /> and Janet [[divorce]]s him.<ref>''The Avengers'' #214 (December 1981)</ref>
+
+Left penniless, Pym is manipulated by an old foe, the presumed-dead [[Egghead (Marvel Comics)|Egghead]], who tricks Pym into stealing the national reserve of the metal [[adamantium]]. Pym is confronted by the Avengers and blamed for the theft, as Egghead erases all evidence of his own involvement. Pym, in turn, blames Egghead, a criminal still believed dead by the other Avengers. This is taken by Pym's former teammates as further proof of his madness, and he is incarcerated.<ref>''The Avengers'' #217 (March 1982)</ref> During Pym's imprisonment, Janet has a brief relationship with Tony Stark.<ref>''The Avengers'' #224 (October 1982)</ref> Egghead later attempts to kill Pym but is himself accidentally killed by [[Hawkeye (Clint Barton)|Hawkeye]]. With the perpetrator of the original theft now exposed, Pym is cleared of all charges. After bidding farewell to Janet and his teammates, Pym leaves to devote himself full-time to research.<ref>''The Avengers'' #228-230 (February–April 1983)</ref>
+
+Pym reappears as a member of the [[West Coast Avengers]], first in an advisory role,<ref>''West Coast Avengers'' vol. 2, #1 (October 1985)</ref> then as a full member. He answers to "Doctor Pym" in the field, using none of the names or costumes associated with his previous superhero identities.<ref name=":0">''West Coast Avengers'' vol. 2, #21 (June 1987)</ref> He begins a short relationship with teammate [[Tigra]].<ref>''West Coast Avengers'' vol. 2, #16 (January 1987)</ref> After being taunted by old foe [[Whirlwind (comics)|Whirlwind]], Pym contemplates suicide, but is stopped by [[Firebird (Marvel Comics)|Firebird]].<ref>''West Coast Avengers'' vol. 2, #17 (February 1987)</ref> Pym and Janet eventually resume a romantic relationship.<ref>''West Coast Avengers'' vol. 2, #42 (March 1989)</ref>
+
+=== 1990s ===
+The character returns to the Avengers, joining the East Coast team as Giant-Man.<ref>''Avengers'' #368 (November 1993)</ref> The pair, together with many of the other Avengers, apparently sacrifice themselves to stop the villain [[Onslaught (Marvel Comics)|Onslaught]], but actually exist in a pocket universe for a year before returning to the mainstream [[Marvel Universe]].<ref>''The Avengers'' vol. 2, #1{{spnd}}13 (November 1996{{spnd}}November 1997)</ref>
+
+Hank Pym returns and aids the team as Giant-Man,<ref>''Avengers'' vol. 3, #1 (February 1998)</ref> and makes a significant contribution by defeating criminal mastermind Imus Champion<ref>''Avengers/Squadron Supreme'' Annual ''98'' (September 1998)</ref> and his flawed creation Ultron, simultaneously overcoming his old issues of guilt over Ultron's crimes.<ref>''The Avengers'' vol. 3, #19{{spnd}}22 (August–October 1999)</ref>
+
+=== 2000s ===
+During the [[Avengers Forever|Destiny War]] between [[Kang the Conqueror]] and [[Immortus]], two versions of Hank Pym are drawn in: Giant-Man of the present and Yellowjacket immediately prior to his marriage to Janet van Dyne.<ref>''Avengers Forever'' #2</ref> Yellowjacket briefly betrays the team to Immortus and the powerful Time-Keepers try to create a timeline where he will not turn back into Pym,<ref>''Avengers Forever'' #7</ref> but he rejects this decision in time to help his allies.<ref>''Avengers Forever'' #10</ref> Observing the final battle, [[Libra (Marvel Comics)|Libra]]—who brought the team together by using the Destiny Force to tap into his subconscious awareness of the cosmic balance—reflects that both Pyms were necessary so that Yellowjacket's betrayal could bring the team into the right position to attack the Time-Keepers, while Pym's presence as Giant-Man both provided a stable support and irritated Yellowjacket to provoke his own actions.<ref>''Avengers Forever'' #11</ref>
+
+Back in the present, an encounter with [[Kulan Gath]] results in Pym being split into his two personas of Pym and Yellowjacket, after a spell cast by Gath temporarily transforms Pym into a swashbuckler-style Yellowjacket, followed by the Yellowjacket persona manifesting a physical presence from the extradimensional bio-mass Pym uses to grow. Yellowjacket's stability deteriorates in a confrontation with [[Diablo (Marvel Comics)|Diablo]]. The two personalities are restored when the Wasp helps the two halves realize they need each other.<ref>''Avengers Annual'' 2001 (September 2001)</ref> Pym is eventually able to resolve his problems and adopts his Yellowjacket persona again.<ref>''The Avengers'' vol. 3, #41{{spnd}}55 (June 2001{{spnd}}August 2002)</ref>
+
+After the events of the "[[Avengers Disassembled]]" storyline, Pym takes a leave of absence,<ref>''The Avengers'' vol. 3, #85 (September 2004)</ref> and in the [[One-shot (comics)|one-shot]] ''Avengers: Finale'', he and Janet leave for [[England]] to rekindle their relationship.<ref>''Avengers Finale'' #1 (November 2004)</ref>
+
+As Yellowjacket, Pym is a central character in the ''[[Civil War (comics)|Civil War]]'' storyline, joining those heroes that support the [[Superhuman Registration Act]]. At the conclusion of the Civil War, Pym is named "Man of the Year" by ''[[Time Magazine|Time]]'' magazine for his role in freeing several captive anti-registration heroes.<ref>''Civil War'' #1-7 (June 2006{{spnd}}January 2007)</ref> Pym becomes one of the administrators at [[Camp Hammond (comics)|Camp Hammond]], a U.S. military base in [[Stamford, Connecticut]], for the training of registered superheroes in the government program The Initiative.<ref>''Avengers: The Initiative'' #14 (August 2008)</ref> Pym and Janet's relationship fails, and Pym again begins a romantic relationship with teammate [[Tigra]].
+
+Following the publication of ''Civil War'', Marvel's ''[[Secret Invasion]]'' storyline uses [[Flashback (narrative)|flashback]]s to present the then-current version of the character as an [[Criti Noll|impostor]] who replaced the real Pym at some point in the books' fictional history prior to the events of ''Civil War''. This impostor is an extraterrestrial of the shape-shifting [[Skrull]] race participating in a covert invasion of Earth; Pym's experiences throughout the ''Civil War'' series and related series are retold in brief from the perspective of the impostor and its allies.<ref>''Mighty Avengers'' #15 (August 2008); ''Secret Invasion'' #1-8 (June 2008{{spnd}}January 2009)</ref> The impostor is exposed and defeated by the hero [[Crusader (Aubrey Thompson)|Crusader]].<ref>''Avengers: The Initiative'' #19 (January 2009)</ref> After the final battle between Earth's heroes and the Skrulls, Pym is found with other "replaced" heroes in a Skrull vessel. When Janet is seemingly killed in battle,<ref>''Secret Invasion'' #8 (December 2008)</ref> Pym takes on a new superhero persona, the Wasp, in tribute to her.<ref>''Secret Invasion: Requiem'' (January 2009)</ref> He rejoins the Avengers<ref name="Mighty Avengers' 2009">''Mighty Avengers'' #21 (February 2009)</ref> and eventually leads the team.<ref>''Mighty Avengers'' #23 (May 2009)</ref>
+
+The cosmic entity [[Eternity (Marvel Comics)|Eternity]] reveals to Pym that he is Earth's "[[Scientist Supreme]]", the scientific counterpart to Earth's [[Doctor Strange|Sorcerer Supreme]].<ref>''Mighty Avengers'' #30 (December 2009)</ref> The Norse trickster-god [[Loki (Marvel Comics)|Loki]] later claims to have been posing as Eternity to manipulate Pym.<ref>''Mighty Avengers'' #34</ref>
+
+===2010s===
+{{In-universe|section|date=July 2020}}
+Hank Pym creates [[Avengers Academy]], a program to help train young people with newly acquired superpowers.<ref>''Avengers Academy'' #1</ref> He returns to his Giant-Man identity,<ref name="Avengers Academy #7">''Avengers Academy'' #7</ref><ref>{{cite web |author=Aryes, Tom |url=http://www.digitalspy.com/comics/news/a272645/gage-explains-the-return-of-giant-man.html |title=Gage explains the return of Giant-Man |website=[[Digital Spy]] |date=4 September 2010 |access-date=25 September 2010 |archive-url=https://web.archive.org/web/20100908014437/http://www.digitalspy.com/comics/news/a272645/gage-explains-the-return-of-giant-man.html |archive-date=8 September 2010 |url-status=live }}</ref> and later joins the superhero team: [[Secret Avengers]].<ref>Bendis, Brian Michael (w). ''Secret Avengers'' #22</ref> In the "[[Age of Ultron]]" storyline, Pym travels through time to destroy his robot, [[Ultron]], who had managed to conquer the world.<ref>''Age of Ultron'' #5-10 (June- ?? 2013)</ref>
+
+In another adventure, Pym and [[Monica Chang]], A.I. Division Chief of the espionage agency [[S.H.I.E.L.D.]], assemble a new team called the [[Avengers A.I.]]<ref>Bendis, Brian Michael (w). ''Avengers A.I.'' #1</ref> A few months later, Pym, using his Yellowjacket identity, is shown as a member of the [[Illuminati (comics)|Illuminati]].<ref>''The Avengers''  vol. 5, #35</ref> At one point, Pym is presumed dead and a funeral service is held in his honor.<ref name="Rage">''Avengers: Rage of Ultron'' #1</ref> Scott Lang receives one of Pym's labs according to the will.<ref>''Ant-Man Annual'' vol. 2, #1</ref>
+
+Pym resurfaces in a space adventure before rejoining the Avengers on Earth, though it becomes clear that Ultron is actually controlling Hank's body.<ref>''Uncanny Avengers'' vol. 3 #9-10</ref> The Avengers defeat the hybrid robot, but both Hank and Ultron survive and continue to do battle with one another internally.<ref>''Uncanny Avengers'' vol. 3 #12</ref> Later in this period, Hank's daughter [[Nadia van Dyne|Nadia]] is introduced.<ref>''All-New, All-Different Avengers'' #9</ref> It is also revealed that Hank has bipolar disorder,<ref>{{Cite web |url=https://observationdeck.kinja.com/the-new-unstoppable-wasp-gives-nadia-a-problem-she-cant-1832851202 |title=The New Unstoppable Wasp Gives Nadia a Problem She Can't Solve Alone: Bipolar Disorder |access-date=20 March 2019 |archive-date=20 March 2019 |archive-url=https://web.archive.org/web/20190320212849/https://observationdeck.kinja.com/the-new-unstoppable-wasp-gives-nadia-a-problem-she-cant-1832851202 |url-status=dead }}</ref> which he has been monitoring on his own to predict when and how often his mood swings may occur.<ref>''Avengers A.I.'' #6</ref>
+
+During the "[[Secret Empire (2017 comic)|Secret Empire]]" storyline, Pym sets up a base in Alaska and is forced to work through some family issues and relationship strife within the Avengers team.<ref>''Secret Empire'' #4</ref> Pym later goes on a journey to collect all the Infinity Stones.<ref>''Guardians of the Galaxy'' #150</ref> During this storyline, a piece of Hank's soul gets stuck in an alternate realm and eventually devoured.<ref>''Infinity Countdown'' #5</ref> In another storyline, Hank is portrayed as a villain in a battle against the Silver Surfer.<ref>''Infinity Countdown'' #4</ref>
+
+In "The Ultron Agenda" storyline, Hank attempts to merge all robots with humans. Iron Man and Machine Man interfere with his plans<ref>''Tony Stark: Iron Man'' #16-17</ref> and Pym attempts to take revenge.<ref>''Tony Stark: Iron Man'' #18</ref> At the end of this storyline, it is revealed that Hank's human side has been dead since he first merged with Ultron.<ref>''Tony Stark: Iron Man'' #19</ref>
+
+===2020s===
+The ''Ant-Man'' miniseries released in 2022 depicts an early Hank Pym being pulled into the future, along with Eric O'Grady and Scott Lang, in an attempt to assist the Ant-Man of the 25th century, [[Ant-Man#Zayn Asghar|Zayn Asghar]]. Ultron is ultimately defeated and the other Ant-Men are returned to the past.<ref>''Ant-Man'' (vol. 3) #4</ref>
+
+Some time later, an old man claiming to be Hank Pym places an artificial personality in Whirlwind's corpse called "Victor Shade".<ref>''Avengers Inc.'' #1</ref> It was later revealed that a fragment of Pym's consciousness had separated from All-Father Ultron when he was defeated. The fragment recreated his body which appeared older and he was still paranoid from his time under Ultron's control. What Pym did to Whirlwind was part of an experiment involving killing and reviving villains into becoming members of his [[Lethal Legion]] with help from [[Black Ant (comics)|Black Ant]]. The "Victor Shade" persona is hijacked by Ultron-12, who takes over the Lethal Legion. After Ultron is defeated, Pym states that Ultron is not gone for good and leaves with the Lethal Legion to prepare for Ultron's return.<ref>''Avengers Inc.'' #2-5</ref>
+
+==Powers and abilities==
+<!--'Pym particle', 'Pym Particle', 'Pym particles', and 'Pym Particles' redirect here-->{{multiple issues|{{More citations needed section|date=March 2015}}
+{{In-universe|section|date=July 2020}}|section=yes}}
+
+Hank Pym is a scientific [[genius]] with [[PhD]]s in [[biochemistry]] and [[nanotechnology]] and expertise in the fields of [[quantum physics]], [[robotics]]/[[cybernetics]], [[artificial intelligence]], and [[entomology]]. Pym discovered the subatomic "'''Pym particles'''<!--boldface per WP:R#PLA-->" that enable mass to be shunted or gained from an alternate dimension, thereby changing the size of himself or other beings or objects.<ref name="Origin" /> Pym is the creator of the robot [[Ultron]], whom he created as an experiment after examining [[Dragon Man (character)|Dragon Man]], showing his knack for AI and cybernetics.<ref name="Ultron" /> Pym has also constructed two additional versions of artificial intelligence, Salvation (Sal) and Rover.<ref name="av212213" /><ref name=":0" />
+
+After constant experimentation with size-changing via ingested capsules and particle-filled gas, Pym is eventually able to change size at will,{{Volume needed|c=y|date=May 2015}} and mentally generate Pym particles to change the sizes of other living beings or inanimate objects.{{Volume needed|c=y|date=May 2015}} Pym retains his normal strength when "ant" size, and possesses greatly increased strength and stamina when in "giant" form, courtesy of the increased mass. Pym's costume is synthetic stretch fabric composed of [[unstable molecules]] and automatically adapts to his shifting sizes.
+
+Pym uses a cybernetic helmet he created for achieving rudimentary communication with ants and other insects. As Yellowjacket, then later as Wasp, Pym wears artificial wings and has bio-blasters called "stingers" built into his gloves.<ref name="Mighty Avengers' 2009"/>
+
+Pym carries a variety of weaponry, provisions, and scientific instruments, which are shrunken to the size of microchips and stored in the pockets of his uniform.<ref>''Beyond!'' #2 (2007)</ref> An experienced superhero, Pym is a skilled hand-to-hand fighter.  In his first appearance, he claimed to be a master of [[judo]],<ref name="Origin" /> is skilled in [[wrestling]]<ref>''Marvel Monsters: Monsters on the Prowl'' #1 (December 2005)</ref> and [[karate]]<ref>''Tales to Astonish'' #62 (December 1964)</ref> and has since been seen in combat with opponents of both his own size and radically larger than himself (as a result of his size-changing abilities).
+
+After fusing with Ultron, he now contains all of his [[Ultron#Powers and abilities|creation's abilities]] when he is in control.<ref name="Rage"/>
+
+==Successors==
+There are a number of characters in the Marvel universe that have also used the "Pym particles" to effect size changing. These include [[Wasp (character)|Janet van Dyne]],<ref name="Tales to Astonish #44"/> [[Hawkeye (Clint Barton)|Clint Barton]],<ref>Goliath in ''Avengers'' #63–97 (April 1969{{spnd}}March 1972); ''Avengers'' #345 (March 1992) to ''Captain America'' #401 (June 1992)</ref> [[Bill Foster (character)|Bill Foster]],<ref>''Power Man'' #24 (April 1975)</ref> [[Ant-Man (Scott Lang)|Scott Lang]],<ref>''Marvel Premiere'' #47 (April 1979)</ref> [[Erik Josten]],<ref>Goliath in ''Iron Man Annual'' #7 (October 1984)</ref> [[Yellowjacket (Rita DeMara)|Rita DeMara]],<ref>''Avengers'' #264 (February 1986)</ref> [[Cassie Lang|Cassandra "Cassie" Lang]],<ref>Stature in ''Young Avengers'' #6 (September 2005)</ref> [[Eric O'Grady]],<ref>''The Irredeemable Ant-Man'' #1 (September 2006)</ref> [[Tom Foster (comics)|Tom Foster]],<ref>Goliath in ''Black Panther'' vol. 3, #23 (February 2007)</ref> [[Shang-Chi]],<ref>''Avengers World'' #14</ref> [[Giant-Man#Raz Malhotra|Raz Malhotra]],<ref>{{cite web|url=http://io9.com/marvel-comics-has-a-new-giant-man-and-its-not-hank-pym-1718326582|title=Marvel Comics Has A New Giant Man—And It's Not Hank Pym|first=James|last=Whitbrook|date=16 July 2015 |access-date=17 July 2015|archive-url=https://web.archive.org/web/20150718023357/http://io9.com/marvel-comics-has-a-new-giant-man-and-its-not-hank-pym-1718326582|archive-date=18 July 2015|url-status=live}}</ref> and [[Nadia van Dyne|Nadia Pym]].{{Volume needed|c=y|date=March 2020}} Although they do not use their powers for altering their size, both [[Wonder Man]] and [[Vision (Marvel Comics)|Vision]] derive their powers from Pym particles.<ref>''FF'' #16 (January 2014)</ref>
+
+==Enemies==
+{{expand section|date=January 2022}}
+* [[Absorbing Man]] - A powerful enemy who can absorb the properties of everything he touches.<ref name="Avengers Academy #7"/>
+* [[Advanced Idea Mechanics|A.I.M.]] - A scientific community that tried to recruit and kill Hank Pym in different occasions.<ref>''Ant-Man & Wasp'' #1/3</ref>
+* Alkhema - An artificial intelligence born to be the second wife of Ultron. She has the brain patterns of the Avenger [[Mockingbird (Marvel Comics)|Mockingbird]].<ref>''Avengers West Coast'' #90</ref>
+* [[Erik Josten|Atlas]] - Erik Josten is a supervillain who can shrink or grow his own size. He also used the Goliath persona during his permanence in the Masters of Evil.<ref>''Iron Man Annual'' #7</ref>
+* [[Black Knight (Nathan Garrett)|Black Knight]] - A scientist who made knight-based technology after being denied the Ebony Blade.<ref>''Tales to Astonish'' #52</ref>
+* Dimitrios - A supervillain artificial intelligence created by Pym himself to destroy Ultron only to take a life of its own afterwards.<ref>''Avengers A.I.'' #2</ref>
+* [[Doctor Nemesis]] - A supervillain with the ability to shrink and grow in size just like Ant-Man.<ref>''Marvel Feature'' #9</ref>
+* [[Egghead (Marvel Comics)|Egghead]] - A mad scientist with an egg-shaped head.<ref>''Tales to Astonish'' #38</ref>
+* [[Hijacker (comics)|Hijacker]] - An armored car company owner who became a car thief.<ref>''Tales to Astonish'' #40</ref>
+* [[Kraglin]] - An A-Chiltarian who assisted his kind in controlling a [[Cyclops]] robot to capture human specimens.<ref>''Tales to Astonish'' #46</ref>
+* Kulla - The dictator of the dimension of Dehnock.<ref>''Tales to Astonish'' #41</ref>
+* Liso Trago - A jazz musician from India who uses a special trumpet to control people. Ant-Man and Wasp turned his music against him causing Trago to forget his criminal intention and resume his career as a jazz musician.<ref>''Tales to Astonish'' #47</ref>
+* Living Eraser - An alien from Dimension Z whose Dimensionizer can transport anything to Dimension Z.<ref name="Tales to Astonish #49"/>
+* [[Magician (Marvel Comics)|Magician]] - A [[Magic (illusion)|stage magician]] who used his stage acts in his crimes.<ref>''Tales to Astonish'' #56</ref>
+* [[Maria Pym|MODAM]] - An alternate female version of MODOK who was originally supposed to be a revived Maria Trovaya.<ref>''West Coast Avengers'' #36</ref> She is later revealed to be the mother of Hank's daughter Nadia prior to becoming MODAM.
+* [[People's Defense Force (comics)|People's Defense Force]] - A team of Eastern European super-powered beings who had fought Hank Pym individually before coming together.<ref>''West Coast Avengers'' #33</ref>
+** Beasts of Berlin - A group of [[western lowland gorilla]]s mutated to human intelligence by Communist scientists and speech. They operate as a team.<ref>''Tales to Astonish'' #60</ref>
+** El Toro - El Toro is Cuba's first super agent and an early opponent of Henry Pym.<ref>''Tales to Astonish'' #54</ref>
+** Madame X - Madame X is a patriot and spy for the communist Hungarian government.<ref>''Tales to Astonish'' #36</ref>
+** Scarlet Beetles - The Scarlet Beetles are normal [[beetle]]s who have been mutated to a size of 10-feet and given human intelligence and speech.<ref>''Tales to Astonish'' #39</ref>
+** Voice - A supervillain whose voice enables him to control anyone.<ref>''Tales to Astonish'' #42</ref>
+* Pilai - A Kosmonian criminal who was accidentally brought to Earth by Vernon van Dyne.<ref name="Tales to Astonish #44"/>
+* [[Porcupine (character)|Porcupine]] - A [[porcupine]]-themed villain.<ref>''Tales to Astonish'' #48</ref>
+* Protector - A jewelry store owner who adopted the Protector alias to extort his rivals.<ref>''Tales to Astonish'' #37</ref>
+* Time Master - Elias Weems is an elderly scientist who made an aging ray after having been fired from the Modern Scientific Research Company. After being defeated by Ant-Man when he realized that his visiting grandson Tommy was in the crowd that he aged, Weems was exonerated after Ant-Man and the Modern Scientific Research Company's owner persuaded the judge to waive the charges. Afterwards, Weems got his job back and showed Tommy around his place of work.<ref>''Tales to Astonish'' #43</ref>
+* [[Ultron]] - A robot created by Hank Pym who obtained sentience.<ref name="Ultron"/>
+* [[Whirlwind (comics)|Whirlwind]] - A mutant who can spin at supersonic speeds.<ref>''Tales to Astonish'' #50</ref>
+
+== Reception ==
+=== Accolades ===
+* In 2011, ''[[IGN]]'' ranked Hank Pym 67th in their "Top 100 Comic Book Heroes" list.<ref>{{cite web |title=Hank Pym (Ant Man) is number |url=http://www.ign.com/top/comic-book-heroes/67 |url-status=live |archive-url=https://web.archive.org/web/20110507014502/http://www.ign.com/top/comic-book-heroes/67 |archive-date=7 May 2011 |access-date=14 May 2011 |website=[[IGN]]}}</ref>
+* In 2011, ''[[Wizard (magazine)|Wizard Magazine]]'' ranked Hank Pym 93rd in their "Top 200 Comic book Characters" list.<ref>{{cite magazine |title=Wizard's top 200 characters. External link consists of a forum site summing up the top 200 characters of Wizard Magazine since the real site that contains the list is broken |url=http://herochat.com/forum/index.php?topic=170859.0 |url-status=dead |magazine=[[Wizard (magazine)|Wizard magazine]]. |archive-url=https://web.archive.org/web/20110608020121/http://herochat.com/forum/index.php?topic=170859.0 |archive-date=8 June 2011 |access-date=7 May 2011}}</ref>
+* In 2015, ''[[IGN]]'' ranked Hank Pym 16th in their "Top 50 Avengers" list.<ref>{{cite web |date=30 April 2012 |title=The Top 50 Avengers |url=http://www.ign.com/top/avengers/16 |access-date=28 July 2015 |website=[[IGN]] |archive-date=31 August 2015 |archive-url=https://web.archive.org/web/20150831011721/http://www.ign.com/top/avengers/16 |url-status=dead }}</ref>
+* In 2020, [[Comic Book Resources]] (CBR) ranked Hank Pym 4th in their "10 Most Powerful Members Of The Pym Family" list<ref>{{Cite web |last=Allan |first=Scoot |date=2020-03-27 |title=10 Most Powerful Members Of The Pym Family, Ranked |url=https://www.cbr.com/hank-pym-powerful-family-members-ranked/ |access-date=2023-01-09 |website=CBR |language=en}}</ref> and  6th in their "10 Best Superhero Doctors In Marvel & DC" list.<ref>{{Cite web |last=Keller |first=Rich |date=2020-03-29 |title=10 Best Superhero Doctors In Marvel & DC, Ranked |url=https://www.cbr.com/marvel-dc-superhero-doctors-ranked/ |access-date=2023-01-09 |website=CBR |language=en}}</ref>
+* In 2022, ''[[Newsarama]]'' ranked Hank Pym 11th in their "Best Avengers members of all time" list.<ref>{{Cite web |last=Marston |first=George |date=2022-08-11 |title=Best Avengers members of all time |url=https://www.gamesradar.com/best-avengers-members-of-all-time/ |access-date=2023-01-09 |website=gamesradar |language=en}}</ref>
+* In 2022, ''[[Screen Rant]]'' included Hank Pym in their "9 Strongest West Coast Avengers" list.<ref>{{Cite web |last=Hernandez |first=Gab |date=2022-01-31 |title=The 9 Strongest West Coast Avengers, Ranked |url=https://screenrant.com/west-coast-avengers-marvel-strongest-members-comics/ |access-date=2023-01-09 |website=ScreenRant |language=en}}</ref>
+* In 2022, CBR ranked Hank Pym 5th in their "10 Smartest Marvel Scientists" list<ref>{{Cite web |last=Harth |first=David |date=2022-04-02 |title=10 Smartest Marvel Scientists, Ranked |url=https://www.cbr.com/smartest-marvel-scientists/ |access-date=2023-01-09 |website=CBR |language=en}}</ref> and 8th in their "10 Smartest Tech-Powered Heroes" list.<ref>{{Cite web |last=Eckhardt |first=Peter |date=2022-10-11 |title=10 Smartest Tech-Powered Heroes, Ranked |url=https://www.cbr.com/tech-powered-heroes-smartest/ |access-date=2023-01-09 |website=CBR |language=en}}</ref>
+
+==Other versions==
+===Earth-5012===
+In this reality, Hank Pym is an intelligent, Hulk-like brute.<ref>''Marvel Team-Up'' vol. 3. #4</ref><ref>''Marvel Team-Up'' vol. 3 #13</ref>
+
+===Heroes Reborn (2021)===
+In the 2021 ''[[Heroes Reborn (2021 comic)|Heroes Reborn]]'' reality, Hank Pym is a scientist and a devoted [[Christian]] who is a former friend and sidekick of [[Hyperion (character)|Hyperion]]. After being possessed by Ultron, Pym is banished to the [[Negative Zone]] and eventually dismantled by Hyperion.<ref>''Heroes Reborn'' Vol. 2 #2</ref>
+
+===Marvel 1602===
+An alternate universe version of Hank Pym, philosopher '''Henri le Pym''' from Earth-311, appears in ''[[Marvel 1602]]''.<ref>''Spider-Man 1602'' #1 (December 2009)</ref>
+
+===Marvel Adventures===
+Hank Pym appears in issue 13 of ''[[Marvel Adventures: The Avengers]]'' as a scientist working for Janet's father with no superhero identity, and was the one who gave his wife superpowers. He is visited by Spider-Man and Storm when Janet van Dyne (Giant-Girl in this continuity) falls under insect mind-control. He tells them how to free her (severing the antennae on her mask), gives her a new costume, and uses an insect telepathy helmet (identical to his Earth-616 Ant-Man helmet) to create an illusion of several giant-sized people, scaring the insects away.{{Volume needed|c=y|date=June 2011}} He returns in issue 20, becoming Ant-Man. He not only joins the team, but begins a relationship with Janet.
+
+===Marvel Apes===
+An alternate universe gorilla version of Hank Pym from Earth-8101, known as '''Gro-Rilla''', appears in ''[[Marvel Apes]]''.<ref>''Marvel Apes'' #1 (September 2008)</ref>
+
+===Marvel Zombies===
+A zombified alternate universe version of Hank Pym from Earth-2149 appears in ''[[Marvel Zombies]]''.<ref>''Marvel Zombies'' #2</ref>
+
+===MC2===
+The [[Marvel Comics 2|MC2]] [[imprint (trade name)|imprint]] title ''[[A-Next]]'', set in a futuristic [[Parallel universe (fiction)|alternate universe]], features Hank Pym and Janet Pym's twin children (Hope Pym and Henry Pym Jr.), who have turned into the supervillains [[Hope van Dyne|Red Queen]] and [[Big Man (comics)|Big Man]] respectively.<ref>''Avengers Next'' #1-5 (January–March 2007; biweekly)</ref>
+
+===Old Man Logan===
+In the post-apocalyptic ''[[Old Man Logan]]'' storyline, which takes place on Earth-807128, Hank Pym (as Giant-Man) is killed by the [[Red Skull]]'s army of villains. Decades later, a settlement called "Pym Falls" is built around his corpse.<ref>[[Millar, Mark]] (w), [[McNiven, Steve]] (p), [[Vines, Dexter]] (i). "[[Old Man Logan]]", Part 6. ''Wolverine'' #70 (2009)</ref> In addition, his Ant-Man helmet is shown in the possession of a young boy named Dwight, who uses it to command an army of ants to enforce the payment of tolls across a bridge.<ref>Millar, Mark (w), McNiven, Steve (p), Vines, Dexter (i). "Old Man Logan", Part 5. ''Wolverine'' #70 (2009)</ref><ref>''Old Man Logan'' Vol. 2 #8</ref>
+
+===''The Last Avengers Story''===
+In an alternate future in the miniseries ''The Last Avengers Story'' #1-2 (November 1995), Ultron wishes for a decisive victory over the Avengers. After eliminating the team, he has Hank Pym gather a new group. After recruiting other heroes and mercenaries, Pym leads them to victory though fatalities are heavy on both sides.{{Volume needed|c=y|date=February 2013}}
+
+===Ultimate Marvel===
+An alternate universe version of Hank Pym from Earth-1610 appears in ''[[Ultimate Marvel]]''. This version is a former member of the [[Ultimates]] who gained his abilities from experimenting on his wife Janet van Dyne.<ref>''Ultimates'' #1-7 (March{{spnd}}September 2002); #8 (November 2002); #9 (April 2003); #10 (July 2003); #11 (September 2003); #12 (November 2003); #13 (April 2004); ''Ultimates 2'' #1{{spnd}}6 (February{{spnd}}July 2005); #7 (September 2005); #8 (November 2005); #9 (January 2006); #10 (March 2006); #11{{spnd}}12 (July{{spnd}}August 2006); #13 (February 2007) and ''Ultimates 3'' #1{{spnd}}4 (February{{spnd}}May 2008); #5 (November 2008)</ref><ref>''Ultimate Comics: Ultimates'' #11-12 (May{{spnd}}June 2012); #15-16 (Nov{{spnd}}December 2012) and ''Ultimate Comics: Spider-Man'' #18 (February 2013)</ref> He is later killed by the [[Jamie Madrox|Multiple Man]] before being resurrected by the [[Maker (character)|Maker]] and [[High Evolutionary]].<ref>''Ultimates 2'' Vol. 2 #9</ref><ref>''Spider-Men II'' #5</ref>
+
+===Ultimate Universe===
+An alternate universe version of Hank Pym appears in the [[Ultimate Universe]] imprint. This version's experiments were sabotaged by the [[Maker (character)|Maker]], leaving him with brain damage. In the present, Pym and his wife [[Wasp (character)#Other versions|Janet]] operate an extermination service until they are recruited into the [[The Ultimates (2024)|Ultimates]], respectively assuming the Giant-Man and Wasp identities.<ref>''Ultimates'' (vol. 4) #1</ref>
+
+==In other media==
+===Television===
+* Hank Pym as [[Giant-Man]] and [[Goliath (Marvel Comics)|Goliath]] appears in ''[[The Marvel Super Heroes]]'', voiced by Tom Harvey.<ref name="BTVA">{{cite web |title=Ant-Man / Hank Pym Voices (Marvel Universe) |url=https://www.behindthevoiceactors.com/characters/Marvel-Universe/Ant-Man-Hank-Pym/ |access-date=13 July 2017 |website=Behind The Voice Actors |postscript=. A green check mark indicates that a role has been confirmed using a screenshot (or collage of screenshots) of a title's list of voice actors and their respective characters found in its credits or other reliable sources of information.}}</ref>
+* Hank Pym as [[Ant-Man]] appears in a 1979 sketch of ''[[Saturday Night Live]]'', portrayed by [[Garrett Morris]].<ref>{{cite web|url=http://www.cbr.com/|title=Garrett Morris in Ant-Man{{spnd}}Henry Pym|website=Comic Book Resources|access-date=22 July 2015|archive-url=https://web.archive.org/web/20150219201013/http://cbr.com/|archive-date=19 February 2015|url-status=bot: unknown}}</ref>
+* An alternate timeline version of Hank Pym as Goliath makes a non-speaking cameo appearance in the ''[[X-Men: The Animated Series]]'' episode "One Man's Worth".{{citation needed|date=June 2017}} This version is from a timeline where [[Professor X]] was killed before the [[X-Men]]'s formation.
+* Hank Pym as Ant-Man and Giant-Man appears in ''[[The Avengers: United They Stand]]'', voiced by Rod Wilson.<ref name="BTVA"/> This version is the leader of the [[Avengers (comics)|Avengers]].
+* Hank Pym as Ant-Man appears in the ''[[Fantastic Four: World's Greatest Heroes]]'' episode "World's Tiniest Heroes", voiced by [[John Payne (voice actor)|John Payne]].<ref name="BTVA"/> This version is a friend of [[Mister Fantastic]]'s.
+* Hank Pym as Ant-Man appears in ''[[The Super Hero Squad Show]]'' episode "This Forest Green!", voiced by [[Greg Grunberg]].<ref name="BTVA"/>
+* Hank Pym as Ant-Man, Giant-Man, and [[Yellowjacket (Marvel Comics)|Yellowjacket]] appears in ''[[The Avengers: Earth's Mightiest Heroes]]'',<ref>{{cite news|url=http://www.newsarama.com/tv/Lamarr-Avengers-Animated-100208.html|title='Avengers' Animated Assembling w/ Phil Lamarr|author=Jenna Busch|date=8 February 2010|work=[[Newsarama]]|access-date=8 February 2010|archive-url=https://web.archive.org/web/20100211013131/http://www.newsarama.com/tv/Lamarr-Avengers-Animated-100208.html|archive-date=11 February 2010|url-status=dead}}</ref> voiced by [[Wally Wingert]].<ref name="BTVA" /><ref name="btva2">{{cite web |title=Giant-Man Voices (Marvel Universe) |url=https://www.behindthevoiceactors.com/characters/Marvel-Universe/Giant-Man/ |access-date=January 6, 2025 |website= |publisher=Behind The Voice Actors}} A green check mark indicates that a role has been confirmed using a screenshot (or collage of screenshots) of a title's list of voice actors and their respective characters found in its credits or other reliable sources of information.</ref> This version is a pacifist and founding member of the Avengers. He operates as Ant-Man and Giant-Man in the first season and Yellowjacket in the second season.
+* Hank Pym as Giant-Man appears in ''[[Marvel Disk Wars: The Avengers]]'', voiced by [[Yasunori Masutani]].<ref name="BTVA"/>
+* Hank Pym, based on the Marvel Cinematic Universe version (see below),{{citation needed|date=June 2017}} appears in ''[[Ant-Man (2017 TV series)|Ant-Man]]'' (2017), voiced by [[Dee Bradley Baker]].<ref name="BTVA"/>
+* Hank Pym makes a cameo appearance in the ''[[Marvel Future Avengers]]'' episode "The Rage of Black Bolt".<ref>{{Cite episode |title=The Rage of Black Bolt |series=Marvel Future Avengers |series-link=Marvel Future Avengers |network=[[Disney+]] |date=22 May 2020 |season=2 |number=11 |language=en}}</ref>
+
+===Film===
+* Hank Pym as Giant-Man and Ant-Man, based on the [[Ultimate Marvel]] incarnation, appears in ''[[Ultimate Avengers]]'' and ''[[Ultimate Avengers 2]]'', voiced by [[Nolan North]].<ref name="BTVA"/><ref name="btva2" /> He joins the [[Ultimates]] in fighting [[Chitauri]] invasions.
+* Hank Pym as Giant-Man makes a non-speaking appearance in ''[[Next Avengers: Heroes of Tomorrow]]''.{{citation needed|date=September 2020}} He was killed by [[Ultron]] alongside the other [[Avengers (comics)|Avengers]] prior to the film.
+
+===Marvel Cinematic Universe===
+{{See also|Hank Pym (Marvel Cinematic Universe)}}
+Hank Pym appears in media set in the [[Marvel Cinematic Universe]] (MCU), portrayed by [[Michael Douglas]],<ref name="Douglas">{{cite web|url=http://marvel.com/news/movies/2014/1/13/21746/michael_douglas_to_star_as_hank_pym_in_marvels_ant-man|title=Michael Douglas to Star as Hank Pym in Marvel's Ant-Man|date=13 January 2014|publisher=Marvel.com|archive-url=https://web.archive.org/web/20140114081912/http://marvel.com/news/movies/2014/1/13/21746/michael_douglas_to_star_as_hank_pym_in_marvels_ant-man|archive-date=14 January 2014|url-status=dead|access-date=13 January 2014}}</ref> with [[Dax Griffin]] and John Michael Morris serving as [[body double]]s in flashback sequences.<ref>{{cite news|last1=Wasley|first1=Alice|title=Ant-Man VFX Supervisor On The Power of Shrinkage|url=http://www.thecredits.org/2015/07/ant-man-vfx-supervisor-on-the-power-of-shrinkage/|access-date=18 July 2015|publisher=TheCredits.org|date=16 July 2015|archive-url=https://web.archive.org/web/20150722121301/http://www.thecredits.org/2015/07/ant-man-vfx-supervisor-on-the-power-of-shrinkage/|archive-date=22 July 2015|url-status=live}}</ref><ref name="PressKit">{{cite web |url=http://www.wdsmediafile.com/media/AvengersEndgame/writen-material/AvengersEndgame5cd0c0c2e5ce5.pdf |title=Avengers: Endgame{{spnd}}Press Kit |publisher= Walt Disney Studios |archive-url=https://web.archive.org/web/20190507000915/http://www.wdsmediafile.com/media/AvengersEndgame/writen-material/AvengersEndgame5cd0c0c2e5ce5.pdf |archive-date=7 May 2019 |access-date=23 May 2019}}</ref> This version originally operated as Ant-Man and an agent of [[S.H.I.E.L.D. (Marvel Cinematic Universe)|S.H.I.E.L.D.]] decades earlier until his wife [[Janet van Dyne (Marvel Cinematic Universe)|Janet van Dyne / Wasp]] seemingly died during one of their missions and he discovered S.H.I.E.L.D.'s attempts to recreate his [[Pym Particles (Marvel Cinematic Universe)|Pym Particle]] formula and resigned. In the present, he recruits [[Scott Lang (Marvel Cinematic Universe)|Scott Lang]] to become the new Ant-Man, helps his daughter [[Hope van Dyne]] become the new Wasp, rescues Janet from the [[Quantum Realm]], and becomes a victim of [[the Blip]]. Pym is introduced in the live-action film ''[[Ant-Man (film)|Ant-Man]]'' (2015),<ref name="ReedMcKay">{{cite web|url=http://marvel.com/news/movies/2014/6/7/22643/director_peyton_reed_and_writer_adam_mckay_join_marvels_ant-man|title=Director Peyton Reed and Writer Adam McKay Join Marvel's Ant-Man|publisher=[[Marvel.com]]|date=7 June 2014|access-date=7 June 2014|archive-url=https://web.archive.org/web/20140109172906/http://insidemovies.ew.com/2014/01/09/marvel-one-shot-ben-kingsley-mandarin-all-hail-the-king/|archive-date=9 January 2014|url-status=dead}}</ref><ref>{{cite web|url=http://marvel.com/news/movies/2014/7/26/22968/sdcc_2014_official_evangeline_lilly_corey_stoll_join_marvels_ant-man|title=SDCC 2014: Official: Evangeline Lilly & Corey Stoll Join Marvel's Ant-Man|publisher=[[Marvel.com]]|date=26 July 2014|access-date=26 July 2014|archive-url=https://web.archive.org/web/20140729004501/http://marvel.com/news/movies/2014/7/26/22968/sdcc_2014_official_evangeline_lilly_corey_stoll_join_marvels_ant-man|archive-date=29 July 2014|url-status=dead}}</ref> and makes subsequent appearances in the live-action films ''[[Ant-Man and the Wasp]]'' (2018),<ref>{{cite web|url=https://www.facebook.com/MichaelDouglasOfficial/photos/a.439589159469239.1073741828.436431613118327/1296569953771151/?type=3&theater|title=Getting ready to play Dr. Pym again in Ant-Man 2 shooting in July. Need to start growing the goatee now. #antman #marvel|last=Douglas|first=Michael|publisher=[[Facebook]]|date=10 February 2017|access-date=10 February 2017|archive-url=https://web.archive.org/web/20170210201837/https://www.facebook.com/MichaelDouglasOfficial/photos/a.439589159469239.1073741828.436431613118327/1296569953771151/?type=3&theater|archive-date=10 February 2017|url-status=live}}</ref><ref>{{Cite magazine|url=https://time.com/5252990/avengers-infinity-war-deaths/|title=A Complete List of Who Lives and Dies in Avengers: Infinity War|last=Dockterman|first=Eliana|date=26 April 2019|magazine=TIME|access-date=30 October 2019}}</ref> ''[[Avengers: Endgame]]'' (2019),<ref>{{cite web|url=https://screenrant.com/avengers-endgame-cast-every-character-return/|title=Every Character In Avengers: Endgame|first1=Cooper|last1=Hood|work=Screen Rant|date=27 April 2019|access-date=28 April 2019}}</ref><ref>{{Cite magazine|url=https://time.com/5577454/avengers-endgame-deaths/|title=Here's Who Lives, Dies and Comes Back to Life in Avengers: Endgame|last=Dockterman|first=Eliana|date=26 April 2019|magazine=TIME|access-date=22 August 2019}}</ref> and ''[[Ant-Man and the Wasp: Quantumania]]'' (2023).<ref>{{cite web|url=https://collider.com/michael-douglas-the-kominsky-method-season-2-ant-man-3-interview/|title=Michael Douglas Talks 'The Kominsky Method' Season 2 and When He Shoots 'Ant-Man 3'|last=Weintraub|first=Steve|publisher=[[Collider (website)|Collider]]|date=3 November 2019|access-date=14 January 2020}}</ref> Additionally, Douglas voices alternate timeline variants of Pym in the [[Disney+]] animated series ''[[What If...? (TV series)|What If...?]]'',<ref>{{cite web |last1=Hughes |first1=William |title=Marvel just released an extremely intriguing cast list for Disney+'s animated What If...? |url=https://www.avclub.com/marvel-just-released-an-extremely-intriguing-cast-list-1836569935 |website=A.V. Club |date=21 July 2019 |access-date=21 July 2019 |archive-date=3 September 2019 |archive-url=https://archive.today/20190903021342/https://news.avclub.com/marvel-just-released-an-extremely-intriguing-cast-list-1836569935 |url-status=live }}</ref><ref name="BTVA" /> with one appearing as Ant-Man and another as Yellowjacket.<ref>{{Cite web |last=Amin |first=Arezou |date=December 23, 2023 |title='What If...?' Season 2 Episode 2 Recap: Earth's Mightiest Heroes, But Not As You Remember Them |url=https://collider.com/what-if-season-2-episode-2-recap/ |url-status=live |archive-url=https://web.archive.org/web/20231223135129/https://collider.com/what-if-season-2-episode-2-recap/ |archive-date=December 23, 2023 |access-date=December 23, 2023 |website=[[Collider (website)|Collider]]}}</ref><ref>{{Cite web |last=Gallagher |first=Simon |date=August 25, 2021 |title=What If...? Episode 3 Cast Guide: Every New & Returning MCU Character |url=https://screenrant.com/what-if-episode-3-cast-mcu-character-guide-new-returning/ |url-status=live |archive-url=https://web.archive.org/web/20210825121346/https://screenrant.com/what-if-episode-3-cast-mcu-character-guide-new-returning/ |archive-date=August 25, 2021 |access-date=August 25, 2021 |website=[[Screen Rant]]}}</ref> A non-speaking zombified variant of the character appears in ''[[Marvel Zombies (TV series)|Marvel Zombies]]''.<ref>{{Cite web |last=Prakash |first=Priya |date=September 3, 2025 |title=Marvel Zombies: Watch the bloody trailer, discover the plot & meet the returning MCU stars—from Scarlet Witch to Ant-Man |url=https://www.indiatimes.com/trending/marvel-zombies-watch-the-bloody-trailer-discover-the-plot-meet-the-returning-mcu-starsfrom-scarlet-witch-to-ant-man-668888.html |url-status=live |archive-url=https://web.archive.org/web/20250903185522/https://www.indiatimes.com/trending/marvel-zombies-watch-the-bloody-trailer-discover-the-plot-meet-the-returning-mcu-starsfrom-scarlet-witch-to-ant-man-668888.html |archive-date=September 3, 2025 |access-date=September 4, 2025 |website=[[Indiatimes]]}}</ref>
+
+===Video games===
+* Hank Pym as Giant-Man appears as an assist character in ''[[Avengers in Galactic Storm]]''.<ref name="Denofgeek">{{cite web|url=https://www.denofgeek.com/games/mcu-avengers-galactic-storm-fighting-game-relevant-roster-references/|title=How the MCU Made an Obscure Avengers Fighting Game Relevant|last=Jasper|first=Gavin|website=[[Den of Geek]]|date=January 21, 2022|access-date=December 24, 2023|archive-url=https://web.archive.org/web/20220121100618/https://www.denofgeek.com/games/mcu-avengers-galactic-storm-fighting-game-relevant-roster-references/|archive-date=January 21, 2022}}</ref>
+* Hank Pym appears as an [[non-player character|NPC]] in ''[[Marvel: Ultimate Alliance]]'', voiced by [[Jerry Houser]].<ref name="BTVA" />
+* Hank Pym as Yellowjacket appears as a boss in ''[[Marvel: Ultimate Alliance 2]]'', voiced by Wally Wingert.<ref name="btva">{{cite web |title=Voice Of Hank Pym – Behind The Voice Actors |url=https://www.behindthevoiceactors.com/video-games/Marvel-Ultimate-Alliance-2/Yellowjacket-Hank-Pym/ |website=Behind The Voice Actors |postscript=. Check marks indicates role has been confirmed using screenshots of closing credits and other reliable sources}}</ref>
+* Hank Pym as Ant-Man makes a cameo appearance in ''[[Ultimate Marvel vs. Capcom 3]]''.{{citation needed|date=April 2017}}
+* Hank Pym as Ant-Man and Giant-Man appear as separate playable characters in ''[[Marvel Super Hero Squad Online]]'', voiced by [[Yuri Lowenthal]].<ref name="BTVA"/> 
+* Hank Pym appears as an unlockable character in ''[[Marvel: Avengers Alliance]]''.{{citation needed|date=April 2017}}
+* Hank Pym appears as an NPC in ''[[Marvel Heroes (video game)|Marvel Heroes]]'', voiced again by Wally Wingert. Additionally, his Ant-Man design appears as an enhanced costume for [[Ant-Man (Scott Lang)|Scott Lang / Ant-Man]].<ref>{{cite web|title=Ant-Man Now Playable!|url=https://marvelheroes.com/news/news-articles/ant-man-now-playable|website=MarvelHeroes.com|publisher=Gazillion Entertainment|access-date=25 November 2016|date=15 July 2015|archive-url=https://web.archive.org/web/20160112035754/https://marvelheroes.com/news/news-articles/ant-man-now-playable|archive-date=12 January 2016|url-status=dead}}</ref> 
+* Hank Pym as Ant-Man appears in ''[[Lego Marvel Super Heroes]]'',<ref>{{cite web|url=http://marvel.com/news/story/21333/countdown_to_lego_marvel_super_heroes_with_new_character_reveals|title=Marvel's Young Guns 2018|website=News{{spnd}}Marvel.com|access-date=11 October 2013|archive-url=https://web.archive.org/web/20131012043012/http://marvel.com/news/story/21333/countdown_to_lego_marvel_super_heroes_with_new_character_reveals|archive-date=12 October 2013|url-status=dead}}</ref> voiced again by [[Nolan North]].{{citation needed|date=November 2013}}
+* Hank Pym as Ant-Man appears in ''[[Lego Marvel's Avengers]]''.<ref>{{Cite web |last=Robertson |first=Andy |title='LEGO Marvel's Avengers' DLC Adds Ant-Man And Civil War Content, But Only On PlayStation |url=https://www.forbes.com/sites/andyrobertson/2016/01/13/lego-marvels-avengers-dlc/ |access-date=2023-01-09 |website=Forbes |language=en}}</ref>
+* Hank Pym as Ant-Man appears as a team-up character in ''[[Disney Infinity 2.0]]''.{{citation needed|date=April 2017}}
+* Hank Pym's fusion with [[Ultron]] appears as a playable character in ''[[Marvel: Future Fight]]'', with Giant-Man and Goliath appearing as alternate skins.{{citation needed|date=April 2017}}
+* Hank Pym appears as an unlockable character in ''[[Marvel Avengers Academy]]'', voiced by Christopher McCullough.<ref name="BTVA"/>
+* Hank Pym as Giant-Man, Ant-Man, and Yellowjacket appear as separate playable characters in ''[[Lego Marvel Super Heroes 2]]'', voiced by [[Dar Dash]].<ref>{{cite web|title=Characters|url=http://m.ign.com/wikis/lego-marvel-super-heroes-2/Characters|website=IGN Database|date=19 May 2017 |access-date=22 December 2017}}</ref> Additionally, a future version of Pym who became Yellowjacket appears in a bonus mission.
+* Hank Pym appears as an NPC in ''[[Marvel's Avengers (video game)|Marvel's Avengers]]'',<ref>{{Cite web |last=Bunn |first=Glenn |date=2022-04-07 |title=Marvel's Avengers Concept Art From VR Designer Reveals Impressive Ant-Man |url=https://screenrant.com/marvels-avengers-game-ant-man-concept-art-design/ |access-date=2023-01-09 |website=ScreenRant |language=en}}</ref> voiced by [[Danny Jacobs (actor)|Danny Jacobs]].<ref>{{cite web |url=https://comicbook.com/gaming/news/marvels-avengers-hank-pym-ant-man-story/ |title=Marvel's Avengers Director Explains Hank Pym's Role in the Story |newspaper=Comic Book |date=6 December 2019 |access-date=6 August 2020 |first=Tyler |last=Fischer |archive-date=10 November 2020 |archive-url=https://web.archive.org/web/20201110005815/https://comicbook.com/gaming/news/marvels-avengers-hank-pym-ant-man-story/ |url-status=live }}</ref><ref name="BTVA" /> This version originally operated as Ant-Man before [[Advanced Idea Mechanics|A.I.M.]] altered his physiology so that any attempt to shrink himself would be fatal. Following this, he became the leader of the Resistance to rescue [[Inhumans]] from A.I.M. and give them sanctuary in his base, the Ant Hill.
+* Hank Pym appears in ''[[Marvel Future Revolution]]'', voiced again by Wally Wingert. This version is a scientist for [[Omega Flight]]. Additionally, an alternate reality version of Pym as Yellowjacket makes an appearance.<ref>{{cite web|url=https://twitter.com/MarvelFutureRev/status/1402052887769845776|title="Now you're facing the real deal!" Yellowjacket always did have an oversized ego. #MARVELFutureRevolution|date=June 8, 2021|work=Marvel Future Revolution|publisher=Twitter}}</ref><ref name="btva2" />
+* Hank Pym appears in ''[[Marvel's Iron Man]]'' (2027).<ref>{{cite web |last1=Schedeen |first1=Jesse |title=Marvel's Iron Man: Every Hero and Villain Spotted in EA's Reveal Trailer |url=https://www.ign.com/articles/marvels-iron-man-game-every-hero-villain |publisher=[[IGN]] |access-date=3 December 2026}}</ref>
+
+=== Miscellaneous ===
+* Hank Pym appears in [[Peter David]]'s novelization of ''[[Spider-Man 2]]''. He attends Dr. [[Otto Octavius (film character)|Otto Octavius]]'s first experiment with his mechanical arms. After the experiment goes awry, Pym confirms he is alive and implies his wife Rosalie is dead.<ref>''Spider-Man 2'' novelization pages 113-114 and 124.</ref>
+* The MCU incarnation of Hank Pym serves as the namesake of the Pym Test Kitchen and Pym Tasting Lab restaurant attractions in [[Avengers Campus]] at [[Disney California Adventure]].<ref>{{Cite magazine|last=Watercutter|first=Angela|date=June 7, 2021|title=The Avengers Campus at Disneyland Kinda Weirds Me Out|url=https://www.wired.com/story/disneyland-avengers-campus-too-much/|access-date=June 7, 2021|magazine=Wired}}</ref>
+
+==Collected editions==
+{| class="wikitable"
+|+
+!Title
+!Material collected
+!Published date
+!ISBN
+|-
+|''Essential Astonishing Ant-Man, Vol. 1'' 
+|''Tales to Astonish'' #27, 35–69
+|March 2002
+|{{ISBNT|978-0785108221}}
+|-
+|''Marvel Masterworks: Ant-Man/Giant-Man Vol. 1''
+|''Tales to Astonish'' #27; 35–52
+|August 2009
+|{{ISBNT|978-0785120490}}
+|-
+|''Marvel Masterworks: Ant-Man/Giant-Man Vol. 2'' 
+|''Tales to Astonish'' #53-69
+|August 2009
+|{{ISBNT|978-0785129110}}
+|-
+|''Marvel Masterworks: Ant-Man/Giant-Man Vol. 3'' 
+|''Marvel Feature'' #4-10, ''Power Man'' #24-25, ''Black Goliath'' #1-5, ''Champions'' #11-13, ''Marvel Premiere'' #47-48 and material from ''Iron Man'' (1968) #44
+|June 2018
+|{{ISBNT|978-1302910792}}
+|-
+|''Ant-Man/Giant-Man Epic Collection v. 1: The Man in the Ant Hill''
+|''Tales to Astonish'' #27, 35–59
+|July 2015
+|{{ISBNT|978-0785198505}}
+|-
+|''Ant-Man/Giant-Man Epic Collection v. 2: Ant-Man No More''
+|''Tales to Astonish'' #60-69, ''Marvel Feature'' #4-10, ''Power Man'' #24-25, ''Black Goliath'' #1-5, ''Champions'' #11-13, ''Marvel Premiere'' #47-48 and material from ''Iron Man'' (1968) #44
+|January, 2023
+|-
+|''Avengers: The Many Faces of Henry Pym''
+|''Tales to Astonish'' #27, 35, 49, ''Avengers'' (vol. 1) #28, 59–60, ''West Coast Avengers'' #21, ''Avengers Annual'' 2001, ''Secret Invasion: Requiem''
+|June 2012
+|{{ISBNT|978-0785162063}}
+|-
+|''Ant-Man/Giant-Man: Growing Pains''
+|''Avengers'' (vol. 1) #28, 139, ''Avengers Academy'' #7, material from ''Tales to Astonish'' #49, ''Marvel Double Feature: Avengers/Giant-Man'' #379-382
+|July 2018
+|{{ISBNT|978-1302913816}}
+|-
+|''Avengers: The Trial of Yellowjacket''
+|''The Avengers'' #212-230
+|August 2012
+|{{ISBNT|978-0785162070}}
+|-
+|''Ant-Man: Astonishing Origins''
+|''Ant-Man: Season One'', ''Ant-Man'' (vol. 1) #1
+|June 2018
+|{{ISBNT|978-0785163909}}
+|-
+|''Avengers Origins''
+|''Avengers Origins: Ant-Man & Wasp'' and ''Avengers Origins: Luke Cage'', ''Avengers Origins: Quicksilver & The Scarlet Witch'', ''Avengers Origins: Thor'', ''Avengers Origins: Vision''
+|April 2012
+|{{ISBNT|978-1846535086}}
+|-
+|''Ant-Man & Wasp: Small World''
+|''Ant-Man & Wasp #1-3''
+|June 2011
+|{{ISBNT|978-0785155676}}
+|-
+|''Ant-Man: Ant-Niversary''
+|''Ant-Man'' (vol. 3) #1-4 and material from ''Tales To Astonish'' #37, 43
+|January 2023
+|{{ISBNT|978-1302945428}}
+|}
+
+==Notes==
+{{NoteFoot}}
+
+==References==
+{{Reflist}}
+
+{{Ant-Man and Wasp}}
+{{Hulk}}
+{{Avengers characters}}
+{{Avengers Academy}}
+{{Defenders}}
+{{Peggy Carter}}
+{{Jack Kirby}}
+{{Stan Lee}}
+{{Larry Lieber}}
+{{authority control}}
+{{DEFAULTSORT:Pym, Hank}}
+[[Category:Ant-Man]]
+[[Category:Avengers (comics) characters]]
+[[Category:Characters created by Jack Kirby]]
+[[Category:Characters created by Larry Lieber]]
+[[Category:Characters created by Stan Lee]]
+[[Category:Comics characters introduced in 1962]]
+[[Category:Fictional characters from Nebraska]]
+[[Category:Fictional characters who can change size]]
+[[Category:Fictional characters who can control animals]]
+[[Category:Fictional characters with bipolar disorder]]
+[[Category:Fictional characters with dissociative identity disorder]]
+[[Category:Fictional characters with electric or magnetic abilities]]
+[[Category:Fictional chemists]]
+[[Category:Fictional domestic abusers]]
+[[Category:Fictional entomologists]]
+[[Category:Fictional physicists]]
+[[Category:Male characters in film]]
+[[Category:Marvel Comics American superheroes]]
+[[Category:Marvel Comics male superheroes]]
+[[Category:Marvel Comics martial artists]]
+[[Category:Marvel Comics mutates]]
+[[Category:Marvel Comics scientists]]
+[[Category:Marvel Comics telepaths]]

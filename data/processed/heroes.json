@@ -1,0 +1,338 @@
+[
+ {
+  "hero": "Namor",
+  "comic": 1939,
+  "film": "Black Panther: Wakanda Forever",
+  "filmYear": 2022,
+  "wait": 83,
+  "note": null
+ },
+ {
+  "hero": "Bucky Barnes",
+  "comic": 1941,
+  "film": "Captain America: The First Avenger",
+  "filmYear": 2011,
+  "wait": 70,
+  "note": null
+ },
+ {
+  "hero": "Captain America",
+  "comic": 1941,
+  "film": "Captain America: The First Avenger",
+  "filmYear": 2011,
+  "wait": 70,
+  "note": null
+ },
+ {
+  "hero": "Doctor Doom",
+  "comic": 1962,
+  "film": "Avengers: Doomsday",
+  "filmYear": 2026,
+  "wait": 64,
+  "note": "Teased, face unseen, in a 2025 credits scene."
+ },
+ {
+  "hero": "Human Torch",
+  "comic": 1961,
+  "film": "The Fantastic Four: First Steps",
+  "filmYear": 2025,
+  "wait": 64,
+  "note": "Fox's version cameos in a 2024 film."
+ },
+ {
+  "hero": "Invisible Woman",
+  "comic": 1961,
+  "film": "The Fantastic Four: First Steps",
+  "filmYear": 2025,
+  "wait": 64,
+  "note": null
+ },
+ {
+  "hero": "Mister Fantastic",
+  "comic": 1961,
+  "film": "The Fantastic Four: First Steps",
+  "filmYear": 2025,
+  "wait": 64,
+  "note": "An alternate-universe version appears in a 2022 film."
+ },
+ {
+  "hero": "The Thing",
+  "comic": 1961,
+  "film": "The Fantastic Four: First Steps",
+  "filmYear": 2025,
+  "wait": 64,
+  "note": null
+ },
+ {
+  "hero": "Daredevil",
+  "comic": 1964,
+  "film": "Spider-Man: No Way Home",
+  "filmYear": 2021,
+  "wait": 57,
+  "note": "His Netflix series came first, in 2015."
+ },
+ {
+  "hero": "Groot",
+  "comic": 1960,
+  "film": "Guardians of the Galaxy",
+  "filmYear": 2014,
+  "wait": 54,
+  "note": null
+ },
+ {
+  "hero": "Spider-Man",
+  "comic": 1962,
+  "film": "Captain America: Civil War",
+  "filmYear": 2016,
+  "wait": 54,
+  "note": "First MCU film. Sony had already made five Spider-Man films of its own."
+ },
+ {
+  "hero": "Doctor Strange",
+  "comic": 1963,
+  "film": "Doctor Strange",
+  "filmYear": 2016,
+  "wait": 53,
+  "note": null
+ },
+ {
+  "hero": "Hank Pym",
+  "comic": 1962,
+  "film": "Ant-Man",
+  "filmYear": 2015,
+  "wait": 53,
+  "note": null
+ },
+ {
+  "hero": "Captain Marvel",
+  "comic": 1968,
+  "film": "Captain Marvel",
+  "filmYear": 2019,
+  "wait": 51,
+  "note": null
+ },
+ {
+  "hero": "Black Panther",
+  "comic": 1966,
+  "film": "Captain America: Civil War",
+  "filmYear": 2016,
+  "wait": 50,
+  "note": null
+ },
+ {
+  "hero": "Scarlet Witch",
+  "comic": 1964,
+  "film": "Captain America: The Winter Soldier",
+  "filmYear": 2014,
+  "wait": 50,
+  "note": "Mid-credits scene."
+ },
+ {
+  "hero": "Wolverine",
+  "comic": 1974,
+  "film": "Deadpool & Wolverine",
+  "filmYear": 2024,
+  "wait": 50,
+  "note": "Fox had already put him on film from 2000."
+ },
+ {
+  "hero": "Loki",
+  "comic": 1962,
+  "film": "Thor",
+  "filmYear": 2011,
+  "wait": 49,
+  "note": "A different Loki appeared in a 1949 comic."
+ },
+ {
+  "hero": "Thor",
+  "comic": 1962,
+  "film": "Thor",
+  "filmYear": 2011,
+  "wait": 49,
+  "note": null
+ },
+ {
+  "hero": "Shang-Chi",
+  "comic": 1973,
+  "film": "Shang-Chi and the Legend of the Ten Rings",
+  "filmYear": 2021,
+  "wait": 48,
+  "note": null
+ },
+ {
+  "hero": "Hawkeye",
+  "comic": 1964,
+  "film": "Thor",
+  "filmYear": 2011,
+  "wait": 47,
+  "note": null
+ },
+ {
+  "hero": "Ultron",
+  "comic": 1968,
+  "film": "Avengers: Age of Ultron",
+  "filmYear": 2015,
+  "wait": 47,
+  "note": null
+ },
+ {
+  "hero": "Valkyrie",
+  "comic": 1970,
+  "film": "Thor: Ragnarok",
+  "filmYear": 2017,
+  "wait": 47,
+  "note": null
+ },
+ {
+  "hero": "Vision",
+  "comic": 1968,
+  "film": "Avengers: Age of Ultron",
+  "filmYear": 2015,
+  "wait": 47,
+  "note": null
+ },
+ {
+  "hero": "Black Widow",
+  "comic": 1964,
+  "film": "Iron Man 2",
+  "filmYear": 2010,
+  "wait": 46,
+  "note": null
+ },
+ {
+  "hero": "Hulk",
+  "comic": 1962,
+  "film": "The Incredible Hulk",
+  "filmYear": 2008,
+  "wait": 46,
+  "note": null
+ },
+ {
+  "hero": "Falcon",
+  "comic": 1969,
+  "film": "Captain America: The Winter Soldier",
+  "filmYear": 2014,
+  "wait": 45,
+  "note": null
+ },
+ {
+  "hero": "Iron Man",
+  "comic": 1963,
+  "film": "Iron Man",
+  "filmYear": 2008,
+  "wait": 45,
+  "note": null
+ },
+ {
+  "hero": "Nick Fury",
+  "comic": 1963,
+  "film": "Iron Man",
+  "filmYear": 2008,
+  "wait": 45,
+  "note": null
+ },
+ {
+  "hero": "Mantis",
+  "comic": 1973,
+  "film": "Guardians of the Galaxy Vol. 2",
+  "filmYear": 2017,
+  "wait": 44,
+  "note": null
+ },
+ {
+  "hero": "Drax",
+  "comic": 1973,
+  "film": "Guardians of the Galaxy",
+  "filmYear": 2014,
+  "wait": 41,
+  "note": null
+ },
+ {
+  "hero": "Gamora",
+  "comic": 1975,
+  "film": "Guardians of the Galaxy",
+  "filmYear": 2014,
+  "wait": 39,
+  "note": null
+ },
+ {
+  "hero": "Thanos",
+  "comic": 1973,
+  "film": "The Avengers",
+  "filmYear": 2012,
+  "wait": 39,
+  "note": null
+ },
+ {
+  "hero": "Rocket Raccoon",
+  "comic": 1976,
+  "film": "Guardians of the Galaxy",
+  "filmYear": 2014,
+  "wait": 38,
+  "note": null
+ },
+ {
+  "hero": "Star-Lord",
+  "comic": 1976,
+  "film": "Guardians of the Galaxy",
+  "filmYear": 2014,
+  "wait": 38,
+  "note": null
+ },
+ {
+  "hero": "Ant-Man (Scott Lang)",
+  "comic": 1979,
+  "film": "Ant-Man",
+  "filmYear": 2015,
+  "wait": 36,
+  "note": null
+ },
+ {
+  "hero": "Deadpool",
+  "comic": 1991,
+  "film": "Deadpool & Wolverine",
+  "filmYear": 2024,
+  "wait": 33,
+  "note": "Fox had already made two Deadpool films."
+ },
+ {
+  "hero": "Sentry",
+  "comic": 2000,
+  "film": "Thunderbolts*",
+  "filmYear": 2025,
+  "wait": 25,
+  "note": null
+ },
+ {
+  "hero": "Yelena Belova",
+  "comic": 1999,
+  "film": "Black Widow",
+  "filmYear": 2021,
+  "wait": 22,
+  "note": null
+ },
+ {
+  "hero": "Shuri",
+  "comic": 2005,
+  "film": "Black Panther",
+  "filmYear": 2018,
+  "wait": 13,
+  "note": null
+ },
+ {
+  "hero": "America Chavez",
+  "comic": 2011,
+  "film": "Doctor Strange in the Multiverse of Madness",
+  "filmYear": 2022,
+  "wait": 11,
+  "note": null
+ },
+ {
+  "hero": "Ms. Marvel",
+  "comic": 2013,
+  "film": "The Marvels",
+  "filmYear": 2023,
+  "wait": 10,
+  "note": "Her Disney+ series came first, in 2022."
+ }
+]

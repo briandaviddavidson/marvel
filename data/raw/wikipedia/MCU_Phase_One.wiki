@@ -1,0 +1,898 @@
+{{Short description|2008–2012 group of superhero films}}
+{{Good article}}
+{{Use American English|date=January 2026}}
+{{Use list-defined references|date=January 2026}}
+{{Use mdy dates|date=January 2026}}
+{{Infobox film
+| name           = {{noitalic|Phase One}}
+| italic_title   = no
+| image          = Marvel Cinematic Universe - Phase One box set.jpg
+| alt            = Home media packaging featuring different characters around the S.H.I.E.L.D. eagle logo, with details on the set at the bottom
+| caption        = Packaging for the "Marvel Cinematic Universe&nbsp;– Phase One: Avengers Assembled" {{nowrap|[[Blu-ray]] [[box set]]}}
+| producer       = {{Indented plainlist|
+* [[Kevin Feige]]
+* [[Avi Arad]] {{nowrap|(''[[Iron Man (2008 film)|{{Abbr|IM|Iron Man}}]]'' & ''[[The Incredible Hulk (film)|{{Abbr|TIH|The Incredible Hulk}}]]'')}}
+* [[Gale Anne Hurd]] (''TIH'')
+}}
+| based_on       = {{Based on|Characters published|[[Marvel Comics]]}}
+| starring       = ''[[#Recurring cast and characters|See below]]''
+| studio         = {{Indented plainlist|
+* [[Marvel Studios]]
+* [[Valhalla Entertainment]] {{nowrap|(''TIH''; 2008)}}
+}}
+| distributor    = {{Indented plainlist|
+* [[Paramount Pictures]] {{nowrap|(2008–2011)}}
+* [[Universal Pictures]] {{nowrap|(''TIH''; 2008)}}
+* [[Walt Disney Studios Motion Pictures]] (2012)
+}}
+| released       = 2008–2012
+| country        = United States
+| language       = English
+| budget         = '''Total (6 films):'''<br />$0.956–1&nbsp;billion
+| gross          = '''Total (6 films):'''<br />$3.815&nbsp;billion
+}}
+{{Marvel Cinematic Universe Phases}}
+'''Phase One''' of the [[Marvel Cinematic Universe]] (MCU) is a group of American [[superhero film]]s produced by [[Marvel Studios]] based on characters that appear in publications by [[Marvel Comics]]. The MCU is the [[shared universe]] in which all of the films are set. Marvel previously licensed the film rights for some characters to other studios, before Marvel Studios was formed to produce their own feature films. Following the success of ''[[Iron Man (2008 film)|Iron Man]]'', which began Phase One in May 2008, the studio moved forward with a plan to have individual superhero films culminate in a [[Crossover (fiction)|crossover]] film, ''[[The Avengers (2012 film)|The Avengers]]'', which ended the phase in May 2012. Phases One, [[Marvel Cinematic Universe: Phase Two|Two]], and [[Marvel Cinematic Universe: Phase Three|Three]] make up "[[The Infinity Saga]]" storyline.
+
+[[Kevin Feige]] produced every film in the phase, with [[Avi Arad]] also producing ''Iron Man'' and ''[[The Incredible Hulk (film)|The Incredible Hulk]]'' (2008), and [[Gale Anne Hurd]] also producing the latter. The films star [[Robert Downey Jr.]] as [[Tony Stark (Marvel Cinematic Universe)|Tony Stark / Iron Man]] in ''Iron Man'' and ''[[Iron Man 2]]'' (2010), [[Edward Norton]] as [[Bruce Banner (Marvel Cinematic Universe)|Bruce Banner / Hulk]] in ''The Incredible Hulk'', [[Chris Hemsworth]] as [[Thor (Marvel Cinematic Universe)|Thor]] in ''[[Thor (film)|Thor]]'' (2011), and [[Chris Evans (actor)|Chris Evans]] as [[Steve Rogers (Marvel Cinematic Universe)|Steve Rogers / Captain America]] in ''[[Captain America: The First Avenger]]'' (2011). All returned to star in ''The Avengers'' except for Norton, who was replaced by [[Mark Ruffalo]]. [[Samuel L. Jackson]] has the most appearances in the phase, starring or making [[cameo appearance]]s as [[Nick Fury (Marvel Cinematic Universe)|Nick Fury]] in five films. [[Paramount Pictures]] distributed the films except for ''The Incredible Hulk'', which was released by [[Universal Pictures]], and ''The Avengers'', which was released by [[Walt Disney Studios Motion Pictures]]. The films grossed over {{US$|3.8}}&nbsp;billion at the global box office, received generally positive critical and public responses, and were credited with establishing a foundation for the success of later phases. 
+
+In addition to the feature films, the phase also includes three short films that Marvel Studios created for their [[Marvel One-Shots]] program—''[[The Consultant (film)|The Consultant]]'', ''[[A Funny Thing Happened on the Way to Thor's Hammer]]'', and ''[[Item 47]]''—to expand the MCU. Each feature film also received tie-in comic books and video games.
+
+{{TOC limit|3}}
+
+== Development ==
+[[Marvel Entertainment]] was planning to produce its own films independently by 2005, and distribute them through [[Paramount Pictures]].<ref name="Variety2005" /> Previously, Marvel co-produced [[Marvel Studios#Licensing films|several superhero films]] based on [[Marvel Comics]] with [[Columbia Pictures]], [[New Line Cinema]], and other studios, including a seven-year development deal with [[20th Century Fox]].<ref name="Variety2006" /> Marvel made relatively little profit from these [[licensing]] deals and wanted to get more money out of its films while maintaining artistic control of the projects and distribution.<ref name="June2007NYTimes" /> [[Avi Arad]], head of Marvel's film division, was pleased with [[Spider-Man (2002 film series)|Sam Raimi's Spider-Man films]] at [[Sony Pictures]], but was less pleased with others. He decided to form [[Marvel Studios]], Hollywood's first major [[independent film]] studio since [[DreamWorks Pictures]] was founded in 1994. [[Kevin Feige]], Arad's second-in-command,<ref name="BloombergPg3" /> realized that Marvel still owned the rights to many of the core members of the [[Avengers (comics)|Avengers]] team, unlike the popular characters [[Spider-Man]] and the [[X-Men]] whose film rights were licensed to Sony and Fox, respectively. Feige, a self-described "fanboy", envisioned a [[shared universe]] where individual superhero franchises could co-exist and then come together in [[Crossover (fiction)|crossover events]], just as creators [[Stan Lee]] and [[Jack Kirby]] had done with [[Silver Age of Comic Books#Marvel Comics|Marvel Comics in the 1960s]].<ref name="BostonApril2012" /><ref name="BostonApril2012Page2" />
+
+In order to preserve its artistic integrity, Marvel Studios formed a creative committee of six people familiar with its comic book lore: Feige, Marvel Studios co-president [[Louis D'Esposito]], Marvel Comics' president of publishing [[Dan Buckley]], Marvel's chief creative officer [[Joe Quesada]], writer [[Brian Michael Bendis]], and Marvel Entertainment president [[Alan Fine (executive)|Alan Fine]] who oversaw the committee.<ref name="BloombergPg3" /> Feige initially referred to their shared narrative continuity as the "Marvel Cinema Universe",<ref name="FeigeCinemaUniverse" /> but later used the term "[[Marvel Cinematic Universe]]" (MCU).<ref name="FeigeCinematicUniverse" /> Marvel gained the film rights to [[Iron Man]] from New Line Cinema in November 2005. In February 2006, the studio gained the film rights to [[Hulk]] from [[Universal Pictures]],<ref name="IronManRights" /> in exchange for letting Universal own the distribution rights to ''[[The Incredible Hulk (film)|The Incredible Hulk]]'' (2008) and the right of first refusal to pick up the distribution rights to any future Marvel Studios-produced Hulk films.<ref name="HulkRights" /> In mid-2006, ''Thor'' was announced to be a Marvel Studios production,<ref name="April2006Variety" /> and [[Lionsgate Films|Lionsgate]] dropped a [[Black Widow (Marvel Comics)|Black Widow]] project it had been working on since 2004, giving the rights back to Marvel.<ref name="BlackWidowRights" /> In May, Arad left Marvel Studios to be an independent producer.<ref name="AradLeave" /> Because he was on staff when the deals were made for ''[[Iron Man (2008 film)|Iron Man]]'' (2008) and ''The Incredible Hulk'', he retained producer credit on both films.<ref name="MCUReignOfMarvelStudios" />
+
+Feige was named President of Production at Marvel Studios in March 2007, as ''Iron Man'' began filming.<ref name="FeigePromoted" /> After the film's successful opening weekend in May 2008, he was promoted to president of Marvel Studios,<ref name="FeigePromotionMay2008" /> and the release dates for further films were announced: ''[[Iron Man 2]]'' on April 30, 2010; ''[[Thor (film)|Thor]]'' on June 4, 2010; ''The First Avenger: Captain America'' on May 6, 2011;<ref name="May2008Dates" /> and the team-up film ''[[The Avengers (2012 film)|The Avengers]]'' on July 15, 2011.<ref name="May2008Dates" /><ref name="MTVMarch2009Dates" /> The latter would bring together [[Tony Stark (Marvel Cinematic Universe)|Iron Man]], the [[Bruce Banner (Marvel Cinematic Universe)|Hulk]], [[Steve Rogers (Marvel Cinematic Universe)|Captain America]], and [[Thor (Marvel Cinematic Universe)|Thor]].<ref name="May2008Dates" /> In March 2009, Marvel adjusted their release schedule, moving ''Thor'' to June 17, 2011, and then to May 20, 2011;<ref name="MTVMarch2009Dates" /><ref name="ThorMar2009Date" /> ''The First Avenger: Captain America'' to July 22, 2011; and ''The Avengers'' to May 4, 2012.<ref name="MTVMarch2009Dates" /> In January 2010, ''Thor''{{'s}} release date was moved once again, to May 6, 2011.<ref name="ThorFinalDateMove" /> That April, the title of ''The First Avenger: Captain America'' was changed to ''[[Captain America: The First Avenger]]''.<ref name="CapTFATitleChange" /> Feige said [[Edgar Wright]]'s pitch for ''[[Ant-Man (film)|Ant-Man]]'' helped shape the early films of the MCU, with some of their plans changing to accommodate Wright's version of the film such as the roster for the [[Avengers (Marvel Cinematic Universe)|Avengers]].<ref name="RamaApril2014" /> Marvel Studios started using phrases like "Phase One" because Feige did not want to refer to the films with names like the ''Iron Man'' trilogy or the ''Thor'' trilogy. Feige said the idea of "phases" was inspired by the way the comics are grouped together, with individual characters that occasionally come together for a "mega-event limited series". This led to the planned structure of each phase ending with an ''Avengers'' crossover film.<ref name="FeigeDowneyNYTApr2019" />
+
+In October 2010, [[Walt Disney Studios Motion Pictures]] acquired the distribution rights for ''The Avengers'' from Paramount Pictures,<ref name="AvengersDistribution" /> though Paramount's logo and credit remain on the film.<ref name="ParamountLogo" /> In July 2013, Disney purchased the distribution rights to ''Iron Man'', ''Iron Man 2'', ''Thor'', and ''The First Avenger'' from Paramount.<ref name="Phase1DisneyDistribution" /><ref name="Phase1DisneyDistribution2" /> In June 2023, the distribution rights to ''The Incredible Hulk'' reverted from Universal back to Marvel and Disney.<ref name="TIHRightsDisney" /><ref name="TIHRightsDisney2" />
+
+== Films ==
+{{See also|List of Marvel Cinematic Universe films}}
+<section begin=Films />{{Film overview
+
+| caption      = {{Screen reader-only|Phase One films}}
+| country      = U.S.
+| titleR       = <ref name="DigitalSpyPhases" />
+
+| title1       = ''[[Iron Man (2008 film)|Iron Man]]''
+| date1        = {{Start date|2008|5|2}}
+| director1    = [[Jon Favreau]]<ref name="April2006Variety">{{#invoke:cite|web|last=McClintock |first=Pamela |date=April 27, 2006 |title=Marvel Making Deals for Title Wave |url=https://variety.com/2006/film/markets-festivals/marvel-making-deals-for-title-wave-2-1200334885/ |url-status=live |archive-url=https://web.archive.org/web/20121025092636/http://www.variety.com/article/VR1117942193 |archive-date=October 25, 2012 |access-date=March 1, 2008 |website=[[Variety (magazine)|Variety]]}}</ref>
+| writer1      = [[Mark Fergus and Hawk Ostby|Mark Fergus & Hawk Ostby]] and [[Art Marcum and Matt Holloway|Art Marcum & Matt Holloway]]<ref name="April2006Variety" /><ref name="FergusOstbyIM">{{Cite magazine |last=Jensen |first=Jeff |date=April 17, 2008 |title=''Iron Man'': Summer's first Marvel? |url=https://ew.com/article/2008/04/21/iron-man-inside-story/ |url-status=live |archive-url=https://web.archive.org/web/20130522172846/http://www.ew.com/ew/article/0,,20192634_3,00.html |archive-date=May 22, 2013 |access-date=April 21, 2008 |magazine=[[Entertainment Weekly]]}}</ref>
+| producer1    = [[Avi Arad]] and [[Kevin Feige]]
+
+| title2       = ''[[The Incredible Hulk (film)|The Incredible Hulk]]''
+| date2        = {{Start date|2008|6|13}}
+| director2    = [[Louis Leterrier]]<ref name="LeterrierTIH">{{#invoke:cite|web|last=Cairns |first=Bryan |date=October 3, 2011 |title=Director Louis Leterrier Talks Incredible Hulk |url=http://www.newsarama.com/film/080602-hulk-leterrier.html |url-status=dead |archive-url=https://web.archive.org/web/20120918075035/http://www.newsarama.com/film/080602-hulk-leterrier.html |archive-date=September 18, 2012 |access-date=February 23, 2013 |website=[[Newsarama]]}}</ref>
+| writer2      = [[Zak Penn]]<ref name="PennUnhappy">{{Cite magazine |last=Juarez |first=Vanessa |date=July 26, 2008 |title=Comic-Con: 'Incredible Hulk' screenwriter Zak Penn discusses strife with Edward Norton |url=http://popwatch.ew.com/2008/07/26/comic-con-adapt/ |url-status=dead |archive-url=https://web.archive.org/web/20130221172700/http://popwatch.ew.com/2008/07/26/comic-con-adapt/ |archive-date=February 21, 2013 |magazine=[[Entertainment Weekly]]}}</ref>
+| producer2    = Avi Arad, [[Gale Anne Hurd]], and Kevin Feige
+
+| title3       = ''[[Iron Man 2]]''
+| date3        = {{Start date|2010|5|7}}
+| director3    = Jon Favreau<ref name="FavreauSignsIM2">{{#invoke:cite|web|last=Finke |first=Nikki |author-link=Nikki Finke |date=July 9, 2008 |title=So What Was All The Fuss About? Marvel Locks in Jon Favreau For 'Iron Man 2' |url=https://deadline.com/2008/07/marvel-locks-in-jon-favreau-for-iron-man-2-6265/ |url-status=live |archive-url=https://web.archive.org/web/20120729170007/http://www.deadline.com/2008/07/marvel-locks-in-jon-favreau-for-iron-man-2/ |archive-date=July 29, 2012 |access-date=August 3, 2012 |website=[[Deadline Hollywood]]}}</ref>
+| writer3      = [[Justin Theroux]]<ref name="TherouxWriting">{{#invoke:cite|web|last=Graser |first=Marc |date=July 15, 2008 |title=Theroux to write 'Iron Man' sequel |url=https://variety.com/2008/film/markets-festivals/theroux-to-write-iron-man-sequel-1117989003/ |url-status=live |archive-url=https://web.archive.org/web/20121106035318/http://www.variety.com/article/VR1117989003 |archive-date=November 6, 2012 |access-date=July 16, 2008 |website=[[Variety (magazine)|Variety]]}}</ref>
+| producer3    = Kevin Feige
+| producer3row = 4
+
+| title4       = ''[[Thor (film)|Thor]]''
+| date4        = {{Start date|2011|5|6}}
+| director4    = [[Kenneth Branagh]]<ref name="BranaghThor">{{#invoke:cite|web|last=Fleming |first=Michael |date=September 28, 2008 |title=Branagh in talks to direct 'Thor' |url=https://variety.com/2008/film/markets-festivals/branagh-in-talks-to-direct-thor-1117993032/ |url-status=live |archive-url=https://web.archive.org/web/20150418163819/http://variety.com/2008/film/markets-festivals/branagh-in-talks-to-direct-thor-1117993032/ |archive-date=April 18, 2015 |access-date=September 29, 2008 |website=[[Variety (magazine)|Variety]]}}</ref>
+| writer4      = [[Ashley Miller (screenwriter)|Ashley Edward Miller]] & [[Zack Stentz]] and [[Don Payne (writer)|Don Payne]]<ref name="ThorScreenwriters">{{#invoke:cite|web|date=January 7, 2010 |title=Thor Movie: New Release Date! May 6, 2011 |url=http://marvel.com/news/movies/2010/1/7/10857/thor_movie_new_release_date_may_6_2011 |url-status=dead |archive-url=https://web.archive.org/web/20140301021249/http://marvel.com/news/movies/2010/1/7/10857/thor_movie_new_release_date_may_6_2011 |archive-date=March 1, 2014 |access-date=February 6, 2014 |website=[[Marvel.com]]}}</ref>
+
+| title5       = ''[[Captain America: The First Avenger]]''
+| date5        = {{Start date|2011|7|22}}
+| director5    = [[Joe Johnston]]<ref name="JohnstonCapTFA">{{#invoke:cite|web|last=Kit |first=Borys |date=November 9, 2008 |title='Captain America' recruits director |url=https://www.hollywoodreporter.com/news/captain-america-recruits-director-122606 |url-status=live |archive-url=https://web.archive.org/web/20121103015054/http://www.hollywoodreporter.com/news/captain-america-recruits-director-122606 |archive-date=November 3, 2012 |access-date=November 10, 2008 |website=[[The Hollywood Reporter]]}}</ref>
+| writer5      = [[Christopher Markus and Stephen McFeely|Christopher Markus & Stephen McFeely]]<ref name="MarkusMcFeelyCapTFA">{{#invoke:cite|web|last1=Kit |first1=Borys |last2=Fernandez |first2=Jay A. |date=November 18, 2008 |title='Captain America' enlists two scribes |url=https://www.hollywoodreporter.com/news/captain-america-enlists-two-scribes-123195 |url-status=live |archive-url=https://web.archive.org/web/20110930081358/http://www.hollywoodreporter.com/news/captain-america-enlists-two-scribes-123195 |archive-date=September 30, 2011 |access-date=November 19, 2008 |website=[[The Hollywood Reporter]]}}</ref>
+
+| title6       = ''[[The Avengers (2012 film)|The Avengers]]''
+| date6        = {{Start date|2012|5|4}}
+| director6    = [[Joss Whedon]]<ref name="WhedonAvengers">{{#invoke:cite|web|last=Graser |first=Marc |date=April 13, 2010 |title=Whedon to head 'Avengers' |url=https://variety.com/2010/film/news/whedon-to-head-avengers-1118017689/ |url-status=live |archive-url=https://web.archive.org/web/20110629115503/http://www.variety.com/article/VR1118017689?refCatId=10 |archive-date=June 29, 2011 |access-date=April 14, 2010 |website=[[Variety (magazine)|Variety]]}}</ref>
+| director6col = 2
+
+}}<section end="Films" />
+
+=== ''Iron Man'' (2008) ===
+{{Main|Iron Man (2008 film){{!}}''Iron Man'' (2008 film)}}
+[[File:Avi Arad, June 2012.jpg|thumb|upright=0.75|alt=Picture of producer Avi Arad in 2012|[[Avi Arad]], the head of Marvel's film division until May 2006, is credited as a producer on ''Iron Man'' and ''The Incredible Hulk''.]]
+Billionaire industrialist Tony Stark builds himself a [[Iron Man's armor (Marvel Cinematic Universe)|suit of armor]] after he is taken captive by a terrorist organization. Free from his captors, he decides to upgrade and don his armor in order to hunt down weapons that were sold under the table, becoming a superhero known as "Iron Man".<ref name="IronManSynopsis" />
+
+In April 2006, Marvel hired [[Jon Favreau]] to direct ''Iron Man'',<ref name="April2006Variety" /> with the writing teams of [[Art Marcum and Matt Holloway]] and [[Mark Fergus and Hawk Ostby]] writing competing scripts.<ref name="April2006Variety" /><ref name="IMTwoSetsofWriters" /> Favreau consolidated both into one script, which was then polished by [[John August]].<ref name="FergusOstbyIM" /> [[Robert Downey Jr.]] was cast to star as Tony Stark / Iron Man in September 2006.<ref name="Sep2006Downey" /> [[Principal photography]] began on March 12, 2007,<ref name="IMFilmingBegins" /> with the first few weeks spent on Stark's captivity in Afghanistan,<ref name="IMFilmingStarkCaptivity" /> which was filmed in [[Inyo County, California]].<ref name="IMProductionNotes" /> Production also occurred on the former [[Hughes Airport (California)|Hughes Airport]] soundstages in [[Playa Vista, Los Angeles]],<ref name="IMHughes" /> with additional filming at [[Edwards Air Force Base]]<ref name="IMFilmingEdwardsBase" /> and [[Caesars Palace]] in [[Las Vegas, Nevada]].<ref name="IMFilmingLasVegas" /> ''Iron Man'' premiered at the [[Greater Union]] theater in [[George Street, Sydney]], on April 14, 2008.<ref name="Apr2008IMPremiere" /> It was released internationally on April 30, and in the United States on May 2.<ref name="IMInternational" /><ref name="IMUS" />
+
+The film ends with a [[Mid-credits and post-credits scenes in the Marvel Cinematic Universe|post-credits scene]] featuring [[Samuel L. Jackson]] as [[Nick Fury (Marvel Cinematic Universe)|Nick Fury]], who approaches Stark regarding the "Avenger Initiative". Favreau said he included the scene as "a little tip of the hat for the fans... a way to sort of tee up ''The Avengers''". Jackson was only on set for a day, with a [[wikt:skeleton crew|skeleton crew]] used to prevent the news of his [[cameo appearance]] from being leaked.<ref name="JacksonIM" /> [[Captain America's shield (Marvel Cinematic Universe)|Captain America's shield]] is also visible in the background of a scene; it was added by an [[Industrial Light & Magic]] (ILM) artist as a joke, and Favreau decided to leave it in the film.<ref name="IMIM2Shield" />
+
+=== ''The Incredible Hulk'' (2008) ===
+{{Main|The Incredible Hulk (film){{!}}''The Incredible Hulk'' (film)}}
+After being exposed to gamma radiation that causes him to transform into the monstrous Hulk, scientist Bruce Banner goes on the run and isolates himself from his love, [[Betty Ross (Marvel Cinematic Universe)|Betty Ross]]. Hunted by the U.S. military, Banner seeks to cure himself and prevent his condition from being weaponized.<ref name="TIHSynopsis" />
+
+After gaining the film rights to Hulk from Universal, except for the distribution rights,<ref name="IronManRights" /><ref name="HulkRights" /> Marvel chose not to move forward with a sequel to director [[Ang Lee]]'s 2003 film ''[[Hulk (film)|Hulk]]''. Instead, Marvel hired [[Louis Leterrier]] to direct a [[reboot (fiction)|reboot]] titled ''The Incredible Hulk''. Leterrier initially turned down the job out of respect for Lee, but later reconsidered and signed on.<ref name="LeterrierTIH" /> The script was written by [[Zak Penn]], who drafted a treatment for the 2003 film.<ref name="PennNorton" /> In April 2006, [[Edward Norton]] entered negotiations to portray Bruce Banner and rewrite Penn's script,<ref name="NortonTIH" /> although Penn received sole credit for the screenplay.<ref name="PennUnhappy" /> Production began on July 9, 2007, and filming primarily took place in [[Toronto]],<ref name="TIHDVDMaking" /> with additional filming in [[New York City]] and [[Rio de Janeiro]].<ref name="TIHFilmingTrenton" /> ''The Incredible Hulk'' premiered at the [[Gibson Amphitheatre]] on June 8, 2008, and was released theatrically on June 13.<ref name="HulkPremiere" /><ref name="HulkRelease" />
+
+The film takes place simultaneously with the events of ''Iron Man 2'' and ''Thor'',<ref name="Phase1Timeline" /> the former of which is set six months after the events of ''Iron Man''.<ref name="IM2Timeline" /> Downey briefly reprised his role from ''Iron Man'' as Tony Stark in a cameo appearance at the end of the film. Downey said the filmmakers "were just cross-pollinating our superheroes. It happens to be a scene where I basically approach [actor [[William Hurt]]'s character [[Thaddeus Ross (Marvel Cinematic Universe)|General Ross]]], and we may be considering going into some sort of limited partnership together."<ref name="DowneyTIH" /> In addition, Captain America is briefly seen frozen in ice in an alternate opening of the film that was included in the DVD release.<ref name="TIHCapEasterEgg" />
+
+=== ''Iron Man 2'' (2010) ===
+{{Main|Iron Man 2{{!}}''Iron Man 2''}}
+[[File:Jon Favreau 2012.jpg|thumb|left|upright=0.75|alt=Picture of director Jon Favreau in 2012|[[Jon Favreau]], director of ''Iron Man'' and ''Iron Man 2'', helped establish the MCU.]]
+After the events of ''Iron Man'', during which Tony Stark publicly reveals himself to be the superhero Iron Man, the U.S. government demands Stark hand over his technology. Rival industrialist [[Justin Hammer (Marvel Cinematic Universe)|Justin Hammer]] and Russian scientist [[Ivan Vanko]] conspire to use Stark's own technology against him.<ref name="IronMan2Synopsis" />
+
+Development on a sequel to ''Iron Man'' began in May 2008 after the success of the first film.<ref name="MarvelAnnouncesIM2" /> Favreau returned as director,<ref name="FavreauSignsIM2" /> and [[Justin Theroux]] was hired to write the screenplay based on a story by Favreau and Downey.<ref name="TherouxWriting" /> In October 2008, Downey signed a new four-picture deal—retroactively including the first film—to reprise his role. [[Don Cheadle]] was hired to replace [[Terrence Howard]] as Stark's friend [[James Rhodes (Marvel Cinematic Universe)|James Rhodes]].<ref name="Oct2008Downey" /><ref name="CheadleReplaces" /> Jackson signed on to reprise his role as Nick Fury from the first film's post-credits scene in up to nine films,<ref name="Feb2009Jackson" /> and [[Scarlett Johansson]] was cast as [[Natasha Romanoff (Marvel Cinematic Universe)|Natasha Romanoff / Black Widow]] in a multi-film commitment.<ref name="March2009Johansson" /> Principal photography began on April 6, 2009,<ref name="IM2July18Wrap" /> at the Pasadena Masonic Temple in [[Pasadena, California]].<ref name="SHHPasadenaMT" /> The majority of filming took place at Raleigh Studios in [[Manhattan Beach, California]].<ref name="LibatiqueASC" /> Other locations included Edwards Air Force Base,<ref name="IM2EdwardsBase" /> [[Monaco]],<ref name="IM2Monaco" /> and the [[Sepulveda Dam]].<ref name="LibatiqueASC" /> ''Iron Man 2'' premiered at the [[El Capitan Theatre]] in [[Los Angeles, California]], on April 26, 2010.<ref name="IM2Premiere" /> It was released internationally from April 28, and in the U.S. on May 7.<ref name="IM2ReleaseDates" />
+
+The film is set six months after the events of ''Iron Man'',<ref name="IM2Timeline" /> and takes place simultaneously with the events of ''The Incredible Hulk'' and ''Thor''.<ref name="Phase1Timeline" /> The filmmakers continued to refer to other Marvel films by again including Captain America's shield. Favreau explained, "We introduced Captain America's shield briefly in one shot in the last film. So now it really was in his room, so we had to figure out how to deal with the reality that the shield was in his workshop."<ref name="IMIM2Shield" /> A scene toward the end of ''Iron Man 2'' in a [[S.H.I.E.L.D. (Marvel Cinematic Universe)|S.H.I.E.L.D.]] safehouse contains several [[Easter egg (media)|Easter eggs]], ranging from ''The Incredible Hulk'' footage displayed on a monitor to a map that indicates several locales related to other Marvel films, including one pointing toward a region of Africa in reference to the [[T'Challa (Marvel Cinematic Universe)|Black Panther]].<ref name="IM2EasterEggs" /> A child wearing an Iron Man mask whom Stark saves from a drone was retroactively determined to be a young [[Peter Parker (Marvel Cinematic Universe)|Peter Parker / Spider-Man]], as confirmed in June 2017 by Feige, Spider-Man actor [[Tom Holland]], and ''[[Spider-Man: Homecoming]]'' (2017) director [[Jon Watts]].<ref name="IM2Spidey" /><ref name="IM2Spidey2" /> ''Iron Man 2''{{'s}} post-credits scene shows the discovery of [[Mjolnir (Marvel Cinematic Universe)|Thor's hammer]] in a crater.<ref name="IM2Hammer" />
+
+=== ''Thor'' (2011) ===
+{{Main|Thor (film){{!}}''Thor'' (film)}}
+[[Thor (Marvel Cinematic Universe)|Thor]], crown prince of [[Asgard (Marvel Cinematic Universe)|Asgard]], is banished to Earth and stripped of his powers after he reignites a dormant war. As his brother, [[Loki (Marvel Cinematic Universe)|Loki]], plots to take the throne, Thor must prove himself worthy and reclaim his hammer Mjolnir.<ref name="ThorSynopsis" />
+
+[[Mark Protosevich]] was hired to develop a script for ''Thor'' in April 2006, after the rights were acquired from [[Sony Pictures]].<ref name="April2006Variety" /> In August 2007, Marvel hired [[Matthew Vaughn]] to direct the film,<ref name="VaughnThor" /> but he exited the project in May 2008.<ref name="VaughnReleased" /> In September, [[Kenneth Branagh]] entered into negotiations to replace Vaughn.<ref name="BranaghThor" /> [[Chris Hemsworth]] was in negotiations to portray the title character in May 2009,<ref name="May2009Hemsworth" /> and [[Tom Hiddleston]] was set to play his brother, Loki.<ref name="May2009Hiddleston" /> Both actors were contracted for several films.<ref name="HemsworthHiddlestonMultiple" /> Marvel hired the writing team of [[Ashley Miller (screenwriter)|Ashley Edward Miller]] and [[Zack Stentz]] to write a new script for the film, which was then rewritten by [[Don Payne (writer)|Don Payne]].<ref name="ThorScreenwriters" /> Production began on January 11, 2010, in Los Angeles, California,<ref name="ThorFilmingBegins" /> before moving to [[Galisteo, New Mexico]], in March.<ref name="ThorNewMexicoFilming" /> ''Thor'' had its world premiere on April 17, 2011, at the Event Cinemas theater in George Street, Sydney,<ref name="ThorWorldPremiere" /> and a U.S. premiere on May 2 at the El Capitan Theatre in Los Angeles, California.<ref name="ThorUSPremiere" /> The film was released internationally from April 21, and in the U.S. on May 6.<ref name="ThorReleaseDates" />
+
+The film takes place simultaneously with the events of ''The Incredible Hulk'' and ''Iron Man 2'',<ref name="Phase1Timeline" /> the latter of which is set six months after the events of ''Iron Man''.<ref name="IM2Timeline" /> [[Clark Gregg]], who appeared in ''Iron Man'' and ''Iron Man 2'' as S.H.I.E.L.D. agent [[Phil Coulson]], reprised the role in ''Thor''. About his role in ''Thor'' he stated, "Agent Coulson was one of the guys who wasn't really in the comic books, and he [had] a very kind of small role in ''Iron Man''. And I was just very lucky that they chose to expand that character and [chose] to put him more into the universe of it."<ref name="ClarkGreggThor" /> After signing on to appear as [[Clint Barton (Marvel Cinematic Universe)|Clint Barton / Hawkeye]] in ''The Avengers'', [[Jeremy Renner]] made a cameo appearance as the character during a scene in ''Thor''.<ref name="RennerThor" /> Branagh said they "were always going to have a guy in a basket above the action where Thor breaks into the S.H.I.E.L.D. camp", and he was thrilled when the producers told him they wanted to use Renner's Hawkeye for that role.<ref name="BranaghHawkeye" /> The film ends with a post-credits scene featuring Loki, watching as [[Erik Selvig]] and Nick Fury discuss the [[Tesseract (Marvel Cinematic Universe)|Tesseract]].<ref name="ThorTesseract" /><ref name="ThorTesseract2" /> The scene was directed by [[Joss Whedon]], director of ''The Avengers''.<ref name="WhedonThorPostCredits" /> Selvig actor [[Stellan Skarsgård]] said the scene was not included when he first read the screenplay for ''Thor'', and he was sent pages for the scene after agreeing to appear in ''The Avengers''.<ref name="SkarsgardAvengers" />
+
+=== ''Captain America: The First Avenger'' (2011) ===
+{{Main|Captain America: The First Avenger{{!}}''Captain America: The First Avenger''}}
+In 1943, Steve Rogers is deemed physically unfit to enlist in the [[U.S. Army]] and fight the [[German Reich]] in [[World War II]]. Recruited for a secret military operation, he is physically transformed into a super-soldier dubbed "Captain America" and must battle the [[Red Skull (Marvel Cinematic Universe)|Red Skull]], head of a [[Nazi]] science division known as [[Hydra (Marvel Cinematic Universe)|Hydra]].<ref name="CapTFASynopsis" />
+
+In April 2006, Marvel hired [[David Self]] to write the script for a ''Captain America'' film.<ref name="April2006Variety" /> [[Joe Johnston]] signed on to direct in November 2008,<ref name="JohnstonCapTFA" /> and [[Christopher Markus & Stephen McFeely]] were hired to rewrite the script.<ref name="MarkusMcFeelyCapTFA" /> In March 2010, [[Chris Evans (actor)|Chris Evans]] was cast as Captain America and [[Hugo Weaving]] was cast as the Red Skull.<ref name="EvansWeavingConfirmed" /> Additional castings included [[Sebastian Stan]] as Rogers's friend [[Bucky Barnes (Marvel Cinematic Universe)|Bucky Barnes]] and [[Hayley Atwell]] as Rogers's love interest [[Peggy Carter (Marvel Cinematic Universe)|Peggy Carter]].<ref name="StanCast" /><ref name="CapTFATitleChange" /> Production began on June 28, 2010, in the United Kingdom,<ref name="CapTFAStartsFilming" /> with locations in London,<ref name="CapTFALondon" /> [[Caerwent]],<ref name="CapTFACaerwent" /> [[Manchester]], and [[Liverpool]].<ref name="CapTFAManchesterLiverpool" /> ''Captain America: The First Avenger'' premiered on July 19, 2011, at the El Capitan Theatre in Los Angeles, California.<ref name="CapTFAPremiere" /> It was released in the U.S. on July 22, and in international markets starting July 27.<ref name="CapTFARelease" />
+
+The Tesseract from the ''Thor'' post-credits scene appears as a [[MacGuffin]] in ''The First Avenger''.<ref name="TFACosmicCube" /> In the film, [[Dominic Cooper]] portrays a young [[Howard Stark (Marvel Cinematic Universe)|Howard Stark]], the father of Tony Stark,<ref name="CooperHowardStark" /> who hosts an early version of the Stark Expo, the fair Tony hosts in ''Iron Man 2''.<ref name="StarkExpo" /> The final scene of the film includes a brief appearance by Jackson's Nick Fury. A [[teaser trailer]] for ''The Avengers'' is included after the credits.<ref name="TFAPostCredits" />
+
+=== ''The Avengers'' (2012) ===
+{{Main|The Avengers (2012 film){{!}}''The Avengers'' (2012 film)}}
+[[File:Joss Whedon by Gage Skidmore 3.jpg|thumb|upright=0.75|alt=Picture of director Joss Whedon in 2010|[[Joss Whedon]] wrote and directed the crossover film ''The Avengers''.]]
+S.H.I.E.L.D. director Nick Fury gathers the superheroes Iron Man, Thor, Captain America, Hulk, Black Widow, and Hawkeye to stop Thor's brother Loki from subjugating the Earth.<ref name="AvengersFilmingBegins" />
+
+''The Incredible Hulk'' writer Zak Penn was hired to write ''The Avengers'' in June 2007.<ref name="ZakPennAvengers" /> Joss Whedon closed a deal in April 2010 to direct the film and rework Penn's script.<ref name="WhedonAvengers" /> Marvel announced that Edward Norton would not be reprising the role of Bruce Banner / Hulk,<ref name="NortonAvengers" /> and [[Mark Ruffalo]] was cast in his place in July.<ref name="RuffaloAvengers" /> Downey, Evans, Hemsworth, Johansson, Renner, Hiddleston, and Jackson reprised their respective roles from previous films.<ref name="AvengersCastComicCon2010" /> Principal photography began in April 2011 in [[Albuquerque, New Mexico]],<ref name="AvengersFilmingBegins" /> before moving to [[Cleveland, Ohio]], in August,<ref name="AvengersCleveland" /> and New York City in September.<ref name="AvengersNewYork" /> ''The Avengers'' premiered on April 11, 2012, at the El Capitan Theatre in Los Angeles, California,<ref name="AvengersPremiere" /> and was released in the U.S. on May 4.<ref name="AvengersRelease" />
+
+[[Gwyneth Paltrow]], who portrayed [[Pepper Potts (Marvel Cinematic Universe)|Pepper Potts]] in ''Iron Man'' and ''Iron Man 2'', was included in the film at Downey's insistence. Prior to this, Whedon did not intend to include supporting characters from the heroes' individual films, saying, "You need to separate the characters from their support systems in order to create the isolation you need for a team."<ref name="PaltrowAvengers" /> Gregg also returns as Phil Coulson,<ref name="AvengersCastComicCon2010" /> along with [[Maximiliano Hernández]] as [[Jasper Sitwell (Marvel Cinematic Universe)|Jasper Sitwell]] from ''Thor''.<ref name="HernandezAvengers" /> The supervillain [[Thanos (Marvel Cinematic Universe)|Thanos]] is introduced in a mid-credits scene, portrayed by [[Damion Poitier]].<ref name="PoitierAvengers" />
+
+== Short films ==
+{{Main|Marvel One-Shots}}
+[[Marvel One-Shots]] are a series of [[direct-to-video]] [[short film]]s that are included as special features in the MCU films' [[Blu-ray]] and [[digital distribution]] releases. They are designed to be self-contained stories that provide more backstory for characters or events introduced in the films.
+
+{{Table alignment}}
+{| class="wikitable plainrowheaders defaultcenter col2left" style="width: 99%;"
+|+ {{Screen reader-only|Phase One short films}}
+! scope="col" | Film
+! scope="col" | U.S. release date
+! scope="col" | Director
+! scope="col" | Screenwriter
+! scope="col" | Producer
+! scope="col" | Home media release
+|-
+! scope="row" | ''[[The Consultant (film)|The Consultant]]''
+| {{Start date|2011|9|13}}
+| rowspan="2" | Leythum<ref name="ShortsAnnouncement" />
+| rowspan="3" | [[Eric Pearson]]<ref name="Item47" />
+| rowspan="3" | [[Kevin Feige]]
+| ''[[Thor (film)|Thor]]''
+|-
+! scope="row" | ''[[A Funny Thing Happened on the Way to Thor's Hammer]]''
+| {{Start date|2011|10|25|}}
+| ''[[Captain America: The First Avenger]]''
+|-
+! scope="row" | ''[[Item 47]]''
+| {{Start date|2012|9|25}}
+| [[Louis D'Esposito]]<ref name="Item47" />
+| ''[[The Avengers (2012 film)|The Avengers]]''
+|}
+
+== Timeline ==
+{{Main|Marvel Cinematic Universe timeline}}
+{{Marvel Cinematic Universe timeline|phase=One|rows=
+{{Marvel Cinematic Universe timeline/row|ends=y|year=1943–1945|''The First Avenger''<ref name="10YearTimelineScreenRant" />}}
+{{Marvel Cinematic Universe timeline/row|break=y|year=1946–2009}}
+{{Marvel Cinematic Universe timeline/row|year=2010|''Iron Man''<ref name="TimelineInfographic" /><ref name="10YearTimelineScreenRant" />}}
+{{Marvel Cinematic Universe timeline/row|year=2011|span=5
+|''Iron Man 2''<ref name="TimelineInfographic" /><ref name="10YearTimelineScreenRant" />
+|''The Incredible Hulk''<ref name="TimelineInfographic" />
+|''A Funny Thing...''<ref name="TimelineInfographic" /><ref name="OneShotsAnnouncement" />
+|''Thor''<ref name="TimelineInfographic" />
+|''The Consultant''<ref name="TimelineInfographic" /><ref name="OneShotsAnnouncement" />
+}}
+{{Marvel Cinematic Universe timeline/row|ends=y|year=2012|span=2
+|''The Avengers''<ref name="EndgameTimeHeist" />
+|''Item 47''<ref name="Item47" />}}
+}}
+{{External media|image1=[http://i.annihil.us/u/prod/marvel/i/mg/5/40/4fbaad4f8d5ea.jpg The Phase One Timeline] infographic released by Marvel in May 2012<ref name="TimelineInfographic" />}}
+During Phase One, Marvel Studios lined up some of their films' stories with references to one another, though they had no long-term plan for the shared universe's timeline at that point.<ref name="Phase1Timeline" /> ''Iron Man 2'' is set six months after the events of ''Iron Man'',<ref name="IM2Timeline" /> and around the same time as ''Thor'' according to comments made by Nick Fury.<ref name="Phase1Timeline" /> The official tie-in comic ''[[Fury's Big Week]]'' confirmed that ''The Incredible Hulk'', ''Iron Man 2'', and ''Thor'' all take place within a week, a year before the crossover film ''The Avengers''. Writers Chris Yost and Eric Pearson tried to follow the logic of the films' timeline when plotting the comic, and received "the seal of approval" from Feige and Marvel Studios on the final timeline.<ref name="WritingBigWeek" /> As part of promotion ahead of the release of ''The Avengers'', Marvel released an official [[infographic]] detailing this timeline in May 2012.<ref name="TimelineInfographic" />
+
+The One-Shot ''The Consultant'' is set after the events of ''Iron Man 2'' and ''The Incredible Hulk'',<ref name="TimelineInfographic" /><ref name="OneShotsAnnouncement" /> ''A Funny Thing Happened on the Way to Thor's Hammer'' is set before the events of ''Thor'', and ''Item 47'' is set after ''The Avengers''.<ref name="TimelineInfographic" /><ref name="OneShotsAnnouncement" /><ref name="Item47" />
+
+== Recurring cast and characters ==
+{{Main|List of Marvel Cinematic Universe film actors (The Infinity Saga)}}
+{{MCU cast indicator|type=film|tense=past|appeared=multiple Phase One films, and have appeared in the billing block for at least one film|C|OS|P|V}}
+Characters are listed alphabetically by last name, as applicable.
+
+{| class="wikitable" style="text-align: center; width: 99%;"
+|+ {{Screen reader-only|Recurring cast and characters of Phase One}}
+! scope="col" rowspan="2" style="width: 15%;" | Character
+! scope="colgroup" colspan="2" | [[List of American films of 2008|2008]]
+! scope="colgroup" | [[List of American films of 2010|2010]]
+! scope="colgroup" colspan="2" | [[List of American films of 2011|2011]]
+! scope="colgroup" | [[List of American films of 2012|2012]]
+|-
+! scope="col" style="width: 14.2%;" | ''[[Iron Man (2008 film)|Iron Man]]''
+! scope="col" style="width: 14.2%;" | ''[[The Incredible Hulk (film)|The Incredible Hulk]]''
+! scope="col" style="width: 14.2%;" | ''[[Iron Man 2]]''
+! scope="col" style="width: 14.2%;" | ''[[Thor (film)|Thor]]''
+! scope="col" style="width: 14.2%;" | ''[[Captain America: The First Avenger|Captain America:<br />{{small|The First Avenger}}]]''
+! scope="col" style="width: 14.2%;" | ''[[The Avengers (2012 film)|{{small|Marvel's}}<br />The Avengers]]''
+|-
+! scope="row" | [[Bruce Banner (Marvel Cinematic Universe)|Bruce Banner<br />{{small|Hulk}}]]
+| {{cEmpty}}
+| [[Edward Norton]]<ref name="NortonTIH" /><br />[[Lou Ferrigno]]{{ref|voice|V}}<ref name="TIHEbertReview" />
+| colspan="3" {{cEmpty}}
+| [[Mark Ruffalo]]<ref name="RuffaloAvengers" />
+|-
+! scope="row" | [[Clint Barton (Marvel Cinematic Universe)|Clint Barton<br />{{small|Hawkeye}}]]
+| colspan="3" {{cEmpty}}
+| [[Jeremy Renner]]{{ref|cameo|C}}<ref name="RennerThor" />
+| {{cEmpty}}
+| Jeremy Renner<ref name="AvengersCastComicCon2010" />
+|-
+! scope="row" | [[Phil Coulson]]{{ref|oneshot|OS}}
+| [[Clark Gregg]]<ref name="IMEbertReview" />
+| {{cEmpty}}
+| colspan="2" | Clark Gregg<ref name="GreggIM2Thor" />
+| {{cEmpty}}
+| Clark Gregg<ref name="AvengersCastComicCon2010" />
+|-
+! scope="row" | [[Nick Fury (Marvel Cinematic Universe)|Nick Fury]]
+| [[Samuel L. Jackson]]{{ref|cameo|C}}<ref name="Feb2009Jackson" />
+| {{cEmpty}}
+| Samuel L. Jackson<ref name="Feb2009Jackson" /><ref name="JacksonThorCapTFAAvengers" />
+| Samuel L. Jackson{{ref|cameo|C}}<ref name="JacksonThorCapTFAAvengers" />
+| colspan="2" | Samuel L. Jackson<ref name="JacksonThorCapTFAAvengers" />
+|-
+! scope="row" | [[Loki (Marvel Cinematic Universe)|Loki]]
+| colspan="3" {{cEmpty}}
+| [[Tom Hiddleston]]<ref name="May2009Hiddleston" />
+| {{cEmpty}}
+| Tom Hiddleston<ref name="HiddlestonAvengers" />
+|-
+! scope="row" | [[Pepper Potts (Marvel Cinematic Universe)|Virginia "Pepper" Potts]]
+| [[Gwyneth Paltrow]]<ref name="IMEbertReview" />
+| {{cEmpty}}
+| Gwyneth Paltrow<ref name="CheadlePaltrowIM2" />
+| colspan="2" {{cEmpty}}
+| Gwyneth Paltrow<ref name="PaltrowAvengers" />
+|-
+! scope="row" | [[James Rhodes (Marvel Cinematic Universe)|James "Rhodey" Rhodes<br />{{small|War Machine}}]]
+| [[Terrence Howard]]<ref name="IMEbertReview" />
+| {{cEmpty}}
+| [[Don Cheadle]]<ref name="CheadlePaltrowIM2" />
+| colspan="3" {{cEmpty}}
+|-
+! scope="row" | [[Steve Rogers (Marvel Cinematic Universe)|Steve Rogers<br />{{small|Captain America}}]]
+| colspan="4" {{cEmpty}}
+| colspan="2" | [[Chris Evans (actor)|Chris Evans]]<ref name="EvansWeavingConfirmed" />
+|-
+! scope="row" | [[Natasha Romanoff (Marvel Cinematic Universe)|Natasha Romanoff<br />{{small|Black Widow}}]]
+| colspan="2" {{cEmpty}}
+| [[Scarlett Johansson]]<ref name="March2009Johansson" />
+| colspan="2" {{cEmpty}}
+| Scarlett Johansson<ref name="March2009Johansson" />
+|-
+! scope="row" | [[Erik Selvig]]
+| colspan="3" {{cEmpty}}
+| [[Stellan Skarsgård]]<ref name="SkarsgardAvengers" />
+| {{cEmpty}}
+| Stellan Skarsgård<ref name="SkarsgardAvengers" />
+|-
+! scope="row" | [[Howard Stark (Marvel Cinematic Universe)|Howard Stark]]
+| Gerard Sanders{{ref|photo|P}}<ref name="SandersIM" />
+| {{cEmpty}}
+| [[John Slattery]]<ref name="SlatteryIM2" />
+| {{cEmpty}}
+| [[Dominic Cooper]]<ref name="CooperCapTFA" />
+| {{cEmpty}}
+|-
+! scope="row" | [[Tony Stark (Marvel Cinematic Universe)|Tony Stark<br />{{small|Iron Man}}]]{{ref|oneshot|OS}}
+| [[Robert Downey Jr.]]<ref name="Sep2006Downey" />
+| Robert Downey Jr.{{ref|cameo|C}}<ref name="DowneyTIH" />
+| Robert Downey Jr.<ref name="DowneyIM2Avengers" />
+| colspan="2" {{cEmpty}}
+| Robert Downey Jr.<ref name="Oct2008Downey" />
+|-
+! scope="row" | [[Thor (Marvel Cinematic Universe)|Thor]]
+| colspan="3" {{cEmpty}}
+| [[Chris Hemsworth]]<ref name="May2009Hemsworth" />
+| {{cEmpty}}
+| Chris Hemsworth<ref name="AvengersCastComicCon2010" />
+|}
+
+== Music ==
+{{Transcluded section|Music of the Marvel Cinematic Universe}}
+{{#section:Music of the Marvel Cinematic Universe|Phase One films}}
+
+== Home media ==
+{{Hatnote|Each film is linked to the "Home media" section of its article.}}
+{| class="wikitable plainrowheaders" style="text-align: left;"
+|+ {{Screen reader-only|Home media releases of Phase One}}
+! scope="col" | Film
+! scope="col" | DVD/Blu-ray release
+|-
+! scope="row" | ''[[Iron Man (2008 film)#Home media|Iron Man]]''
+| {{Start date|2008|9|30}}
+|-
+! scope="row" | ''[[The Incredible Hulk (film)#Home media|The Incredible Hulk]]''
+| {{Start date|2008|10|21}}
+|-
+! scope="row" | ''[[Iron Man 2#Home media|Iron Man 2]]''
+| {{Start date|2010|9|28}}
+|-
+! scope="row" | ''[[Thor (film)#Home media|Thor]]''
+| {{Start date|2011|9|13}}
+|-
+! scope="row" | ''[[Captain America: The First Avenger#Home media|Captain America: The First Avenger]]''
+| {{Start date|2011|10|25}}
+|-
+! scope="row" | ''[[The Avengers (2012 film)#Home media|The Avengers]]''
+| {{Start date|2012|9|25}} (also released digitally)
+|}
+
+A 10-disc [[box set]] titled "Marvel Cinematic Universe: Phase One – Avengers Assembled" was announced for release on September 25, 2012. It includes all six films on [[Blu-ray]] and Blu-ray 3D, in a replica of Nick Fury's briefcase from ''The Avengers''.<ref name="Bluray2" /> In August, luggage company Rimowa GmbH, which developed the briefcase for ''The Avengers'', filed a lawsuit against Marvel Studios and [[Walt Disney Studios Home Entertainment|Buena Vista Home Entertainment]] in U.S. federal court, complaining that Marvel did not obtain a license or authorization from Rimowa to replicate the case.<ref name="Briefcase" /> The set was delayed to early 2013 for the packaging to be redesigned.<ref name="SetDelayed" /> The redesigned box set was released on April 2, 2013. It includes a featurette on the then-upcoming [[Marvel Cinematic Universe: Phase Two|Phase Two]] films, showing footage and concept art, as well as previously unreleased deleted scenes from all of the Phase One films.<ref name="SetReleased" />
+
+== Reception ==
+=== Box office performance ===
+{{Hatnote|Each film is linked to the "Box office" section of its article.}}
+''The Avengers'' was the first film of the MCU to reach $1 billion.<ref name="WWBoxOffice" />
+
+<!-- UPDATE ACCESSDATE IN REF WHEN UPDATING A ROW -->
+{| class="wikitable plainrowheaders sortable" style="text-align: center;"
+|+ {{Screen reader-only|Box office performance of Phase One}}
+! scope="col" rowspan="2" | Film
+! scope="col" rowspan="2" | U.S. release date
+! scope="col" colspan="3" class="sortable" | Box office gross
+! scope="col" colspan="2" style="text: wrap;" class="unsortable" | All-time ranking
+! scope="col" rowspan="2" | Budget
+! scope="col" rowspan="2" class="unsortable" | {{Refh}}
+|-
+! scope="col" | U.S. and Canada
+! scope="col" | Other territories
+! scope="col" | Worldwide
+! scope="col" class="sortable" | [[List of highest-grossing films in Canada and the United States#Not adjusted for inflation|U.S. and Canada]]<ref>{{#invoke:cite|web|title=Top Lifetime Grosses: Domestic |url=https://www.boxofficemojo.com/chart/top_lifetime_gross/ |access-date=April 10, 2022 |website=[[Box Office Mojo]]}}{{cbignore}}</ref>
+! scope="col" class="sortable" | [[List of highest-grossing films#Highest-grossing films|Worldwide]]<ref>{{#invoke:cite|web|title=Top Lifetime Grosses: Worldwide |url=https://www.boxofficemojo.com/chart/ww_top_lifetime_gross/ |access-date=April 10, 2022 |website=[[Box Office Mojo]]}}{{cbignore}}</ref>
+|-<section begin=BoxOffice/>
+! scope="row" | ''[[Iron Man (2008 film)#Box office|Iron Man]]''
+| {{#invoke:dts|main|2008|5|2}}
+| $319,034,126
+| $266,762,121
+| $585,796,247
+| 110
+| 221
+| $140&nbsp;million
+|<ref name="IMBOM">{{Cite Box Office Mojo |id=0371746 |title=Iron Man |access-date=November 27, 2020 |archive-url=https://web.archive.org/web/20201127165355/https://www.boxofficemojo.com/title/tt0371746/ |archive-date=November 27, 2020 |url-status=live}}</ref>
+|-
+! scope="row" | ''[[The Incredible Hulk (film)#Box office|The Incredible Hulk]]''
+| {{#invoke:dts|main|2008|6|13}}
+| $134,806,913
+| $129,964,083
+| $264,770,996
+| 547
+| 704
+| $137.5–150&nbsp;million
+|<ref name="HulkBOM">{{Cite Box Office Mojo |id=0800080 |title=The Incredible Hulk |access-date=November 27, 2020 |archive-url=https://web.archive.org/web/20201127165653/https://www.boxofficemojo.com/title/tt0800080/ |archive-date=November 27, 2020 |url-status=live}}</ref><ref name="HulkNUM">{{Cite NUM |id=Incredible-Hulk-The |title=The Incredible Hulk (2008) |access-date=April 10, 2022}}</ref>
+|-
+! scope="row" | ''[[Iron Man 2#Box office|Iron Man 2]]''
+| {{#invoke:dts|main|2010|5|7}}
+| $312,433,331
+| $311,500,000
+| $623,933,331
+| 114
+| 199
+| $170–200&nbsp;million
+|<ref name="IM2BOM">{{cite Box Office Mojo |id=1228705 |title=Iron Man 2 |access-date=April 10, 2022 |archive-url=https://web.archive.org/web/20220402064159/https://www.boxofficemojo.com/title/tt1228705/ |archive-date=April 2, 2022 |url-status=live}}</ref><ref name="IM2NUM">{{Cite NUM |id=Iron-Man-2 |title=Iron Man 2 (2010) |access-date=April 10, 2022}}</ref>
+|-
+! scope="row" | ''[[Thor (film)#Box office|Thor]]''
+| {{#invoke:dts|main|2011|5|6}}
+| $181,030,624
+| $268,295,994
+| $449,326,618
+| 321
+| 337
+| $150&nbsp;million
+|<ref name="ThorBOM">{{Cite Box Office Mojo |id=0800369 |title=Thor |access-date=November 27, 2020 |archive-url=https://web.archive.org/web/20201127170136/https://www.boxofficemojo.com/title/tt0800369/ |archive-date=November 27, 2020 |url-status=live}}</ref>
+|-
+! scope="row" | ''[[Captain America: The First Avenger#Box office|Captain America: The First Avenger]]''
+| {{#invoke:dts|main|2011|7|22}}
+| $176,654,505
+| $193,915,269
+| $370,569,774
+| 341
+| 459
+| $140&nbsp;million
+|<ref name="CapTFABOM">{{Cite Box Office Mojo |id=0458339 |title=Captain America: The First Avenger |access-date=November 27, 2020 |archive-url=https://web.archive.org/web/20191214191738/https://www.boxofficemojo.com/title/tt0458339/ |archive-date=December 14, 2019 |url-status=live}}</ref>
+|-
+! scope="row" | ''[[The Avengers (2012 film)#Box office|The Avengers]]''
+| {{#invoke:dts|main|2012|5|4}}
+| $623,357,910
+| $897,180,626
+| $1,520,538,536
+| 16
+| 15
+| $220&nbsp;million
+|<ref name="AvengersBOM">{{Cite Box Office Mojo |id=0848228 |title=The Avengers |access-date=November 27, 2020 |archive-url=https://web.archive.org/web/20201030092736/https://www.boxofficemojo.com/title/tt0848228/ |archive-date=October 30, 2020 |url-status=live}}</ref><ref name="AvengersBudget">{{Cite magazine |last=Breznican |first=Anthony |author-link=Anthony Breznican |date=September 30, 2011 |title='The Avengers': Your first look at the dream team! |url=https://ew.com/article/2011/09/30/avengers-your-first-look-dream-team/ |url-status=live |archive-url=https://web.archive.org/web/20170118120516/http://ew.com/article/2011/09/30/avengers-your-first-look-dream-team/ |archive-date=January 18, 2017 |access-date=January 17, 2017 |magazine=[[Entertainment Weekly]] |quote=At risk is not only the movie's estimated $220 million budget, but also one of the most promising tent pole franchises in Hollywood.}}</ref><section end=BoxOffice/>
+|-style="font-weight: bold;"
+! scope="col" colspan="2"|Total
+! ${{val|fmt=commas|{{#expr:319034126<!--IM-->+134806913<!--TIH-->+312433331<!--IM2-->+181030624<!--THOR-->+176654505<!--CAP:TFA-->+623357910<!--AVENGERS-->}}}}
+! ${{val|fmt=commas|{{#expr:266762121<!--IM-->+129964083<!--TIH-->+311500000<!--IM2-->+268295994<!--THOR-->+193915269<!--CAP:TFA-->+897180626<!--AVENGERS-->}}}}
+! ${{val|fmt=commas|{{#expr:585796247<!--IM-->+264770996<!--TIH-->+623933331<!--IM2-->+449326618<!--THOR-->+370569774<!--CAP:TFA-->+1520538536<!--AVENGERS-->}}}}
+! –
+! –
+! $0.956–1&nbsp;billion
+!
+|}
+
+=== Critical and public response ===
+{{Hatnote|Each film is linked to the "Critical response" section of its article.}}
+{| class="wikitable plainrowheaders sortable" style="text-align: center;"
+|+ {{Screen reader-only|Critical and public response of Phase One}}
+! scope="col" rowspan="2" | Film
+! scope="col" colspan="2" | Critical
+! scope="col" | Public
+|-
+! scope="col" | [[Rotten Tomatoes]]
+! scope="col" | [[Metacritic]]
+! scope="col" | [[CinemaScore]]
+|-<section begin=Response/><section begin=IM1Response />
+! scope="row" | ''[[Iron Man (2008 film)#Critical response|Iron Man]]''
+| {{RT data|table||title=Iron Man (2008 film)}}<ref>{{Cite Rotten Tomatoes |id=iron_man |type=m |title=Iron Man |access-date={{RT data|access date|title=Iron Man (2008 film)}}}}{{cbignore}}</ref><noinclude>{{RT data|edit|title=Iron Man (2008 film)}}</noinclude>
+| 79 (38 reviews)<ref>{{Cite Metacritic |id=iron-man |type=movie |title=Iron Man |access-date=May 4, 2022}}{{cbignore}}</ref>
+| {{sort grade|A}}<ref name="IM1CinemaScore">{{Cite magazine |last=Rich |first=Joshua |date=May 28, 2018 |title='Indiana Jones 4' digs up big box office |url=https://ew.com/article/2008/05/28/indiana-jones-4-digs-big-box-office/ |url-status=live |archive-url=https://web.archive.org/web/20210610054321/https://ew.com/article/2008/05/28/indiana-jones-4-digs-big-box-office/ |archive-date=June 10, 2021 |access-date=May 4, 2022 |magazine=[[Entertainment Weekly]]}}</ref><section end=IM1Response />
+<includeonly>| {{N/A}}</includeonly>
+|-<section begin=HulkResponse />
+! scope="row" | ''[[The Incredible Hulk (film)#Critical response|The Incredible Hulk]]''
+| {{RT data|table|title=The Incredible Hulk (film)}}<ref>{{Cite Rotten Tomatoes |id=the_incredible_hulk |type=m |title=The Incredible Hulk |access-date={{RT data|access date|title=The Incredible Hulk (film)}}}}{{cbignore}}</ref><noinclude>{{RT data|edit|title=The Incredible Hulk (film)}}</noinclude>
+| 61 (38 reviews)<ref>{{Cite Metacritic |id=the-incredible-hulk |type=movie |title=The Incredible Hulk |access-date=May 4, 2022}}{{cbignore}}</ref>
+| {{sort grade|A−}}<ref name="HulkPubRes">{{#invoke:cite|web|last=Finke |first=Nikki |author-link=Nikki Finke |date=June 15, 2008 |title='Hulk' And 'Happening' Fall Off Saturday |url=https://deadline.com/2008/06/hulk-happening-bo-falls-off-saturday-6067/ |url-status=live |archive-url=https://web.archive.org/web/20220430100424/https://deadline.com/2008/06/hulk-happening-bo-falls-off-saturday-6067/ |archive-date=April 30, 2022 |access-date=May 4, 2022 |website=[[Deadline Hollywood]]}}</ref><section end=HulkResponse />
+<includeonly>| {{N/A}}</includeonly>
+|-<section begin=IM2Response />
+! scope="row" | ''[[Iron Man 2#Critical response|Iron Man 2]]''
+| {{RT data|table|title=Iron Man 2}}<ref>{{Cite Rotten Tomatoes |id=iron_man_2 |type=m |title=Iron Man 2 |access-date={{RT data|access date|title=Iron Man 2}}}}{{cbignore}}</ref><noinclude>{{RT data|edit|title=Iron Man 2}}</noinclude>
+| 57 (40 reviews)<ref>{{Cite Metacritic |id=iron-man-2 |type=movie |title=Iron Man 2 |access-date=May 4, 2022}}{{cbignore}}</ref>
+| {{sort grade|A}}<ref name="IM2PubRes">{{#invoke:cite|web|last=Finke |first=Nikki |author-link=Nikki Finke |date=May 8, 2010 |title=NO #1 RECORDS: But 'Iron Man 2' Opens With 5th Best Opening Weekend; $133.6M Domestic & $194M Overseas For $327M |url=https://deadline.com/2010/05/iron-man-2-widest-release-in-history-38398/ |url-status=live |archive-url=https://web.archive.org/web/20220417214913/https://deadline.com/2010/05/iron-man-2-widest-release-in-history-38398/ |archive-date=April 17, 2022 |access-date=May 4, 2022 |website=[[Deadline Hollywood]]}}</ref><section end=IM2Response />
+<includeonly>| {{N/A}}</includeonly>
+|-<section begin=Thor1Response />
+! scope="row" | ''[[Thor (film)#Critical response|Thor]]''
+| {{RT data|table|title=Thor (film)}}<ref>{{Cite Rotten Tomatoes |id=thor |type=m |title=Thor |access-date={{RT data|access date|title=Thor (film)}}}}{{cbignore}}</ref><noinclude>{{RT data|edit|title=Thor (film)}}</noinclude>
+| 57 (40 reviews)<ref>{{Cite Metacritic |id=thor |type=movie |title=Thor |access-date=May 4, 2022}}{{cbignore}}</ref>
+| {{sort grade|B+}}<ref name="ThorPubRes">{{#invoke:cite|web|last=D'Alessandro |first=Anthony |date=November 6, 2017 |title='Thor: Ragnarok's Strong Sunday Bulks Marvel Pic To $122.7M Opening – Monday Final |url=https://deadline.com/2017/11/thor-ragnarok-a-bad-moms-christmas-huge-box-office-weekend-1202200942/ |url-status=live |archive-url=https://web.archive.org/web/20171103092815/http://deadline.com/2017/11/thor-ragnarok-a-bad-moms-christmas-huge-box-office-weekend-1202200942/ |archive-date=November 3, 2017 |access-date=May 4, 2022 |website=[[Deadline Hollywood]]}}</ref><section end=Thor1Response />
+<includeonly>| {{N/A}}</includeonly>
+|-<section begin=CA1Response />
+! scope="row" | ''[[Captain America: The First Avenger#Critical response|Captain America: The First Avenger]]''
+| {{RT data|table|title=Captain America: The First Avenger}}<ref>{{Cite Rotten Tomatoes |id=captain_america_the_first_avenger |type=m |title=Captain America: The First Avenger |access-date={{RT data|access date|title=Captain America: The First Avenger}}}}{{cbignore}}</ref><noinclude>{{RT data|edit|title=Captain America: The First Avenger}}</noinclude>
+| 66 (43 reviews)<ref>{{Cite Metacritic |id=captain-america-the-first-avenger |type=movie |title=Captain America: The First Avenger |access-date=May 4, 2022}}{{cbignore}}</ref>
+| {{sort grade|A−}}<ref name="CATFAPubRes">{{#invoke:cite|web|last=McClintock |first=Pamela |date=July 24, 2011 |title=Box Office Report: 'Captain America' Wins With $65.8 Million, Launching New Superhero Franchise |url=https://www.hollywoodreporter.com/news/box-office-report-captain-america-214766 |url-status=live |archive-url=https://web.archive.org/web/20160414032113/http://www.hollywoodreporter.com/news/box-office-report-captain-america-214766 |archive-date=April 14, 2016 |access-date=May 4, 2022 |website=[[The Hollywood Reporter]]}}</ref><section end=CA1Response />
+<includeonly>| {{N/A}}</includeonly>
+|-<section begin=Avengers1Response />
+! scope="row" | ''[[The Avengers (2012 film)#Critical response|The Avengers]]''
+| {{RT data|table|title=The Avengers (2012 film)}}<ref>{{Cite Rotten Tomatoes |id=marvels_the_avengers |type=m |title=The Avengers |access-date={{RT data|access date|title=The Avengers (2012 film)}}}}{{cbignore}}</ref><noinclude>{{RT data|edit|title=The Avengers (2012 film)}}</noinclude>
+| 69 (43 reviews)<ref>{{Cite Metacritic |id=the-avengers-2012 |type=movie |title=The Avengers |access-date=May 4, 2022}}{{cbignore}}</ref>
+| {{sort grade|A+}}<ref name="CWPubRes">{{#invoke:cite|web|last=D'Alessandro |first=Anthony |date=May 9, 2016 |title=Why 'Captain America: Civil War' Is Poised To Be This Summer's Top-Grossing Live-Action Film: B.O. Postmortem |url=https://deadline.com/2016/05/captain-america-civil-war-opening-weekend-box-office-summer-records-1201750394/ |url-status=live |archive-url=https://web.archive.org/web/20160507055919/http://deadline.com/2016/05/captain-america-civil-war-opening-weekend-box-office-summer-records-1201750394/ |archive-date=May 7, 2016 |access-date=May 4, 2022 |website=[[Deadline Hollywood]]}}</ref><section end=Avengers1Response />
+<includeonly>| {{N/A}}</includeonly>
+|-<section end=Response/>
+|}
+
+Discussing Phase One and the success that the MCU went on to have, Germain Lussier at ''[[Gizmodo]]'' said it was "easy to forget this was never a sure thing". He highlighted the perceived risks of making films based on less popular characters such as Iron Man and Thor, which were not guaranteed to succeed. A crossover with six different characters had also not been attempted before, and Marvel began production on ''The Avengers'' before some of the individual films had even been released. Feige expressed similar thoughts when asked which films he was the most nervous to release, adding that he is proud of all the studio's films but he felt the whole franchise would not have worked if Phase One was not successful.<ref name="GizmodoRetrospective" /> Writing for ''[[The Daily Dot]]'', Michelle Jaworski also said the greater MCU would not have been possible without the groundwork established in Phase One. She said ''The Avengers'' "changed the game" and "makes the impossible work" in bringing the different heroes together, but believed this only worked because the five films leading up to it had established "each superhero as someone worth rooting for" and turned the group of relatively unknown characters into household names. Jaworski praised Loki as "one of Marvel's great movie villains", but was critical of the other villains in the phase.<ref name="DailyDotRetrospective" />
+
+Darren Gigool at ''[[MovieWeb]]'' described Phase One as a "huge success" and attributed this to several factors, including: a strong foundation with ''Iron Man''{{'s}} critical and commercial response, which gave Marvel Studios the confidence to take risks with the franchise; efforts to have an interconnected shared universe from the beginning, through character crossovers and post-credits teasers, which built a "cohesive universe that fans could invest in and follow across multiple films" in contrast with the more standalone nature of some previous franchises; fan engagement through Easter eggs and references, rewarding loyal fans who came to anticipate each new release; and effective character development for the phase's main characters, such as Iron Man, Captain America, Thor, and the Hulk who Gigool believed had all become iconic cinematic characters.<ref name="MovieWebRetrospective" /> Discussing and analyzing the phase for the ''[[Wales Arts Review]]'', Isobel Roach said much of Marvel's success was owed to the casting of Downey in ''Iron Man''. She also noted that the MCU's use of humor and self-awareness differentiated it from other superhero films of the time, such as director [[Christopher Nolan]]'s [[Dark Knight trilogy|''Dark Knight'' film trilogy]]. Roach believed ''Iron Man 2'' was underrated and said it had "an indisputable mark of quality", while ''Thor'' showed the first signs of "something less than serious" that would be further explored in future films, and ''The First Avenger'' provided "a founding myth for the concept of the cinematic superhero" with a strong emotional ending. Regarding the success of ''The Avengers'', Roach said it was the smaller character moments of bonding and contemplation that won over audiences, believing that the main actors worked better as an [[Ensemble cast|ensemble]] than in their individual films.<ref name="WARRetrospective" />
+
+Several commentators have used ranked lists when revisiting the MCU phases. After [[Marvel Cinematic Universe: Phase Four|Phase Four]] was released, Rich Knight at ''[[CinemaBlend]]'' listed Phase One second-best behind [[Marvel Cinematic Universe: Phase Three|Phase Three]],<ref name="CinemaBlendRetrospective" /> while Jeff Ames of ''[[ComingSoon.net]]'' placed it third after Phases Three and Two.<ref name="CSRetrospective" /> Knight thought ''The Incredible Hulk'' and ''Iron Man 2'' were "kind of bad", but he said each film in the phase "felt important and like they were building toward something great". He added that ''The Avengers'' "still holds up".<ref name="CinemaBlendRetrospective" /> Ames said the individual films after ''Iron Man'' were not as successful as that film, but they each "introduced likable characters, provided mild entertainment, and left audiences pining for more". He said it was ''The Avengers'' which "truly gave the MCU its legs".<ref name="CSRetrospective" /> After [[Marvel Cinematic Universe: Phase Five|Phase Five]] was released, ''[[The Mary Sue]]''{{'s}} Rachel Ulatowski listed Phase One second after Phase Three. She said it had the most cohesive overarching storyline of all the phases—introducing each member of the Avengers ahead of the crossover film—despite the franchise still finding its footing. Ulatowski found the quality of the films to be strong, except for ''The Incredible Hulk'' and ''Iron Man 2'', and praised the plots, acting, directing, and visuals of the other films. She said ''The Avengers'' "left audiences invigorated and excited for the future of the MCU".<ref name="MarySueRetrospective" />
+
+=== Accolades ===
+{{Further|List of accolades received by Marvel Cinematic Universe films}}
+The films of Phase One have been nominated for four [[Academy Awards]],<ref name="Phase1Oscars" /> two [[British Academy Film Awards|BAFTA Awards]],<ref name="Phase1BAFTAs" /> one [[Grammy Award]],<ref name="Phase1Grammys" /> thirty [[Saturn Awards]] (winning eight),<ref name="Phase1Saturns" /> three [[Hugo Award]]s (winning one),<ref name="Phase1Hugos" /> eleven [[MTV Movie & TV Awards]] (winning four),<ref name="Phase1MTVAwards" /> and eighteen [[Visual Effects Society Awards]] (winning three),<ref name="Phase1VESAwards" /> among others.
+
+== Tie-in media ==
+=== Comic books ===
+{{Main|Marvel Cinematic Universe tie-in comics}}
+{{Transcluded section|source=Marvel Cinematic Universe tie-in comics|table=yes}}
+{| class="wikitable plainrowheaders" style="text-align: center; width: 99%;"
+|+ {{Screen reader-only|Tie-in comics of Phase One}}
+|-
+! scope="col" rowspan="2" | Title
+! scope="col" rowspan="2" | {{Abbr|No.|Number}} of<br />issues
+! scope="col" colspan="2" | Publication date
+! scope="col" rowspan="2" | Writer(s)
+! scope="col" rowspan="2" | Artist(s)
+|-
+! scope="col" | First published
+! scope="col" | Last published
+|-
+{{#section:Marvel Cinematic Universe tie-in comics|"Phase 1"}}
+|}
+
+=== Books ===
+In September 2015, Marvel announced the ''Guidebook to the Marvel Cinematic Universe'', named as a nod to the ''[[Official Handbook of the Marvel Universe]]'' for the comics. The guidebooks were compiled by Mike O'Sullivan and the ''Official Handbook of the Marvel Universe'' team, with cover art by [[Mike del Mundo]] and Pascal Campion. They feature facts about the MCU films, film-to-comic comparisons, and production stills. ''Guidebook to the Marvel Cinematic Universe: Marvel's Iron Man'', ''Guidebook to the Marvel Cinematic Universe: Marvel's Incredible Hulk / Marvel's Iron Man 2'', ''Guidebook to the Marvel Cinematic Universe: Marvel's Thor'', and ''Guidebook to the Marvel Cinematic Universe: Marvel's Captain America: The First Avenger'' were respectively released each month from October 2015 to January 2016.<ref name="Guidebook" /><ref name="GuidebookThor" /><ref name="GuidebookCapTFA" />
+
+=== Video games ===
+{{Transcluded section|Marvel Cinematic Universe#Video game tie-ins}}
+{{Table alignment}}
+{| class="wikitable plainrowheaders defaultcenter col2left" style="width: 99%;"
+|+ {{Screen reader-only|Tie-in video games of Phase One}}
+|-
+! scope="col" | Title
+! scope="col" | U.S. release date
+! scope="col" | Publisher
+! scope="col" | Developer
+! scope="col" | Platforms
+|-
+{{#section:Marvel Cinematic Universe|"Phase1"}}
+|-
+{{#section:Marvel Cinematic Universe|"LEGOMarvelAvengers"}}
+|}
+
+== References ==
+<references>
+
+<!-- DEVELOPMENT -->
+
+<ref name="Variety2005">{{#invoke:cite|web|last1=Fritz |first1=Ben |last2=Harris |first2=Dana |date=April 27, 2005 |title=Paramount pacts for Marvel pix |url=https://variety.com/2005/film/news/paramount-pacts-for-marvel-pix-1117921812/ |url-status=live |archive-url=https://web.archive.org/web/20140308094751/https://variety.com/2005/film/news/paramount-pacts-for-marvel-pix-1117921812/ |archive-date=March 8, 2014 |access-date=February 12, 2014 |website=[[Variety (magazine)|Variety]]}}</ref>
+
+<ref name="Variety2006">{{#invoke:cite|journal|last=Benezra |first=Karen |date=July 8, 1996 |title=Marvel wants to be a movie mogul |journal=[[MediaWeek]] |publisher=[[Verenigde Nederlandse Uitgeverijen|VNU eMedia, Inc]] |volume=6 |issue=28}}</ref>
+
+<ref name="June2007NYTimes">{{#invoke:cite|news|last=Waxman |first=Sharon |date=June 18, 2007 |title=Marvel Wants to Flex Its Own Heroic Muscles as a Moviemaker |url=https://www.nytimes.com/2007/06/18/business/media/18marvel.html |url-status=live |archive-url=https://web.archive.org/web/20131221141815/https://www.nytimes.com/2007/06/18/business/media/18marvel.html?_r=0 |archive-date=December 21, 2013 |access-date=February 1, 2009 |work=[[The New York Times]] |page=[https://www.nytimes.com/2007/06/18/business/media/18marvel.html?pagewanted=2 2]}}</ref>
+
+<ref name="BloombergPg3">{{#invoke:cite|web|last=Leonard |first=Devin |date=April 3, 2014 |title=The Pow! Bang! Bam! Plan to Save Marvel, Starring B-List Heroes |url=https://www.businessweek.com/articles/2014-04-03/kevin-feige-marvels-superhero-at-running-movie-franchises |url-status=dead |archive-url=https://web.archive.org/web/20140403155911/https://www.businessweek.com/articles/2014-04-03/kevin-feige-marvels-superhero-at-running-movie-franchises |archive-date=April 3, 2014 |access-date=April 3, 2014 |website=[[Bloomberg Businessweek]] |publisher=[[Bloomberg L.P.]]}}</ref>
+
+<ref name="BostonApril2012">{{#invoke:cite|web|last=Russo |first=Tom |date=April 25, 2012 |title=Super Group {{!}} Page 1 |url=https://www.boston.com/ae/movies/articles/2012/04/29/the_avengers_collects_all_your_favorite_marvel_characters_in_one_handy_wannabe_blockbustersuper_groupthe_avengers_assembles_all_your_favorite_marvel_characters_in_one_handy_wannabe_blockbuster/ |url-status=dead |archive-url=https://web.archive.org/web/20141028215225/https://www.boston.com/ae/movies/articles/2012/04/29/the_avengers_collects_all_your_favorite_marvel_characters_in_one_handy_wannabe_blockbustersuper_groupthe_avengers_assembles_all_your_favorite_marvel_characters_in_one_handy_wannabe_blockbuster/?page=1 |archive-date=October 28, 2014 |access-date=January 21, 2024 |website=[[Boston.com]]}}</ref>
+
+<ref name="BostonApril2012Page2">{{#invoke:cite|web|last=Russo |first=Tom |date=April 25, 2012 |title=Super Group {{!}} Page 2 |url=http://www.boston.com/ae/movies/articles/2012/04/29/the_avengers_collects_all_your_favorite_marvel_characters_in_one_handy_wannabe_blockbustersuper_groupthe_avengers_assembles_all_your_favorite_marvel_characters_in_one_handy_wannabe_blockbuster/?page=2 |url-status=dead |archive-url=https://web.archive.org/web/20141028215218/http://www.boston.com/ae/movies/articles/2012/04/29/the_avengers_collects_all_your_favorite_marvel_characters_in_one_handy_wannabe_blockbustersuper_groupthe_avengers_assembles_all_your_favorite_marvel_characters_in_one_handy_wannabe_blockbuster/?page=2 |archive-date=October 28, 2014 |access-date=January 21, 2024 |website=[[Boston.com]]}}</ref>
+
+<ref name="FeigeCinemaUniverse">{{#invoke:cite|web|last=Orange |first=B. Alan |date=June 5, 2009 |title=Marvel's Kevin Feige on the Future of The Avengers, Thor, Ant Man, Doctor Strange, and Captain America! |url=https://www.movieweb.com/news/NE9YdebdOtt9cb |url-status=dead |archive-url=https://web.archive.org/web/20120926115158/https://www.movieweb.com/news/marvels-kevin-feige-on-the-future-of-the-avengers-thor-ant-man-doctor-strange-and-captain-america |archive-date=September 26, 2012 |access-date=October 19, 2010 |website=[[MovieWeb]]}}</ref>
+
+<ref name="FeigeCinematicUniverse">{{#invoke:cite|web|last=Douglas |first=Edward |date=April 25, 2010 |title=Exclusive: Marvel Studios Production Head Kevin Feige |url=https://www.superherohype.com/features/articles/100681-exclusive-marvel-studios-production-head-kevin-feige |url-status=live |archive-url=https://web.archive.org/web/20130403200404/https://www.superherohype.com/features/articles/100681-exclusive-marvel-studios-production-head-kevin-feige |archive-date=April 3, 2013 |website=[[SuperHeroHype]]}}</ref>
+
+<ref name="IronManRights">{{#invoke:cite|web|last=Zeitchik |first=Steven |date=February 23, 2006 |title=Marvel stock soars on rev outlook |url=https://variety.com/2006/scene/markets-festivals/marvel-stock-soars-on-rev-outlook-1117938775/ |url-status=live |archive-url=https://web.archive.org/web/20121118184456/http://www.variety.com/article/VR1117938775 |archive-date=November 18, 2012 |access-date=June 17, 2008 |website=[[Variety (magazine)|Variety]]}}</ref>
+
+<ref name="HulkRights">{{#invoke:cite|web|last=Hughes |first=Mark |date=June 19, 2015 |title=Details Of Marvel's 'Hulk' Film Rights – Fans Can Relax About Sequel |url=https://www.forbes.com/sites/markhughes/2015/06/19/details-of-marvels-hulk-film-rights-fans-can-relax-about-sequel/#1ae30deb1916 |url-status=live |archive-url=https://web.archive.org/web/20150622063701/http://www.forbes.com/sites/markhughes/2015/06/19/details-of-marvels-hulk-film-rights-fans-can-relax-about-sequel/#1ae30deb1916 |archive-date=June 22, 2015 |access-date=July 30, 2019 |website=[[Forbes]]}}</ref>
+
+<ref name="BlackWidowRights">{{#invoke:cite|web|date=June 5, 2006 |title=The Word on Black Widow |url=http://movies.ign.com/articles/711/711197p1.html |url-status=live |archive-url=https://web.archive.org/web/20120302084911/http://movies.ign.com/articles/711/711197p1.html |archive-date=March 2, 2012 |access-date=July 30, 2019 |website=[[IGN]]}}</ref>
+
+<ref name="AradLeave">{{#invoke:cite|web|last1=Zeitchik |first1=Steven |last2=Fritz |first2=Ben |date=May 31, 2006 |title=Marvel's 'X' man makes cushy exit |url=https://variety.com/2006/film/markets-festivals/marvel-s-x-man-makes-cushy-exit-1200335312/ |url-status=live |archive-url=https://web.archive.org/web/20230511172229/https://variety.com/2006/film/markets-festivals/marvel-s-x-man-makes-cushy-exit-1200335312/ |archive-date=May 11, 2023 |access-date=January 6, 2024 |website=[[Variety (magazine)|Variety]]}}</ref>
+
+<ref name="MCUReignOfMarvelStudios">{{#invoke:cite|book|last1=Robinson |first1=Johanna |title=MCU: The Reign of Marvel Studios |last2=Gonzales |first2=Dave |last3=Edwards |first3=Gavin |author-link3=Gavin Edwards (writer) |date=October 10, 2023 |publisher=[[Liveright]] |isbn=978-1-63149-751-3 |location=New York City |page=59 |quote=Because he [Arad] was still on staff when the deals were made for ''Iron Man'' and ''The Incredible Hulk'', he received a producer credit on each movie}}</ref>
+
+<ref name="FeigePromoted">{{#invoke:cite|web|date=March 13, 2007 |title=Marvel Entertainment Names David Maisel as Chairman, Marvel Studios and Kevin Feige as President... |url=http://www.allbusiness.com/services/business-services/4303364-1.html |url-status=dead |archive-url=https://web.archive.org/web/20090511012858/http://www.allbusiness.com/services/business-services/4303364-1.html |archive-date=May 11, 2009 |access-date=July 1, 2008 |website=[[AllBusiness.com]]}}</ref>
+
+<ref name="May2008Dates">{{Cite magazine |date=May 6, 2008 |title=''Iron Man 2,'' other Marvel movies set |url=https://ew.com/article/2008/05/06/iron-man-2-other-marvel-movies-set/ |url-status=live |archive-url=https://web.archive.org/web/20191209152809/https://ew.com/article/2008/05/06/iron-man-2-other-marvel-movies-set/ |archive-date=December 9, 2019 |access-date=April 4, 2020 |magazine=[[Entertainment Weekly]]}}</ref>
+
+<ref name="MTVMarch2009Dates">{{#invoke:cite|web|last=Marshall |first=Rick |date=March 12, 2009 |title=Marvel Movies Get New Release Dates: 'Thor', 'The Avengers' & 'Captain America' Delayed, 'Iron Man 2' Unchanged |url=http://www.mtv.com/news/2593777/marvel-movies-get-new-release-dates-thor-the-avengers-unchanged/ |url-status=dead |archive-url=https://web.archive.org/web/20190418200234/http://www.mtv.com/news/2593777/marvel-movies-get-new-release-dates-thor-the-avengers-unchanged/ |archive-date=April 18, 2019 |access-date=April 4, 2020 |website=[[MTV News]]}}</ref>
+
+<ref name="FeigePromotionMay2008">{{#invoke:cite|web|last=Kit |first=Borys |date=May 7, 2008 |title=Marvel extends Maisel deal, ups Feige |url=https://www.hollywoodreporter.com/business/business-news/marvel-extends-maisel-deal-ups-111119/ |url-status=live |archive-url=https://web.archive.org/web/20231019131028/https://www.hollywoodreporter.com/business/business-news/marvel-extends-maisel-deal-ups-111119/ |archive-date=October 19, 2023 |access-date=January 6, 2024 |website=[[The Hollywood Reporter]]}}</ref>
+
+<ref name="ThorMar2009Date">{{#invoke:cite|web|last=McClintock |first=Pamela |date=March 16, 2009 |title='Transformers 3' gets a date |url=https://variety.com/2009/film/markets-festivals/transformers-3-gets-a-date-1118001280/ |url-status=live |archive-url=https://web.archive.org/web/20180909185359/https://variety.com/2009/film/markets-festivals/transformers-3-gets-a-date-1118001280/ |archive-date=September 9, 2018 |access-date=April 4, 2020 |website=[[Variety (magazine)|Variety]]}}</ref>
+
+<ref name="ThorFinalDateMove">{{#invoke:cite|web|last=McClintock |first=Pamela |date=January 6, 2010 |title='Thor' set to bow May 6, 2011 |url=https://variety.com/2010/film/news/thor-set-to-bow-may-6-2011-1118013423/ |url-status=live |archive-url=https://web.archive.org/web/20160302201653/http://variety.com/2010/film/news/thor-set-to-bow-may-6-2011-1118013423/ |archive-date=March 2, 2016 |access-date=April 4, 2020 |website=[[Variety (magazine)|Variety]]}}</ref>
+
+<ref name="CapTFATitleChange">{{#invoke:cite|web|last=Goldberg |first=Matt |date=April 14, 2010 |title=Hayley Atwell to Play the Love Interest in Captain America: The First Avenger |url=https://collider.com/hayley-atwell-to-play-the-love-interest-in-the-first-avenger-captain-america/ |url-status=live |archive-url=https://web.archive.org/web/20200109201736/https://collider.com/hayley-atwell-to-play-the-love-interest-in-the-first-avenger-captain-america/ |archive-date=January 9, 2020 |access-date=April 4, 2020 |website=[[Collider (website)|Collider]]}}</ref>
+
+<ref name="AvengersDistribution">{{#invoke:cite|web|last=Kim Masters |date=October 18, 2010 |title=Disney to Distribute Marvel's 'The Avengers,' 'Iron Man 3' |url=https://www.hollywoodreporter.com/news/disney-distribute-marvels-avengers-iron-31061 |url-status=live |archive-url=https://web.archive.org/web/20140103024206/http://www.hollywoodreporter.com/news/disney-distribute-marvels-avengers-iron-31061 |archive-date=January 3, 2014 |access-date=October 18, 2010 |website=[[The Hollywood Reporter]]}}</ref>
+
+<ref name="ParamountLogo">{{#invoke:cite|web|last=Finke |first=Nikki |date=May 6, 2012 |title=Paramount Makes Money Off 'Avengers' Too |url=https://deadline.com/2012/05/paramount-making-money-off-avengers-too-267452/ |url-status=live |archive-url=https://web.archive.org/web/20131110194659/http://www.deadline.com/2012/05/paramount-making-money-off-avengers-too/ |archive-date=November 10, 2013 |access-date=October 10, 2012 |website=[[Deadline Hollywood]]}}</ref>
+
+<ref name="Phase1DisneyDistribution">{{#invoke:cite|web|last=Finke |first=Nikki |date=July 2, 2013 |title=Disney Completes Purchase Of Marvel Home Entertainment Distribution Rights |url=https://deadline.com/2013/07/disney-completes-all-marvel-home-distribution-rights-from-paramount-534270/ |url-status=live |archive-url=https://web.archive.org/web/20131105143357/http://www.deadline.com/2013/07/disney-completes-all-marvel-home-distribution-rights-from-paramount/ |archive-date=November 5, 2013 |access-date=July 2, 2013 |website=[[Deadline Hollywood]]}}</ref>
+
+<ref name="Phase1DisneyDistribution2">{{#invoke:cite|web|last=Palmeri |first=Christopher |date=July 2, 2013 |title=Disney Buys Rights to Four Marvel Movies From Viacom's Paramount |url=https://www.bloomberg.com/news/2013-07-02/disney-buys-rights-to-four-marvel-movies-from-viacom-s-paramount.html |url-status=dead |archive-url=https://web.archive.org/web/20140421015055/http://www.bloomberg.com/news/2013-07-02/disney-buys-rights-to-four-marvel-movies-from-viacom-s-paramount.html |archive-date=April 21, 2014 |access-date=July 2, 2013 |website=[[Bloomberg News]]}}</ref>
+
+<ref name="DigitalSpyPhases">{{#invoke:cite|web|last1=Sandwell |first1=Ian |last2=Longridge |first2=Chris |date=November 10, 2023 |title=Marvel's 'Phases' explained: What is Phase 5? What happened in Phase 3? |url=https://www.digitalspy.com/movies/a871567/marvel-phase-4-3-2-1-mcu/ |url-status=live |archive-url=https://web.archive.org/web/20231114110405/https://www.digitalspy.com/movies/a871567/marvel-phase-4-3-2-1-mcu/ |archive-date=November 14, 2023 |access-date=November 14, 2023 |website=[[Digital Spy]]}}</ref>
+
+<ref name="ShortsAnnouncement">{{#invoke:cite|web|last=Strom |first=Marc |date=August 2, 2011 |title=Marvel One-Shots: Expanding the Cinematic Universe |url=http://marvel.com/news/story/16398/marvel_one-shots_expanding_the_cinematic_universe#ixzz1XWSoJ8UQ |url-status=dead |archive-url=https://web.archive.org/web/20140416214927/http://marvel.com/news/movies/2011/8/2/16398/marvel_one-shots_expanding_the_cinematic_universe |archive-date=April 16, 2014 |access-date=September 26, 2011 |website=[[Marvel.com]]}}</ref>
+
+<ref name="TimelineInfographic">{{Cite magazine |last=Franich |first=Darren |date=May 17, 2012 |title='Avengers' timeline: Nick Fury's busy week |url=https://ew.com/article/2012/05/17/avengers-marvel-movie-timeline/ |url-status=live |archive-url=https://web.archive.org/web/20150215103135/https://ew.com/article/2012/05/17/avengers-marvel-movie-timeline/ |archive-date=February 15, 2015 |access-date=November 18, 2018 |magazine=[[Entertainment Weekly]]}}</ref>
+
+<ref name="RamaApril2014">{{#invoke:cite|web|date=April 24, 2014 |title=Ant-Man Plot Points, Arrow & Sin City 2 Trailers, X-Men: Days, Avengers 2 Movie News |url=http://www.newsarama.com/20935-ant-man-plot-points-arrow-sin-city-2-trailers-x-men-days-avengers-2-movie-news.html |url-status=dead |archive-url=https://web.archive.org/web/20140425053230/http://www.newsarama.com/20935-ant-man-plot-points-arrow-sin-city-2-trailers-x-men-days-avengers-2-movie-news.html |archive-date=April 25, 2014 |access-date=April 24, 2014 |website=[[Newsarama]]}}</ref>
+
+<ref name="TIHRightsDisney">{{#invoke:cite|web|last=Franklin |first=McKinley |date=June 15, 2023 |title='Incredible Hulk' Is Finally Coming to Disney+ |url=https://variety.com/2023/film/news/incredible-hulk-disney-release-date-1235645525 |url-status=live |archive-url=https://web.archive.org/web/20230615193534/https://variety.com/2023/film/news/incredible-hulk-disney-release-date-1235645525/ |archive-date=June 15, 2023 |access-date=June 15, 2023 |website=[[Variety (magazine)|Variety]]}}</ref>
+
+<ref name="TIHRightsDisney2">{{#invoke:cite|web|last=Haring |first=Bruce |date=June 15, 2023 |title='The Incredible Hulk' Bows On Disney+ After A Long Wait |url=https://deadline.com/2023/06/the-incredible-hulk-bows-on-disney-after-long-wait-1235418538/ |url-status=live |archive-url=https://web.archive.org/web/20230616033906/https://deadline.com/2023/06/the-incredible-hulk-bows-on-disney-after-long-wait-1235418538/ |archive-date=June 16, 2023 |access-date=June 15, 2023 |website=[[Deadline Hollywood]]}}</ref>
+
+<ref name="FeigeDowneyNYTApr2019">{{#invoke:cite|news|last=Itzkoff |first=Dave |date=April 18, 2019 |title=How 'Avengers' Was Assembled, Before Marvel Was Mighty |url=https://www.nytimes.com/2019/04/18/movies/avengers-endgame-robert-downey-jr.html |url-access=limited |url-status=live |archive-url=https://web.archive.org/web/20190418115322/https://www.nytimes.com/2019/04/18/movies/avengers-endgame-robert-downey-jr.html |archive-date=April 18, 2019 |access-date=July 30, 2022 |work=[[The New York Times]]}}</ref>
+
+<!-- IRON MAN -->
+
+<ref name="IronManSynopsis">{{#invoke:cite|web|title=Iron Man |url=http://marvel.com/movies/movie/19/iron_man |url-status=dead |archive-url=https://web.archive.org/web/20140228120659/http://marvel.com/movies/movie/19/iron_man |archive-date=February 28, 2014 |access-date=November 4, 2013 |website=[[Marvel.com]]}}</ref>
+
+<ref name="IMTwoSetsofWriters">{{#invoke:cite|web|date=June 22, 2006 |title=Fav irons out Marvel plans |url=http://www.totalfilm.com/news/fav-irons-out-marvel-plans |url-status=dead |archive-url=https://web.archive.org/web/20140416191918/http://www.totalfilm.com/news/fav-irons-out-marvel-plans |archive-date=April 16, 2014 |access-date=April 15, 2014 |website=[[Total Film]]}}</ref>
+
+<ref name="Sep2006Downey">{{#invoke:cite|web|date=September 29, 2006 |title=Iron Man Has Been Cast |url=https://www.ign.com/articles/2006/09/29/iron-man-has-been-cast |url-status=live |archive-url=https://web.archive.org/web/20121218194332/http://www.ign.com/articles/2006/09/29/iron-man-has-been-cast |archive-date=December 18, 2012 |access-date=March 25, 2013 |website=[[IGN]]}}</ref>
+
+<ref name="IMFilmingBegins">{{#invoke:cite|web|date=February 28, 2007 |title=Funding Initiated for Iron Man Movie |url=https://www.superherohype.com/features/92903-funding-initiated-for-iron-man-movie |url-status=live |archive-url=https://web.archive.org/web/20130618044657/http://www.superherohype.com/features/articles/92903-funding-initiated-for-iron-man-movie |archive-date=June 18, 2013 |access-date=February 28, 2007 |website=[[SuperHeroHype]]}}</ref>
+
+<ref name="IMFilmingStarkCaptivity">{{#invoke:cite|web|last=Favreau |first=Jon |author-link=Jon Favreau |date=March 19, 2007 |title=Jon Favreau on Iron Man filming |url=https://www.superherohype.com/features/93087-jon-favreau-on-iron-man-shooting |url-status=live |archive-url=https://web.archive.org/web/20130618040557/http://www.superherohype.com/features/articles/93087-jon-favreau-on-iron-man-shooting |archive-date=June 18, 2013 |access-date=March 19, 2007 |website=[[SuperHeroHype]]}}</ref>
+
+<ref name="IMProductionNotes">{{#invoke:cite|web|date=April 30, 2008 |title=Iron Man Production Notes |url=http://www.scifijapan.com/articles/2008/04/30/iron-man-production-notes/ |url-status=dead |archive-url=https://web.archive.org/web/20130526201110/http://www.scifijapan.com/articles/2008/04/30/iron-man-production-notes/ |archive-date=May 26, 2013 |access-date=March 28, 2013 |website=SciFi Japan}}</ref>
+
+<ref name="IMHughes">{{#invoke:cite|web|last=Raab |first=Scott |date=February 21, 2007 |title=May God Bless and Keep Robert Downey Jr. |url=https://www.esquire.com/news-politics/a2074/esq0307downeyjr/ |url-status=live |archive-url=https://web.archive.org/web/20140114215426/http://www.esquire.com/features/ESQ0307downeyjr |archive-date=January 14, 2014 |access-date=February 23, 2007 |website=[[Esquire (magazine)|Esquire]]}}</ref>
+
+<ref name="IMFilmingEdwardsBase">{{#invoke:cite|web|date=April 6, 2007 |title=Flying with the stars |url=https://www.edwards.af.mil/News/story/id/123047810/ |url-status=dead |archive-url=https://web.archive.org/web/20131104205911/http://www.edwards.af.mil/news/story.asp?id=123047810 |archive-date=November 4, 2013 |access-date=April 16, 2007 |publisher=[[Edwards Air Force Base]]}}</ref>
+
+<ref name="IMFilmingLasVegas">{{#invoke:cite|web|date=June 25, 2007 |title=Iron Man Movie Update! |url=https://www.superherohype.com/features/94157-iron-man-movie-update |url-status=live |archive-url=https://web.archive.org/web/20130618000700/http://www.superherohype.com/features/articles/94157-iron-man-movie-update |archive-date=June 18, 2013 |access-date=June 26, 2007 |website=[[SuperHeroHype]]}}</ref>
+
+<ref name="Apr2008IMPremiere">{{#invoke:cite|web|date=April 14, 2008 |title=Iron Man Aussie Premiere Pics |url=https://www.superherohype.com/features/96309-iron-man-aussie-premiere-pics |url-status=live |archive-url=https://web.archive.org/web/20130617223546/http://www.superherohype.com/features/articles/96309-iron-man-aussie-premiere-pics |archive-date=June 17, 2013 |access-date=April 15, 2008 |website=[[SuperHeroHype]]}}</ref>
+
+<ref name="IMInternational">{{#invoke:cite|web|last=Sciretta |first=Peter |date=March 12, 2008 |title=Iron Man Not Coming Early |url=https://www.slashfilm.com/iron-man-not-coming-early/ |url-status=live |archive-url=https://web.archive.org/web/20140222062327/http://www.slashfilm.com/iron-man-not-coming-early/ |archive-date=February 22, 2014 |access-date=February 6, 2014 |website=[[/Film]]}}</ref>
+
+<ref name="IMUS">{{#invoke:cite|web|date=June 23, 2006 |title=Iron-Clad Date: May 2, 2008 |url=http://marvel.com/news/movies/2006/6/23/508/iron-clad_date_may_2_2008 |url-status=dead |archive-url=https://web.archive.org/web/20140301015743/http://marvel.com/news/movies/2006/6/23/508/iron-clad_date_may_2_2008 |archive-date=March 1, 2014 |access-date=February 6, 2014 |website=[[Marvel.com]]}}</ref>
+
+<ref name="JacksonIM">{{Cite magazine |last=Vary |first=Adam B. |date=May 5, 2008 |title=Jon Favreau talks 'Iron Man' |url=https://ew.com/article/2008/05/05/jon-favreau-talks-iron-man/ |url-status=live |archive-url=https://web.archive.org/web/20130606073205/http://www.ew.com/ew/article/0,,20198027,00.html |archive-date=June 6, 2013 |access-date=May 11, 2010 |magazine=[[Entertainment Weekly]]}}</ref>
+
+<ref name="IMIM2Shield">{{#invoke:cite|web|last=Marshall |first=Rick |date=May 10, 2010 |title=Captain America's Shield In 'Iron Man 2'? Jon Favreau Explains The Crossover Cameo! |url=http://splashpage.mtv.com/2010/05/10/captain-americas-shield-in-iron-man-2-jon-favreau-explains-the-crossover-cameo |url-status=dead |archive-url=https://web.archive.org/web/20120914065628/http://splashpage.mtv.com/2010/05/10/captain-americas-shield-in-iron-man-2-jon-favreau-explains-the-crossover-cameo/ |archive-date=September 14, 2012 |access-date=May 11, 2010 |website=[[MTV News]]}}</ref>
+
+<ref name="CooperCapTFA">{{#invoke:cite|web|last=Philbrick |first=Jami |date=June 21, 2011 |title=Dominic Cooper talks 'Captain America: The First Avenger' |url=http://www.iamrogue.com/news/movie-news/item/4016-exclusive-dominic-cooper-talks-captain-america-the-first-avenger.html |url-status=live |archive-url=https://web.archive.org/web/20140123132711/http://www.iamrogue.com/news/movie-news/item/4016-exclusive-dominic-cooper-talks-captain-america-the-first-avenger.html |archive-date=January 23, 2014 |access-date=March 29, 2013 |website=[[IAmRogue.com]]}}</ref>
+
+<ref name="SandersIM">{{#invoke:cite|web|last=Holtreman |first=Vic |date=August 22, 2013 |title=Iron Man 2: Set Visit, Story Details & Meet Howard Stark |url=https://screenrant.com/iron-man-2-set-visit-pics-vic-19353/ |url-status=live |archive-url=https://web.archive.org/web/20090801085940/http://screenrant.com/iron-man-2-set-visit-pics-vic-19353/ |archive-date=August 1, 2009 |access-date=August 20, 2014 |website=[[Screen Rant]]}}</ref>
+
+<!-- THE INCREDIBLE HULK -->
+
+<ref name="TIHSynopsis">{{#invoke:cite|web|title=The Incredible Hulk |url=http://marvel.com/movies/movie/23/the_incredible_hulk |url-status=dead |archive-url=https://web.archive.org/web/20131103071215/http://marvel.com/movies/movie/23/the_incredible_hulk |archive-date=November 3, 2013 |access-date=November 4, 2013 |website=[[Marvel.com]]}}</ref>
+
+<ref name="PennNorton">{{#invoke:cite|web|last=Douglas |first=Edward |date=April 16, 2007 |title=Zak Penn on Norton as Hulk! |url=https://www.superherohype.com/features/93371-excl-zak-penn-on-norton-as-hulk |url-status=live |archive-url=https://web.archive.org/web/20130525024425/http://www.superherohype.com/features/articles/93371-excl-zak-penn-on-norton-as-hulk |archive-date=May 25, 2013 |access-date=April 17, 2007 |website=[[SuperHeroHype]]}}</ref>
+
+<ref name="NortonTIH">{{#invoke:cite|web|last=Fernandez |first=Jay A. |date=August 15, 2007 |title=Signing on to a writing co-op |url=https://articles.latimes.com/2007/aug/15/entertainment/et-scriptland15/ |url-status=dead |archive-url=https://web.archive.org/web/20140805000356/http://articles.latimes.com/2007/aug/15/entertainment/et-scriptland15 |archive-date=August 5, 2014 |access-date=February 20, 2013 |website=[[Los Angeles Times]] |page=[https://web.archive.org/web/20140417172852/http://articles.latimes.com/2007/aug/15/entertainment/et-scriptland15/2 2]}}</ref>
+
+<ref name="HulkPremiere">{{#invoke:cite|web|date=December 13, 2012 |title=World Premiere of 'The Incredible Hulk' |url=http://www.hollywood.com/photos/misc/5252975/world-premiere-of-the-incredible-hulk#401350/ |url-status=dead |archive-url=https://web.archive.org/web/20140225113924/http://www.hollywood.com/photos/misc/5252975/world-premiere-of-the-incredible-hulk |archive-date=February 25, 2014 |access-date=February 6, 2014 |website=[[Hollywood.com]]}}</ref>
+
+<ref name="HulkRelease">{{#invoke:cite|web|date=November 6, 2006 |title=The Incredible Hulk to Smash into Theaters June 13, 2008 |url=http://marvel.com/news/movies/2006/11/6/729/the_incredible_hulk_to_smash_into_theaters_june_13_2008 |url-status=dead |archive-url=https://web.archive.org/web/20140301014238/http://marvel.com/news/movies/2006/11/6/729/the_incredible_hulk_to_smash_into_theaters_june_13_2008 |archive-date=March 1, 2014 |access-date=February 6, 2014 |website=[[Marvel.com]]}}</ref>
+
+<ref name="TIHDVDMaking">''The Making of Incredible'', 2008 DVD documentary</ref>
+
+<ref name="TIHFilmingTrenton">{{#invoke:cite|web|date=July 31, 2007 |title=Hulk Filming at CFB Trenton |url=https://www.superherohype.com/features/94541-hulk-filming-at-cfb-trenton |url-status=live |archive-url=https://web.archive.org/web/20130525020315/http://www.superherohype.com/features/articles/94541-hulk-filming-at-cfb-trenton |archive-date=May 25, 2013 |access-date=October 2, 2007 |website=[[SuperHeroHype]]}}</ref>
+
+<ref name="DowneyTIH">{{#invoke:cite|web|last=Carroll |first=Larry |date=March 17, 2008 |title='Iron Man' Star Robert Downey Jr. Talks About 'Incredible Hulk' Cameo, Controversial 'Tropic Thunder' Pics |url=http://www.mtv.com/news/articles/1583534/20080317/story.jhtml |url-status=dead |archive-url=https://web.archive.org/web/20121107114938/http://www.mtv.com/news/articles/1583534/robert-downey-jr-talks-about-iron-mans-hulk-cameo.jhtml |archive-date=November 7, 2012 |access-date=May 11, 2010 |website=[[MTV News]]}}</ref>
+
+<ref name="TIHCapEasterEgg">{{#invoke:cite|web|last=Sciretta |first=Peter |date=October 11, 2008 |title=Captain America Found in The Incredible Hulk Deleted Scene |url=https://www.slashfilm.com/captain-america-found-in-the-incredible-hulk-deleted-scene/ |url-status=live |archive-url=https://web.archive.org/web/20140416182406/http://www.slashfilm.com/captain-america-found-in-the-incredible-hulk-deleted-scene/ |archive-date=April 16, 2014 |access-date=April 15, 2014 |website=[[/Film]]}}</ref>
+
+<ref name="Phase1Timeline">{{#invoke:cite|web|last=Eisenberg |first=Eric |date=April 27, 2017 |title=Why Marvel Movies Don't Overlap Like They Used To, According To Kevin Feige |url=https://www.cinemablend.com/news/1652489/why-marvel-movies-dont-overlap-like-they-used-to-according-to-kevin-feige |url-status=live |archive-url=https://web.archive.org/web/20170428050856/http://www.cinemablend.com/news/1652489/why-marvel-movies-dont-overlap-like-they-used-to-according-to-kevin-feige |archive-date=April 28, 2017 |access-date=April 28, 2017 |website=[[CinemaBlend]]}}</ref>
+
+<!-- IRON MAN 2 -->
+
+<ref name="IronMan2Synopsis">{{#invoke:cite|web|last=Weintraub |first=Steve 'Frosty' |date=March 28, 2010 |title=First Iron Man 2 TV Spot airs on the Kids Choice Awards |url=https://collider.com/first-iron-man-2-tv-spot-airs-on-the-kids-choice-awards/ |url-status=live |archive-url=https://web.archive.org/web/20131011054616/http://collider.com/first-iron-man-2-tv-spot-airs-on-the-kids-choice-awards/ |archive-date=October 11, 2013 |access-date=November 4, 2013 |website=[[Collider (website)|Collider]]}}</ref>
+
+<ref name="MarvelAnnouncesIM2">{{#invoke:cite|web|last=Finke |first=Nikki |author-link=Nikki Finke |date=May 5, 2008 |title=Marvel Stock Rockets As ''Iron Man'' Soars: Plans Sequel, Unveils 2010–2011 Releases |url=https://deadline.com/2008/05/marvel-shares-rocket-as-iron-man-soar-plans-sequel-unveils-2010-2011-releases-5693/ |url-status=live |archive-url=https://web.archive.org/web/20200812073824/https://deadline.com/2008/05/marvel-shares-rocket-as-iron-man-soar-plans-sequel-unveils-2010-2011-releases-5693/ |archive-date=August 12, 2020 |access-date=February 7, 2025 |website=[[Deadline Hollywood]]}}</ref>
+
+<ref name="Oct2008Downey">{{#invoke:cite|web|last=Kit |first=Borys |date=October 29, 2008 |title=Downey, Favreau sign on for 'Avengers' at Marvel |url=https://www.reuters.com/article/us-avengers-idUSTRE49S7SD20081029 |url-status=live |archive-url=https://web.archive.org/web/20130921061001/http://www.reuters.com/article/2008/10/29/us-avengers-idUSTRE49S7SD20081029 |archive-date=September 21, 2013 |access-date=March 26, 2013 |website=[[The Hollywood Reporter]] via [[Reuters]]}}</ref>
+
+<ref name="CheadleReplaces">{{Cite magazine |last=Susman |first=Gary |date=October 14, 2008 |title='Iron Man 2': Terrence Howard's out, Don Cheadle's in |url=http://popwatch.ew.com/2008/10/14/iron-man-cheadl/ |url-status=live |archive-url=https://web.archive.org/web/20120703020423/http://popwatch.ew.com/2008/10/14/iron-man-cheadl/ |archive-date=July 3, 2012 |access-date=August 3, 2012 |magazine=[[Entertainment Weekly]]}}</ref>
+
+<ref name="Feb2009Jackson">{{#invoke:cite|web|last=Fleming |first=Michael |date=February 25, 2009 |title=Samuel Jackson joins 'Iron' cast |url=https://variety.com/2009/film/markets-festivals/samuel-jackson-joins-iron-cast-1118000573/ |url-status=live |archive-url=https://web.archive.org/web/20121104190226/http://www.variety.com/article/VR1118000573 |archive-date=November 4, 2012 |access-date=March 30, 2009 |website=[[Variety (magazine)|Variety]]}}</ref>
+
+<ref name="March2009Johansson">{{#invoke:cite|web|last=Finke |first=Nikki |date=March 11, 2009 |title=Another 'Iron Man 2' Deal: Scarlett Johannson To Replace Emily Blunt As Black Widow For Lousy Lowball Money |url=https://deadline.com/2009/03/another-iron-man-2-exclusive-scarlett-johannson-will-replace-emily-blunt-in-iron-man-2-8763/ |url-status=live |archive-url=https://web.archive.org/web/20120829201759/http://www.deadline.com/2009/03/another-iron-man-2-exclusive-scarlett-johannson-will-replace-emily-blunt-in-iron-man-2/ |archive-date=August 29, 2012 |access-date=August 3, 2012 |website=[[Deadline Hollywood]]}}</ref>
+
+<ref name="IM2July18Wrap">{{#invoke:cite|web|date=July 18, 2009 |title=Iron Man 2 Wraps on Schedule |url=http://marvel.com/news/story/8859/iron_man_2_wraps_on_schedule |url-status=dead |archive-url=https://web.archive.org/web/20121108001301/http://marvel.com/news/story/8859/iron_man_2_wraps_on_schedule |archive-date=November 8, 2012 |access-date=August 3, 2012 |website=[[Marvel.com]]}}</ref>
+
+<ref name="SHHPasadenaMT">{{#invoke:cite|web|date=April 5, 2009 |title=Iron Man 2 Filming at the Pasadena Masonic Temple? |url=https://www.superherohype.com/features/98541-iron-man-2-filming-at-the-pasadena-masonic-temple |url-status=live |archive-url=https://web.archive.org/web/20120721044758/http://www.superherohype.com/features/articles/98541-iron-man-2-filming-at-the-pasadena-masonic-temple |archive-date=July 21, 2012 |access-date=August 13, 2012 |website=[[SuperHeroHype]]}}</ref>
+
+<ref name="LibatiqueASC">{{#invoke:cite|web|last=Witmer |first=Jon D. |date=May 2010 |title=Armor Wars: Cinematographer Matthew Libatique, ASC and director Jon Favreau shoot to thrill with the action-packed Iron Man 2 |url=http://www.theasc.com/ac_magazine/May2010/IronMan2/page1.php |url-status=dead |archive-url=https://web.archive.org/web/20120814175646/http://www.theasc.com/ac_magazine/May2010/IronMan2/page1.php |archive-date=August 14, 2012 |access-date=August 13, 2012 |website=[[American Cinematographer]]}}</ref>
+
+<ref name="IM2EdwardsBase">{{#invoke:cite|web|date=May 21, 2009 |title=Team Edwards goes Hollywood |url=https://www.edwards.af.mil/News/story_print/id/123150149/ |url-status=dead |archive-url=https://web.archive.org/web/20120527064849/http://www.edwards.af.mil/news/story_print.asp?id=123150149 |archive-date=May 27, 2012 |access-date=August 13, 2012 |publisher=[[Edwards Air Force Base]]}}</ref>
+
+<ref name="IM2Monaco">{{#invoke:cite|web|last=Garrett |first=Jerry |date=May 7, 2010 |title='Iron Man 2' and the Fate of the Rolls-Royces |url=http://wheels.blogs.nytimes.com/2010/05/07/iron-man-2-and-the-fate-of-the-rolls-royce/ |url-status=live |archive-url=https://web.archive.org/web/20120504064704/http://wheels.blogs.nytimes.com/2010/05/07/iron-man-2-and-the-fate-of-the-rolls-royce/ |archive-date=May 4, 2012 |access-date=August 13, 2012 |website=[[The New York Times]]}}</ref>
+
+<ref name="IM2ReleaseDates">{{#invoke:cite|web|date=April 2, 2010 |title=Iron Man 2: International Release Dates |url=http://marvel.com/news/story/11840/iron_man_2_international_release_dates |url-status=dead |archive-url=https://web.archive.org/web/20121104054710/http://marvel.com/news/story/11840/iron_man_2_international_release_dates |archive-date=November 4, 2012 |access-date=August 3, 2012 |website=[[Marvel.com]]}}</ref>
+
+<ref name="IM2Premiere">{{#invoke:cite|web|last=Boucher |first=Geoff |date=April 28, 2010 |title='Iron Man 2' premiere: It's like real life but different |url=http://herocomplex.latimes.com/uncategorized/iron-man-2-premiere-its-like-real-life-but-different/ |url-status=dead |archive-url=https://web.archive.org/web/20140221042100/http://herocomplex.latimes.com/uncategorized/iron-man-2-premiere-its-like-real-life-but-different/ |archive-date=February 21, 2014 |access-date=February 6, 2014 |website=[[Los Angeles Times]]}}</ref>
+
+<ref name="IM2EasterEggs">{{#invoke:cite|web|last=Filipponi |first=Pietro |date=September 19, 2010 |title=Jon Favreau Confirms Black Panther Easter Egg in ''Iron Man 2'', Among Others |url=http://dailyblam.com/news/2010/09/19/jon-favreau-confirms-black-panther-easter-egg-iron-man-2-among-others |url-status=live |archive-url=https://web.archive.org/web/20130302055058/http://dailyblam.com/news/2010/09/19/jon-favreau-confirms-black-panther-easter-egg-iron-man-2-among-others |archive-date=March 2, 2013 |access-date=February 1, 2011 |website=The Daily Blam!}}</ref>
+
+<ref name="IM2Hammer">{{#invoke:cite|web|last=Marshall |first=Rick |date=April 28, 2010 |title='Iron Man 2' Post-Credits Scene Revealed! |url=http://splashpage.mtv.com/2010/04/28/iron-man-2-post-credits-scene-revealed/ |url-status=dead |archive-url=https://web.archive.org/web/20110103054138/http://splashpage.mtv.com/2010/04/28/iron-man-2-post-credits-scene-revealed |archive-date=January 3, 2011 |access-date=October 20, 2010 |website=[[MTV News]]}}</ref>
+
+<ref name="IM2Spidey">{{#invoke:cite|web|last=Bradley |first=Bill |date=June 26, 2017 |title=Tom Holland Confirms Popular Fan Theory: Spider-Man Was In 'Iron Man 2' |url=https://www.huffpost.com/entry/tom-holland-officially-confirms-spider-man-was-in-iron-man-2_n_59508ea4e4b0da2c731c7080 |url-status=live |archive-url=https://web.archive.org/web/20170627205828/http://www.huffingtonpost.com/entry/tom-holland-officially-confirms-spider-man-was-in-iron-man-2_us_59508ea4e4b0da2c731c7080 |archive-date=June 27, 2017 |access-date=June 26, 2017 |website=[[HuffPost]]}}</ref>
+
+<ref name="IM2Spidey2">{{#invoke:cite|web|last=Ryan |first=Mark |date=June 27, 2017 |title='Spider-Man: Homecoming' Director Jon Watts Explains Real Story Behind Peter Parker's 'Iron Man 2' Cameo |url=http://uproxx.com/movies/peter-parker-iron-man-2-jon-watts/ |url-status=live |archive-url=https://web.archive.org/web/20170627171755/http://uproxx.com/movies/peter-parker-iron-man-2-jon-watts/ |archive-date=June 27, 2017 |access-date=June 27, 2017 |website=[[Uproxx]]}}</ref>
+
+<ref name="IM2Timeline">{{Cite magazine |last=Cornelius |first=Doug |date=May 8, 2010 |title=10 Things Parents Should Know About Iron Man 2 |url=https://www.wired.com/2010/05/10-things-parents-should-know-about-iron-man-2/ |url-status=live |archive-url=https://web.archive.org/web/20170730015211/https://www.wired.com/2010/05/10-things-parents-should-know-about-iron-man-2/ |archive-date=July 30, 2017 |access-date=July 13, 2017 |magazine=[[Wired (magazine)|Wired]]}}</ref>
+
+<ref name="SlatteryIM2">{{#invoke:cite|web|last=Vejvoda |first=Jim |date=June 4, 2009 |title=Iron Man 2 Sneak Peek |url=https://www.ign.com/articles/2009/06/04/iron-man-2-sneak-peek |url-status=live |archive-url=https://web.archive.org/web/20141222172736/http://www.ign.com/articles/2009/06/04/iron-man-2-sneak-peek |archive-date=December 22, 2014 |access-date=June 5, 2009 |website=[[IGN]]}}</ref>
+
+<!-- THOR -->
+
+<ref name="ThorSynopsis">{{#invoke:cite|web|date=January 7, 2010 |title=Thor Movie: New Release Date! May 6, 2011 |url=http://marvel.com/news/story/10857/thor_movie_new_release_date_may_6_2011 |url-status=dead |archive-url=https://web.archive.org/web/20131107133720/http://marvel.com/news/story/10857/thor_movie_new_release_date_may_6_2011 |archive-date=November 7, 2013 |access-date=November 4, 2013 |website=[[Marvel.com]]}}</ref>
+
+<ref name="VaughnThor">{{#invoke:cite|web|last=Fleming |first=Michael |date=August 9, 2007 |title=Matthew Vaughn to direct 'Thor' |url=https://variety.com/2007/film/markets-festivals/matthew-vaughn-to-direct-thor-2-1117970012/ |url-status=live |archive-url=https://web.archive.org/web/20100710013220/http://www.variety.com/article/VR1117970012.html?categoryid=13&cs=1 |archive-date=July 10, 2010 |access-date=May 28, 2009 |website=[[Variety (magazine)|Variety]]}}</ref>
+
+<ref name="VaughnReleased">{{#invoke:cite|web|last=Davis |first=Erik |date=May 8, 2008 |title='Thor' Needs New Director, Hulk to Cameo in 'Iron Man 2'? |url=http://www.cinematical.com/2008/05/08/thor-needs-new-director-hulk-to-cameo-in-iron-man-2/ |url-status=live |archive-url=https://web.archive.org/web/20100227042542/http://www.cinematical.com/2008/05/08/thor-needs-new-director-hulk-to-cameo-in-iron-man-2 |archive-date=February 27, 2010 |access-date=May 28, 2009 |website=Cinematical}}</ref>
+
+<ref name="May2009Hemsworth">{{#invoke:cite|web|last=Finke |first=Nikki |author-link=Nikki Finke |date=May 16, 2009 |title=Exclusive: Chris Hemsworth is Thor |url=https://deadline.com/2009/05/exclusive-chris-hemsworth-is-thor-9302/ |url-status=live |archive-url=https://web.archive.org/web/20110517074342/http://www.deadline.com/2009/05/exclusive-chris-hemsworth-is-thor/ |archive-date=May 17, 2011 |access-date=May 19, 2009 |website=[[Deadline Hollywood]]}}</ref>
+
+<ref name="May2009Hiddleston">{{#invoke:cite|web|date=May 18, 2009 |title=Marvel Studios Update: Loki Officially Cast in 2011 Thor Movie |url=http://www.marvel.com/news/moviestories.8063.Marvel_Studios_Update~colon~_Loki_Cast_in_Thor |url-status=dead |archive-url=https://web.archive.org/web/20110327131257/http://marvel.com/news/story/8063/marvel_studios_update_loki_officially_cast_in_2011_thor_movie |archive-date=March 27, 2011 |access-date=May 19, 2009 |website=[[Marvel.com]]}}</ref>
+
+<ref name="HemsworthHiddlestonMultiple">{{#invoke:cite|web|last=Billington |first=Alex |date=June 7, 2009 |title=Profile on Marvel Studios with Big Updates from Kevin Feige |url=https://www.firstshowing.net/2009/profile-on-marvel-studios-with-big-updates-from-kevin-feige/ |url-status=live |archive-url=https://web.archive.org/web/20101125000300/http://www.firstshowing.net/2009/06/07/profile-on-marvel-studios-with-big-updates-from-kevin-feige/ |archive-date=November 25, 2010 |access-date=January 7, 2010 |website=FirstShowing.net}}</ref>
+
+<ref name="ThorFilmingBegins">{{#invoke:cite|web|date=January 11, 2010 |title=Thor Movie: Principal Photography Starts! |url=http://marvel.com/news/story/10874/thor_movie_principal_photography_starts |url-status=dead |archive-url=https://web.archive.org/web/20110628232519/http://marvel.com/news/story/10874/thor_movie_principal_photography_starts |archive-date=June 28, 2011 |access-date=February 22, 2011 |website=[[Marvel.com]]}}</ref>
+
+<ref name="ThorNewMexicoFilming">{{#invoke:cite|web|last=Bord |first=Christine |date=March 11, 2010 |title='Thor' Begins Filming in New Mexico on Monday |url=http://www.onlocationvacations.com/2010/03/11/thor-begins-filming-in-new-mexico-on-monday/comment-page-1/ |url-status=dead |archive-url=https://web.archive.org/web/20111003225436/http://www.onlocationvacations.com/2010/03/11/thor-begins-filming-in-new-mexico-on-monday/comment-page-1/ |archive-date=October 3, 2011 |access-date=March 15, 2010 |website=[[On Location Vacations]]}}</ref>
+
+<ref name="ThorReleaseDates">{{#invoke:cite|web|date=November 10, 2010 |title=Learn Thor's International Release Dates |url=http://marvel.com/news/story/14622/learn_thors_international_release_dates |url-status=dead |archive-url=https://web.archive.org/web/20110629000456/http://marvel.com/news/story/14622/learn_thors_international_release_dates |archive-date=June 29, 2011 |access-date=November 23, 2010 |website=[[Marvel.com]]}}</ref>
+
+<ref name="ThorWorldPremiere">{{#invoke:cite|web|date=April 18, 2011 |title=On the Spot: Kenneth Branagh's Thor World Premiere in Sydney! |url=https://spotlightreport.net/on-the-spot-2/on-the-spot-kenneth-branaghs-thor-world-premiere-in-sydney |url-status=live |archive-url=https://web.archive.org/web/20120331064200/http://www.spotlightreport.net/wp/on-the-spot-2/on-the-spot-kenneth-branaghs-thor-world-premiere-in-sydney |archive-date=March 31, 2012 |access-date=October 21, 2011 |website=The Spotlight Report}}</ref>
+
+<ref name="ThorUSPremiere">{{#invoke:cite|web|date=April 26, 2011 |title=Watch the U.S. Premiere of Thor, Live on ''Marvel.com'' |url=http://marvel.com/news/story/15740/watch_the_us_premiere_of_thor_live_on_marvelcom |url-status=dead |archive-url=https://web.archive.org/web/20110628234939/http://marvel.com/news/story/15740/watch_the_us_premiere_of_thor_live_on_marvelcom |archive-date=June 28, 2011 |access-date=April 27, 2011 |website=[[Marvel.com]]}}</ref>
+
+<ref name="ClarkGreggThor">{{#invoke:cite|web|last=Marnell |first=Blair |date=April 28, 2010 |title=Clark Gregg's 'Iron Man 2' S.H.I.E.L.D. Agent Will 'Do Some Exciting Things' In 'Thor' |url=http://splashpage.mtv.com/2010/04/28/iron-man-2-thor-clark-gregg |url-status=dead |archive-url=https://web.archive.org/web/20120930164924/http://splashpage.mtv.com/2010/04/28/iron-man-2-thor-clark-gregg/ |archive-date=September 30, 2012 |access-date=May 13, 2010 |website=[[MTV News]]}}</ref>
+
+<ref name="RennerThor">{{#invoke:cite|web|date=March 28, 2011 |title=Cinema Con: We've Seen Hawkeye In Thor And It's More Than A Walk On |url=https://www.cinemablend.com/new/Cinema-Con-We-ve-Seen-Hawkeye-In-Thor-And-It-s-More-Than-A-Walk-On-23922.html |url-status=dead |archive-url=https://web.archive.org/web/20130307192551/http://www.cinemablend.com/new/Cinema-Con-We-ve-Seen-Hawkeye-In-Thor-And-It-s-More-Than-A-Walk-On-23922.html |archive-date=March 7, 2013 |access-date=March 28, 2011 |website=[[CinemaBlend]]}}</ref>
+
+<ref name="BranaghHawkeye">{{Cite AV media |url=http://herocomplex.latimes.com/movies/thor-kenneth-branagh-on-the-crazy-marvel-universe/ |title='Thor': Kenneth Branagh on the 'crazy Marvel universe' |date=May 7, 2011 |last=Boucher |first=Geoff |type=video |time=1:05 |access-date=March 29, 2013 |archive-url=https://web.archive.org/web/20131205211743/http://herocomplex.latimes.com/movies/thor-kenneth-branagh-on-the-crazy-marvel-universe/ |archive-date=December 5, 2013 |url-status=dead |quote=Frankly we were always going to have a guy in a basket above the action where Thor breaks in the S.H.I.E.L.D. camp and when they told me maybe it could be Hawkeye and maybe Hawkeye was going to be Jeremy Renner, 'Are you kidding!', I said. I was jumping up and down. I was thrilled. I get somebody like that to come and do something as cool as that! |website=[[Los Angeles Times]]}}</ref>
+
+<ref name="ThorTesseract">{{Cite magazine |last=Franich |first=Darren |date=May 5, 2012 |title=Avengers' ending explained |url=https://ew.com/article/2012/05/05/avengers-ending-explained-thanos/ |url-status=live |archive-url=https://web.archive.org/web/20210430033519/https://ew.com/article/2012/05/05/avengers-ending-explained-thanos/ |archive-date=April 30, 2021 |access-date=July 6, 2021 |magazine=[[Entertainment Weekly]]}}</ref>
+
+<ref name="ThorTesseract2">{{Cite magazine |last=Dockterman |first=Eliana |date=March 29, 2019 |title=Breaking Down Every Single Marvel Post-Credits Scene |url=https://time.com/5516692/marvel-post-credit-scenes-breakdown/ |url-status=live |archive-url=https://web.archive.org/web/20210120180522/https://time.com/5516692/marvel-post-credit-scenes-breakdown/ |archive-date=January 20, 2021 |access-date=July 6, 2021 |magazine=[[Time (magazine)|Time]]}}</ref>
+
+<ref name="WhedonThorPostCredits">{{#invoke:cite|web|last=Hewitt |first=Chris |date=May 20, 2011 |title=Stellan Skarsgard Talks Thor Sting |url=https://www.empireonline.com/news/story.asp?NID=31051 |url-status=dead |archive-url=https://web.archive.org/web/20110706092336/http://www.empireonline.com/news/story.asp?NID=31051 |archive-date=July 6, 2011 |access-date=May 23, 2011 |website=[[Empire (magazine)|Empire]]}}</ref>
+
+<ref name="SkarsgardAvengers">{{#invoke:cite|web|last=Philbrick |first=Jami |date=August 31, 2011 |title=Stellan Skarsgard Talks 'The Avengers,' 'The Girl with the Dragon Tattoo,' and 'Melancholia' |url=http://www.iamrogue.com/news/interviews/item/4702-iar-exclusive-interview-stellan-skarsgard-talks-the-avengers-the-girl-with-the-dragon-tattoo-and-melancholia.html |url-status=live |archive-url=https://web.archive.org/web/20130321001103/http://www.iamrogue.com/news/interviews/item/4702-iar-exclusive-interview-stellan-skarsgard-talks-the-avengers-the-girl-with-the-dragon-tattoo-and-melancholia.html |archive-date=March 21, 2013 |access-date=September 1, 2011 |website=[[IAmRogue.com]]}}</ref>
+
+<!-- CAPTAIN AMERICA: THE FIRST AVENGER -->
+
+<ref name="CapTFASynopsis">{{#invoke:cite|web|last=Ames |first=Jeff |date=October 28, 2010 |title=More Images from Captain America: The First Avenger; First Look at Hugo Weaving and Stanley Tucci |url=https://www.collider.com/2010/10/28/captain-america-the-first-avengers-movie-images-weaving-tucci |url-status=dead |archive-url=https://web.archive.org/web/20140228184123/http://collider.com/captain-america-the-first-avengers-movie-images-weaving-tucci/ |archive-date=February 28, 2014 |access-date=November 13, 2010 |website=[[Collider (website)|Collider]]}}</ref>
+
+<ref name="EvansWeavingConfirmed">{{#invoke:cite|web|last=Graser |first=Marc |date=March 22, 2010 |title=Chris Evans to play 'Captain America' |url=https://variety.com/2010/film/markets-festivals/chris-evans-to-play-captain-america-1118016757/ |url-status=live |archive-url=https://web.archive.org/web/20110629083837/http://www.variety.com/article/VR1118016757?refCatId=13 |archive-date=June 29, 2011 |access-date=March 23, 2010 |website=[[Variety (magazine)|Variety]]}}</ref>
+
+<ref name="StanCast">{{Cite magazine |last=Bruno |first=Mike |date=April 2, 2010 |title='Captain America': Sebastian Stan cast as Bucky Barnes |url=https://ew.com/article/2010/04/02/captain-america-bucky-barnes/ |url-status=live |archive-url=https://web.archive.org/web/20100407085106/http://popwatch.ew.com/2010/04/02/captain-america-bucky-barnes/ |archive-date=April 7, 2010 |access-date=October 27, 2010 |magazine=[[Entertainment Weekly]]}}</ref>
+
+<ref name="CapTFAStartsFilming">{{#invoke:cite|web|date=April 28, 2010 |title=Captain America to Start Filming June 28 |url=https://www.superherohype.com/news/100705-captain-america-to-start-filming-june-28 |url-status=live |archive-url=https://web.archive.org/web/20130411170512/http://www.superherohype.com/news/articles/100705-captain-america-to-start-filming-june-28 |archive-date=April 11, 2013 |access-date=February 20, 2013 |website=[[SuperHeroHype]]}}</ref>
+
+<ref name="CapTFALondon">{{#invoke:cite|web|date=July 7, 2010 |title=Summer in the City |url=http://filmlondon.org.uk/news/2010/july/summer_in_the_city |url-status=dead |archive-url=https://web.archive.org/web/20110725165411/http://filmlondon.org.uk/news/2010/july/summer_in_the_city |archive-date=July 25, 2011 |access-date=July 9, 2010 |website=[[Film London]]}}</ref>
+
+<ref name="CapTFACaerwent">{{#invoke:cite|web|date=July 28, 2011 |title=Caerwent is scene for Captain America movie |url=http://www.southwalesargus.co.uk/news/9165974.Caerwent_is_scene_for_Captain_America_movie/ |url-status=live |archive-url=https://web.archive.org/web/20110731140846/http://www.southwalesargus.co.uk/news/9165974.Caerwent_is_scene_for_Captain_America_movie/ |archive-date=July 31, 2011 |access-date=July 28, 2011 |website=[[South Wales Argus]]}}</ref>
+
+<ref name="CapTFAManchesterLiverpool">{{#invoke:cite|web|last=Collinson |first=Dawn |date=September 16, 2010 |title=Captain America Filming to Get Underway on Liverpool Docklands |url=http://www.liverpooldailypost.co.uk/liverpool-news/regional-news/2010/09/16/captain-america-filming-to-get-underway-on-liverpool-docklands-92534-27278123/2 |url-status=live |archive-url=https://web.archive.org/web/20100921103518/http://www.liverpooldailypost.co.uk/liverpool-news/regional-news/2010/09/16/captain-america-filming-to-get-underway-on-liverpool-docklands-92534-27278123/2/ |archive-date=September 21, 2010 |access-date=September 27, 2010 |website=[[Liverpool Daily Post]]}}</ref>
+
+<ref name="CapTFAPremiere">{{#invoke:cite|web|date=July 15, 2011 |title=Watch the Captain America Red Carpet Premiere Live on ''Marvel.com'' |url=http://marvel.com/news/story/16296/watch_the_captain_america_red_carpet_premiere_live_on_marvelcom |url-status=dead |archive-url=https://web.archive.org/web/20121107133333/http://marvel.com/news/story/16296/watch_the_captain_america_red_carpet_premiere_replay_on_marvelcom |archive-date=November 7, 2012 |access-date=July 18, 2011 |website=[[Marvel.com]]}}</ref>
+
+<ref name="CapTFARelease">{{#invoke:cite|web|title=Global sites & Release Dates |url=http://captainamerica.marvel.com/intl/releasedates/release-dates.html |url-status=dead |archive-url=https://web.archive.org/web/20110719072812/http://captainamerica.marvel.com/intl/releasedates/release-dates.html |archive-date=July 19, 2011 |access-date=May 6, 2011 |publisher=[[Paramount Pictures]]}}</ref>
+
+<ref name="TFACosmicCube">{{#invoke:cite|web|last=Winning |first=Josh |date=January 10, 2011 |title=Captain America image gives a first look at Cosmic Cube |url=http://www.totalfilm.com/news/captain-america-gives-a-first-look-at-the-cosmic-cube |url-status=dead |archive-url=https://web.archive.org/web/20130720163047/http://www.totalfilm.com/news/captain-america-gives-a-first-look-at-the-cosmic-cube |archive-date=July 20, 2013 |access-date=March 26, 2013 |website=[[Total Film]]}}</ref>
+
+<ref name="CooperHowardStark">{{#invoke:cite|web|last=Fischer |first=Russ |date=May 24, 2010 |title=Dominic Cooper Says He's Howard Stark in Captain America |url=https://www.slashfilm.com/2010/05/24/dominic-cooper-says-hes-howard-stark-in-captain-america |url-status=dead |archive-url=https://web.archive.org/web/20121001195100/http://www.slashfilm.com/dominic-cooper-says-hes-howard-stark-in-captain-america/ |archive-date=October 1, 2012 |access-date=June 30, 2010 |website=[[/Film]]}}</ref>
+
+<ref name="StarkExpo">{{#invoke:cite|web|last=Marnell |first=Blair |date=April 23, 2010 |title=Jon Favreau Explains The History of Stark Expo In 'Iron Man 2' |url=http://splashpage.mtv.com/2010/04/23/jon-favreau-explains-the-history-of-stark-expo-in-iron-man-2/ |url-status=dead |archive-url=https://web.archive.org/web/20121006073131/http://splashpage.mtv.com/2010/04/23/jon-favreau-explains-the-history-of-stark-expo-in-iron-man-2/ |archive-date=October 6, 2012 |access-date=March 26, 2013 |website=[[MTV News]]}}</ref>
+
+<ref name="TFAPostCredits">{{#invoke:cite|web|last=Lesnick |first=Silas |date=July 28, 2011 |title=Watch the Final Scene of Captain America |url=https://www.superherohype.com/news/168069-watch-the-final-scene-of-captain-america |url-status=live |archive-url=https://web.archive.org/web/20130402235916/http://www.superherohype.com/news/articles/168069-watch-the-final-scene-of-captain-america |archive-date=April 2, 2013 |access-date=March 26, 2013 |website=[[SuperHeroHype]]}}</ref>
+
+<!-- THE AVENGERS -->
+
+<ref name="ZakPennAvengers">{{#invoke:cite|web|last=Kit |first=Borys |date=June 14, 2007 |title='Avengers' are heroes on horizon |url=https://www.reuters.com/article/film-avengers-dc-idUSN1439793620070615 |url-status=live |archive-url=https://web.archive.org/web/20121023135255/http://www.reuters.com/article/2007/06/15/film-avengers-dc-idUSN1439793620070615 |archive-date=October 23, 2012 |access-date=April 26, 2011 |website=[[The Hollywood Reporter]] via [[Reuters]]}}</ref>
+
+<ref name="NortonAvengers">{{#invoke:cite|web|last=McWeeny |first=Drew |date=July 10, 2010 |title=Exclusive: Marvel confirms they will hire new 'Hulk' for 'The Avengers{{'-}} |url=http://www.hitfix.com/blogs/motion-captured/posts/exclusive-marvel-confirms-they-will-hire-new-hulk-for-avengers |url-status=dead |archive-url=https://www.webcitation.org/5zvaARlaL?url=http://www.hitfix.com/blogs/2008-12-6-motion-captured/posts/exclusive-marvel-confirms-they-will-hire-new-hulk-for-avengers |archive-date=July 4, 2011 |access-date=July 10, 2010 |website=[[HitFix]]}}</ref>
+
+<ref name="RuffaloAvengers">{{#invoke:cite|web|last=Finke |first=Nikki |author-link=Nikki Finke |date=July 23, 2010 |title=Toldja! Marvel & Ruffalo Ink Hulk Deal |url=https://deadline.com/2010/07/toldja-marvel-ruffalo-reach-hulk-deal-56186/ |url-status=live |archive-url=https://web.archive.org/web/20110315102102/http://www.deadline.com/2010/07/toldja-marvel-ruffalo-reach-hulk-deal/ |archive-date=March 15, 2011 |access-date=July 23, 2010 |website=[[Deadline Hollywood]]}}</ref>
+
+<ref name="AvengersCastComicCon2010">{{#invoke:cite|web|date=July 24, 2010 |title=Marvel-ous Star Wattage: Actors Assemble For Comic-Con Panel Including 'The Avengers', 'Captain America', & 'Thor{{'-}} |url=https://deadline.com/2010/07/star-wattage-marvel-assembles-the-avengers-for-comic-con-panel-56417/ |url-status=live |archive-url=https://www.webcitation.org/5zx6k1EnB?url=http://www.deadline.com/2010/07/star-wattage-marvel-assembles-the-avengers-for-comic-con-panel |archive-date=July 5, 2011 |access-date=July 25, 2010 |website=[[Deadline Hollywood]]}}</ref>
+
+<ref name="AvengersFilmingBegins">{{#invoke:cite|web|date=April 26, 2011 |title=Marvel's The Avengers Begins Production |url=http://marvel.com/news/story/15733/marvels_the_avengers_begins_production |url-status=dead |archive-url=https://web.archive.org/web/20110429012505/http://marvel.com/news/story/15733/marvels_the_avengers_begins_production |archive-date=April 29, 2011 |access-date=April 26, 2011 |website=[[Marvel.com]]}}</ref>
+
+<ref name="AvengersCleveland">{{#invoke:cite|web|last=Sangiacomo |first=Michael |date=August 8, 2011 |title=Avengers workers start transforming East Ninth into scene for epic battle |url=https://www.cleveland.com/avengers/2011/08/avengers_workers_start_transfo.html |url-status=live |archive-url=https://web.archive.org/web/20120512111135/http://www.cleveland.com/avengers/index.ssf/2011/08/avengers_workers_start_transfo.html |archive-date=May 12, 2012 |access-date=August 8, 2011 |website=[[The Plain Dealer]] |location=Cleveland, Ohio}}</ref>
+
+<ref name="AvengersNewYork">{{#invoke:cite|web|last=Sangiacomo |first=Michael |date=August 28, 2011 |title=Filming of 'Avengers' in Cleveland approaches the end |url=https://www.cleveland.com/avengers/2011/08/avengers_filming_nears_the_end.html |url-status=live |archive-url=https://web.archive.org/web/20111225054630/http://www.cleveland.com/avengers/index.ssf/2011/08/avengers_filming_nears_the_end.html |archive-date=December 25, 2011 |access-date=September 2, 2011 |website=[[The Plain Dealer]] |location=Cleveland, Ohio}}</ref>
+
+<ref name="AvengersPremiere">{{#invoke:cite|web|last=O'Connell |first=Michael |date=March 16, 2012 |title=Marvel Sets 'The Avengers' World Premiere for April 11 |url=https://www.hollywoodreporter.com/heat-vision/avengers-premiere-joss-whedon-chris-hemsworth-301258 |url-status=live |archive-url=https://web.archive.org/web/20120319163920/http://www.hollywoodreporter.com/heat-vision/avengers-premiere-joss-whedon-chris-hemsworth-301258 |archive-date=March 19, 2012 |access-date=March 19, 2012 |website=[[The Hollywood Reporter]]}}</ref>
+
+<ref name="AvengersRelease">{{#invoke:cite|web|last=Alexander |first=Bryan |date=May 4, 2012 |title=Iron Man leads the core four of 'The Avengers' |url=http://usatoday30.usatoday.com/life/movies/news/story/2012-05-04/marvel-the-avengers-robert-downey-jr-mark-ruffalo-chris-evans-chris-hemsworth/54738726/1 |url-status=dead |archive-url=https://web.archive.org/web/20140416175848/http://usatoday30.usatoday.com/life/movies/news/story/2012-05-04/marvel-the-avengers-robert-downey-jr-mark-ruffalo-chris-evans-chris-hemsworth/54738726/1 |archive-date=April 16, 2014 |access-date=April 15, 2014 |website=[[USA Today]]}}</ref>
+
+<ref name="PaltrowAvengers">{{#invoke:cite|web|last=Donnelly |first=Matt |date=April 17, 2012 |title=How Gwyneth Paltrow was recruited for 'The Avengers' |url=https://www.latimes.com/entertainment/gossip/la-et-mg-gwyneth-paltrow-avengers,0,311022.story |url-status=live |archive-url=https://web.archive.org/web/20120504191718/http://www.latimes.com/entertainment/gossip/la-et-mg-gwyneth-paltrow-avengers,0,311022.story |archive-date=May 4, 2012 |access-date=June 23, 2012 |website=[[Los Angeles Times]]}}</ref>
+
+<ref name="PoitierAvengers">{{#invoke:cite|web|last=Schwartz |first=Terri |date=May 2, 2012 |title='The Avengers' has two post-credit scenes, mystery actor revealed |url=http://www.ifc.com/fix/2012/05/the-avengers-post-credit-scenes |url-status=dead |archive-url=https://web.archive.org/web/20120505173141/http://www.ifc.com/fix/2012/05/the-avengers-post-credit-scenes |archive-date=May 5, 2012 |access-date=May 6, 2012 |website=[[IFC (U.S. TV channel)|IFC]]}}</ref>
+
+<ref name="HernandezAvengers">{{#invoke:cite|web|last=Patten |first=Dominic |date=March 21, 2013 |title=Movie Castings: Seth Rogen Scores 'The Interview', 'Endless Love' Remake Gets Leads & 'Winter Soldier' Sees An Agent Return |url=https://deadline.com/2013/03/movie-castings-seth-rogen-scores-the-interview-endless-love-remake-gets-leads-winter-soldier-sees-an-agent-return-459084/ |url-status=live |archive-url=https://web.archive.org/web/20130324010049/http://www.deadline.com/2013/03/movie-castings-seth-rogen-scores-the-interview-endless-love-remake-gets-leads-winter-soldier-sees-an-agent-return/ |archive-date=March 24, 2013 |access-date=March 21, 2013 |website=[[Deadline Hollywood]]}}</ref>
+
+<!-- TIMELINE -->
+
+<ref name="10YearTimelineScreenRant">{{#invoke:cite|web|last=Bacon |first=Thomas |date=November 17, 2018 |title=Marvel Has Released An Official MCU Timeline |url=https://screenrant.com/mcu-timeline-official/ |url-status=live |archive-url=https://web.archive.org/web/20181118012612/https://screenrant.com/mcu-timeline-official/ |archive-date=November 18, 2018 |access-date=November 20, 2018 |website=[[Screen Rant]]}}</ref>
+
+<ref name="EndgameTimeHeist">{{#invoke:cite|web|last=Bacon |first=Thomas |date=April 27, 2019 |title=Every Previous Marvel Movie Visited In Avengers: Endgame |url=https://screenrant.com/avengers-endgame-marvel-movies-visited-time-travel/ |url-status=live |archive-url=https://web.archive.org/web/20210109084006/https://screenrant.com/avengers-endgame-marvel-movies-visited-time-travel/ |archive-date=January 9, 2021 |access-date=February 15, 2021 |website=[[Screen Rant]]}}</ref>
+
+<ref name="OneShotsAnnouncement">{{#invoke:cite|web|last=Strom |first=Marc |date=August 2, 2011 |title=Marvel One-Shots: Expanding the Cinematic Universe |url=http://marvel.com/news/movies/2011/8/2/16398/marvel_one-shots_expanding_the_cinematic_universe |url-status=dead |archive-url=https://web.archive.org/web/20140322132625/http://marvel.com/news/movies/2011/8/2/16398/marvel_one-shots_expanding_the_cinematic_universe |archive-date=March 22, 2014 |access-date=September 26, 2011 |website=[[Marvel.com]]}}</ref>
+
+<!-- ITEM 47 -->
+
+<ref name="Item47">{{Cite magazine |last=Breznican |first=Anthony |author-link=Anthony Breznican |date=July 3, 2012 |title=First Look: Marvel unveils top-secret 'Avengers' short film 'Item 47' – Exclusive |url=http://insidemovies.ew.com/2012/07/03/first-look-item-47/ |url-status=live |archive-url=https://web.archive.org/web/20140829203833/http://insidemovies.ew.com/2012/07/03/first-look-item-47/ |archive-date=August 29, 2014 |access-date=January 13, 2014 |magazine=[[Entertainment Weekly]]}}</ref>
+
+<!-- BOOK TIE-INS -->
+
+<ref name="Guidebook">{{#invoke:cite|web|last=Cowen |first=Trace William |date=September 9, 2015 |title=Earn a PhD in Marvel With the Official 'Guidebook to the Marvel Cinematic Universe' Series |url=https://www.complex.com/pop-culture/a/tracewilliamcowen/marvel-announces-guidebook-to-the-marvel-cinematic-universe-series |url-status=live |archive-url=https://web.archive.org/web/20150911224555/http://www.complex.com/pop-culture/2015/09/marvel-announces-guidebook-to-the-marvel-cinematic-universe-series |archive-date=September 11, 2015 |access-date=September 9, 2015 |website=[[Complex (magazine)|Complex]]}}</ref>
+
+<ref name="GuidebookThor">{{#invoke:cite|web|date=December 17, 2015 |title=Preview: Guidebook To The Marvel Cinematic Universe – Marvel's Thor #1 |url=http://www.comicbookresources.com/comic-previews/guidebook-to-the-marvel-cinematic-universe-marvels-thor-1-marvel-comics-2015 |url-status=dead |archive-url=https://web.archive.org/web/20160202005909/http://www.comicbookresources.com/comic-previews/guidebook-to-the-marvel-cinematic-universe-marvels-thor-1-marvel-comics-2015 |archive-date=February 2, 2016 |access-date=January 25, 2016 |website=[[Comic Book Resources]]}}</ref>
+
+<ref name="GuidebookCapTFA">{{#invoke:cite|web|date=January 21, 2016 |title=Preview: Guidebook To The Marvel Cinematic Universe – Marvel's Captain America: The First Avenger #1 |url=http://www.comicbookresources.com/comic-previews/guidebook-marvel-cinematic-universe-marvels-captain-america-first-avenger-1-marvel-comics-2016 |url-status=dead |archive-url=https://web.archive.org/web/20160126080027/http://www.comicbookresources.com/comic-previews/guidebook-marvel-cinematic-universe-marvels-captain-america-first-avenger-1-marvel-comics-2016 |archive-date=January 26, 2016 |access-date=January 25, 2016 |website=[[Comic Book Resources]]}}</ref>
+
+<!-- CAST AND CHARACTERS -->
+
+<ref name="IMEbertReview">{{#invoke:cite|web|last=Ebert |first=Roger |date=June 1, 2008 |title=Iron Man (PG-13) |url=http://rogerebert.suntimes.com/apps/pbcs.dll/article?AID=/20080601/REVIEWS/467306179 |url-status=dead |archive-url=https://web.archive.org/web/20121102083301/http://rogerebert.suntimes.com/apps/pbcs.dll/article?AID=%2F20080601%2FREVIEWS%2F467306179 |archive-date=November 2, 2012 |access-date=March 23, 2013 |website=[[Chicago Sun-Times]]}}</ref>
+
+<ref name="GreggIM2Thor">{{#invoke:cite|web|last=Graser |first=Marc |date=January 18, 2010 |title=Gregg pulls double duty |url=https://variety.com/2010/film/markets-festivals/gregg-pulls-double-duty-1118013952/ |url-status=live |archive-url=https://web.archive.org/web/20100126173038/http://www.variety.com/article/VR1118013952.html?categoryid=13&cs=1&nid=2562 |archive-date=January 26, 2010 |access-date=January 18, 2010 |website=[[Variety (magazine)|Variety]]}}</ref>
+
+<ref name="CheadlePaltrowIM2">{{#invoke:cite|web|last=Weintraub |first=Steve |date=April 23, 2010 |title=Iron Man 2 Interview (Press Conference) with Robert Downey Jr., Mickey Rourke, Jon Favreau, Gwyneth Paltrow, Scarlett Johansson, Don Cheadle, Justin Thoreaux and Kevin Feige |url=https://collider.com/iron-man-2-interview-press-conference-with-robert-downey-jr-mickey-rourke-jon-favreau-gwyneth-paltrow-scarlett-johansson-don-cheadle-justin-thoreaux-and-kevin-feige-read-or-listen-here/ |url-status=live |archive-url=https://web.archive.org/web/20131227210107/http://collider.com/iron-man-2-interview-press-conference-with-robert-downey-jr-mickey-rourke-jon-favreau-gwyneth-paltrow-scarlett-johansson-don-cheadle-justin-thoreaux-and-kevin-feige-read-or-listen-here/ |archive-date=December 27, 2013 |access-date=March 23, 2013 |website=[[Collider (website)|Collider]]}}</ref>
+
+<ref name="JacksonThorCapTFAAvengers">{{#invoke:cite|web|last=Marshall |first=Rick |date=February 3, 2011 |title=Nick Fury's 'Thor' & 'Captain America' Cameos Confirmed, Four Actresses Vying For New 'Avengers' Role |url=http://splashpage.mtv.com/2011/02/03/nick-fury-cameos-thor-captain-america-avengers-actresses/ |url-status=dead |archive-url=https://web.archive.org/web/20140311152319/http://splashpage.mtv.com/2011/02/03/nick-fury-cameos-thor-captain-america-avengers-actresses/ |archive-date=March 11, 2014 |access-date=March 29, 2013 |website=[[MTV News]]}}</ref>
+
+<ref name="DowneyIM2Avengers">{{#invoke:cite|web|last=Kit |first=Borys |date=October 29, 2008 |title=Downey, Favreau are 'Avengers' for Marvel |url=https://www.hollywoodreporter.com/news/downey-favreau-are-avengers-marvel-121927 |url-status=live |archive-url=https://web.archive.org/web/20140316101115/http://www.hollywoodreporter.com/news/downey-favreau-are-avengers-marvel-121927 |archive-date=March 16, 2014 |access-date=March 23, 2013 |website=[[The Hollywood Reporter]]}}</ref>
+
+<ref name="TIHEbertReview">{{#invoke:cite|web|last=Ebert |first=Roger |date=June 12, 2008 |title=The Incredible Hulk (PG-13) |url=http://rogerebert.suntimes.com/apps/pbcs.dll/article?AID=/20080612/REVIEWS/848151866 |url-status=dead |archive-url=https://web.archive.org/web/20130311234106/http://rogerebert.suntimes.com/apps/pbcs.dll/article?AID=%2F20080612%2FREVIEWS%2F848151866 |archive-date=March 11, 2013 |access-date=February 23, 2013 |website=[[Chicago Sun-Times]]}}</ref>
+
+<ref name="HiddlestonAvengers">{{#invoke:cite|web|last=Philbrick |first=Jami |date=May 1, 2011 |title=Exclusive: Tom Hiddleston Discusses Loki's Role in 'The Avengers{{'-}} |url=http://www.iamrogue.com/news/movie-news/item/3534-exclusive-tom-hiddleston-discusses-lokis-role-in-the-avengers.html |url-status=live |archive-url=https://www.webcitation.org/5zxBoOBUw?url=http://www.iamrogue.com/news/movie-news/item/3534-exclusive-tom-hiddleston-discusses-lokis-role-in-the-avengers.html |archive-date=July 5, 2011 |access-date=May 1, 2011 |website=[[IAmRogue.com]]}}</ref>
+
+<!-- HOME MEDIA -->
+
+<ref name="Bluray2">{{#invoke:cite|web|last=Lee |first=Jason |date=June 6, 2012 |title='Marvel Cinematic Universe' 10-disc Blu-ray set announced |url=https://hd-report.com/2012/06/06/marvel-cinematic-universe-10-disc-blu-ray-set-announced/ |url-status=live |archive-url=https://web.archive.org/web/20131105131353/http://hd-report.com/2012/06/06/marvel-cinematic-universe-10-disc-blu-ray-set-announced/ |archive-date=November 5, 2013 |access-date=July 30, 2019 |website=HD-Report}}</ref>
+
+<ref name="Briefcase">{{#invoke:cite|web|last=Gardner |first=Eriq |date=August 3, 2012 |title=Marvel Sued by Luggage Company Over 'Avengers' Box Set Packaging |url=https://www.hollywoodreporter.com/thr-esq/marvel-sued-by-luggage-company-avengers-358175 |url-status=live |archive-url=https://web.archive.org/web/20140325021239/http://www.hollywoodreporter.com/thr-esq/marvel-sued-by-luggage-company-358175 |archive-date=March 25, 2014 |access-date=August 7, 2012 |website=[[The Hollywood Reporter]]}}</ref>
+
+<ref name="SetDelayed">{{Cite magazine |last=Breznican |first=Anthony |author-link=Anthony Breznican |date=September 6, 2012 |title=Briefcase lawsuit delays Marvel's 'Phase One' box set until next spring – Exclusive |url=http://insidemovies.ew.com/2012/09/06/briefcase-lawsuit-delays-marvels-phase-1-box-set-until-next-spring-breaking/ |url-status=dead |archive-url=https://web.archive.org/web/20130927065314/http://insidemovies.ew.com/2012/09/06/briefcase-lawsuit-delays-marvels-phase-1-box-set-until-next-spring-breaking/ |archive-date=September 27, 2013 |access-date=July 30, 2019 |magazine=[[Entertainment Weekly]]}}</ref>
+
+<ref name="SetReleased">{{Cite magazine |last=Breznican |first=Anthony |author-link=Anthony Breznican |date=November 20, 2012 |title=Marvel's delayed 'Phase One' box set to now feature 'Phase Two' tease – Video |url=http://insidemovies.ew.com/2012/11/20/marvel-phase-one-phase-two/ |url-status=live |archive-url=https://web.archive.org/web/20140127050157/http://insidemovies.ew.com/2012/11/20/marvel-phase-one-phase-two/ |archive-date=January 27, 2014 |access-date=July 30, 2019 |magazine=[[Entertainment Weekly]]}}</ref>
+
+<!-- BOX OFFICE PERFORMANCE -->
+
+<ref name="WWBoxOffice">{{#invoke:cite|web|title=Franchises |url=https://www.the-numbers.com/movies/franchises |access-date=April 10, 2022 |website=[[The Numbers (website)|The Numbers]] |publisher=Nash Information Services, LLC}}{{cbignore}}</ref>
+
+<!--CRITICAL AND PUBLIC RESPONSE -->
+
+<ref name="MovieWebRetrospective">{{#invoke:cite|web|last=Gigool |first=Darren |date=March 31, 2023 |title=Why Marvel Cinematic Universe Phase 1 Was a Massive Success |url=https://movieweb.com/phase-1-marvel-movies/ |url-status=live |archive-url=https://web.archive.org/web/20230331225056/https://movieweb.com/phase-1-marvel-movies/ |archive-date=March 31, 2023 |access-date=August 14, 2023 |website=[[MovieWeb]]}}</ref>
+
+<ref name="GizmodoRetrospective">{{#invoke:cite|web|last=Lussier |first=Germain |date=June 29, 2018 |title=Ten Years Later, Marvel Studios Still Feels Phase One Was Its Greatest Achievement |url=https://gizmodo.com/ten-years-later-marvel-studios-still-feels-phase-one-w-1827238913 |url-status=live |archive-url=https://web.archive.org/web/20210924131357/https://gizmodo.com/ten-years-later-marvel-studios-still-feels-phase-one-w-1827238913 |archive-date=September 24, 2021 |access-date=August 14, 2023 |website=[[Gizmodo]]}}</ref>
+
+<ref name="WARRetrospective">{{#invoke:cite|web|last=Roach |first=Isobel |date=April 12, 2021 |title=Marvel Phase One: Enter The Universe |url=https://www.walesartsreview.org/marvel-phase-one-enter-the-universe/ |url-status=dead |archive-url=https://web.archive.org/web/20210412124549/https://www.walesartsreview.org/marvel-phase-one-enter-the-universe/ |archive-date=April 12, 2021 |access-date=August 14, 2023 |website=[[Wales Arts Review]]}}</ref>
+
+<ref name="DailyDotRetrospective">{{#invoke:cite|web|last=Jaworski |first=Michelle |date=August 3, 2018 |title=Revisiting MCU Phase 1, the rise of the Avengers |url=https://www.dailydot.com/parsec/mcu-phase-1/ |url-status=live |archive-url=https://web.archive.org/web/20210923054501/https://www.dailydot.com/parsec/mcu-phase-1/ |archive-date=September 23, 2021 |access-date=June 3, 2025 |website=[[The Daily Dot]]}}</ref>
+
+<ref name="CSRetrospective">{{#invoke:cite|web|last=Ames |first=Jeff |date=November 28, 2022 |title=Marvel Cinematic Universe Phases Ranked Following MCU Phase 4 |url=https://www.comingsoon.net/movies/features/1251428-mcu-phases-ranked-cinematic-universe |url-status=live |archive-url=https://web.archive.org/web/20221129105328/https://www.comingsoon.net/movies/features/1251428-mcu-phases-ranked-cinematic-universe |archive-date=November 29, 2022 |access-date=June 3, 2025 |website=[[ComingSoon.net]]}}</ref>
+
+<ref name="CinemaBlendRetrospective">{{#invoke:cite|web|last=Knight |first=Rich |date=December 4, 2022 |title=The First Four Phases Of The MCU, Ranked |url=https://www.cinemablend.com/superheroes/marvel-cinematic-universe/the-first-four-phases-of-the-mcu-ranked |url-status=live |archive-url=https://web.archive.org/web/20221204164941/https://www.cinemablend.com/superheroes/marvel-cinematic-universe/the-first-four-phases-of-the-mcu-ranked |archive-date=December 4, 2022 |access-date=June 3, 2025 |website=[[CinemaBlend]]}}</ref>
+
+<ref name="MarySueRetrospective">{{#invoke:cite|web|last=Ulatowski |first=Rachel |date=November 16, 2023 |title=How Is the MCU's Phase Five Faring Compared To Past Phases? |url=https://www.themarysue.com/all-marvel-phases-ranked-worst-to-best/ |url-status=live |archive-url=https://web.archive.org/web/20241203082456/https://www.themarysue.com/all-marvel-phases-ranked-worst-to-best/ |archive-date=December 3, 2024 |access-date=June 3, 2025 |website=[[The Mary Sue]]}}</ref>
+
+<!-- ACCOLADES -->
+
+<ref name="Phase1Oscars">References for Academy Award nominees and winners:
+* {{#invoke:cite|web|title=The 81st Academy Awards (2009) Nominees and Winners |url=http://www.oscars.org/oscars/ceremonies/2009 |url-status=dead |archive-url=https://web.archive.org/web/20141110111206/http://www.oscars.org/oscars/ceremonies/2009 |archive-date=November 10, 2014 |access-date=November 20, 2011 |publisher=[[Academy of Motion Picture Arts and Sciences]]}}
+* {{#invoke:cite|web|title=The 83rd Academy Awards (2011) Nominees and Winners |url=http://www.oscars.org/oscars/ceremonies/2011 |url-status=dead |archive-url=https://web.archive.org/web/20110605132752/http://www.oscars.org/awards/academyawards/83/nominees.html |archive-date=June 5, 2011 |access-date=November 11, 2011 |publisher=[[Academy of Motion Picture Arts and Sciences]]}}
+* {{#invoke:cite|web|title=The 85th Academy Awards (2013) Nominees and Winners |url=http://www.oscars.org/oscars/ceremonies/2013 |url-status=dead |archive-url=https://web.archive.org/web/20141014074656/http://www.oscars.org/oscars/ceremonies/2013 |archive-date=October 14, 2014 |access-date=September 22, 2013 |publisher=[[Academy of Motion Picture Arts and Sciences]]}}</ref>
+
+<ref name="Phase1BAFTAs">References for BAFTA nominees and winners:
+* {{#invoke:cite|web|date=February 8, 2009 |title=Bafta Film Awards 2009: The winners |url=http://news.bbc.co.uk/2/hi/entertainment/7830076.stm |url-status=live |archive-url=https://web.archive.org/web/20090218093813/http://news.bbc.co.uk/2/hi/entertainment/7830076.stm |archive-date=February 18, 2009 |access-date=December 18, 2015 |website=[[BBC]]}}
+* {{#invoke:cite|web|date=February 10, 2013 |title=Bafta Film Awards 2013: The winners |url=https://www.bbc.com/news/entertainment-arts-20955363 |url-status=live |archive-url=https://web.archive.org/web/20180729090001/https://www.bbc.com/news/entertainment-arts-20955363 |archive-date=July 29, 2018 |access-date=February 10, 2013 |publisher=[[BBC]]}}</ref>
+
+<ref name="Phase1Grammys">{{#invoke:cite|web|last=Seijas |first=Casey |date=December 4, 2008 |title='The Dark Knight', 'Iron Man' Rock The Grammy Nominations |url=http://www.mtv.com/news/2593233/the-dark-knight-iron-man-rock-the-grammy-nominations/ |url-status=dead |archive-url=https://web.archive.org/web/20160315200106/http://www.mtv.com/news/2593233/the-dark-knight-iron-man-rock-the-grammy-nominations/ |archive-date=March 15, 2016 |access-date=December 18, 2015 |website=[[MTV News]]}}</ref>
+
+<ref name="Phase1Saturns">References for Saturn Award nominees and winners:
+* {{#invoke:cite|web|title=Nominations for the 35th Annual Saturn Awards |url=http://www.saturnawards.org/nominations.html |url-status=dead |archive-url=https://web.archive.org/web/20120221234527/http://www.saturnawards.org/nominations.html |archive-date=February 21, 2012 |access-date=March 17, 2009 |publisher=[[Academy of Science Fiction, Fantasy & Horror Films]]}}
+* {{#invoke:cite|web|title='The Dark Knight' receives five Saturn Awards at the 35th Annual Saturn Awards |url=http://www.saturnawards.org/sa_35th_062409.doc |url-status=dead |archive-url=https://web.archive.org/web/20090711104756/http://www.saturnawards.org/sa_35th_062409.doc |archive-date=July 11, 2009 |access-date=July 11, 2009 |publisher=[[Academy of Science Fiction, Fantasy & Horror Films]]}}
+* {{#invoke:cite|web|last=Bettinger |first=Brendan |date=February 23, 2011 |title=Inception, Let Me In, Tron, and The Walking Dead Top the 2011 Saturn Award Nominations |url=https://collider.com/saturn-awards-2011-nominations/77571/ |url-status=dead |archive-url=https://web.archive.org/web/20121024122515/http://collider.com/saturn-awards-2011-nominations/77571/ |archive-date=October 24, 2012 |access-date=November 29, 2012 |website=[[Collider (website)|Collider]]}}
+* {{#invoke:cite|web|date=February 29, 2012 |title=Nominations for the 38th Annual Saturn Awards |url=http://www.saturnawards.org/nominations.html |url-status=dead |archive-url=https://web.archive.org/web/20120221234527/http://www.saturnawards.org/nominations.html |archive-date=February 21, 2012 |access-date=February 29, 2012 |publisher=[[Academy of Science Fiction, Fantasy & Horror Films]]}}
+* {{#invoke:cite|web|last=Kit |first=Borys |date=June 27, 2013 |title='Avengers,' 'Breaking Bad' Win at the Saturns |url=https://www.hollywoodreporter.com/heat-vision/avengers-breaking-bad-win-at-575874 |url-status=live |archive-url=https://web.archive.org/web/20130630001321/http://www.hollywoodreporter.com/heat-vision/avengers-breaking-bad-win-at-575874 |archive-date=June 30, 2013 |access-date=June 27, 2013 |website=[[The Hollywood Reporter]]}}
+* {{#invoke:cite|web|title=39th Annual Saturn Awards |url=http://www.saturnawards.org/39th_Annual_Saturn_Awards.pdf |url-status=dead |archive-url=https://web.archive.org/web/20130324004734/http://saturnawards.org/39th_Annual_Saturn_Awards.pdf |archive-date=March 24, 2013 |access-date=February 20, 2013 |publisher=[[Academy of Science Fiction, Fantasy & Horror Films]]}}</ref>
+
+<ref name="Phase1Hugos">References for Hugo Award nominees and winners:
+* {{#invoke:cite|web|title=2009 Hugo Awards |url=http://www.thehugoawards.org/hugo-history/2009-hugo-awards/ |url-status=dead |archive-url=https://web.archive.org/web/20110507164818/http://www.thehugoawards.org/hugo-history/2009-hugo-awards/ |archive-date=May 7, 2011 |access-date=April 19, 2010 |publisher=[[World Science Fiction Society]]}}
+* {{#invoke:cite|web|title=2012 Hugo Awards |url=http://www.thehugoawards.org/hugo-history/2012-hugo-awards/ |url-status=dead |archive-url=https://web.archive.org/web/20120903061723/http://www.thehugoawards.org/hugo-history/2012-hugo-awards/ |archive-date=September 3, 2012 |access-date=April 9, 2012 |publisher=[[World Science Fiction Society]]}}
+* {{#invoke:cite|web|title=2013 Hugo Awards |date=December 22, 2012 |url=http://www.thehugoawards.org/hugo-history/2013-hugo-awards/ |url-status=live |archive-url=https://web.archive.org/web/20150906045317/http://www.thehugoawards.org/hugo-history/2013-hugo-awards/ |archive-date=September 6, 2015 |access-date=April 3, 2013 |publisher=[[World Science Fiction Society]]}}</ref>
+
+<ref name="Phase1MTVAwards">References for MTV Movie Award nominees and winners:
+* {{#invoke:cite|web|last=Keck |first=William |date=June 2, 2008 |title=MTV Movie Awards full of pomp, promotion |url=http://usatoday30.usatoday.com/life/movies/movieawards/mtv/2008-06-01-mtv-movie-awards_N.htm |url-status=live |archive-url=https://web.archive.org/web/20151223012301/http://usatoday30.usatoday.com/life/movies/movieawards/mtv/2008-06-01-mtv-movie-awards_N.htm |archive-date=December 23, 2015 |access-date=December 18, 2015 |website=[[USA Today]]}}
+* {{#invoke:cite|web|last=Marshall |first=Rick |date=May 31, 2009 |title=Heath Ledger Wins 'Best Villain' At 2009 MTV Movie Awards For 'The Dark Knight' Performance |url=http://www.mtv.com/news/2594318/heath-ledger-wins-best-villain-at-2009-mtv-movie-awards-for-the-dark-knight-performance/ |url-status=dead |archive-url=https://web.archive.org/web/20200229063747/http://www.mtv.com/news/2594318/heath-ledger-wins-best-villain-at-2009-mtv-movie-awards-for-the-dark-knight-performance/ |archive-date=February 29, 2020 |access-date=February 29, 2020 |website=[[MTV News]]}}
+* {{#invoke:cite|web|date=June 4, 2012 |title=The Hunger Games wins four MTV movie awards |url=https://www.bbc.co.uk/news/entertainment-arts-18324827 |url-status=live |archive-url=https://web.archive.org/web/20120605050906/http://www.bbc.co.uk/news/entertainment-arts-18324827 |archive-date=June 5, 2012 |access-date=June 5, 2012 |website=[[BBC News]]}}
+* {{#invoke:cite|web|last=Ellwood |first=Gregory |date=April 14, 2013 |title=2013 MTV Movie Awards winners and nominees – complete list |url=http://www.hitfix.com/in-contention/2013-mtv-movie-awards-winners-and-nominees-complete-list |url-status=dead |archive-url=https://web.archive.org/web/20130417083227/http://www.hitfix.com/in-contention/2013-mtv-movie-awards-winners-and-nominees-complete-list |archive-date=April 17, 2013 |access-date=April 14, 2013 |website=[[HitFix]]}}</ref>
+
+<ref name="Phase1VESAwards">References for VES Awards nominees and winners:
+* {{#invoke:cite|web|title=7th Annual VES Awards |url=https://www.visualeffectssociety.com/ayear/7th-annual-ves-awards |url-status=dead |archive-url=https://web.archive.org/web/20190721005412/https://www.visualeffectssociety.com/ayear/7th-annual-ves-awards |archive-date=July 21, 2019 |access-date=December 21, 2017 |publisher=[[Visual Effects Society]]}}
+* {{#invoke:cite|web|title=9th Annual VES Awards |url=https://www.visualeffectssociety.com/ayear/9th-annual-ves-awards |url-status=dead |archive-url=https://web.archive.org/web/20190515021236/https://www.visualeffectssociety.com/ayear/9th-annual-ves-awards |archive-date=May 15, 2019 |access-date=December 22, 2017 |publisher=[[Visual Effects Society]]}}
+* {{#invoke:cite|web|title=10th Annual VES Awards |url=https://www.visualeffectssociety.com/ayear/10th-annual-ves-awards |url-status=dead |archive-url=https://web.archive.org/web/20150722053352/https://www.visualeffectssociety.com/ayear/10th-annual-ves-awards |archive-date=July 22, 2015 |access-date=December 31, 2017 |publisher=[[Visual Effects Society]]}}
+* {{#invoke:cite|web|title=11th Annual VES Awards |url=https://www.visualeffectssociety.com/ayear/11th-annual-ves-awards |url-status=dead |archive-url=https://web.archive.org/web/20170821180114/https://www.visualeffectssociety.com/ayear/11th-annual-ves-awards |archive-date=August 21, 2017 |access-date=January 1, 2018 |publisher=[[Visual Effects Society]]}}</ref>
+
+</references>
+
+== Further reading ==
+{{Refbegin}}
+* {{#invoke:cite|web|last=Fujikawa |first=Jenn |date=April 25, 2018 |title=The Essential Marvel Cinematic Universe Guide: Phase One |url=https://www.marvel.com/articles/movies/the-essential-marvel-cinematic-universe-guide-phase-one |url-status=live |archive-url=https://web.archive.org/web/20190721215246/https://www.marvel.com/articles/movies/the-essential-marvel-cinematic-universe-guide-phase-one |archive-date=July 21, 2019 |website=[[Marvel.com]]}}
+{{Refend}}
+
+== External links ==
+* [https://www.disneyplus.com/browse/page-e7252ee8-88e3-47b3-9548-0962d1cbe796 The Infinity Saga] collection, including Marvel Cinematic Universe Phase One, on [[Disney+]]
+
+{{Marvel Cinematic Universe: Phase One}}
+{{Live-action theatrical films based on Marvel Comics}}
+
+[[Category:Marvel Cinematic Universe: Phase One| ]]
+[[Category:Marvel Cinematic Universe phases|Phase 1]]
