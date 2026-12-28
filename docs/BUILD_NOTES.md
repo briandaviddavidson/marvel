@@ -12,6 +12,10 @@
 - **Thor's debut was 1950 in the dataset.** That was a different character with the same name. Loki had the same problem. Checking all 42 heroes against Wikipedia caught both.
 - **Every labeled dot vanished from two charts.** The chart library ignores per-point label offsets, so the labels sat on top of the dots. It showed up in screenshots.
 
+## The second look (December 28)
+
+The first version looked like old newsprint, and the feedback was that it didn't feel like Marvel. The redesign uses comic book language: a burst cover, inked panels, narration boxes and callouts. The skyline on the cover is data, with one building for each year of new characters. Lettering moves from comic (Bangers) to film title (Anton) in the last chapter. Marvel's logo, its lettering and its characters are not used.
+
 ## Trade-offs
 
 - **Metacritic over Rotten Tomatoes.** Wikipedia stores most Rotten Tomatoes scores outside the page text, so Metacritic was the complete set.

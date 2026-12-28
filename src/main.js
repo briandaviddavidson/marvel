@@ -1,13 +1,14 @@
 import "./style.css";
-import { charts, F, heroes, halftone } from "./charts.js";
+import { charts, F, heroes, skyline, bursts, burst } from "./charts.js";
 import { game } from "./game.js";
 const h = (t, p = {}, ...k) => { const e = Object.assign(document.createElement(t), p); e.append(...k); return e; };
 document.querySelectorAll("[data-f]").forEach(e => { e.textContent = e.dataset.f.split(".").reduce((o, k) => o[k], e.dataset.f === "asOfText" ? F : F.stats); });
-halftone(document.querySelector("#halftone"));
+skyline(document.querySelector("#skyline"));
 for (const slot of document.querySelectorAll("[data-chart]")) {
   const id = slot.dataset.chart, c = charts[id], t = F.copy[id]; let mode = 0, sel = "Spider-Man", width = 0;
   const plot = h("div", { className: "plot" }), panel = h("article", { className: "panel", id }, h("h3", { textContent: t.title }), h("p", { className: "cap", textContent: t.caption }));
   plot.setAttribute("role", "img"); plot.setAttribute("aria-label", c.alt + " The full data is in the table below.");
+  if (bursts[id]) { const hot = id === "share" || id === "reviews", b = h("div", { className: "burst", innerHTML: hot ? burst(bursts[id], "#ffd21f", "#111") : burst(bursts[id], "#e01b22", "#fff") }); b.setAttribute("aria-hidden", "true"); panel.classList.add("has-burst"); panel.append(b); }
   const draw = () => { if (width) plot.replaceChildren(c.draw(width, mode, sel)); };
   if (c.toggle) { const s = h("div", { className: "seg" }); c.toggle.forEach((n, i) => { const b = h("button", { type: "button", textContent: n, onclick: () => { mode = i; [...s.children].forEach((x, j) => x.setAttribute("aria-pressed", j === i)); draw(); } }); b.setAttribute("aria-pressed", i === 0); s.append(b); }); panel.append(s); }
   if (c.picker) {

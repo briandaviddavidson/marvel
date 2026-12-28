@@ -8,7 +8,8 @@ import share from "../data/processed/market-share.json";
 import own from "../data/processed/owners.json";
 import F from "../data/findings.json";
 
-export const col = { red: "#cf2a2f", blue: "#2472c8", yellow: "#d99500", violet: "#6b4fc0", grey: "#a69f90", ink: "#1c1a17", soft: "#5d574c", panel: "#fbf8f0", rule: "#d9d1bd" };
+export const col = { red: "#e01b22", blue: "#1f6fe0", yellow: "#e5a000", violet: "#6b4fc0", grey: "#c4c4c4", ink: "#111111", soft: "#4a4a4a", panel: "#ffffff", rule: "#dddddd" };
+const inked = { stroke: "#111111", strokeWidth: 1.5 };
 const bn = v => "$" + d3.format(".2f")(v / 1e9) + "B", mn = v => "$" + d3.format(",.0f")(v / 1e6) + "M", money = v => v >= 1e9 ? bn(v) : mn(v);
 const base = w => ({ width: w, style: { background: "none", fontSize: w < 500 ? "12px" : "13px", color: col.ink } });
 const small = w => w < 560;
@@ -30,7 +31,7 @@ export const charts = {
         marks: [Plot.gridX({ stroke: col.rule, strokeOpacity: 1, ticks: m ? 4 : 8 }),
           Plot.ruleX([new Date(own.events[0].date)], { stroke: col.soft, strokeWidth: 1.5, strokeDasharray: "6,4" }),
           Plot.text([own.events[0]], { x: e => new Date(e.date), text: () => "Bankruptcy, Dec 1996", frameAnchor: "top", dy: -20, fill: col.ink }),
-          Plot.barX(d, { x1: "s", x2: "e", y: "owner", fill: o => o.kind === "court" ? col.grey : col.red, dy: 7, title: o => `${o.owner}\n${o.start.slice(0, 4)} to ${o.end ? o.end.slice(0, 4) : "now"}\n${o.detail}`, tip }),
+          Plot.barX(d, { x1: "s", x2: "e", y: "owner", fill: o => o.kind === "court" ? col.grey : col.red, dy: 7, ...inked, title: o => `${o.owner}\n${o.start.slice(0, 4)} to ${o.end ? o.end.slice(0, 4) : "now"}\n${o.detail}`, tip }),
           Plot.text(d, { x: o => o.s, y: "owner", text: o => `${o.owner}${o.price ? `, paid ${o.price < 1000 ? "$" + o.price + "M" : "$" + o.price / 1000 + "B"}` : ""}`, dy: -13, textAnchor: "start", fontWeight: 600, fill: col.ink, stroke: col.panel, strokeWidth: 4, filter: o => o.s < new Date("1985-01-01") }),
           Plot.text(d, { x: o => o.e, y: "owner", text: o => `${o.owner}${o.price ? `, paid ${o.price < 1000 ? "$" + o.price + "M" : "$" + o.price / 1000 + "B"}` : ""}`, dy: -13, textAnchor: "end", fontWeight: 600, fill: col.ink, stroke: col.panel, strokeWidth: 4, filter: o => o.s >= new Date("1985-01-01") })] });
     },
@@ -40,7 +41,7 @@ export const charts = {
     alt: "Columns of new Marvel characters by year, 1939 to 2013, peaking in 1993.",
     src: `<a href="https://github.com/fivethirtyeight/data/tree/master/comic-characters">FiveThirtyEight</a>, from the Marvel fan wiki. The data ends in 2013, and ${chars.noYear} characters have no year.`,
     draw: w => Plot.plot({ ...base(w), height: 320, marginLeft: 36, marginTop: 26, x: { type: "band", label: null, tickFormat: "d", ticks: (small(w) ? [1940, 1960, 1980, 2000] : d3.range(1940, 2014, 10)), tickSize: 0, padding: .18 }, y: { label: null, ticks: 5, tickSize: 0 },
-      marks: [grid(), Plot.barY(chars.byYear, { x: "year", y: "total", fill: d => d.year === F.stats.characters.peakYear ? col.red : col.grey, title: d => `${d.year}\n${d.total} new characters`, tip }), Plot.ruleY([0], { stroke: col.ink }),
+      marks: [grid(), Plot.barY(chars.byYear, { x: "year", y: "total", fill: d => d.year === F.stats.characters.peakYear ? col.red : col.grey, stroke: col.ink, strokeWidth: small(w) ? .5 : 1, title: d => `${d.year}\n${d.total} new characters`, tip }), Plot.ruleY([0], { stroke: col.ink }),
         ...[[1993, -9], [1958, -44]].map(([y, dy]) => Plot.text(chars.byYear.filter(d => d.year === y), { x: "year", y: "total", text: d => `${d.year}: ${d.total}`, dy, fontWeight: 600, fill: col.ink, stroke: col.panel, strokeWidth: 4 }))] }),
     table: [["Year", "New characters"], chars.byYear.map(d => [d.year, d.total])]
   },
@@ -49,7 +50,7 @@ export const charts = {
     src: `<a href="https://github.com/fivethirtyeight/data/tree/master/comic-characters">FiveThirtyEight</a>. Characters with no recorded sex are left out. The 1930s are left out because the data covers only 1939.`,
     draw: w => { const d = chars.byDecade.filter(x => x.decade > 1930), lab = x => x.decade === 2010 ? "2010–13" : x.decade + "s";
       return Plot.plot({ ...base(w), height: 270, marginLeft: 40, marginTop: 24, x: { type: "band", domain: d.map(lab), label: null, tickSize: 0, padding: .5, tickFormat: s => small(w) ? s.replace("19", "’").replace("2010–13", "’10s").replace("2000s", "’00s") : s }, y: { domain: [0, .5], label: null, tickFormat: ".0%", ticks: 5, tickSize: 0 },
-        marks: [grid({ ticks: 5 }), Plot.barY(d, { x: lab, y: "femaleShare", fill: col.red, title: x => `${lab(x)}\n${d3.format(".1%")(x.femaleShare)} women\n${d3.format(",")(x.female)} of ${d3.format(",")(x.known)} characters`, tip }), Plot.ruleY([0], { stroke: col.ink }), Plot.text(d, { x: lab, y: "femaleShare", text: x => d3.format(".0%")(x.femaleShare), dy: -9, fontWeight: 600, fill: col.ink }),
+        marks: [grid({ ticks: 5 }), Plot.barY(d, { x: lab, y: "femaleShare", fill: col.red, ...inked, title: x => `${lab(x)}\n${d3.format(".1%")(x.femaleShare)} women\n${d3.format(",")(x.female)} of ${d3.format(",")(x.known)} characters`, tip }), Plot.ruleY([0], { stroke: col.ink }), Plot.text(d, { x: lab, y: "femaleShare", text: x => d3.format(".0%")(x.femaleShare), dy: -9, fontWeight: 600, fill: col.ink }),
           Plot.ruleY([.5], { stroke: col.soft, strokeWidth: 1.5, strokeDasharray: "6,4" }), Plot.text(["Equal share, 50%"], { frameAnchor: "top-right", dy: -14, fill: col.soft })] }); },
     table: [["Decade", "Women", "Known sex", "Share"], chars.byDecade.map(d => [d.decade + "s", d.female, d.known, d3.format(".1%")(d.femaleShare)])]
   },
@@ -61,8 +62,8 @@ export const charts = {
       const g = r => r.year <= 1993 ? 0 : r.year <= 2004 ? 1 : r.year <= 2015 ? 2 : 3;
       return Plot.plot({ ...base(w), height: 320, marginLeft: 40, marginRight: 58, marginTop: 18, x: { domain: [1991, 2020], label: null, tickFormat: "d", ticks: small(w) ? [1995, 2005, 2015] : [1995, 2000, 2005, 2010, 2015], tickSize: 0 }, y: { domain: [0, 50], label: null, tickFormat: v => v + "%", ticks: 5, tickSize: 0 },
         marks: [grid({ ticks: 5 }), Plot.ruleY([0], { stroke: col.ink }), Plot.text(["No year-end figures found"], { x: 1998, y: 27, fill: col.soft, text: d => d, lineWidth: small(w) ? 7 : 14 }),
-          Plot.lineY(d, { x: "year", y: "v", z: r => r.who + g(r), stroke: r => r.who === "Marvel" ? col.red : col.blue, strokeWidth: 2 }),
-          Plot.dot(d, { x: "year", y: "v", r: 4.5, fill: r => r.who === "Marvel" ? col.red : col.blue, stroke: col.panel, strokeWidth: 1.5, title: r => `${r.who}, ${r.year}\n${r.v}% of sales\n${r.dist}`, tip }),
+          Plot.lineY(d, { x: "year", y: "v", z: r => r.who + g(r), stroke: r => r.who === "Marvel" ? col.red : col.blue, strokeWidth: 3 }),
+          Plot.dot(d, { x: "year", y: "v", r: 4.5, fill: r => r.who === "Marvel" ? col.red : col.blue, stroke: col.ink, strokeWidth: 1.5, title: r => `${r.who}, ${r.year}\n${r.v}% of sales\n${r.dist}`, tip }),
           Plot.text(d.filter(r => r.year === 2019 || r.who === "Marvel" && r.year === 1992), { x: "year", y: "v", text: r => r.year === 2019 ? `${r.who} ${Math.round(r.v)}%` : `${Math.round(r.v)}%`, dx: 9, textAnchor: "start", fontWeight: 600, fill: col.ink })] }); },
     table: [["Year", "Marvel", "DC", "Distributor"], share.rows.map(r => [r.year, r.marvel + "%", r.dc + "%", r.dist])]
   },
@@ -73,7 +74,7 @@ export const charts = {
     draw: w => { const map = { Toys: "Toys", Licensing: "Licensing", Publishing: "Comics", Film: "Films" }, c = { Toys: col.yellow, Licensing: col.blue, Comics: col.red, Films: col.violet };
       const d = seg.rows.flatMap(r => ["Toys", "Licensing", "Publishing", "Film"].filter(k => r[k]).map(k => ({ year: r.year, k: map[k], v: r[k], total: r.total })));
       return Plot.plot({ ...base(w), height: 350, marginLeft: 48, marginTop: 24, x: { type: "band", label: null, tickSize: 0, padding: .3, tickFormat: y => small(w) ? "’" + String(y).slice(2) : String(y) }, y: { label: null, tickFormat: v => v ? "$" + v + "M" : "$0", ticks: 6, tickSize: 0, domain: [0, 700] },
-        marks: [grid({ ticks: 6 }), Plot.barY(d, Plot.stackY({ order: ["Toys", "Licensing", "Comics", "Films"] }, { x: "year", y: "v", fill: x => c[x.k], insetTop: 1, insetBottom: 1, title: x => `${x.year} ${x.k}\n$${Math.round(x.v)} million\n${d3.format(".0%")(x.v / x.total)} of sales`, tip })), Plot.ruleY([0], { stroke: col.ink }),
+        marks: [grid({ ticks: 6 }), Plot.barY(d, Plot.stackY({ order: ["Toys", "Licensing", "Comics", "Films"] }, { x: "year", y: "v", fill: x => c[x.k], ...inked, title: x => `${x.year} ${x.k}\n$${Math.round(x.v)} million\n${d3.format(".0%")(x.v / x.total)} of sales`, tip })), Plot.ruleY([0], { stroke: col.ink }),
           Plot.text(seg.rows.filter(r => [1999, 2004, 2008].includes(r.year)), { x: "year", y: "total", text: r => "$" + Math.round(r.total) + "M", dy: -9, fontWeight: 600, fill: col.ink })] }); },
     table: [["Year", "Toys", "Licensing", "Comics", "Films", "Total ($M)"], seg.rows.map(r => [r.year, ...["Toys", "Licensing", "Publishing", "Film", "total"].map(k => r[k] ? r[k].toFixed(1) : "–")])]
   },
@@ -84,7 +85,7 @@ export const charts = {
     draw: w => { const c = { "Marvel Studios": col.red, Sony: col.blue, Fox: col.yellow, Others: col.grey };
       const d = d3.rollups(films.filter(f => f.year >= 1998), v => ({ v: d3.sum(v, f => f.worldwideAdj), t: v.map(f => f.title) }), f => f.year, f => f.maker).flatMap(([year, m]) => m.map(([k, o]) => ({ year, k, ...o })));
       return Plot.plot({ ...base(w), height: 350, marginLeft: 42, marginTop: 16, x: { type: "band", domain: d3.range(1998, 2027), label: null, tickSize: 0, padding: .22, tickFormat: "d", ticks: small(w) ? [2000, 2010, 2020] : [1998, 2002, 2006, 2010, 2014, 2018, 2022, 2026] }, y: { label: null, tickFormat: v => v ? "$" + v / 1e9 + "B" : "$0", ticks: 6, tickSize: 0 },
-        marks: [grid({ ticks: 6 }), Plot.barY(d, Plot.stackY({ order: ["Marvel Studios", "Sony", "Fox", "Others"] }, { x: "year", y: "v", fill: x => c[x.k], insetTop: .75, insetBottom: .75, title: x => `${x.k}, ${x.year}\n${money(x.v)}\n${x.t.join("\n")}`, tip })), Plot.ruleY([0], { stroke: col.ink })] }); },
+        marks: [grid({ ticks: 6 }), Plot.barY(d, Plot.stackY({ order: ["Marvel Studios", "Sony", "Fox", "Others"] }, { x: "year", y: "v", fill: x => c[x.k], stroke: col.ink, strokeWidth: small(w) ? .75 : 1.25, title: x => `${x.k}, ${x.year}\n${money(x.v)}\n${x.t.join("\n")}`, tip })), Plot.ruleY([0], { stroke: col.ink })] }); },
     table: [["Film", "Year", "Made by", "Worldwide", "2026 dollars"], films.map(f => [f.title, f.year, f.maker, money(f.worldwide), money(f.worldwideAdj)])]
   },
   mcu: {
@@ -94,8 +95,8 @@ export const charts = {
       const ph = d3.rollups(d, v => ({ a: d3.min(v, f => f.d), b: d3.max(v, f => f.d), avg: d3.mean(v, f => f.worldwideAdj) }), f => f.phase).map(([p, o]) => ({ p, ...o }));
       return Plot.plot({ ...base(w), height: 420, marginLeft: 42, marginRight: m ? 16 : 40, marginTop: 24, x: { type: "utc", domain: [new Date("2007-10-01"), new Date("2027-04-01")], label: null, tickSize: 0, ticks: m ? 4 : 8 }, y: { label: null, tickFormat: v => v ? "$" + v / 1e9 + "B" : "$0", domain: [0, 4e9], ticks: 5, tickSize: 0 },
         marks: [grid({ ticks: 5 }), Plot.ruleY([0], { stroke: col.ink }),
-          Plot.ruleY(ph, { x1: "a", x2: "b", y: "avg", stroke: col.soft, strokeWidth: 2 }),
-          Plot.dot(d, { x: "d", y: "worldwideAdj", r: 5.5, fill: f => f.title === "Avengers: Doomsday" ? col.blue : col.red, stroke: col.panel, strokeWidth: 1.5, title: f => `${f.title}, ${f.year}\n${money(f.worldwideAdj)} in 2026 dollars\n${money(f.worldwide)} reported`, tip }),
+          Plot.ruleY(ph, { x1: "a", x2: "b", y: "avg", stroke: col.soft, strokeWidth: 3 }),
+          Plot.dot(d, { x: "d", y: "worldwideAdj", r: 6, fill: f => f.title === "Avengers: Doomsday" ? col.blue : col.red, stroke: col.ink, strokeWidth: 1.5, title: f => `${f.title}, ${f.year}\n${money(f.worldwideAdj)} in 2026 dollars\n${money(f.worldwide)} reported`, tip }),
           ...labels(d.filter(f => pick.includes(f.title)), "d", "worldwideAdj", f => f.title === "The Marvels" ? ["end", -10, 0] : f.title === "Iron Man" ? ["start", -5, -15] : f.year >= 2024 ? ["end", f.title === "Avengers: Doomsday" ? 12 : 8, f.title === "Avengers: Doomsday" ? 16 : -14] : ["middle", 0, -14])] }); },
     legend: [["One film", col.red], ["Doomsday, still in theaters", col.blue], ["Average for each MCU phase", col.soft]],
     table: [["Film", "Phase", "Worldwide", "2026 dollars"], d3.sort(mcu, f => -f.worldwideAdj).map(f => [f.title, f.phase, money(f.worldwide), money(f.worldwideAdj)])]
@@ -105,7 +106,7 @@ export const charts = {
     src: `Metacritic scores and grosses as listed on <a href="https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films#Critical_and_public_response">Wikipedia</a>. A correlation does not show that reviews cause ticket sales.`,
     draw: w => { const m = small(w), p = m ? ["Avengers: Doomsday", "Black Panther", "Avengers: Endgame"] : ["Avengers: Doomsday", "Black Panther", "Avengers: Endgame", "Avengers: Infinity War", "The Marvels", "Captain America: Brave New World", "Deadpool & Wolverine", "Shang-Chi and the Legend of the Ten Rings", "Spider-Man: Brand New Day"];
       return Plot.plot({ ...base(w), height: 400, marginLeft: 42, marginBottom: 42, marginTop: 24, marginRight: 24, x: { domain: [35, 92], label: "Metacritic score", labelAnchor: "center", labelArrow: "none", tickSize: 0, ticks: 6 }, y: { domain: [0, 4e9], label: null, tickFormat: v => v ? "$" + v / 1e9 + "B" : "$0", ticks: 5, tickSize: 0 },
-        marks: [grid({ ticks: 5 }), Plot.ruleY([0], { stroke: col.ink }), Plot.dot(mcu, { x: "metacritic", y: "worldwideAdj", r: 5.5, fill: f => f.title === "Avengers: Doomsday" ? col.blue : col.red, stroke: col.panel, strokeWidth: 1.5, title: f => `${f.title}\nMetacritic ${f.metacritic}, CinemaScore ${f.cinemascore}\n${money(f.worldwideAdj)} in 2026 dollars`, tip }),
+        marks: [grid({ ticks: 5 }), Plot.ruleY([0], { stroke: col.ink }), Plot.dot(mcu, { x: "metacritic", y: "worldwideAdj", r: 6, fill: f => f.title === "Avengers: Doomsday" ? col.blue : col.red, stroke: col.ink, strokeWidth: 1.5, title: f => `${f.title}\nMetacritic ${f.metacritic}, CinemaScore ${f.cinemascore}\n${money(f.worldwideAdj)} in 2026 dollars`, tip }),
           ...labels(mcu.filter(f => p.includes(f.title)), "metacritic", "worldwideAdj", f => f.metacritic < 45 ? ["start", -6, f.title === "Avengers: Doomsday" ? -14 : 16] : f.metacritic > 85 ? ["end", 6, -14] : f.title === "Spider-Man: Brand New Day" ? ["end", -10, 0] : f.title === "Avengers: Infinity War" ? ["start", 10, 0] : f.title === "Avengers: Endgame" ? ["start", 10, 0] : f.title === "Shang-Chi and the Legend of the Ten Rings" ? ["start", 10, 0] : f.title === "The Marvels" ? ["start", 10, 0] : ["middle", 0, -14])] }); },
     table: [["Film", "Metacritic", "CinemaScore", "2026 dollars"], d3.sort(mcu, f => -f.metacritic).map(f => [f.title, f.metacritic, f.cinemascore, money(f.worldwideAdj)])]
   },
@@ -115,7 +116,7 @@ export const charts = {
     src: `<a href="https://en.wikipedia.org/wiki/List_of_films_based_on_Marvel_Comics_publications#Box_office">Wikipedia</a>, US and Canada. Worldwide, Disney reports a <a href="https://thewaltdisneycompany.com/news/avengers-doomsday-record-box-office-opening/">$977.2 million</a> opening for Doomsday, second to Endgame.`,
     draw: (w, mode) => { const d = F.stats.openings.rows, k = mode ? "openingAdj" : "opening", lead = d3.max(d, x => x[k]);
       return Plot.plot({ ...base(w), height: 300, marginLeft: small(w) ? 104 : 124, marginRight: 58, marginTop: 6, marginBottom: 8, x: { domain: [0, 480e6], axis: null }, y: { domain: d.map(x => x.title), label: null, tickSize: 0, padding: .5, tickFormat: t => { const x = d.find(y => y.title === t); return `${short(t)}\n${x.year}`; } },
-        marks: [Plot.barX(d, { x: k, y: "title", fill: x => x[k] === lead ? col.red : col.grey, title: x => `${x.title}\n${mn(x.opening)} reported\n${mn(x.openingAdj)} in 2026 dollars`, tip }), Plot.ruleX([0], { stroke: col.ink }), Plot.text(d, { x: k, y: "title", text: x => mn(x[k]), dx: 8, textAnchor: "start", fontWeight: 600, fill: col.ink })] }); },
+        marks: [Plot.barX(d, { x: k, y: "title", fill: x => x[k] === lead ? col.red : col.grey, ...inked, title: x => `${x.title}\n${mn(x.opening)} reported\n${mn(x.openingAdj)} in 2026 dollars`, tip }), Plot.ruleX([0], { stroke: col.ink }), Plot.text(d, { x: k, y: "title", text: x => mn(x[k]), dx: 8, textAnchor: "start", fontWeight: 600, fill: col.ink })] }); },
     table: [["Film", "Year", "Reported", "2026 dollars"], F.stats.openings.rows.map(x => [x.title, x.year, mn(x.opening), mn(x.openingAdj)])]
   },
   wait: {
@@ -130,10 +131,26 @@ export const charts = {
   }
 };
 
-export function halftone(el) {
-  const d = chars.byYear, W = 960, rows = 9, c = W / d.length, r = d3.scaleSqrt([0, F.stats.characters.peak], [0, c * .54]), H = rows * c;
-  let s = "";
-  d.forEach((y, i) => { for (let j = 0; j < rows; j++) { const fade = (j + 1) / rows, R = r(y.total) * Math.sqrt(fade); if (R > .3) s += `<circle cx="${(i * c + c / 2).toFixed(1)}" cy="${(j * c + c / 2).toFixed(1)}" r="${R.toFixed(2)}"/>`; } });
-  el.innerHTML = `<svg viewBox="0 0 ${W} ${H.toFixed(0)}"><g fill="${col.red}">${s}</g></svg><div class="yrs"><span>1939</span><span style="left:${((1993 - 1939 + .5) / d.length * 100).toFixed(1)}%">1993</span><span>2013</span></div>`;
+// Cover art: a city where every building is a year and its height is that year's new characters.
+export function skyline(el) {
+  const d = chars.byYear, W = 1200, H = 330, c = W / d.length, y = d3.scaleLinear([0, F.stats.characters.peak], [16, H - 24]);
+  const rnd = d3.randomLcg(39); let b = "", win = "";
+  d.forEach((r, i) => { const h = y(r.total), x = i * c, top = H - h;
+    b += `<rect x="${x.toFixed(1)}" y="${top.toFixed(1)}" width="${(c + .6).toFixed(1)}" height="${h.toFixed(1)}"/>`;
+    if (i % 4 === 1 && h > 90) b += `<rect x="${(x + c / 2 - 1).toFixed(1)}" y="${(top - 16).toFixed(1)}" width="2.5" height="17"/>`;
+    for (let wy = top + 9; wy < H - 8; wy += 11) for (const wx of [3.2, 9.4]) if (rnd() < .34) win += `<rect x="${(x + wx).toFixed(1)}" y="${wy.toFixed(1)}" width="3.6" height="5.4"/>`; });
+  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}"><g fill="#111">${b}</g><g fill="#ffd21f">${win}</g></svg>`;
+}
+// Burst callouts. The big value always comes from findings.json.
+const S = F.stats, pc = v => Math.round(v * 100) + "%";
+export const bursts = {
+  owners: [Math.round(S.owners.multiple) + "×", "the price"],
+  share: ["−" + Math.round(S.share.y1992 - S.share.y1993), "points"],
+  segments: [pc(S.segments.toys1999), "toys, 1999"],
+  reviews: [String(S.reviews.worst), "out of 100"]
+};
+export function burst([big, sub], fill, ink) {
+  const n = 15, pts = d3.range(n * 2).map(i => { const a = i / n * Math.PI - Math.PI / 2, r = i % 2 ? 67 : [96, 86, 99, 89][(i / 2) % 4]; return `${(100 + r * Math.cos(a)).toFixed(1)},${(100 + r * .9 * Math.sin(a)).toFixed(1)}`; }).join(" ");
+  return `<svg viewBox="0 0 200 200"><polygon points="${pts}" transform="translate(6 7)" fill="#111"/><polygon points="${pts}" fill="${fill}" stroke="#111" stroke-width="5" stroke-linejoin="round"/><text x="100" y="112" font-size="58" fill="${ink}">${big}</text><text x="100" y="134" font-size="21" fill="${ink}">${sub}</text></svg>`;
 }
 export { F, heroes };

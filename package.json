@@ -16,7 +16,9 @@
   },
   "dependencies": {
     "@fontsource-variable/libre-franklin": "^6.0.0",
-    "@fontsource/league-gothic": "^6.0.0",
+    "@fontsource/anton": "^6.0.1",
+    "@fontsource/bangers": "^6.0.1",
+    "@fontsource/comic-neue": "^6.0.0",
     "@observablehq/plot": "^0.6.19",
     "d3": "^7.9.2"
   },
